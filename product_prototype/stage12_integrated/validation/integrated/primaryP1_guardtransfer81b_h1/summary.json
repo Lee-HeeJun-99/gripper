@@ -1,0 +1,90 @@
+{
+  "status": "ACTUAL_FULL_TERMINAL_GUARD_TO_TAB_NORMAL_TRANSFER_REFERENCE",
+  "task_id": "goal_primary_shoulders80d_full_material_contact_load81",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/F0_TERMINAL_FRONT.step",
+    "SHA256": "9b5e8f63460a84fc0a1374ef1a399f547eebfb40a39c4efb6b152173d53d12e6"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/inputs.json",
+    "SHA256": "43054cc0fb65e6cd6125bbaa366d1022f760465ac4c6d32ff0a3a03cb0301e7a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/producer.py",
+    "SHA256": "73e2bf4dfaabb153db78e8d2c8c747f57a531b997bf5dac7877f437a390ddf2e"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/ports.json",
+    "SHA256": "49292b89259445aa407dc897ab4a678a2e5b3f785f588c23eaa8112e4d18ef6d"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/field.npz",
+    "SHA256": "c472af2a5e010d3b011edda604c9c08e32afd960d3d807b3102a5de5536608f5"
+  },
+  "h_mm": 1.0,
+  "nodes": 3146,
+  "tetra": 9647,
+  "source_CAD_volume_mm3": 1373.7978961939762,
+  "mesh_volume_mm3": 1377.322144090754,
+  "K_rigid_null_error": 1.0390067473053932e-08,
+  "physical_fixed_DOF": 0,
+  "volume_integral_gauge": true,
+  "gauge_origin_mm": [
+    28.0,
+    0.0,
+    -97.5
+  ],
+  "rows": [
+    {
+      "guard_normal_N": 1,
+      "checks": {
+        "free_body_six_wrench": true,
+        "zero_gauge_reaction": true,
+        "original_force": true,
+        "independent_force": true,
+        "independent_energy": true,
+        "normal_tractions_nonnegative": true,
+        "positive_strain_energy": true
+      },
+      "port_tractions_N": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "static_energy_Nmm": 0.0002557669245884597,
+      "independent_energy_Nmm": 0.00025576692458841456,
+      "normal_work_compliance_mm_N": 0.0005115338491769194,
+      "maximum_displacement_mm": 0.0007738959040355002,
+      "max_element_vonMises_MPa": 2.6169546744442886,
+      "max_original_force_residual_N": 6.558642517973112e-13,
+      "max_independent_force_residual_N": 1.118774669260636e-12,
+      "gauge_reaction_N": 3.198410933306901e-15,
+      "six_wrench_residual_N_Nmm": [
+        -5.204170427930421e-17,
+        0.0,
+        0.0,
+        0.0,
+        -1.3877787807814457e-17,
+        2.6575963651964685e-15
+      ]
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "actual_fixture_stiffness_N_mm": null,
+  "actual_100g_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 1.2453388920985162,
+  "limitations": [
+    "Full actual Terminal Front STEP, not a coupon. Unit X-normal traction on both real26mm2 guard faces and opposing Rail-tab seats. Exact finite-face P1 pullback, no physical fixed nodes; six neutral rigid-body gauges.",
+    "Only the normal branch with equal symmetric tractions is prescribed. Actual operating normal/tendon/gravity/preload/contact distribution not certified; rejected rod states are NOT design loads.",
+    "Assumed69GPa/.3 typical aluminum reference only; actual material and minimum allowables unknown. Unit stress/compliance is NOT strength/capacity or worst-case bound.",
+    "6mm2 guard roots and U bridge are included in actual solid; nonlinear contact, tab strip compliance, bolt path, source minima, process/tolerance,1percent mesh and global/time/system release remain."
+  ]
+}

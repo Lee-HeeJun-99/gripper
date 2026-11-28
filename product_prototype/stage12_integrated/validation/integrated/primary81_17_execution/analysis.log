@@ -1,0 +1,15 @@
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+{"phase": "mesh", "h": 3.0, "nodes": 29055, "tetra": 125165}
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py", line 68, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py", line 66, in main
+    dump(out/'summary.json',dict(status='ACTUAL_FULL_P1_FIXTURE_FREE_BODY_PORT_COMPLIANCE_REFERENCE' if all(all(r['checks'].values()) for r in rows) else 'ACTUAL_P1_FIXTURE_FREE_BODY_COMPLIANCE_FAIL',task_id='goal_primary_standard76h_root_joint_mount_stiffness77',candidate_reference=ref(cp),STEP=ref(step),inputs=ref(out/'inputs.json'),producer=ref(out/'producer.py'),ports=ref(out/'ports.json'),field=ref(out/'field.npz'),h_mm=h,nodes=len(p),tetra=len(t),source_CAD_volume_mm3=Vcad,mesh_volume_mm3=float(vol.sum()),K_rigid_null_error=float(KR),physical_fixed_DOF=0,volume_integral_gauge=True,gauge_origin_mm=origin.tolist(),rows=rows,E_ASSUMED_MPa=200000,nu_ASSUMED=.3,actual_fixture_stiffness_N_mm=None,actual_100g_equilibria=0,newly_qualified_system_gate_ids=[],whole_system_release=False,elapsed_s=time.monotonic()-start,limitations=['FullactualseparateBENCH_SUPPORT,not a coupon; prescribed normalporttractions onfiniteactualfaces. Prescribednutpair/landpair andbaseface/boltpair,with equalboltforces,defineasinglecomparableloadbranch;NOTcoupledcontact/preloadselectedsolution ormaximum.', 'Selfequilibratedloads andsixneutralgauges; zero gauge reactions independentlyverified. No externalplatefixednodes orfictitiousGround.', 'Typicalsteelmodulus only,sourcecertificate/minimum/processandtolunqualified. Portcompliance isnotfixture/host stiffnessupperbound orcapacitymargin.', 'Unitpitch excludesactualborebearing/shearandmotorloads; externalplate isexplicittractioncut,notfixed; actualfullstroke/fixture/externalplate/contactdemand/full3Finger/mesh1percent/time.1percent/globalenergyremain.']))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 10, in ref
+    def ref(p):return dict(path=str(p.relative_to(REPO)),SHA256=sha(p))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 9, in sha
+    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+  File "/usr/lib/python3.10/pathlib.py", line 1127, in read_bytes
+    return f.read()
+MemoryError

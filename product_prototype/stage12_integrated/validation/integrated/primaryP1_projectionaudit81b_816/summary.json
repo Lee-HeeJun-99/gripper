@@ -1,0 +1,46 @@
+{
+  "status": "ACTUAL_FINITE_OBJECT_STATIC_BRANCH_AUDIT_NOT_RELEASE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_projectionaudit81b_816/inputs.json",
+    "SHA256": "cd558f26f9fc7763cb98bead3770123098ce5456c992b781f63e4d4c6febe7b4"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_projectionaudit81b_816/audits.json",
+    "SHA256": "15bc1fe241608e34e34b56d8dd79119f3fc009814b398dc5fb525d1fc9abcabc"
+  },
+  "object_STEP": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_projectionaudit81b_816/OBJECT.step",
+    "SHA256": "2dae42eb08ae5914140692221ddf160d22603899788a024b211af06ce2014461"
+  },
+  "rows": 2,
+  "accepted_local_branches": 0,
+  "mesh_pairs": [
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 10,
+      "relative": {
+        "tension_N": 0.045373629438659656,
+        "normal_N": 0.04507947916037326,
+        "stored_energy_J": 0.0025206780408333945,
+        "raw_contact_displacement": 0.041401406906927354
+      },
+      "all_below_1percent": false,
+      "eligible_both_local_branches": false
+    }
+  ],
+  "accepted_physical_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Finite object exact BRep added to actual posed Terminal/swivel/fixed parts and Rail/PET sectors; cable/skin dynamic geometry omitted, not full90bodyCCD.",
+    "Object3Finger force balance conditional on hypothetical identical120degree modules; actualP1 only. No physicalfrictionminimum,edgecontactstress,stickinghistory or globalenergy proof.",
+    "IdealRoot/rigidMotor cuts do not certify compliantMount/preload/prying/host or capacity."
+  ]
+}

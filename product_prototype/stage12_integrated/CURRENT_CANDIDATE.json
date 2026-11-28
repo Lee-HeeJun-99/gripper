@@ -1,5 +1,5 @@
 {
-  "status": "PRIMARY_P1_OPEN_GUIDE_OUTBOARD_CAPTURE_WORKING_ALL22_UNQUALIFIED",
+  "status": "PRIMARY_P1_SAME90_CONTACT_AND_STRUCTURAL_VALIDATION_ALL22_UNQUALIFIED",
   "primary_id": "P1",
   "primary_product": true,
   "revision": "primaryP1_shoulders80d",
@@ -416,42 +416,30 @@
       "physical_mass_kg": null
     }
   },
-  "selected_task_id": "goal_primary_window79e_distal_slide_guide80",
-  "next_task_id": "goal_primary_shoulders80d_full_material_contact_load81",
+  "selected_task_id": "goal_primary_shoulders80d_full_material_contact_load81",
+  "next_task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
   "system_gate_state": {
-    "path": "product_prototype/stage12_integrated/models/primary_system_gate_state80_shoulders.json",
-    "SHA256": "2e2df77ec331009ddfbd0f48ce1fe8e7be8c7e5db81f72265e7f3540ae8c4103"
+    "path": "product_prototype/stage12_integrated/models/primary_system_gate_state81_projection.json",
+    "SHA256": "9044ab2b7b736ecbba31a5c02d99b467906a4caa592b73b0a483d3b545c082ec"
   },
-  "latest_cycle": 80,
+  "latest_cycle": 81,
   "latest_cycle_summary": {
-    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle80_record/summary.json",
-    "SHA256": "074fca05436a9e58bedba157ef25abb61327537b17af399a015316c102d0982f"
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/summary.json",
+    "SHA256": "8231c48fab88589c6809b6f0074ef2533a544ca66e7c36eadcb279de49e2aa6a"
   },
   "latest_evidence": [
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shouldersseats80b/summary.json",
-      "SHA256": "5658df167300fd048daa8f7788eac309665dd67185083cba8873a7494bc564ae"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_projectionaudit81b_816/summary.json",
+      "SHA256": "5c39f00cf60ec033d80af401fb38c10ed66c18419377ffa24d0afead4aea78e8"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shouldersassembly80/summary.json",
-      "SHA256": "fe0035ec78afe0191785f741b85515019a50d2f210e0c429b124242160c998b3"
-    },
-    {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shouldersinner80/summary.json",
-      "SHA256": "75fa848018e6d526f34707a2c7f6b956b2a5a6c9186cbe64c27ea3f4d391a2e1"
-    },
-    {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shouldersaudit80_816/summary.json",
-      "SHA256": "c780ec9560932e6521c9ba45c476841be997147267feee12c3a8f6621d4977c1"
-    },
-    {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shouldersdrive80/summary.json",
-      "SHA256": "f554a88c7eec3dfac4276bbda4fe2cc98633ec0efe79baa5f3240cf37cc8d50d"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_transfermesh81/summary.json",
+      "SHA256": "6f923fa58bef4d18648b5c766416dca50eb5244471795f69b2c8c397cef56357"
     }
   ],
   "historical_previous_state": {
-    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle80_record/prior_product_prototype__stage12_integrated__PRIMARY_PRODUCT.json",
-    "SHA256": "7ec6f4af76f740590a1436dbcebb02cb9f707fe736d5ec4314dd7f03e594ff8e"
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/prior_product_prototype__stage12_integrated__PRIMARY_PRODUCT.json",
+    "SHA256": "548b2a8e5f2a367c5040e5559a2eb3e76362f1d9554e480b0930069e6b68406c"
   },
   "historical_previous_primary": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/prior_PRIMARY_PRODUCT.json",
@@ -502,13 +490,13 @@
   "powered_status": "NOT_AUTHORIZED",
   "whole_system_release": false,
   "release": "INTEGRATED_NOT_QUALIFIED",
-  "next_mechanism": "Continue SAME90part primaryP1_shoulders80d, continuous X49 PET guide and actual outboard Rail tabs/front U shoulders/back bridge; four16mm2 nominal seats and original free Rail blanks retained. Use the existing planar arc solver with exact finite arc/plane/corner contact extrema over ALL PET material and material-relative Rail normal projection, rather than same-material Rail pairing or a77mm rigid cuff. Current88mm tab-support reduction is conditional: independently reject PET/Rail/Terminal intersections and nonsmooth Jacobian failures before accepting loads. At10deg newtensions2.6805685/2.6389442N differ1.5773percent; no state is independently accepted. Do not fit clearance/material, propagate failed seeds or use rejected Root/Motor cuts as design loads. Then bound actual tab/bridge/6mm2guard and windowfixture/Mount/host/preload compliance under justified forces; Mountseat804.353066mm2 lossFAIL, protectedpeak/duty/source minima/tolerance/1percentmesh/.1percenttime/globalenergy/final3Finger remain. NoStage3.",
+  "next_mechanism": "Continue SAME90part primaryP1_shoulders80d, source-backed drive/Root/cartridge and3Finger/jamming extension unchanged. Finish material-relative finite-arc Rail projection with exact finite Terminal face/corner extrema over ALL PET and re-exchange after every nonlinear polish; independently reject actual BRep overlap above1e-8mm3, force above1e-8N and Jacobian above1e-9m before adopting Root/Motor loads. No clearance/material fit or failed continuation seed. New full Terminal guard-to-tab1N and full windowfixture +/-1Nmm tractions transmit via real faces with no fixedDOF, but 1percentmesh FAIL: guard h1->.5 compliance30.2689percent, fixture h4->3 compliance29.7827/30.1455percent. Use existing FEM with physical local feature resolution and consistent finite-face tractions to resolve those actual support branches; do not substitute unitface loads for operating edgecontact, certify actualhost or use oldfixtureFEM. Tab/preload/bridge/Mountseat804.353066mm2loss and source minima remain. Preserve all22,100g actualcoupled load,45/183 currentfail,duty/protectedpeak,time.1percent/globalenergy/final3Finger gates. NoStage3.",
   "latest_cycle78_result": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json",
     "SHA256": "7263cfd1eab8b9c774a788d7dca01af67c79f406af859fe9fa201d731f945ab5"
   },
   "primary_state": {
     "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
-    "SHA256": "548b2a8e5f2a367c5040e5559a2eb3e76362f1d9554e480b0930069e6b68406c"
+    "SHA256": "4281803decf1f191ec47b78efe5e3f42ea97f3290a520e031514591fcb87ff72"
   }
 }

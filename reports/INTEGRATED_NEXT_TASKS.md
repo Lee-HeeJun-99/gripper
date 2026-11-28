@@ -1,3 +1,57 @@
+# Same P1 actual contact and full-solid load transfer — cycle81, 2026-11-28
+
+Starting actual HEAD `a84e5b27caa52335d3be03b7f9856c7cecac806a`. Selected `goal_primary_shoulders80d_full_material_contact_load81`.
+ONE primary remains **primaryP1_shoulders80d**,90parts:72product/18fixture,
+separate from failedAO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Cartridge,3Finger and future jamming extensions/source-backed standardparts retained.
+Actual changed CAD this cycle: **none**. All90STEP hashes match. This is fresh
+ACTUAL_PRODUCT_VALIDATION of the selected physical geometry, not a DESIGN_CHANGE.
+
+Material-relative closest finiteRailarc projection replaces same-material pairing.
+Full PET finiteTerminal arc/plane/corner/medial candidates catch the topZ-84 seam.
+First n8 10deg scalar-contact solution still overlaps actualFront0.00631477372mm³.
+Exactfeatures reduce it to7.91055922e-7mm³, still FAIL existing1e-8mm³ criterion.
+Final81b audit accepts0/2states. At10deg n8/n16T=2.740422480/2.621476573N;
+relativeT4.53736%,normal4.50795%,displacement4.14014%FAIL1%.
+The n16 force residual9.88024e-5N alsoFAIL1e-8N. These are NOT designloads.
+One bounded81c postpolish exact-feature exchange is preserved separately;
+it TIMED OUT at420.182583s, SIGTERM/reaped, with no completed case/summary.
+Inputs/source/emptylog remain; no equilibrium or postpolish-success claim, no retry.
+Actual90bodyoperatingequilibria0. No fullstroke/duty/protectedpeak certificate.
+
+Seven new complete actual-solid FEMs, no idealcoupon: actualTerminalFront
+including26mm² guardfaces,6mm² roots/U shoulders and16mm² Railtabseats at
+h2/1/.5mm; actual changedwindowfixture at h8/6/4/3mm.
+Unitnormal1N guard-to-tabs and +/-1Nmm Mount-to-externalplate traction branches
+use geometricallyclipped realfaces. All seven pass independentstress-force/energy,
+freebody6wrench and zero neutralgaugereaction checks; physicalfixedDOF0.
+They are referencebranches, NOT operatingedgecontact/coupledpreload/hostbounds.
+Guard h1→.5 compliance30.2689% and fixture h4→3 compliance29.7827/30.1455%
+FAIL unchanged1%mesh. TypicalE69/200GPa is not a source minimum or strengthPASS.
+No capacity/stiffness certificate is transferred. OriginalMountseat804.353066mm²
+lossFAIL and oldfixtureFEM invalidation remain. Time.1%/globalenergy remain open.
+
+SyntaxError in firstguardproducer and fixture h3 MemoryError at finalhash
+are preserved. Separateguard81b corrects syntax. Freshfixture81b_h3 frees solved
+factor/K before saving/hash, samephysics/mesh and4GiB/420s. Partialoriginalfield
+and log remain. All source/model/native entry identities and failures are in
+`product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/summary.json` and `product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/receipt.json`. Existing criteria/pins unchanged.
+
+New system gates qualified0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+HardwareNOT_MEASURED. NoStage3. ActualCAD/BOM product/fixture split unchanged.
+Executed22 boundedchildren; sum852.417900s,
+timeouts1,STOPevents0.
+All ownedchildren reaped; RUNNINGtasks0. No Gitadd/commit/push/rewrite/deletion,
+subagents/recursivelaunches/SDK/purchase/hardware/credentials/providerselection.
+Manager/security/save/guard/gate pins and childGitreadonly boundaries retained.
+
+Concrete NEXT `goal_primary_shoulders80d_exact_corner_and_structural_transfer82`: Continue SAME90part primaryP1_shoulders80d, source-backed drive/Root/cartridge and3Finger/jamming extension unchanged. Finish material-relative finite-arc Rail projection with exact finite Terminal face/corner extrema over ALL PET and re-exchange after every nonlinear polish; independently reject actual BRep overlap above1e-8mm3, force above1e-8N and Jacobian above1e-9m before adopting Root/Motor loads. No clearance/material fit or failed continuation seed. New full Terminal guard-to-tab1N and full windowfixture +/-1Nmm tractions transmit via real faces with no fixedDOF, but 1percentmesh FAIL: guard h1->.5 compliance30.2689percent, fixture h4->3 compliance29.7827/30.1455percent. Use existing FEM with physical local feature resolution and consistent finite-face tractions to resolve those actual support branches; do not substitute unitface loads for operating edgecontact, certify actualhost or use oldfixtureFEM. Tab/preload/bridge/Mountseat804.353066mm2loss and source minima remain. Preserve all22,100g actualcoupled load,45/183 currentfail,duty/protectedpeak,time.1percent/globalenergy/final3Finger gates. NoStage3.
+
+Exact-byte request `runtime/goal_authorized_20261127_7/save_request81.json`;
+Supervisor alone verifies/saves. Priorstate archived in `primary_cycle81_record`.
+
+---
+
 # Same P1 actual open PET guide and outboard Rail capture — cycle80, 2026-11-28
 
 Starting actual HEAD `7c8bedfe00f05e6d9ae5042d8df9fb205a02c5f1`. Selected `goal_primary_window79e_distal_slide_guide80`. ONE primary is now

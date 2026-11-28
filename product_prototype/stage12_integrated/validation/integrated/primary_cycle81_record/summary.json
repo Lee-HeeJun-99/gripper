@@ -1,0 +1,934 @@
+{
+  "status": "ACTUAL_SAME_P1_CONTACT_AND_FULL_SOLID_LOAD_TRANSFER_VALIDATION_ALL22_UNQUALIFIED",
+  "category": "ACTUAL_PRODUCT_VALIDATION",
+  "task_id": "goal_primary_shoulders80d_full_material_contact_load81",
+  "start_HEAD": "a84e5b27caa52335d3be03b7f9856c7cecac806a",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "actual_changed_CAD": [],
+  "CAD_change": "None this cycle; direct new numerical validation of actual selected90STEP specimen, not new coupons or old retagged results.",
+  "primary_parts": 90,
+  "product_parts": 72,
+  "test_fixture_parts": 18,
+  "local_metrics": {
+    "contact_mesh_pairs": [
+      {
+        "meshes": [
+          8,
+          16
+        ],
+        "command_deg": 10,
+        "relative": {
+          "tension_N": 0.045373629438659656,
+          "normal_N": 0.04507947916037326,
+          "stored_energy_J": 0.0025206780408333945,
+          "raw_contact_displacement": 0.041401406906927354
+        },
+        "all_below_1percent": false,
+        "eligible_both_local_branches": false
+      }
+    ],
+    "canonical_accepted_b": 0,
+    "n8_first_overlap_mm3": 0.006314773719952271,
+    "n8_exactfeature_overlap_mm3": 7.91055921862649e-07,
+    "structural_mesh_groups": [
+      {
+        "part": "TerminalFront",
+        "sources": [
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h2/summary.json",
+            "SHA256": "828360b1d172ecd02b7d2f50b812da87b6f3816cec434f9b585d885ca2c35c9c"
+          },
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/summary.json",
+            "SHA256": "1ae240acd8159bf14b2c4f323d515c909879e80f364f7f2cca497193626d5ce0"
+          },
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h05/summary.json",
+            "SHA256": "1ea96c768912cb3498d6ab8f0b8776f83bcac90b78260e5bf09356c3aeb48244"
+          }
+        ],
+        "adjacent_mesh_pairs": [
+          {
+            "h_mm": [
+              2.0,
+              1.0
+            ],
+            "branches": [
+              {
+                "relative": {
+                  "normal_work_compliance_mm_N": 0.2659471998698959,
+                  "maximum_displacement_mm": 0.22583872465623636,
+                  "max_element_vonMises_MPa": 0.13187912957660414
+                },
+                "all_below_1percent": false
+              }
+            ],
+            "all_below_1percent": false
+          },
+          {
+            "h_mm": [
+              1.0,
+              0.5
+            ],
+            "branches": [
+              {
+                "relative": {
+                  "normal_work_compliance_mm_N": 0.30268898530246874,
+                  "maximum_displacement_mm": 0.3484168242203079,
+                  "max_element_vonMises_MPa": 0.3618725360654048
+                },
+                "all_below_1percent": false
+              }
+            ],
+            "all_below_1percent": false
+          }
+        ],
+        "base_to_finest": [
+          {
+            "normal_work_compliance_mm_N": 0.488136897099713,
+            "maximum_displacement_mm": 0.4955695376458538,
+            "max_element_vonMises_MPa": 0.4460282305680251
+          }
+        ],
+        "finest_rows": [
+          {
+            "guard_normal_N": 1,
+            "checks": {
+              "free_body_six_wrench": true,
+              "zero_gauge_reaction": true,
+              "original_force": true,
+              "independent_force": true,
+              "independent_energy": true,
+              "normal_tractions_nonnegative": true,
+              "positive_strain_energy": true
+            },
+            "port_tractions_N": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "static_energy_Nmm": 0.0003667903119232991,
+            "independent_energy_Nmm": 0.000366790311922722,
+            "normal_work_compliance_mm_N": 0.0007335806238465982,
+            "maximum_displacement_mm": 0.001187716216136869,
+            "max_element_vonMises_MPa": 4.100990511062713,
+            "max_original_force_residual_N": 3.253439184724982e-13,
+            "max_independent_force_residual_N": 5.281345022770112e-13,
+            "gauge_reaction_N": 1.5883103404810893e-15,
+            "six_wrench_residual_N_Nmm": [
+              -4.909267437014364e-16,
+              0.0,
+              0.0,
+              0.0,
+              -1.491862189340054e-16,
+              5.585809592645319e-15
+            ]
+          }
+        ],
+        "mesh_qualified": false
+      },
+      {
+        "part": "WindowFixture",
+        "sources": [
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81_h8/summary.json",
+            "SHA256": "2470e03fabbe5f591131e9ebf9c0c5d8e693af5605efd7ef8d9e783f3d690144"
+          },
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81_h6/summary.json",
+            "SHA256": "d01ecae2646b848b24f8e0e50091b643d855f66b7aada8bb52290b83ee31fd00"
+          },
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81_h4/summary.json",
+            "SHA256": "f6fbad6dfaa016ab369b82bbf77f050bcae02321b6a4420c84bb7589feac3a86"
+          },
+          {
+            "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81b_h3/summary.json",
+            "SHA256": "12a56dce800d2240951a43120b4bfc2ba1ebe464ef5b9ace0431e696fa91c2b7"
+          }
+        ],
+        "adjacent_mesh_pairs": [
+          {
+            "h_mm": [
+              8.0,
+              6.0
+            ],
+            "branches": [
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.14152978443359754,
+                  "maximum_displacement_mm": 0.14786319008376922,
+                  "max_element_vonMises_MPa": 0.08886021094922286
+                },
+                "all_below_1percent": false
+              },
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.14266725693203935,
+                  "maximum_displacement_mm": 0.14881574625144162,
+                  "max_element_vonMises_MPa": 0.1043586634360752
+                },
+                "all_below_1percent": false
+              }
+            ],
+            "all_below_1percent": false
+          },
+          {
+            "h_mm": [
+              6.0,
+              4.0
+            ],
+            "branches": [
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.17400596247480596,
+                  "maximum_displacement_mm": 0.19137700455093792,
+                  "max_element_vonMises_MPa": 0.13481048333998738
+                },
+                "all_below_1percent": false
+              },
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.17148908737848534,
+                  "maximum_displacement_mm": 0.19108777589004092,
+                  "max_element_vonMises_MPa": 0.13901616297583344
+                },
+                "all_below_1percent": false
+              }
+            ],
+            "all_below_1percent": false
+          },
+          {
+            "h_mm": [
+              4.0,
+              3.0
+            ],
+            "branches": [
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.2978271373313735,
+                  "maximum_displacement_mm": 0.2847488753415618,
+                  "max_element_vonMises_MPa": 0.4331845459161175
+                },
+                "all_below_1percent": false
+              },
+              {
+                "relative": {
+                  "port_work_compliance_rad_Nmm": 0.301455148677914,
+                  "maximum_displacement_mm": 0.2849964386379114,
+                  "max_element_vonMises_MPa": 0.42655713668635076
+                },
+                "all_below_1percent": false
+              }
+            ],
+            "all_below_1percent": false
+          }
+        ],
+        "base_to_finest": [
+          {
+            "port_work_compliance_rad_Nmm": 0.5020953464146611,
+            "maximum_displacement_mm": 0.5071509055575043,
+            "max_element_vonMises_MPa": 0.5531745065045308
+          },
+          {
+            "port_work_compliance_rad_Nmm": 0.5038169326127272,
+            "maximum_displacement_mm": 0.507696204187046,
+            "max_element_vonMises_MPa": 0.5577994481723245
+          }
+        ],
+        "finest_rows": [
+          {
+            "pitch_Nmm": -1,
+            "checks": {
+              "free_body_six_wrench": true,
+              "zero_gauge_reaction": true,
+              "original_force": true,
+              "independent_force": true,
+              "independent_energy": true,
+              "normal_tractions_nonnegative": true,
+              "positive_strain_energy": true
+            },
+            "port_tractions_N": [
+              0.004087798809206435,
+              0.00417666400071092,
+              0.0,
+              0.0,
+              0.0,
+              0.004132231404958679,
+              0.0,
+              0.004132231404958677,
+              0.0028645833333333336,
+              0.002343749999999999,
+              0.0,
+              0.0,
+              0.0,
+              0.002604166666666667,
+              0.0,
+              0.0026041666666666674
+            ],
+            "static_energy_Nmm": 1.709336981203298e-07,
+            "independent_energy_Nmm": 1.7093369811536232e-07,
+            "port_work_compliance_rad_Nmm": 3.418673962406596e-07,
+            "maximum_displacement_mm": 7.311692760749129e-05,
+            "max_element_vonMises_MPa": 0.013780339738576187,
+            "max_original_force_residual_N": 1.4210854715202004e-13,
+            "max_independent_force_residual_N": 1.19022006877037e-13,
+            "gauge_reaction_N": 1.2757323854017183e-16,
+            "six_wrench_residual_N_Nmm": [
+              0.0,
+              0.0,
+              1.582257545471033e-18,
+              -6.609228680835855e-17,
+              5.5199443106668244e-17,
+              0.0
+            ]
+          },
+          {
+            "pitch_Nmm": 1,
+            "checks": {
+              "free_body_six_wrench": true,
+              "zero_gauge_reaction": true,
+              "original_force": true,
+              "independent_force": true,
+              "independent_energy": true,
+              "normal_tractions_nonnegative": true,
+              "positive_strain_energy": true
+            },
+            "port_tractions_N": [
+              0.0,
+              0.0,
+              0.004067423784777459,
+              0.004197039025139894,
+              0.004132231404958679,
+              0.0,
+              0.004132231404958678,
+              0.0,
+              0.0,
+              0.0,
+              0.002864583333333335,
+              0.00234375,
+              0.002604166666666667,
+              0.0,
+              0.002604166666666667,
+              0.0
+            ],
+            "static_energy_Nmm": 1.662798455440451e-07,
+            "independent_energy_Nmm": 1.6627984553913575e-07,
+            "port_work_compliance_rad_Nmm": 3.325596910880902e-07,
+            "maximum_displacement_mm": 7.145627765891668e-05,
+            "max_element_vonMises_MPa": 0.013461651766684866,
+            "max_original_force_residual_N": 1.8474111129762605e-13,
+            "max_independent_force_residual_N": 1.0719090139154133e-13,
+            "gauge_reaction_N": 1.2506593252849587e-16,
+            "six_wrench_residual_N_Nmm": [
+              0.0,
+              0.0,
+              2.222614453595284e-18,
+              -1.457167719820518e-16,
+              -2.914335439641036e-16,
+              0.0
+            ]
+          }
+        ],
+        "mesh_qualified": false
+      }
+    ],
+    "actual_full_part_FEMs": 7,
+    "actual_product_solids": 72,
+    "actual_fixture_solids": 18,
+    "unchanged_STEPs": 90
+  },
+  "actual_product_results": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_projectionaudit81b_816/summary.json",
+      "SHA256": "5c39f00cf60ec033d80af401fb38c10ed66c18419377ffa24d0afead4aea78e8"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_transfermesh81/summary.json",
+      "SHA256": "6f923fa58bef4d18648b5c766416dca50eb5244471795f69b2c8c397cef56357"
+    }
+  ],
+  "source_identity": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_identity81/summary.json",
+    "SHA256": "1a80cea614ab64ebbd2060c9878778a86e3d783875df9b373725bf9ac5c5a9fc"
+  },
+  "official_golden_audit": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_release81/summary.json",
+    "SHA256": "8ee19ef647e4522e7c12cd03868d2fe798645aa24055facb0cf64704c2649194"
+  },
+  "source_backed_standard_parts": {
+    "path": "product_prototype/stage12_integrated/models/standard_drive/batch6_sources1/reviewed.json",
+    "SHA256": "467e1bdc306f5e8c99ea30742785367564f8c6ec1a7bdf727e08289a15d63a2d"
+  },
+  "source_material_contract": {
+    "path": "product_prototype/stage12_integrated/models/materials/primary_material_contract1.json",
+    "SHA256": "7adc7b1271033477b0c6e4b6a812c122271fc36ce6721888f42886459d5dcdd3"
+  },
+  "producer": {
+    "path": "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/record_primary81.py",
+    "SHA256": "1cea16014e367fd6fe83ccbd8d5b510d5777c46f105cda0e767dda332aebaafa"
+  },
+  "solved_local_mechanisms": [
+    "Actual material-relative finite Rail arc projection replaces same-material pairing. Analytic contact Jacobian checks at n8pass but actual geometry still rejects the state; no false operatingload.",
+    "Exact finite Terminal arc/plane/corner/medial candidates expose and reduce the previously missed topcorner interference; positive oldsamplegap is not physical clearance.",
+    "Seven completed full actual-solid FEMs: Terminal h2/1/.5 and changed windowfixture h8/6/4/3, finiteface traction pullback, independent stress-force/energy, free-body sixwrench and sixneutralgauges, physicalfixedDOF0. Mesh1percentFAIL, no support/capacity certificate.",
+    "Fixture memory-at-save failure resolved by freeing matrixfactor before hashing, without increasing4GiB/420s or changing physics; originalfailure/partialfield preserved."
+  ],
+  "accepted_physical_product_equilibria": 0,
+  "physical_mass_kg": null,
+  "physical_inertia_kg_m2": null,
+  "global_energy_qualified": false,
+  "SOFA_runs": 0,
+  "newly_qualified_system_gate_ids": [],
+  "remaining_system_gate_ids": [
+    "bearing_ratings_reactions",
+    "cad_model_match",
+    "changed_stage1_revalidation",
+    "continuous_load_path",
+    "coupling_capacity",
+    "finger_structure",
+    "housing_shoulder_retention",
+    "idler_load_drag",
+    "motor_alignment_reactions",
+    "motor_running_torque_speed",
+    "numerical_convergence",
+    "overload_protection",
+    "physical_mass_inertia",
+    "pin_drum_strength",
+    "qualified_worst_case",
+    "root_palm_strength",
+    "shaft_strength",
+    "stage3_handoff",
+    "static_dynamic_consistency",
+    "tendon_force_stroke",
+    "tendon_stiffness_strength",
+    "terminal_retention"
+  ],
+  "system_gate_state": {
+    "path": "product_prototype/stage12_integrated/models/primary_system_gate_state81_projection.json",
+    "SHA256": "9044ab2b7b736ecbba31a5c02d99b467906a4caa592b73b0a483d3b545c082ec"
+  },
+  "failures": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/failures.json",
+    "SHA256": "c5472fced849c26117a643eb63d0e0facf22f53baf318d6dcb2f9b9761ec1a33"
+  },
+  "alternatives": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/alternatives.json",
+    "SHA256": "defc190f7846665c5cc7313fff781f3c8aa5c5385333a1176e9621007eebede0"
+  },
+  "executions": [
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_01_execution/execution.json",
+        "SHA256": "c478ac2a813f03a972226da9c8e8f3d3b87f3e2972e163f2f37901039f692e82"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_projection_load81.py",
+        "primaryP1_projection81_n8",
+        "8",
+        ".028",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 18.225691712927073,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 5,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_01_execution/analysis.log",
+        "SHA256": "1389f6f46164cb0e8bf3e95803861b285cdb3f820abb200707724ded25eb9d08"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_02_execution/execution.json",
+        "SHA256": "7a65cb55cfb45e5dc9e8cf65b12c989469589f71ef99e57225741cf2134e0aa8"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py",
+        "8",
+        "primaryP1_windowcompliance81_h8",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.6051341989077628,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_02_execution/analysis.log",
+        "SHA256": "50d4039f17bff31129445b2db3dc3c2138270b345676f5181c0de567212a1222"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_03_execution/execution.json",
+        "SHA256": "f3124dd0c8241d83c38dfc39a4afa6df6548c42104678066037ef59cda3d5b81"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_projection_load81.py",
+        "primaryP1_projection81_n16",
+        "16",
+        ".028",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 87.51772676594555,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_03_execution/analysis.log",
+        "SHA256": "07630aa5f4b70ff8b01e0698d0ca5de9980d0936a19ca5b967342a9d6b18555f"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_04_execution/execution.json",
+        "SHA256": "c0b532cdab23e20d42a2f98b10c2c66d8ef59be66d72ac669613905ed8f84c12"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/verify_projection_load81.py",
+        "primaryP1_projectionaudit81_n8",
+        "primaryP1_projection81_n8"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 7.812950739869848,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_04_execution/analysis.log",
+        "SHA256": "66a9b62be29d6594559d564e86e81619ad795a6e9ca901248b722876d0d29f12"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_05_execution/execution.json",
+        "SHA256": "2590789b89a970e424c67cff3d3c5ca956e47048843940dbef54dc8f2e33ca1a"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py",
+        "6",
+        "primaryP1_windowcompliance81_h6",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 3.807456955080852,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_05_execution/analysis.log",
+        "SHA256": "b16545b7eb5aab85e578bd83352007bd695fd5558e02b03acf2ab23d9fc64921"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_06_execution/execution.json",
+        "SHA256": "441a7736f33ba872e68d5ea5d24b0b0ba7cac0ad85828782917dc8ae92004a3e"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/inspect_projection81.py",
+        "primaryP1_projection81_n8",
+        "primaryP1_projectionlocal81_n8"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.004092772025615,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_06_execution/analysis.log",
+        "SHA256": "3df367b883fa5ae09bfb8aa85914362fad41e7009b4edb348770ad35399b9fdf"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_07_execution/execution.json",
+        "SHA256": "9d5fd3730f887704d367f3fb0c118baff2e2e47ef48fe87eda7a0ca4146b9659"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_projection_load81b.py",
+        "primaryP1_projection81b_n8",
+        "8",
+        ".028",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 25.234867002116516,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_07_execution/analysis.log",
+        "SHA256": "1e96d44d642a24ea5808d5b0856fcf8b1500d021731ab17f299a303de3286e0c"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_08_execution/execution.json",
+        "SHA256": "30f641150c391d951f5b41356d05057e4e88a93801c85eb7b2634af9798d48e4"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_guard_transfer81.py",
+        "2",
+        "primaryP1_guardtransfer81_h2",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 1,
+      "elapsed_s": 0.2015805619303137,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_08_execution/analysis.log",
+        "SHA256": "66134e1cd10b8e16c94d105d685d78c785be9f27cfb6d316b1084986b0df46f9"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_09_execution/execution.json",
+        "SHA256": "43b396303522bfa7f84958203ca9bd11597fea8398afbfe1c49e0731af4bbfb7"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_projection_load81b.py",
+        "primaryP1_projection81b_n16",
+        "16",
+        ".028",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 177.45149213890545,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_09_execution/analysis.log",
+        "SHA256": "e92a4538fe4ee037a650d7bcbb0e3f12ef506968ca8d316b9ec476bb5bf7c2d4"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_10_execution/execution.json",
+        "SHA256": "1c166790b7de08f2889c47f25a4d6ee5abbb8a948049290c957b86004ff95dc1"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/verify_projection_load81b.py",
+        "primaryP1_projectionaudit81b_n8",
+        "primaryP1_projection81b_n8"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 7.812359896022826,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_10_execution/analysis.log",
+        "SHA256": "a40c90c2ee69d69b54cdba21fd6bd2c9c5e2f5d31189ef7729e94851f93cd952"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_11_execution/execution.json",
+        "SHA256": "257d1640e673390281c5420a9bccbe88567631797721aac1272ab1a5ef340511"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+        "2",
+        "primaryP1_guardtransfer81b_h2",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.6038308660499752,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_11_execution/analysis.log",
+        "SHA256": "7130f88780deaad63e007feb6af4a3edd59eee51a3977f3dca7090bb745fb1ec"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_12_execution/execution.json",
+        "SHA256": "195421dc100bd0649d00fcae7ebdd4ec1cf85436872b66dd591535a8841e6405"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/inspect_projection81b.py",
+        "primaryP1_projection81b_n8",
+        "primaryP1_projectionlocal81b_n8"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.8036853240337223,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_12_execution/analysis.log",
+        "SHA256": "a7fa7c48ad88eb56b1c64bc0d1ec77f7b5ac8868e197a951c43c94374e7afaa2"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_13_execution/execution.json",
+        "SHA256": "4a19ef03526a9b17f101358550d8d9d2585979c57f8e52e175b411a0e69bf915"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+        "1",
+        "primaryP1_guardtransfer81b_h1",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 2.4048605859279633,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_13_execution/analysis.log",
+        "SHA256": "ac7309f8c6456ac0e14713efc6bf8a8a978efc389d6743a84c3b4e3447d88c8a"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_14_execution/execution.json",
+        "SHA256": "b66f0d0e4fe17483956c83d8795d2ec52fe2bb596860eec03b7f1344d738a283"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py",
+        "4",
+        "primaryP1_windowcompliance81_h4",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 9.012836735928431,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_14_execution/analysis.log",
+        "SHA256": "4ece5cb38b9ce4a39b788641201b3438299691bc78fddacf79801d9a56ac6e7f"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_15_execution/execution.json",
+        "SHA256": "a10d6553dd97d60ae87328127db2ed36e152e26717676302a6c28d5294dfadf0"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_projection_load81c.py",
+        "primaryP1_projection81c_n8",
+        "8",
+        ".028",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": -15,
+      "elapsed_s": 420.18258267384954,
+      "timeout": true,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_15_execution/analysis.log",
+        "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_16_execution/execution.json",
+        "SHA256": "931d3363edafc6f9fb770bea7fa0e67aad803feecca819a38d267d7818a01e64"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+        ".5",
+        "primaryP1_guardtransfer81b_h05",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 7.21241767401807,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_16_execution/analysis.log",
+        "SHA256": "fad53af9e7d892b898f1e0ee2cbddc52819de14dec8a41ea85671cc9354b635e"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_17_execution/execution.json",
+        "SHA256": "dc9763ea09be000ea9187fa11d3b82acdbc5f2a7d63913726457cf6820c3c5f7"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_fixture_compliance77c.py",
+        "3",
+        "primaryP1_windowcompliance81_h3",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 1,
+      "elapsed_s": 26.043279282050207,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_17_execution/analysis.log",
+        "SHA256": "becbc84c8e53e347302578b4418c295ad5ddf86a4faa88ac6de6e91443cd2640"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_18_execution/execution.json",
+        "SHA256": "f234d23bdf7ff7992e1ac8df4c25e0512ef9d24015d5d99661682b898a423a3b"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_fixture_transfer81.py",
+        "3",
+        "primaryP1_windowcompliance81b_h3",
+        "primaryP1_shoulders80d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 24.840557245071977,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_18_execution/analysis.log",
+        "SHA256": "8c6993861aeb471389ead508d505598bfef36fb0af1e54e06c5e287ad99e390b"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_19_execution/execution.json",
+        "SHA256": "17c8e032c6a000ae69040389a15012c839d2604252b0b38108c532c06783b275"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/verify_transfer_mesh81b.py",
+        "primaryP1_transfermesh81"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.20154926599934697,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_19_execution/analysis.log",
+        "SHA256": "5b291638a560c1c593eec791febbf927bd5ccff5b1f68ed6ecb87dae36eceba7"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_20_execution/execution.json",
+        "SHA256": "5107806c968863f2efc5401ef5fc11cf9314a53976ad912d8fb531129d0b35af"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/verify_projection_load81b.py",
+        "primaryP1_projectionaudit81b_816",
+        "primaryP1_projection81b_n8",
+        "primaryP1_projection81b_n16"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 24.233490481041372,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_20_execution/analysis.log",
+        "SHA256": "0157ea636cb34dd55db77a358ec7c48a80e61ea3226cfb841ee46f290c033c9f"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_21_execution/execution.json",
+        "SHA256": "39384c8f100388568df8f9552d0b02caf708e917977a900faadfbec7b883646a"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_identity81.py",
+        "primaryP1_identity81"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 1.8038182780146599,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_21_execution/analysis.log",
+        "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_22_execution/execution.json",
+        "SHA256": "ec55fb4c3b74c9bde8da854bcd469bfff4f0e98b69e79b5c6aaed3ff695d709a"
+      },
+      "command": [
+        "/home/ubuntu/.local/bin/python",
+        "product_prototype/stage12_integrated/scripts/primary_release_audit80b.py",
+        "primaryP1_release81"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.4016392109915614,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary81_22_execution/analysis.log",
+        "SHA256": "330f65ddca57ce3413b17c984e527695700e94b7ccb4306a816a4a63d771becf"
+      }
+    }
+  ],
+  "execution_count": 22,
+  "analysis_child_seconds": 852.4179003667086,
+  "all_owned_children_reaped": true,
+  "RUNNING_tasks": 0,
+  "hardware_status": "NOT_MEASURED",
+  "whole_system_release": false,
+  "next_task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
+  "next_mechanism": "Continue SAME90part primaryP1_shoulders80d, source-backed drive/Root/cartridge and3Finger/jamming extension unchanged. Finish material-relative finite-arc Rail projection with exact finite Terminal face/corner extrema over ALL PET and re-exchange after every nonlinear polish; independently reject actual BRep overlap above1e-8mm3, force above1e-8N and Jacobian above1e-9m before adopting Root/Motor loads. No clearance/material fit or failed continuation seed. New full Terminal guard-to-tab1N and full windowfixture +/-1Nmm tractions transmit via real faces with no fixedDOF, but 1percentmesh FAIL: guard h1->.5 compliance30.2689percent, fixture h4->3 compliance29.7827/30.1455percent. Use existing FEM with physical local feature resolution and consistent finite-face tractions to resolve those actual support branches; do not substitute unitface loads for operating edgecontact, certify actualhost or use oldfixtureFEM. Tab/preload/bridge/Mountseat804.353066mm2loss and source minima remain. Preserve all22,100g actualcoupled load,45/183 currentfail,duty/protectedpeak,time.1percent/globalenergy/final3Finger gates. NoStage3."
+}

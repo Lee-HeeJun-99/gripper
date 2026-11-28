@@ -1,0 +1,126 @@
+{
+  "status": "CONTACT_DRIVE_INDEPENDENT_AUDIT_NOT_RELEASE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standard77a/definition.json",
+    "SHA256": "8408ce12cef71ac2de8ed190ba57ae0d3eac8581fd0ee45f7669b3c696c39904"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contactaudit78b_816/inputs.json",
+    "SHA256": "0e4253a782bfadfed91c1376858041601e885abb23c8d0bb5ce88b4baa684e5a"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contactaudit78b_816/audits.json",
+    "SHA256": "4807ebdd243cf28bf47601c0a2614e7d84d58c4c8093c6790078348eb24769a6"
+  },
+  "rows": 14,
+  "accepted_local_rows": 4,
+  "rejected_local_rows": 10,
+  "mesh_pairs": [
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 0,
+      "relative": {
+        "tension_N": 0.00029500579226139075,
+        "stored_energy_J": 0.044832465983775036,
+        "tip_vector": 0.040583294658141734
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": true
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 10,
+      "relative": {
+        "tension_N": 0.003925316961023426,
+        "stored_energy_J": 0.03976543189795647,
+        "tip_vector": 0.08273103214241503
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 20,
+      "relative": {
+        "tension_N": 0.007483823585703614,
+        "stored_energy_J": 0.130343862349133,
+        "tip_vector": 0.11695758160973961
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 30,
+      "relative": {
+        "tension_N": 0.15822059623501972,
+        "stored_energy_J": 0.22272880684986354,
+        "tip_vector": 0.3783145923407668
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": true
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 40,
+      "relative": {
+        "tension_N": 0.17307466463438803,
+        "stored_energy_J": 0.08579753389081407,
+        "tip_vector": 0.2930669150932607
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 50,
+      "relative": {
+        "tension_N": 0.07937141879830037,
+        "stored_energy_J": 0.12370153278735369,
+        "tip_vector": 0.2639043182196805
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 60,
+      "relative": {
+        "tension_N": 0.10806483373951528,
+        "stored_energy_J": 0.014929426936577563,
+        "tip_vector": 0.211201981030638
+      },
+      "all_below_1percent": false,
+      "eligible_both_conditional_equilibria": false
+    }
+  ],
+  "actual_physical_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Finite-envelope geometry check is not continuoussurface contact quadrature/CCD or globalmeshcertificate.",
+    "Tip-vector normalization uses displacement from rest terminal datum; no fitted rigid alignment. Only two meshes, no base-to-quarter study.",
+    "World+X normal atterminal doesnot establish actualsurface normal/friction/100g grasp or compliantRootMountMotor equilibrium."
+  ]
+}

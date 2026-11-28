@@ -1,0 +1,1075 @@
+# Cycle77 sameP1 class8Root/finiteport validation — not released
+
+Current `primaryP1_standard77a`:72product/18fixture. Actual6AFsupplierclass8nut/6.1AFMountpocket CAD andfresh90bodyassembly pass nominalscope. Rootnecessaryallocation15.32029Naxial/.874098Nshear;maximumunbounded. ActualMount/fixturefreebodyfields exist butspatial1%FAIL,fullvolumenullwithunmappedpoints.45/183currentFAILs,all22systemgatesUNQUALIFIED,NoStage3. See `product_prototype/stage12_integrated/CHECKPOINT.md` and`NEXT_TASK.json`. Next `goal_primary_standard77a_fullstroke_contact_drive78`:actualfullstrokecontactRootMotorMountandindependentdrive/protection;notkeepermicrocontactormesh-onlyunitpitch. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/summary.json`. Priorrecord preserved below andexactarchivein `product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record`.
+
+---
+
+# Cycle76 actual P1 standard Root/U-Mount — not released
+
+Current primary `primaryP1_standard76h`:72product/18fixture. FreshactualCAD, sideinsertion, takeupwitnesses and183necessarycones complete;45currentFAILs and22systemgatesUNQUALIFIED. NoStage3. See `product_prototype/stage12_integrated/CHECKPOINT.md` and `NEXT_TASK.json`. Next `goal_primary_standard76h_root_joint_mount_stiffness77`:source-backedRootconnector/locking andactualMount-fixturecompliance; independentdrive/protectedpeak remainREADY. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record/summary.json`. Priorrecord preserved below andexactarchivein `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record`.
+
+---
+
+# Latest P1 actual clamp/load-path cycle — 2026-11-27
+
+Primary P1 now primaryP1_clamp10,69parts. Actual Frame/Cap8x10mm lands and0.2mm
+split relief; final assembly and finite sampled insertion pass bounded checks.
+Actual finite paired Root/Motor/Cap/bolt/Ground traction fields reconstructed;
+frictionless and1%traction-mesh failures preserved. Free Ground has no external
+physical attachment. All22gates UNQUALIFIED; release5 has24errors,no Stage3.
+Selected goal_primary_root_ground_load_path; next goal_primary_positive_ground_fixture:
+real finite positive Ground-to-bench bolted fixture and assembly,then compliant
+paired-load contact/thread/FEM; no arbitrary fixedM5nodes. See
+product_prototype/stage12_integrated/CHECKPOINT.md and primary_cycle4/summary.json.
+Supervisor save pending; worker did not git add/commit. Earlier records below preserved.
+
+# Batch6 cycle9 — Idler-after sequence rejected; release blocked (2026-11-27)
+
+Started at1f00595abcf73b690dbdd192e520799a49339002. Selected READY
+batch6_independent_integrated_release_and_repairs. One actual analysis cycle:
+validation/stage1/batch6_repair_cycle1/summary.json. Actual AO254 STEP/BOM
+identity unchanged; AA304 remains adopted. No CAD/BOM or material change.
+
+Distinct assembly order: three38-part Finger modules followed by three7-part
+Idler bracket/wheel/axle/spacer/nut/washer modules; mounting fasteners/tendons
+explicitly deferred. Exact254-part partition checked.36 finite poses,248 actual
+Boolean comparisons reject six Finger poses against Palm even with Idlers
+absent. First largest Terminal-front/Palm witness213.08269300611505mm3.
+Independent reimport/reversed-common/volume-subtraction validates6/6 rejected
+rows and all input/dependency hashes. Producer exit2 preserved; verifier exit0
+certifies rejection only.18 Idler samples clear under counterfactual prior
+Finger installation, NOT continuous path/preassembly/tool/base-fastener PASS.
+
+Same-AO readiness and unchanged adopted-baseline integrated release exit2.
+22Stage2 criteria, full same-revision Stage1 and SYSTEM_LOAD_TRANSFER evidence
+remain unqualified;24baseline audit errors retained. No release, strength,
+energy or physical protection PASS. After two distinct top-entry order failures,
+stop vertical height scans; investigate lateral insertion or split assembly/
+Palm architecture before another actual assembly cycle. Other system gates
+need justified demand/material and coupled load/energy evidence, not coupons.
+
+All four analysis children reaped within4GiB/420s; no timeout/live owned child
+or RUNNING queue task. STOP absent. Old failures and unrelated untracked work
+preserved. No subagents, SDK, criteria, manager/save controls, Stage3, purchase,
+hardware or power actions. Supervisor local save PENDING; no git add/commit
+attempted or new SHA claimed. runtime/authorized_20261127_6/save_request9.json
+contains exact cycle paths/hashes and actual result references.
+
+# Batch6 cycle8 — actual AO section demand; refinement FAIL (2026-11-27)
+
+Started at b36b26e7e006783bc1a42478d799570618ce7af1. Selected READY
+batch6_strength_worst_case_convergence. One bounded actual analysis cycle:
+validation/finger/batch6_section_cycle1/summary.json. No CAD/BOM adoption,
+parts/process removal or material change. AO254 current/AA304 adopted preserved.
+
+16 original AO Rail STEP slabs at two stations/four thicknesses extract area
+and x-bending inertia by tensor identity (no constant-width z-variance guess).
+Independent adaptive circle-chord integration agrees within3.80e-10 relative.
+Six-point stress integration reproduces section force/moment within3.69e-17.
+Perturbed stress control rejected. Actual1mN REST reference gives free-span
+root maximum nominal stress0.371353MPa. Root-hole1.296269MPa is explicitly
+counterfactual zero-clamp-transfer continuation,NOT actual clamped joint stress.
+No notch peak/contact/allowable/demand/strength qualification or material fit.
+
+Independent verifier exits2: base-to-finest area difference0.0555674% exceeds
+predeclared0.01%. Producer incorrectly checked0.1% and emitted VERIFIED;
+that full-refinement label is invalid. Original producer/result/log retained.
+Current script corrected to declared0.01%; no rerun or tolerance relaxation.
+Finest section reproduction does NOT override full convergence FAIL.
+Release exits2, remains INTEGRATED_NOT_QUALIFIED;22Stage2 and full same-revision
+Stage1 unqualified. No system strength, global energy or protection PASS.
+
+Strength task BLOCKED on actual clamp/pin/PET sharing, justified demand,
+certified minimum material and finite notch/contact solution. Do not repeat
+uniform beam/slab scans as system progress. Independent remaining product
+coverage selected by regenerated NEXT_TASK. Three children completed/reaped
+under4GiB/420s, no timeout/live owned child or RUNNING queue task. STOP absent.
+No subagents, SDK, criteria, manager/save controls, Stage3, hardware or purchase.
+Unrelated untracked work and all old failures unchanged. Supervisor local save
+PENDING; no git add/commit/new SHA. Exact runtime/authorized_20261127_6/
+save_request8.json awaits supervisor validation/local save.
+
+# Batch6 cycle7 — actual AO three-module top-entry rejected (2026-11-27)
+
+Started at249f05d51236ed1d7a38bdde303cead0efc49f03. Selected READY
+batch6_same_revision_three_finger_stage1. One bounded actual assembly analysis:
+validation/stage1/batch6_stage1_cycle1/summary.json. No CAD/BOM adoption or
+parts/process removal. AO254 current and AA304 adopted remain unchanged.
+
+Alternative sequence preassembles38parts per Finger (root pins/layers/clamps,
+Terminal/swivel/cassette), then inserts F0,F1,F2 from +Z. RF Palm mounting
+fasteners and tendon wires explicitly deferred; all254parts partitioned.
+18finite poses,595actual Boolean comparisons:12poses collide with existing
+Idler/bracket/Palm. Final nominal poses clear. Thus collision-free final CAD
+and prior root-only subassembly samples cannot certify this assembly sequence.
+Independent reimport/reversed-common/volume-subtraction verifies one actual
+witness for each rejected row (12/12); input/dependency hashes pass. First
+largest F0 Terminal-back/Idler witness162.4476525mm3. Original failure exit2
+retained; verifier exit0 certifies rejection only. No continuous path PASS.
+Later sectors are counterfactual nominal installations after earlier rejection.
+
+Same-AO readiness and unchanged baseline release both exit2, remain
+INTEGRATED_NOT_QUALIFIED. All22Stage2 criteria and full same-revision Stage1
+still unqualified. No load/strength/global energy/physical protection claim.
+Task BLOCKED: evaluate manufacturable Idler-after-Finger with actual bracket/
+axle/tool access or a distinct lateral module path before another assembly
+trial. Do not repeat top-entry height scans or merge incompatible candidate
+partial PASS. Independent READY coverage work remains; consult NEXT_TASK.
+
+Four children completed/reaped under4GiB/420s, no timeout/live owned children
+or RUNNING queue records. No subagents, SDK, criteria, manager/save controls,
+Stage3, purchase, hardware or power actions. Old failures and unrelated
+untracked work preserved. Supervisor local save PENDING; no git add/commit
+or new commit SHA. runtime/authorized_20261127_6/save_request7.json is the
+exact pending save request; this checkpoint does not claim supervisor save.
+
+# Batch6 cycle6 — AO initial-stress/modal reference; system chain BLOCKED (2026-11-27)
+
+Started at ca76b4047b2002afbe2128b00d9b87c1756b6f85. One bounded actual
+analysis of selected READY batch6_system_static_dynamic_load_chain.
+Result: product_prototype/stage12_integrated/validation/integrated/batch6_chain_cycle1/summary.json.
+Actual hash-verified AO STEP-derived Rail sections,77mm envelope span and REST
+wrench feed new dead-load geometric stiffness and consistent-mass eigenproblem.
+8/16/32/64 refinements, Euler bifurcation, continuous beam-column solution,
+independent Gauss weak form, matrix-exponential shooting, general eigenvalues
+and perturbed-state rejection pass on corrected result.
+
+1mN tip -0.0484269784mm vs linear -0.0482748225mm;
+compression changes tip by 0.315187%.
+Conditional Rail-only unloaded omega 168.908201rad/s;
+Euler compression 0.321274017N is NOT installed capacity,
+demand or protection. Typical E/density,ideal clamp,spatial dead force,no PET,
+terminal inertia,connectors or full product dynamics. External geometric
+potential is not material energy or whole-system closure.
+
+Initial producer density conversion was wrong by1000; independent modal FAIL
+exit2 caught it. Original VERIFIED label is invalid for dynamics; original
+producer/results preserved. Corrected new tags pass without tolerance change.
+Release exit2 remains INTEGRATED_NOT_QUALIFIED; unchanged system/Stage1 gates.
+Five children reaped under4GiB/420s, no timeout or live owned children/RUNNING
+tasks. No CAD/BOM adoption, parts/process removal, Stage3, SDK, controls edits,
+subagents or SOFA runs. Historical failures/unrelated untracked data preserved.
+Complete chain task BLOCKED on rated compatible connectors,justified demand,
+whole mass and finite coupled PET/Rail/contact dynamics; independent remaining
+READY mechanisms are selected by regenerated NEXT_TASK.
+Supervisor local save PENDING; no git add/commit or new SHA claimed.
+Exact runtime/authorized_20261127_6/save_request6.json awaits validation.
+
+# Batch6 cycle5 — actual AO Rail load reference; full specimen BLOCKED (2026-11-27)
+
+Started at2cd6eb07a8a0fbba59bb63aba11a63e5c1d031b5; selected exact READY task
+batch6_actual_stage2_finger_load_specimen. One bounded actual analysis cycle.
+Result: product_prototype/stage12_integrated/validation/finger/batch6_specimen_cycle1/summary.json.
+No CAD/BOM adoption, part or custom-process removal; AO current/AA adopted unchanged.
+
+Eleven actual AO STEP parts hash-checked/imported;20Rail slices yield pair
+A=1.2mm2 and Iyy=.004mm4. Actual Root/Terminal envelope cuts give77mm
+projected linear span. REST Idler tangent gives compressive/eccentric Terminal
+loading;1mN reference yields -.0482748mm lateral motion and -.00114171rad.
+Independent spatial reactions, tangent line-length virtual work, Castigliano
+energy and8/16/32/64FEM checks pass bounded reference thresholds.
+1N extrapolation is -1.14171rad and explicitly rejected by small-angle domain.
+The .004379N reference-domain value is NOT demand, allowable or protection.
+
+Typical193GPa, idealized grip-envelope cuts, rigid Terminal, projected rails
+and zero PET sharing are declared assumptions. No connector strength, coupled
+PET/contact, buckling, actual demand, certified materials, Root/Palm/Ground or
+complete Motor-to-Ground specimen. Full selected task remains BLOCKED.
+Initial88mm cut overlapped actual Terminal envelope; original result/verification
+preserved as superseded reference, final77mm uses actual upper envelope.
+Two execution errors(exit1, serialization and verifier Path indexing) preserved
+with archived producers/logs. Seven children completed/reaped,4GiB/420s; no
+timeouts, SOFA, subagents, SDK/criteria/manager edits or Stage3.
+
+Release audit exit2 remains INTEGRATED_NOT_QUALIFIED;22Stage2 system criteria
+and same-revision full Stage1 remain unqualified. No global energy promotion.
+Next coverage: batch6_system_static_dynamic_load_chain; prerequisite actual
+compatible revision/connectors/demand bounds, not reuse of this local PASS.
+No RUNNING tasks or owned analysis children. Pre-existing untracked work retained.
+Supervisor local save PENDING; no git add/commit or new commit SHA claimed.
+Exact runtime/authorized_20261127_6/save_request5.json awaits validation.
+
+# Batch6 cycle4 — actual AV drive inertia/energy; protection BLOCKED (2026-11-27)
+
+Started at bb2633c799abc1abfadf1605ee63f8d2120946cb; selected
+batch6_protected_standard_drive. One actual analysis cycle, no CAD/BOM adoption.
+Result: product_prototype/stage12_integrated/validation/overload/batch6_drive_cycle1/summary.json.
+Seven actual F0 AV spool/hub/screw STEP/STL bodies evaluated about installed
+shaft axis. Conditional typical densities give J=4.047937816e-7 kg m2;
+this omits motor rotor/gears/wire/Finger and is NOT a complete inertia bound.
+Independent analytic spool integral agrees within1e-8. Independent tetrahedral
+STL inertia FAIL: hub .194928%, spool .191219% against declared .1%.
+No tolerance relaxed. Archived analysis3 top-level VERIFIED label is overbroad;
+its explicit mesh FAIL governs; verifier and cycle summary correct that claim.
+Current script reporting label corrected; archived producer/results preserved.
+
+Four conditional blocked-tendon cases: stiffness1000/10000N/m, speed0/310rpm,
+constant extrapolated stall torque scenario. First peaks22.0583..22.3472N
+versus14.81894N static torque equivalent. ODE refinements, analytic turning
+energy and residual checks pass; these deliberately independent stall/no-load
+scenarios are NOT simultaneous motor operating points or guaranteed maxima.
+No physical protection, actual structural allowable or system energy certificate.
+No stock limiter invented, no custom parts/processes removed. AO current/AA
+adopted and all prior CAD/BOM/failures remain unchanged.
+
+First TypeError(exit1) and mesh assertion(exit1) preserved with producers/logs;
+analysis3/independent verifier exit0 do NOT override mesh FAIL. Release exit2
+remains INTEGRATED_NOT_QUALIFIED. Five children completed/reaped,4GiB/420s;
+no timeout/SOFA/subagents/Stage3/SDK/criteria/manager changes. No RUNNING tasks.
+Protected-drive task BLOCKED on actual demand/allowable, complete inertia and
+rated installed transient/fault bounds. Independent product coverage continues
+from regenerated NEXT_TASK. Supervisor local save PENDING; no git add/commit
+or new SHA claimed. Exact save_request4.json awaits supervisor validation.
+
+# Batch6 cycle3 — direct Palm plate rejected by retained Idler fasteners (2026-11-27)
+
+Started at af41aca0c845e5f199d39594a7e6c9d1a78154dd. Selected exact task
+batch6_simple_palm_mount. One actual bounded design/analysis cycle.
+Supervisor local save PENDING; no git add/commit or invented commit SHA.
+Result: product_prototype/stage12_integrated/validation/transmission/batch6_palm_cycle1/summary.json.
+
+revAY_direct_plate1 replaces AO stepped16mm adapter with one flat8mm external
+mating plate (z=-20..-12, radii20/44), three shorter nominal M4 bolt/nut
+pairs. Four5.5mm machine holes at radius38 and lower machine face declared.
+Actual7part STEP/STL changes, full254part STEP/BOM retained. Zero parts/custom
+processes actually removed; process/tool/cost advantage remains unqualified.
+
+Actual geometry FAIL(exit2), independently reproduced on imported STEP:
+six retained Idler base bolt/nut intersections,21.205750/45.908844mm3 each,
+against unchanged1e-8mm3 criterion. This uniform flat-plate topology cannot be
+installed as drawn. Seven valid single solids and closed oriented positive
+meshes pass; finite Palm bearing footprint4341.251589mm2 and geometric volume
+change -6032.084131mm3 are geometric quantities, not stiffness or mass.
+Conditional head/nut stops and hollow socket workspace samples pass; actual
+smooth nut/bolt axial escape remains, so no thread retention/6DOF closure.
+Shank clearance means no zero-motion transverse restraint assertion. No loaded
+wrench/material/strength/preload/mesh or full assembly/tendon motion PASS.
+
+Initial readiness path typo(exit1) and filled-cylinder socket verifier FAIL
+are preserved with original producer/log/results. New readiness2 and hollow
+socket verify2 are separate outputs; original failures unchanged. Six bounded
+executions completed/reaped under4GiB/420s/one thread; no timeout or SOFA.
+Existing release and actual AY readiness remain INTEGRATED_NOT_QUALIFIED,
+22Stage2 requirements missing plus same-revision Stage1/system evidence.
+AA adopted/AO current unchanged; AX branch and old failures preserved.
+
+Task marked FAIL with concrete redesign prerequisite: explicit retained Idler
+fastener/service corridors and alternative nonuniform support topology; no
+uniform thickness parameter sweep. Coverage next: batch6_protected_standard_drive.
+No RUNNING records or owned live analysis children. No criteria/SDK/manager/
+Stage3/hardware/power changes. Pre-existing untracked files preserved.
+Exact runtime/authorized_20261127_6/save_request3.json pending supervisor save.
+
+# Batch6 cycle2 — actual wider Root tabs; strength remains unqualified (2026-11-27)
+
+Started at4448d6598f91c4a1e6ab6f6d0aa7eec86dbfd70e. Exact selected task:
+batch6_wide_root_cartridge. One bounded actual design/analysis cycle.
+No git add/commit; supervisor validation/local save PENDING, no new SHA claimed.
+Result: product_prototype/stage12_integrated/validation/finger/batch6_wide_cycle1/summary.json.
+
+revAX_wide_root1 replaces six actual Rail blanks in the AO254part assembly.
+Each .2mm one-piece blank gets a6mm-wide root tab around existing2.1mm hole,
+with linear shoulder z=-7..-3mm inside the Root clamp. Exact distal geometry
+z<=-7mm is unchanged, with no distal lock. Actual STEP/STL, full254part STEP
+and JSON BOM retained. Six custom blanks changed; zero parts/processes removed,
+zero parts added. Cutting/deburring/material/shoulder notch remain unqualified.
+No new stock component or manufacturability/strength approval is claimed.
+
+Independent STEP reimport passes42checks, six valid single solids and closed
+oriented positive meshes;74exact changed/context pairs clear at unchanged
+1e-8mm3. Net slice .180000016→.780000016mm2 agrees with independent integrated
+circle chord. Nominal outer ligament .45→1.95mm. Mean net stress per unit
+resultant5.55556→1.28205MPa/N is conditional section arithmetic, NOT actual
+stress/allowable/capacity. Pin bearing area stays .4mm2 and2.5MPa/N; it is NOT
+solved by widening. Measured added geometric volume54.243310mm3 is not mass.
+Twelve signed rigid pin-stop tests and sampled pre-mount Root subassembly pass.
+Misplaced Rail control detects penetration. No full installed insertion, loaded
+sliding, CCD, elastic strain, notch concentration, convergence or strength PASS.
+Historical AO full installed-assembly insertion FAIL stays immutable.
+
+Four actual bounded executions completed/reaped: build0,verify0,baseline
+release2,actual AX readiness2. Each4GiB/420s/one thread; no timeout or SOFA.
+Setup import/path probe failures are recorded separately, not research trials.
+Unchanged release gate rejects AX and baseline:22Stage2 requirements missing,
+plus no AX full Stage1/system evidence. AA adopted/AO current remain unchanged;
+AX is an unadopted root branch. No coupling of unrelated revision PASS results.
+No RUNNING queue record or owned live analysis child; STOP respected.
+
+Next coverage task: batch6_simple_palm_mount, finite simpler external mating
+plate/flange with real bolt/contact load path and tendon service separation.
+Root task stays READY for actual load/material/bearing/notch/clamp/mesh work.
+Keep previous direct-route pull-direction/Palm FAILs and all unrelated untracked
+CAD/BOM. No criteria/SDK/manager/Stage3/power/hardware changes. Exact
+runtime/authorized_20261127_6/save_request2.json awaits supervisor local save.
+
+# Batch6 cycle1 — actual direct Idler removal rejected (2026-11-27)
+
+Started at c3e3d56ff626d7b3a39507f180007bd7f5e6fda0. Exact selected task:
+batch6_standard_idler_or_direct_route. One actual bounded design/analysis cycle.
+No git add/commit; supervisor validation/local save PENDING, no new SHA claimed.
+Result: product_prototype/stage12_integrated/validation/transmission/batch6_route_cycle1/summary.json.
+
+revAW_direct_route2 contains15 actual finite0.5mm cable STEP/STL specimens:
+three sectors at five prescribed0/15/30/45/60deg poses, actual AO Finger and AV
+drum axes, direct tangent and redirected swivel. Proposed removal27 Idler
+instances would remove axle/rivet manufacture/assembly, but is NOT adopted.
+No stock component is newly claimed qualified; no custom process actually removed.
+
+Actual route FAIL(exit2): all15 wires intersect the retained Palm by
+0.700775..1.197828mm3 against unchanged1e-8mm3 criterion;378 exact context pairs.
+At REST the straight line crosses Palm midheight at local x83.1372,z-9.5mm.
+Independent STEP reimport repeats all15 Palm intersections; valid single solids,
+closed oriented positive STL meshes, tangent and constant total wire length
+checks pass. Disjoint translation and corrupt tangent controls pass. Mesh
+numerical key rounds9 decimals in mm (1e-9mm); archived comment1nm is a unit typo,
+not a tolerance change. No deformed flexible geometry/CCD/strength claim.
+
+Independent virtual work FAIL(exit2): REST closing torque per unit tension
+-0.01164224Nm/N; wrong pull direction initially, zero at46.16044deg then sign
+reversal.0to60 signed take-up -4.261803mm. Derivatives match refined independent
+finite differences. These are prescribed-path kinematics, not loaded equilibrium
+or powered Stage3. A Palm cable port alone cannot fix the pull-direction defect.
+
+Initial path-join TypeError(exit1) before geometry preserved in revAW_direct_route1
+with pre-run source hash/copy and log. All physical FAILs remain immutable.
+Five bounded executions completed/reaped: initial1,route2,verify0,release2,work2;
+each4GiB/420s and one thread. No timeout or SOFA run. No live owned analysis child.
+Read-only release audit remains INTEGRATED_NOT_QUALIFIED,22 Stage2 gates missing.
+RevAA adopted and AO current unchanged; AV motor still unaccepted for operation.
+
+Next coverage task: wider Root cartridge, then simpler Palm. Idler fallback:
+standard double-supported shoulder/clevis axle and preload-bypass spacer with
+real installation, free-spin, reaction/rating evidence. Direct AO/AV route is
+rejected; different architecture required before another direct-route trial.
+No full product assembly/BOM, hardware, SDK,criteria,manager or Stage3 changes.
+No RUNNING queue records. All pre-existing untracked CAD/BOM preserved.
+Exact save_request1.json awaits supervisor validation/local save.
+
+# Batch6 cycle0 — standard micro-drive interface; operating selection FAIL (2026-11-27)
+
+Started at67a9094d314e328245491c50f5d0952e61b8cd08. Exact selected task:
+batch6_operating_load_and_architecture. One actual finite design/analysis cycle.
+No git add/commit; supervisor validation/local save PENDING, no new SHA claimed.
+Result: validation/transmission/batch6_cycle1/summary.json.
+
+Pololu1101 (100:1 HP6V) +1996 stock hub + turned spool interface implemented
+at all3 actual AO axes, cable center radius11.25mm retained.24finite instances
+(3custom spools,21standard component/fastener interfaces), STEP/STL/JSON BOM.
+Nominal envelope models from manufacturer primary facts, NOT vendor STEP or
+guaranteed maximum-stock/tolerance models. Direct PDF downloads failed DNS;
+receipt preserved. Hub alloy, thread/axial/set-screw capacity are unqualified.
+
+Independent reimport:24valid single solids, closed oriented positive meshes;
+75exact changed/retained AO context pairs and15finite straight driver envelopes
+clear at unchanged1e-8mm3. Misplaced hub control produces2.997776mm3 collision.
+Analytic spool/motor volumes agree; independent route/tendon-work reconstruction
+passes. Two failed bounding-box dimension verifiers preserved. SetGap did NOT
+fix numerical1e-7mm expansion; final imported cylinder/plane measurements pass
+the SAME1e-8 dimension limit. No geometry/physical tolerance relaxation.
+Initial missing-trimesh import failure(exit1, initial source hash not recorded)
+also preserved. It was repaired by extracting actual route algebra, not fake
+imports. No failed artifact overwritten; no repeated equilibrium experiments.
+
+Operating selection FAIL:100g static weight0.980665N is not tendon demand.
+Three equal contact/friction0.2/0.4/0.8 scenarios and prescribed tip motion give
+16.935839mm stroke, max7.579539N conditional tension.7/15cases exceed general
+25%-stall-current recommendation. Ideal linear motor current model only;
+2.963788N at0.4A is NOT continuous rated force.14.818938N extrapolated stall
+is NOT a physical maximum/protection. Common-curvature separate-layer elastic
+energy is a reference, not actual coupled equilibrium or object grasp proof.
+Actual friction/contact locations/duty/demand and material minima remain unknown.
+
+Finite stock bolt-circle/shaft/driver mating is solved in the bounded nominal
+interface. Custom D-hub/friction stack manufacture/calibration is proposed for
+removal;90old drive/support context parts are replacement candidates, NOT an
+achieved product part reduction. Ground mount, rated shaft support, cable anchor
+and physical protection are missing. revAV_micro_interface1 is a24part interface,
+NOT a full3-Finger candidate. AO254 current and AA304 adopted remain unchanged.
+
+Common contract: models/standard_drive/batch6_contract1.json.1101 is NOT adopted
+as operating actuator. Next coverage task: standard Idler/direct route; wide
+Root and simpler Palm are independent READY. Establish actual demand/duty before
+final higher-reduction/different rated drive. Do not repeat this100:1 interface.
+
+batch6_release1 remains INTEGRATED_NOT_QUALIFIED:22Stage2 gates unqualified plus
+missing system evidence/coverage. No same-revision release, capacity, hardware,
+Stage3, power, SDK or manager/control changes. Six bounded analysis executions
+completed/reaped (operating0,CAD0,verify2/2/0,release2), each4GiB/420s;
+no timeout or SOFA run. No RUNNING queue or live owned analysis children.
+Historical failures and all pre-existing untracked CAD/BOM preserved.
+
+# Batch5 cycle9 — preheaded insertion clear, material stock rejected; pending supervisor save
+
+Started at ab1acb7045d00da4c101d4a64f4428ae377aaf79. No git add/commit;
+supervisor local save PENDING, no new commit claimed.
+Actual result: validation/transmission/AU_prehead_cycle1/summary.json.
+
+One bounded assembly/process analysis tests a left-preheaded pin and right-only
+forming with head-sized left support (diameter1.8mm versus prior2.4mm die).
+18 finite STEP/STL solids retained: seated preform, exact8mm straight insertion
+sweep,10mm supports/dies and5mm approach envelopes across three sectors.
+All clear actual254part AS retained assembly at unchanged1e-8mm3 criterion.
+Independent reimport verifies all18valid single solids, dimensions, analytical
+volumes and repeats all retained-part intersection checks. This establishes
+only the declared insertion/support/tool geometric access, not full assembly.
+
+Necessary material-volume check FAIL: actual preform7.121990546mm3 versus AS
+final8.746193948mm3. Missing1.624203402mm3 (18.5704023%) per pin; independent
+analytic cylinder-union volumes agree. No-added-stock forming of this preform
+is REJECTED. Access clearance cannot supply missing material. Preserve this
+failure; next design sufficient protruding stock and recheck actual insertion,
+support/tool/process envelope before strength, pull-through and loaded spin.
+No plastic process, full ordered assembly, machine housing, tolerance or
+capacity qualification. No candidate BOM/CAD adoption; AO current/AA adopted
+unchanged. AT opposed-die failure and all historical data remain immutable.
+
+Actual children access0/release2/verification0/volume2, each4GiB/420s/one-thread,
+all completed. No SOFA run. Release remains INTEGRATED_NOT_QUALIFIED.
+Queue READY with the stock deficit; independent overload/base work remains.
+No RUNNING task or owned live analysis child. STOP respected. No SDK/criteria/
+manager/Stage3 changes. Unrelated untracked preserved. Exact save_request9.json
+awaits supervisor validation/local save; no commit claimed.
+
+# Batch5 cycle8 — actual rivet forming access rejected; pending supervisor save
+
+Started at21e2a593319179fe90c258b8ab840ade3e7d4202. No git add/commit;
+supervisor local save PENDING, no new commit claimed.
+Actual result: validation/transmission/AT_forming_cycle1/summary.json.
+
+One bounded actual assembly analysis designs finite opposing flat forming dies:
+diameter2.4mm, shank10mm, straight approach5mm at AS final head planes.
+Twelve tool/swept-envelope STEP/STL solids retained. Exact cylinder union
+represents continuous straight approach for this constant-section idealized tool.
+All three left seated dies and approach envelopes intersect actual Idler
+bracket0.128994108mm3. Right side is clear against all retained parts at the
+declared1e-8mm3 intersection limit. This specific in-situ opposing-die method
+is REJECTED; it does not exclude every forming process or assembly order.
+Independent reimport checks12single valid solids, analytical volumes/local
+bounds and all6collision witnesses; source/input hashes pass. No forming
+plasticity, preform insertion, machine housing, ordered assembly, material/
+strength, pull-through or loaded spin qualification. No CAD/BOM adoption.
+AS remains unadopted; AO current/AA adopted unchanged. Old failures preserved.
+
+Actual children exit2(access),2(release),0(independent verification), each
+4GiB/420s/one-thread; all completed. No SOFA run. Release stays
+INTEGRATED_NOT_QUALIFIED. Queue READY: consider pre-headed pin from left and
+right forming with actual support/access and ordered assembly, or separate
+captured pin; then capacity. Do not repeat this opposed-flat-die screen.
+Independent overload/base mechanisms remain available. No RUNNING tasks or
+owned live analysis children. STOP checked. No criteria/SDK/manager/Stage3
+changes; unrelated untracked files preserved. save_request8.json awaits
+supervisor validation/local save, with cycle files only.
+
+# Batch5 cycle7 — double-headed Idler rivet, pending supervisor save
+
+Started at026a9606dc0f803c43c4a23ffcbda97502123c88. No git add/commit;
+supervisor local save PENDING, no new commit claimed.
+Actual result: validation/transmission/AS_rivet_cycle1/summary.json.
+
+One bounded actual design cycle implements revAS_riveted1, unadopted254part
+AO descendant. Three diameter1mm crosspins now have diameter1.8mm integral
+post-form heads. Six changed STEP/STL, complete assembly/BOM, sources and
+pre-execution hashes retained. Nominal exact changed-part interference checks
+pass1e-8mm3. Independent STEP reimport finds all six changed solids valid.
+All three sectors: +/-1mm pin-axis moves overlap washer ~.120641mm3;
++/-2mm also overlap axle ~.17055mm3. AQ smooth-pin escape is obstructed at
+these samples. Clear +/-7mm detached poses do not certify a path through
+obstructed intermediate poses. Axle-direction prior signed stops remain.
+
+This is final post-formed geometry only. Reverse straight insertion is likewise
+obstructed in the final assembly; post-insertion forming/access or another
+assembly order must be established. No strength, pull-through, notch/material,
+loaded spin, ordered assembly, continuous escape or complete load-path PASS.
+Candidate is not adopted. AO current and AA adopted baseline unchanged.
+Source/input identity and independent saved motion checks pass. Actual children
+exit0/2/2 under4GiB/420s, one thread; all completed. No SOFA execution.
+Release audit remains INTEGRATED_NOT_QUALIFIED. No old FAIL changed.
+Queue remains READY for forming/access or separately captured pin architecture
+plus actual capacity. Independent overload/base tasks remain available.
+No RUNNING tasks or owned live analysis children. No criteria/SDK/manager/
+Stage3 changes; unrelated untracked files preserved. Exact save_request7.json
+awaits supervisor validation/local save. No commit SHA invented.
+
+# Batch5 cycle6 — external Palm base rejected; pending supervisor save
+
+Started at f6a43f57c7eedac65e7f4883e96ecf4429dfccbc. No git add/commit;
+supervisor local save PENDING, no new commit claimed.
+Actual result: validation/transmission/AR_base_cycle1/summary.json.
+
+One bounded actual design cycle implements revAR_base1/2, unadopted263part
+AO descendants: finite annular external base z=-36..-28, four nominal M5
+through bolt/nut envelopes at radius38. AR1 exact interference FAIL: internal
+M4 bolts/nuts and three tendons. AR2 adds explicit service counterbores;
+internal-fastener interference disappears but all three actual tendons still
+intersect base1.576863725mm3 each. Both failed candidates, changed STEP/STL,
+assemblies/BOM, producers, inputs and original logs preserved. No adoption.
+
+Independent actual STEP reimport validates9new single solids/closed STLs.
+Six signed adapter translation stops pass with external bolts HELD FIXED.
+Distinct actual bolt/nut uplift test FAIL4/4: moving each bolt+1mm through
+its smooth nut bore gives0intersection. Stops therefore do NOT prove a
+complete retained load path. Actual thread flank/captive retention, tendon
+service paths, tooling, machine/base support stiffness, strength/material,
+loaded6DOF equilibrium and same-revision Stage1/Stage2 remain unqualified.
+No friction/preload or rated thread capacity invented. The next design must
+resolve both cable clearance and retained fasteners before loaded analysis.
+
+Four bounded children exit2/2/2/2;4GiB/420s/one-thread. All completed.
+Independent source/input hashes pass. No SOFA run. Read-only release audit
+remains INTEGRATED_NOT_QUALIFIED. AA adopted/AO current unchanged; historical
+failures and unrelated untracked files preserved. Queue task remains READY
+with rejection evidence; independent overload/Idler tracks remain available.
+No RUNNING queue task or owned live analysis child. No criteria, SDK, manager,
+Stage3 or old artifact changes. Exact save_request6.json awaits supervisor.
+
+# Batch5 cycle5 — actual Idler crosspin rejection; pending supervisor save
+
+Started at1a132e0e1c92e400301866b93c1d2f643bb5131e. No git add/commit;
+supervisor local save PENDING, no new commit claimed.
+Actual result: validation/transmission/AQ_crosspin_cycle1/summary.json.
+
+One bounded actual design: revAQ_crosspin1 is an unadopted254part AO descendant.
+Three smooth nut envelopes replaced by diameter1mm transverse pins through
+new diameter1.1mm axle holes at local y=-6.1. Six STEP/STL, full assembly/BOM,
+producer and pre-analysis input hashes preserved. Nominal exact changed/retained
+interference checks pass1e-8mm3. Independent reimport finds positive pin/washer
+stop at+.11mm (~.00319112mm3), clear at+.09mm, and opposite axle/bracket stop
+at-.01mm (~.105558mm3), all three sectors. These are geometry, not capacity.
+All21 sampled pin-axis positions0..7mm are clear against actual assembly:
+CROSSPIN_RETENTION_REJECTED (exit2). Pin end capture is absent. No adoption.
+Samples are not a continuous path/assembly certificate. All failures preserved.
+
+Axle cross-hole notch/net section, pin shear/bending/contact, materials,
+end capture/ordered assembly/tools, loaded free spin and protected maximum
+remain unresolved. No preload/friction fit or thread capacity invented.
+AO remains CURRENT_CANDIDATE; AA adopted baseline unchanged. Existing release
+audit remains INTEGRATED_NOT_QUALIFIED (24errors,22 Stage2 unqualified).
+Three bounded children exit0/2/2;4GiB/420s/one-thread. No SOFA run.
+Input/source identity independently checked. No RUNNING task or owned live
+analysis child. Queue remains READY for finite end capture/supported captive
+axle and actual load path. Old data and unrelated untracked files preserved.
+No criteria/SDK/manager/Stage3 change. Exact save_request5.json awaits supervisor
+validation/local save; research rejection is not a system release PASS.
+
+# Batch5 cycle4 — actual grooved-nipple fuse rejection; pending supervisor save
+
+Started at 79abf2a3c9144bd8f8d7dc66ace95c8afd86395e. No git add/commit.
+Supervisor local save PENDING; no new commit claimed.
+Actual result: validation/overload/AP_fuse_cycle1/summary.json.
+
+One bounded design cycle implemented AP2 then AP3 as AO254 descendants.
+Three custom nipples get a1mm-long annular neck OD1mm/ID.5mm; supplier nipple
+rating is invalidated. AP2 exact nominal interference/single solids/closed STL,
+neck area and removed-volume checks pass, but complete neck removal leaves
+cable-side fragments positively blocked by the drum: +.01mm produces about
+.033741mm3 intersection on all three Fingers. Actual disconnect FAIL preserved.
+AP3 enlarges three actual drum outlets to radius1.45mm over x110..120.
+All21 sampled detached-fragment poses are clear, but intact +.01mm positive
+stop tests FAIL3/3. This does not prove absence of a later shoulder; it means
+normal bearing/contact gap remains unresolved. AP3 is NOT adopted or certified.
+Changed six STEP/STL, full assembly/BOM and source/input hashes preserved.
+
+Neck area.589048623mm2 and1.697652726MPa/N are geometry inventories, NOT fracture
+load, notch stress or capacity. Actual swage/cable anchorage is unknown and
+could bypass the neck. Post-break recontact, continuing motor work, drag,
+residual cable/fragment inertia and released strain energy block a protected
+maximum. Earlier ideal zero-drive disconnect peaks do not apply to this device.
+No material, tolerance or criteria relaxed; no complete assembly/tool/strength,
+continuous escape, full same-revision Stage1 or energy certificate claimed.
+
+Initial input-path TypeError(exit1) preserved in AP1 producer/failure/log.
+Six4GiB/420s one-thread children exit1/0/2/0/2/2, all completed; no SOFA run.
+Adopted-baseline audit remains INTEGRATED_NOT_QUALIFIED with24errors and22
+unqualified Stage2 criteria. AO remains CURRENT_CANDIDATE, AA remains adopted.
+Physical limiter task remains READY with actual failure evidence; next independent
+READY is Idler mechanical retention. Fuse follow-up must establish intact load
+bearing and real anchorage plus post-break escape together or use another
+finite architecture. No RUNNING queue records or owned live analysis children.
+No SDK/manager/criteria/Stage3 change. All old failures/unrelated untracked data
+preserved. Exact save_request4.json awaits supervisor validation/local save.
+
+# Batch5 cycle3 — root-only positive capture, pending supervisor save
+
+Started at bc8d375ace3b9bc11ef9a5deff464eb3f435885f. No git add/commit
+attempted; supervisor local save PENDING, no new commit SHA claimed.
+Actual result: product_prototype/stage12_integrated/validation/finger/AO_root_cycle1/summary.json.
+
+RevAO_root2 is the compatible254part AN descendant; AL D-drive, AM axial
+capture and AN Palm adapter retained. Two diameter2mm integral back-clamp
+pins per Finger enter diameter2.1mm PET/Rail holes and blind front sockets
+at local y=+/-10,z=1. Each Rail gets one pin, PET two. Existing clamp bolts
+retain normal assembly; their threads/separation/load capacity remain unknown.
+Root-only changes: no distal second axial fixation; distal actual BRep equals
+parent below z=-7. This is geometry preservation, NOT loaded sliding proof.
+Actual changed STEP/STL, full assembly/BOM and input/source hashes recorded.
+
+AO1 at y=+/-7 FAIL preserved: pins miss actual Rail material (removed volume
+zero), so12Rail signed stop tests fail. Its nominal Rail section inventory is
+invalid and must not be used. Full installed-assembly lateral insertion also
+FAILS against terminal/cassette/bolts/nuts. No old failure was overwritten.
+Actual local material intersection diagnostic supports moving pins to+/-10.
+AO2 exact changed/retained interference passes1e-8mm3; independent reimport,
+valid single solids/closed STLs, all18signed stops at.049/.051mm, actual hole
+removed-volume checks and distal shape equality pass (70checks total).
+Ordered root SUBASSEMBLY samples pass before distal hardware/mounting; they
+do NOT resolve AO1 full assembly-path FAIL or establish continuous/tool paths.
+
+Rail finite1um slice net area at pin center is0.180000016mm2, outer ligament
+.45mm. Nominal mean net stress5.55556MPa per1N and bearing2.5MPa per1N are
+unit-resultant geometry inventories, NOT loaded contact stress/strain or safe
+capacity. PET equal-pin-load contrast gives.833333MPa bearing per1N; actual
+sharing unknown. Actual load, strain, allowables and capacity remain null.
+Next root work: notch/bearing/creep/strain and actual pin/clamp/bolt/Palm load
+path with material basis and mesh1%, plus complete ordered assembly. No
+preload/friction fitted, no original source/CAD/BOM or tolerances relaxed.
+
+Bounded children exit0/2/0/0/0/2 (build/verify/location/build2/verify2/adopted
+audit),4GiB/420s/one-thread; two missing-OCP import probes exit1 preserved,
+existing /tmp/regrip_stage1_ocp reused without install. No SOFA run.
+Adopted-baseline audit stays INTEGRATED_NOT_QUALIFIED (24errors); actual AO
+candidate existing Stage2 gate also rejects identity (25readiness errors,
+23Stage2 errors including22unqualified criteria). No full same-revision
+Stage1 proof, system energy, overload cap or hardware certificate.
+
+CURRENT_CANDIDATE now AO254, unadopted; official AA preserved. All batch5
+implementation targets now compatible AO. Next READY: batch5_physical_load_limiter;
+root and drive loaded follow-ups remain READY after actual geometry work.
+No RUNNING queue records or owned live analysis children. All unrelated
+untracked data preserved. No criteria/SDK/manager/Stage3 modifications.
+Exact runtime/authorized_20261126_5/save_request3.json awaits supervisor
+validation/local save. Older continuation paragraphs below are historical.
+
+# Stage12 batch5 cycle2 — pending supervisor local save
+
+Actual RevAN_palm2 compatible254part Palm adapter implementation. Result:
+product_prototype/stage12_integrated/validation/transmission/AN_palm_cycle1/summary.json.
+First CAD interference FAIL preserved; revised actual CAD and independent
+bounded stops/reimport/assembly samples pass. External mounting, actual
+thread/elastic strength and system gates remain unqualified; ideal rank6 is
+not actual contact equilibrium. Release remains INTEGRATED_NOT_QUALIFIED.
+Next: B positive root retention on AN, then external mounted loaded connection.
+Read stage12_integrated/CHECKPOINT.md and NEXT_TASK.json. No RUNNING children.
+HEAD at start f72067f574421263f5e64a97aa22a14fdcd8b300; save pending supervisor,
+no new commit claimed. Older text below is historical.
+
+# Batch5 cycle1 — finite independent axial capture
+
+Started at99a9b5b35b9c65e5a5088ddcff71967a498896cb. Supervisor local save
+PENDING; no git add/commit attempted and no new commit claimed.
+Actual result: validation/transmission/AM_axial_cycle1/summary.json.
+
+RevAM_axial3 is the compatible247part RevAL descendant. Three new annular hub
+shoulders are captured between integral motor-plate rear stops and removable
+front stops, with two through M3 bolts/nuts per sector. Shaft and existing
+D-flat bore remain unchanged. The local axial path terminates in the motor
+plate/Palm mounting, NOT a newly qualified external6DOF ground. Added support
+arms extend laterally outside the motor; this increases envelope and mass.
+Actual assembly STEP, JSON BOM, part/source/dependency hashes recorded.
+
+Original API failure(exit1, AM1) and motor-pilot collision479.188mm3/sector
+(exit2, AM2) are immutable new failures. AM3 moves the connecting material
+outside the pilot: all changed/retained interference tests pass1e-8mm3.
+Independent STEP reimport, valid single solids and closed changed STLs pass.
+Two signed stop tests recover151.2991021966mm2 annular area at0.1mm clearance;
+0.09mm remains clear. F0 ordered hub/cap/bolt/nut assembly samples against all
+already installed parts pass; this is not continuous full assembly proof.
+Front-stop-removal negative control loses outward capture. Conditional rigid
++/-1N reaction/moment balances are exact, but do NOT solve thread flanks,
+plate/contact elasticity, strength, friction, impact or rated capacity.
+Bolts/nuts are explicitly nominal thread envelopes, not certified threads.
+
+Four sequential4GiB/420s/one-thread CAD children exit1/2/0/0. No SOFA run.
+A prior read-only environment probe exit127 (missing robot_ws Python) is
+recorded; existing system Python/OCP worked without installing dependencies.
+Release audit remains INTEGRATED_NOT_QUALIFIED with24errors, including22
+unqualified Stage2 criteria. New candidate has no full Stage1/Stage2 release.
+No tolerances, criteria, managers, SDK, Stage3 or historical artifacts changed.
+
+Two consecutive A cycles are complete: next select independent C actual Palm
+six-DOF attachment on the SAME AM candidate; then B positive root retention.
+A remains READY for actual thread/elastic/load qualification, not another
+geometry scan. RevAA remains adopted; AM is candidate only. No RUNNING queue
+records or owned live analysis children at handoff. Unrelated untracked files
+preserved. Exact save_request1.json awaits supervisor validation/local save.
+
+# Bounded C cycle — actual finite-pressure envelope (2026-11-26)
+
+Started at02b9ca781bc3adb95848d97f0fd3f942472dc570. Supervisor local save PENDING;
+no Git add/commit attempted or new commit claimed. Actual result:
+product_prototype/stage12_integrated/validation/transmission/AK_pad_pressure_cycle1/summary.json.
+
+Actual common Palm/pad faces contain two finite pi mm² patches balancing
+1N compression/My14Nmm with positive pressure and3.56e-15 residual. Centroid
+basis needs-0.04N and rejects that case; this is a new pressure-redistribution
+analysis, not a repeated geometry scan. Exact x support[-28,15.5]mm excludes
+old40Nmm even for arbitrary pressure. All235AK source hashes verified.
+Independent eight solid slices/cross products/virtual work and corrupted patch
+rejection pass. Initial JSON serialization exit1 preserved with producer/log;
+corrected verification uses new tag. Three4GiB/420s children exit0/1/0; no SOFA.
+
+No elastic pressure/preload/strength/full Palm/6DOF/energy PASS. Pads remain
+unconnected external candidates. Read-only release INTEGRATED_NOT_QUALIFIED.
+Next C requires distinct finite positive side/torsion/lift-off retention and
+connected ground path; no repeated patch scans. Independent A/B READY work
+remains. Historical failures, CAD/BOM and unrelated untracked work preserved.
+No RUNNING queue records or owned live analysis children at handoff.
+Exact save manifest: product_prototype/stage12_integrated/runtime/authorized_20261126_4/save_request9.json.
+No SDK,criteria,manager,Stage3,hardware changes, external launch or Git write.
+
+# Bounded B cycle — finite actual-root pressure witness (2026-11-26)
+
+Started at4c68ae3e7f9d0f7eb5ab6fc2c3e7d347708e8293. Supervisor local save PENDING;
+no git add/commit attempted. Actual result: product_prototype/stage12_integrated/validation/finger/AK_root_pressure_cycle1/summary.json.
+
+Two actual common6mm² pressure patches across FRONT/PET/RAIL/BACK at y±10,z5mm
+provide a positive unit-normal rigid-body equilibrium witness against equal
+bolt loads. Independent24solid slices, moment and virtual-work checks pass;
+0.1mm height corruption rejected. All235AK source hashes verified. Old uniform
+pressure3.455241199Nmm/N residual remains valid and unchanged. This is no
+elastic-pressure/preload/strength/full Finger PASS; plate load spreading from
+bolt y±16mm is unresolved. All historical failures and CAD/BOM preserved.
+
+Read-only release remains INTEGRATED_NOT_QUALIFIED. Next B needs supported
+bolt/plate/contact elasticity, actual preload/material/friction or positive
+retention; no repeated patch scans. Independent C six-DOF grounding and A
+protection remain READY. Two analysis children exit0 within4GiB/420s; no SOFA.
+No RUNNING queue record or owned live analysis child. No Stage3, SDK, criteria,
+manager or save-control change, external manager launch or Git write.
+Manifest runtime/authorized_20261126_4/save_request8.json awaits supervisor save.
+
+# Bounded C cycle — separate finite three-pad support (2026-11-26)
+
+Started at593a8706f47d613f09d57d2a3628fb4bd5e9a3ab. Supervisor local save PENDING;
+no git add/commit attempted. Actual result: product_prototype/stage12_integrated/validation/transmission/AK_three_pad_cycle1/summary.json.
+
+One separately tagged external candidate: three radius3mm/height6mm pads at
+radius25mm,60/180/300deg, top z=-12mm. All235AK source hashes verified.
+Actual underside contact28.2743338823mm² each;705intersection checks below
+1e-7mm³. Independent two-width volume/centroid reconstruction and virtual work
+pass;1% area corruption rejected. This is finite compression support geometry,
+not AK/RevAA adoption or installed grounding. Wrench basis rank3; centered
+-1N requires1/3N per pad, while uplift/Fx/Mz and eccentric case are rejected.
+No full support, strength, preload/friction, FEM convergence or energy PASS.
+
+Export extension error(exit1) and NumPy JSON serialization error(exit1) retained
+with original producers/logs/partial artifacts. Corrected analysis and verifier
+exit0 with checks inspected; four children4GiB/420s, one thread, no SOFA.
+Read-only release audit remains INTEGRATED_NOT_QUALIFIED. Historical failures
+and unrelated untracked files unchanged; adopted CAD/BOM unchanged.
+
+Next C requires new side/torsion/lift-off retention and connected ground path;
+do not rerun pad scans or fix unsupported nodes. Independent A/B READY work
+remains. No RUNNING task records or owned live analysis children at handoff.
+Exact save request: product_prototype/stage12_integrated/runtime/authorized_20261126_4/save_request7.json.
+No SDK/criteria/manager/Stage3/hardware changes, Git writes or external launch.
+
+# Bounded B cycle — actual AK root normal-contact and preload basis (2026-11-26)
+
+Starting HEAD df6c51b3cc01da5165b0364478e9f28b442ffac5. Supervisor local save PENDING; no git add/commit or new commit claimed.
+Canonical result: product_prototype/stage12_integrated/validation/finger/AK_root_clamp_cycle1/summary.json.
+
+All235AK STEP hashes checked. Root-local actual FRONT→PET→two RAILS→BACK normal-contact graph identified: front405.06mm², each rail interface51mm². Independent thin-overlap volume/first-moment verification passes all5interfaces at two widths;1% area corruption rejected. Uniform front pressure leaves3.455241199Nmm/N y-moment relative to actual Z5mm bolt axes; nonuniform pressure/plate equilibrium must be solved. Normal preload/friction/capacity remain null; no fixed-root/full Finger/strength PASS.
+
+Initial full-solid analysis wrongly included distal PET/Rail area309.6mm² as root area. Original producer/results and explicit scope FAIL retained; corrected root-local51mm² analysis independently verified. Three bounded4GiB/420s one-thread children exit0,<1s/tool call. Nonexistent release CLI lookup exit2 retained. Existing read-only release audit remains INTEGRATED_NOT_QUALIFIED,24errors/22Stage2criteria. No SOFA executed or system evidence changed.
+
+Next C: AI_whole_palm_support, actual attachment or separately evaluated finite positive support; no hypothetical annular fixation/blind mesh refinement. Next B needs actual bolt/plate/preload/friction/material equilibrium or positive retention, not another closure/escape scan. All historical failures, CAD/BOM and unrelated untracked files preserved. No SDK/criteria/manager/Stage3/hardware changes. Queue has no RUNNING records and no owned analysis children remain. Exact save manifest runtime/authorized_20261126_4/save_request6.json pending supervisor validation.
+
+# Bounded A cycle — AK ideal delayed disconnect (2026-11-26)
+
+Starting HEAD c80c7a95b139cd91d82b58b0a7a9b01c5fd5c427. Supervisor local save
+PENDING; no git add/commit attempted or new commit SHA claimed.
+Canonical result: product_prototype/stage12_integrated/validation/overload/AK_disconnect_cycle1/summary.json.
+
+One actual geometry-backed independent-disconnect mechanism analysis cycle.
+Hash-checked six output drum solids referenced by actual235-part AK candidate;
+these intentionally reuse AF geometry, not a newly designed AK drum. BRep
+polar coefficients independently match closed STL moments within0.192693%.
+Density remains null physically; explicit illustrative densities yield partial
+J=2.61510e-6kg m2. Bearing race, cable and upstream reflected inertia unresolved.
+
+At explicitly assumed k10000N/m, radius11.165mm,60rpm,T0=.968626N and
+constant drive1.25*T0: ideal instantaneous torque cut peaks1.40379N,1ms cut
+1.91623N;10/50ms cuts cannot undo prior2.25531N peak at2.614ms.
+Closed form and independent piecewise ODE at two step bounds agree within
+1.04e-11 relative; energy residuals below1e-9J. Four actual analysis/verifier
+children exit0 in<2s each under4GiB/420s, threads1. No SOFA executed.
+
+Initial negative-velocity post-cut formula incorrectly counted a fictitious
+compression rebound. Original producer/results/logs and explicit formulation
+FAIL preserved in AK_disconnect1; numerical exit0 does not cure that failure.
+Corrected AK_disconnect2 and verifier2 terminate at zero tensile extension.
+The50ms post-cut first-excursion peak changes; its already-incurred overall
+peak remains2.25531N. Subsequent slack dynamics are unmodeled.
+
+This is an ideal mechanism requirement, not an installed/rated disconnect,
+physical mass bound, allowable, actual force cap or system energy certificate.
+No trigger/delay/residual drag/spring-release/fault bound is established.
+Read-only integrated audit remains INTEGRATED_NOT_QUALIFIED:24errors including
+22unqualified Stage2criteria. RevAA adoption and all CAD/BOM remain unchanged.
+
+AK_protected_maximum_load remains READY at priority5 for actual mechanism/
+source bounds; next choose independent AJ_idler_thread_and_load_proof.
+Do not repeat a conditional delay or density scan as new research progress.
+All historical failures and unrelated untracked files preserved. No RUNNING
+queue records or owned live analysis children at handoff. No Stage3, SDK,
+criteria, manager controls, hardware, purchase, external launch or Git writes.
+Exact save manifest: product_prototype/stage12_integrated/runtime/authorized_20261126_4/save_request4.json.
+
+# Bounded C cycle — actual AK Palm support and bending diagnosis (2026-11-26)
+
+Starting HEAD6df5025ac5efcbf8a4920c9ee76a431445a0afdb. Supervisor local save
+PENDING; no worker git add/commit or new commit SHA claimed.
+Canonical result: stage12_integrated/validation/transmission/AK_palm_diagnostic_cycle1/summary.json.
+Detailed derivation: stage12_integrated/reports/AK_PALM_DIAGNOSTIC_20261126.md.
+
+One actual geometry/discretization analysis cycle, no new equilibrium solve.
+All235candidate STEP hashes checked. Exact distances to234other parts and
+independent conservative bbox exclusions find no modeled support contact at
+the prior hypothetical r20..30mm underside annulus. Minimum exact gap1.57893mm,
+independent lower bound.643357mm. Actual cut area1532.56039mm2 independently
+verified. Initial uninterrupted-annulus assertion FAIL(exit1) retained with
+original producer/inputs/log; corrected actual geometry audit exit0.
+No actual external clamp/preload/friction/6DOF support is established.
+
+All actual saved h8/6/4mesh vertices/tetrahedra/solutions retained.24..26poor
+quality tetrahedra carry<1e-8of actual solved energy; worst20each are far from
+the artificial support/load partition circles. Exact quadratic pure-bending
+probe on actual meshes shows P1 energy excess197..335% and17..27%shear energy.
+This is representation evidence, not measured deformation or a unique-cause/
+compliance bound. Independent quadrature and saved-state energy pass; P2
+polynomial reproduction passes, but no P2equilibrium/strength is qualified.
+Original mesh-quality/convergence FAILs and support/material limitations remain.
+
+Four successful analysis/verifier children and one preserved initial failure
+completed under4GiB/420s, threads1. No SOFA run. Read-only integrated audit is
+INTEGRATED_NOT_QUALIFIED:24errors,22unqualified Stage2criteria. No system PASS.
+C remains READY(priority3) for a finite physical base-attachment design and
+qualified bending representation before another solve; no blind P1refinement.
+NEXT_TASK selects AK_protected_maximum_load(A). Idler proof and real root
+preload/positive retention remain independent READY work.
+
+No RUNNING queue records or owned live analysis children remain. Historical
+CAD/BOM/results/FAILs and unrelated untracked files preserved. No SDK, criteria,
+manager, Stage3, hardware, purchase or external launch. Exact save request:
+product_prototype/stage12_integrated/runtime/authorized_20261126_4/save_request3.json.
+
+# Bounded B cycle — actual AK root axial retention (2026-11-26)
+
+Starting HEAD 588a9812cb029e075515187a4895c1142314564f. Supervisor local save
+PENDING; no worker Git add/commit or new commit SHA claimed.
+
+One actual product mechanism analysis: AK_root_retention1 uses the actual
+RevAK235 candidate's hash-checked PET, two Rails, root front/back and four
+root fasteners. Each Z=-7..10mm root-material fragment was translated
+independently at 0, +/-0.01, +/-0.1 and +/-0.5mm: 21 states,126 exact
+BRep pair checks. No positive overlap with listed root solids. This is a
+local axial retention investigation, not a full-Finger deformation solve.
+
+Independent AK_root_retention_verify1 encloses the entire continuous
++/-0.5mm axial translation of each fragment in a conservative solid AABB.
+All18 swept-envelope/root-solid overlaps are zero. Transverse0.1mm negative
+controls are rejected: PET40.800mm3, each Rail5.814mm3 overlap. Thus these
+root interfaces provide no demonstrated geometric axial retention over this
+local interval. Fixed PET/Rail root DOFs require actual clamp preload/friction
+or another proven physical restraint. No force/friction capacity is inferred.
+No continuous whole-Finger escape, free cut surface or strength is claimed.
+
+Both actual analysis children exited0 under4GiB/420s, threads1; no SOFA run.
+Execution logs and limits retained; elapsed duration was not instrumented.
+No new solver failure occurred; all historical failures remain untouched.
+Read-only inherited release audit remains INTEGRATED_NOT_QUALIFIED with24
+errors including22 unqualified Stage2 criteria. The AK local geometry result
+is deliberately not inserted as system evidence. Same-revision release absent.
+
+B task remains READY with revised prerequisite investigation and priority2;
+next scheduler choice AI_whole_palm_support(C). Investigate real base mounting
+and sliver/thin-plate discretization before any more Palm FEM; no blind mesh
+refinement of prior FAIL. Next B must quantify actual clamp/bolt normal-force
+and friction basis, or create a separate finite positive-retention candidate;
+do not repeat these probes or apply an unsupported fixed-root boundary.
+A collet/overload and Idler proof remain independently executable priorities.
+
+No RUNNING queue record or owned live analysis child remains. Existing CAD,
+BOM, source models, FAILs and unrelated untracked work preserved. No Stage3,
+SDK, criteria, manager/security changes, hardware or external launch.
+Exact save manifest: runtime/authorized_20261126_4/save_request2.json.
+
+# Bounded cycle — actual whole AK Palm conditional support (2026-11-26)
+
+Starting HEAD c1cd83ef0cabad1703a1c56f02c932f5287db3d2. Supervisor local save
+PENDING; no worker Git writes or new commit claimed. One C-track actual full
+AK Palm analysis cycle: AK_whole_palm_cycle1, three h8/6/4mm P1 tetrahedral
+states. Actual full STEP and relocated outer hole X127/Y-1mm; partitioned
+r1.7..4mm washer pressure totals1N downward. Central underside r20..30mm is
+an explicitly HYPOTHETICAL fixed annular clamp, not an identified assembly
+mount. E70GPa/nu.33 is assumed; no certified material/strength or preload.
+
+FAIL retained: mesh minimum quality .001473/.001799/.002338 below .01;
+compliance1.40646/1.60048/2.02358um/N, adjacent changes12.1223/20.9084% exceed1%.
+Peak unsmoothed stress .14256/.17494/.24891MPa at unit load is unconverged;
+it is not an allowable load. No stress trimming or tolerance relaxation.
+All3force/moment/residual/energy/volume/positive-volume checks pass.
+Independent affine-tetrahedron strain-energy reconstruction, applied work,
+input hashes and saved balance pass; perturbed displacement is rejected.
+These checks do not cure failed mesh quality, convergence or support identity.
+
+Two initial face-selection assertion failures(exit1) retained with producer,
+input hashes and logs. Actual annulus spans6STEP fragments; accepting their
+union still requires exact analytic annular area agreement. Three subsequent
+solves exit0 but all remain physical/numerical FAIL. Times8.08/9.32/19.82s;
+all bounded4GiB/420s, threads1. No SOFA execution. Existing failures unchanged.
+Read-only cycle release_summary remains INTEGRATED_NOT_QUALIFIED.
+
+Next executable task actual_finger_load_ports(B) prioritized after A/C.
+Whole-Palm remains READY with evidence: identify actual base attachment and
+investigate thin-plate P1 stiffness/fragment slivers before another solve;
+blind mesh refinement is not justified by these results. No actual support,
+full Finger, collet capacity, overload cap or same-revision release claim.
+RevAA adopted/CAD/BOM and all old data preserved. No SDK/criteria/manager,
+Stage3, hardware, purchases or external launch. Queue has no RUNNING records;
+all owned children completed. Exact save manifest pending supervisor validation.
+
+# Latest bounded cycle — AK collet conditional contact wrench (2026-11-26)
+
+Starting HEAD c5e3920d61babc661d4e04ac6b49a76caec08997; supervisor local save
+PENDING. One actual AK finite bore/minimum D-shaft sampled unilateral wrench
+analysis,3LP states, independent saved-traction verifier. Prescribed26um
+circular closure leaves0.588mm flat gap; closure/preload are NOT solved.
+Unit normal/unit friction normalized finest bound0.212284614..0.212311263;
+independent force/moment/contact eligibility pass;1% traction corruption rejected.
+Initial verifier TypeError(exit1) preserved; corrected verifier exit0. Combined
+angular/ray refinement is not independent physical contact convergence.
+No actual capacity, pressure, bolt proof, motor axial rating or safe force PASS.
+AK_collet_release1 remains INTEGRATED_NOT_QUALIFIED,25errors/22Stage2 gates.
+AH capacity remains READY; next AI_whole_palm_support(C), then executable
+actual_finger_load_ports(B). See reports/AK_COLLET_CONTACT_WRENCH_20261126.md.
+All old failures/CAD/BOM preserved. No RUNNING records/live analysis children.
+No worker Git writes, new commit claim, SDK/criteria/manager/Stage3 changes.
+
+# Bounded cycle — BVP-seeded axial initialization (2026-11-26)
+
+Started from0e109553941e8784ce298969865fce42ac8c40d5. Supervisor local save
+PENDING; no git add/commit attempted or new commit claimed. One actual
+initialization diagnostic: axial_seed1 solves the SAME counterfactual finite
+extensible rods with independent continuous BVP initial states, rather than
+zero states. No equation, material, geometry or tolerance change; no retry sweep.
+Four BVP references and12 midpoint root solves (16/32/64) complete successfully.
+All12 independently pass full strain/rotation complex-step stationarity, axial
+constraint, coordinates and stored-energy reconstruction. All12 deliberately
+perturbed terminal rotations are rejected. Finest tip/reaction relative errors
+max4.605e-6/2.202e-5 satisfy original0.001 criteria. Producer/input hashes verified;
+run/verify exit0 logs retained. Original axial_boundary1 FAIL and7 independently
+failed equilibria are unchanged. Initialization sensitivity is supported; branch
+uniqueness, minimum stability and actual guide boundary conditions are NOT proved.
+
+Read-only axial_seed_release1 remains INTEGRATED_NOT_QUALIFIED(exit2),24 errors
+including22 unqualified Stage2 criteria. No actual contact/BRep/strength/friction/
+global assembly energy certificate, no CAD/BOM adoption; RevAA unchanged.
+Next READY flexible_rail_contact: identify actual axial guide freedom/load ports
+before selecting constraints, then coupled finite separate-body contact.
+Alignment and fixture mechanisms remain independently READY. No RUNNING queue
+tasks or live analysis children at handoff; children bounded4GiB/420s, STOP absent.
+No SDK, criteria, manager controls or Stage3 changes. Existing artifacts and
+unrelated untracked CAD/BOM preserved. Save awaits supervisor validation.
+
+# Bounded cycle — finite extensible free-tip reference (2026-11-26)
+
+Started from a46536d2ec628e76c1da4d859aee83787d0bf1c1. Supervisor local save
+PENDING; no git add/commit or commit SHA claimed. One actual design/analysis
+cycle: scripts/extensible_rod_reference.py and validation/finger/extensible_reference1.
+Rail and PET are separate finite planar extensible rods, root x/y/rotation fixed,
+free axial tip, prescribed spatial dead transverse force, zero terminal moment.
+These are explicit reference boundary conditions, NOT the actual assembly guide.
+Independent axial strain is eliminated by exact stationarity e=(F dot t)/EA;
+rotation remains nonlinear. Conditional typical material/projected section basis
+and candidate RevAD lengths are unchanged. No CAD/BOM adoption or material fit.
+
+Six body/load cases (0.1uN,1mN,20mN) and16/32/64 midpoint meshes give18 actual
+solutions. Independent continuous BVP comparison passes predeclared0.1% finest
+tip/rotation reference limits: largest finest tip difference0.006104%.
+Small-load linear limit, finite virtual work and rotated-load objectivity pass.
+Independent saved-state complex-step energy derivatives, axial equilibrium,
+kinematic compatibility, stored energy reconstruction and input hashes pass
+all18 states; deliberately perturbed terminal rotation is rejected.
+All discrete optimizers report success and residuals are finite; original
+individual child exit codes were not separately captured (outer log-reading
+shell exit0 is NOT used as acceptance). Full logs/metadata retained.
+PET20mN finite tip differs8.76519% from linear, Rail0.456074%; this provides an
+actual finite-rotation reference rather than reinterpreting old linear states.
+
+Read-only extensible_release1 remains INTEGRATED_NOT_QUALIFIED (24 audit errors,
+including22 unqualified Stage2 criteria). Reference PASS is not contact, actual
+BRep, strength, friction, dynamic/global assembly energy or system release PASS.
+All prior failures and pre-existing untracked CAD/BOM remain unchanged.
+READY flexible_rail_contact now requires coupled separate finite bodies, actual
+guide axial boundary conditions, and actual geometry contact re-evaluation.
+Alignment and fixture tracks remain independent READY work. No Stage3, SDK,
+criteria, manager or save-control changes. No RUNNING queue records or live
+analysis children at handoff.4GiB/420s bounds and STOP were respected.
+
+# Bounded cycle — distributed elastic Rail/PET (2026-11-26)
+
+Started from19e9ea67e34edc8bbaf43bd6738b58508043fbc6. Supervisor local save PENDING;
+worker did not stage/commit or change manager controls. RevAA remains adopted.
+New actual output: validation/finger/flexible_distributed2/summary.json.
+Nine RevAD-length small-load separate-DOF linear cases use the existing beam/QP
+kernel with distributed unilateral interface, continuous cubic extrema and moving
+tip-tangent terminal walls. Overall FAIL(exit2):8element +/-1mN PET Green tip
+errors0.272/0.180nm exceed declared0.1nm. All16/32cases pass; finest motion
+relative error max3.483e-7. All9force/moment/gap/complementarity/static-energy
+checks pass. This is conditional typical-material projected geometry only.
+Independent saved-state verifier passes, input hashes checked, release audit
+remains INTEGRATED_NOT_QUALIFIED with22unqualified Stage2 criteria.
+
+New mechanism evidence: terminal-only -1mN interface gap -0.200001mm;
+distributed contact changes Rail tip from -0.279148 to -0.243442mm. Small
++10uN open-contact case matches independent terminal Green reference.
+This excludes terminal-only reference as a distributed-surface certificate.
+First attempt serialization failure(exit1) preserved in flexible_distributed1
+with original producer/input hashes/log; first state was not serialized.
+No old failures, CAD/BOM, criteria or SDK changed. No full finite deformed BRep,
+finite rotation, friction, strength or global dynamic energy PASS.
+Next READY: independently validated finite-rotation actual Rail/PET geometry;
+preserve coarse Green failures and quantify discretization separately. Do not
+repeat this9case linear experiment as new progress. No RUNNING queue records
+or live analysis children at handoff. Save manifest contains cycle files only.
+
+# ReGrip 통합 개발 최종 실행 보고
+
+기준 commit `ba8e0e515bd9c06c75e764dfe1dc09670e614c77`.
+브랜치 `development/regrip-integrated-system`; 보고서 생성 시 code commit `67be4ac37e26db94f4a4b0bc361e4a14fcad4cd4`.
+문서/manifest commit SHA는 `git log -1 --format=%H`로 확인(자기참조 hash는 넣지 않음).
+원격 push/이력 재작성 없음. 이전 검증 branch/main/골든 보존.
+
+## 결과
+
+|대상|판정|새 실행 근거|
+|---|---|---|
+|이전 NEXT manifest 무결성|PASS|불일치0, start.json|
+|기존600시점 FREE 회귀|PASS|독립2회; 처짐 max error1.38778e-16, 속도1.41553e-14, 원래 tolerance1e-10+1e-6abs(golden)|
+|기존 C++/finite kernel|PASS|600상태/60상태 실제 실행|
+|기존45 gate|이전 PASS 유지|무결성 확인; 이번 전체45개 재실행 아님|
+|기존 automation/guard|PASS|20/11개 새 실행|
+|신규 Python 계약 검사|PASS|8개 실제 실행, skip0|
+|메모리 원인 재현|PASS|MappingGraph ownership cycle, 최소장면4/4 retained|
+|동일 process plateau|FAIL|live heap 증가 지속; 엔진 미수정|
+|C++ 신규 수학/API|PASS|120상태+전체 cable FD+ASan/UBSan, LSan제외|
+|100mm2/4층|PASS(선언 범위)|동일 조건 SOFA/EB 비교 및 후보 수렴|
+|8층 수렴|FAIL|coarse실행과 달리 halfdt/mesh/18s 잔차 미달|
+|와이어/압력 마찰|EXPERIMENTAL / 일부 FAIL|nonzero load 잔차 강화 후 tiny tension/length/wire-pressure 평형 미달|
+|고정 물체 접촉|PASS(선언 범위)|3형상 검출/응답|
+|자유 물체 파지|FAIL|1.440985mm 이동 >.001mm hold gate|
+|Optuna/SofaPython3|BLOCKED|DNS/캐시부재, libpython3.12없음; Optuna0 trial|
+|결정론적 grid|PASS|30완료/주입실패1, workflow7/7|
+|SOFA Pareto 후보|6/6 승인|원래 위치/halfdt/mesh/repeat/+6s|
+|전체 파지 설계 최적화|BLOCKED|grasp gate 미달, 조작한 성능값 없음|
+
+인수인계 archive member56개도 실제 byte-for-byte 재검사 PASS(originals.json).
+수정 전 guard 실패와 수정 후 ASan/UBSan 및 실제 SOFA3장면 회귀 PASS.
+별도 유한 회전 slip 후처리 식 수정은 C++ recorder 전시점 대조로 검증했다.
+tiny cable load 잔차의1e-6 하한도 제거했다. 초기18/18,20/20 선언 검사 결과를
+최종 물리 인증으로 그대로 재사용하지 않으며 residual_audit가 우선한다.
+
+
+진행 상태/실패 목록은 INTEGRATED_FINAL_REPORT 및 INTEGRATED_01..09 참조.
+raw 출력은 덮어쓰지 않는다. 작업 종료 후 잔류 SOFA child가 없는지 확인한다.

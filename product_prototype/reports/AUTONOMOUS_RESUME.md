@@ -1,3 +1,9 @@
+# Cycle78 same P1 finite-pad drive validation — all22 unqualified
+
+Actual90partprimaryP1_standard77a retained;noCADchange. Newactualtwo10mm2TerminalpadloadmappingandfullstrokefiniteFingerdrivecontrast;mu.4contactcone/BRep/seam/KKT/meshFAILspreserved. Noactualphysicalproductequilibrium;NoStage3. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json`. Next `goal_primary_standard77a_finitepad_object_contact79`:explicitfiniteobjectcontactnormal/gap/friction/gravityontheactualpads,thenvalidRoot/Motorcutsandcompliantstandardjoint/drive/protection. See `product_prototype/stage12_integrated/CHECKPOINT.md` and`NEXT_TASK.json`.
+
+---
+
 # Cycle77 sameP1 class8Root/finiteport validation — not released
 
 Current `primaryP1_standard77a`:72product/18fixture. Actual6AFsupplierclass8nut/6.1AFMountpocket CAD andfresh90bodyassembly pass nominalscope. Rootnecessaryallocation15.32029Naxial/.874098Nshear;maximumunbounded. ActualMount/fixturefreebodyfields exist butspatial1%FAIL,fullvolumenullwithunmappedpoints.45/183currentFAILs,all22systemgatesUNQUALIFIED,NoStage3. See `product_prototype/stage12_integrated/CHECKPOINT.md` and`NEXT_TASK.json`. Next `goal_primary_standard77a_fullstroke_contact_drive78`:actualfullstrokecontactRootMotorMountandindependentdrive/protection;notkeepermicrocontactormesh-onlyunitpitch. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/summary.json`. Priorrecord preserved below andexactarchivein `product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record`.

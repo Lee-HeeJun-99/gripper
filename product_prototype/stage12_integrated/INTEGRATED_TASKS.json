@@ -6359,7 +6359,7 @@
       "id": "goal_primary_standard77a_fullstroke_contact_drive78",
       "track": "C",
       "priority": -2502,
-      "status": "READY",
+      "status": "VALIDATION_ADVANCED_UNQUALIFIED",
       "execution_class": "PRODUCT_IMPLEMENTATION",
       "selection_policy": "goal_product_continuation",
       "hypothesis": "Continue SAME90part primaryP1_standard77a, retainingclass8standardRootnut6AF/4mm and6.1AFMountpockets. Do NOTreturntothreadmicrocontact orrepeatunitpitchmesh-onlyrefinement. FirstderiveactualfullstrokeRootandMotorcutloadsfromfiniteFinger/contactnormaldemand,thenuseverifiedstandardboltaxial/shear/bendingconnectorswithdeclaredpreload/compliance andactualRootlands/Mount/fixture/externalplate. Unitnormalportfieldsareconditionalreferences,notphysicalstiffnessupperbounds;LPmaximumaxialunboundedmustnotbeusedasdesignload. Closetrueconnector/prying/supportboundandcheckindependentdrivecurrent/speed/duty;retain45of183currentFAILs. Sourceproof/prevailingtorque/installation/reuse/temperature/effectivemetalengagementunqualified. Mountenergy6to3~28-29percentandfixture10to5~30.5percentFAIL1percent;rawvectorsFAILandfullvolumenullwhereunmapped. Keep1percentmesh/.1percenttime/globalenergy/protectedpeak/materialminimum/tolerance/final3Finger unchanged;NoStage3.",
@@ -6419,6 +6419,80 @@
         "45of183currentFAILs;actualnormalcontact/duty/protectedpeak/globalenergyunqualified"
       ],
       "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
+      "last_run_utc": "2026-11-28",
+      "consecutive_runs": 1,
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json",
+        "SHA256": "7263cfd1eab8b9c774a788d7dca01af67c79f406af859fe9fa201d731f945ab5"
+      },
+      "reason": "Newactualfinitepadloadmechanismvalidatedconditionally;physicalcone/BRep/seam/KKT/meshFAILs preserved.",
+      "next": "goal_primary_standard77a_finitepad_object_contact79",
+      "user_priority_reset": "2026-11-28 product engineering, not microscopic thread/keeper solver development"
+    },
+    {
+      "id": "goal_primary_standard77a_finitepad_object_contact79",
+      "track": "C",
+      "priority": -2503,
+      "status": "READY",
+      "execution_class": "PRODUCT_IMPLEMENTATION",
+      "selection_policy": "goal_product_continuation",
+      "hypothesis": "Continue same90part primaryP1_standard77a and actualpaired x40Terminalpads (each10mm2,y±4.5,z-91.5mm). Replace legacyworldX/virtualbottom load with explicitfiniteobjectpose/gap/currentnormal/tangentialgravity balance and unilateral physicaltractions pulled back atactualfaces. FinitepadworldX mu.4cone fails20..60deg; do not use these asnormal100g designloads. ExactPET/Terminal BRep intersections and seamJacobianFAILs must reject states; no clearancefitting or materialchange tohide them. Compare actualobjectcontact Root/Motor sixwrenchcuts before compliantstandardRoot/Mount/fixture/prying and independentdrive/duty/protectedpeak. Retain old45/183currentFAILs, newmeshFAILs,1percentmesh/.1percenttime/globalenergy/materialminimum/host/tolerance/final3Finger;NoStage3.",
+      "criteria": "Alloriginal22systemphysicalcriteria unchanged;actual90partCAD/BOM/load/BC,source-backedstrength/support,mesh1percent/time.1percent;noimplicitfixation orcriterionrelaxation.",
+      "system_gate_ids": [
+        "bearing_ratings_reactions",
+        "cad_model_match",
+        "changed_stage1_revalidation",
+        "continuous_load_path",
+        "coupling_capacity",
+        "finger_structure",
+        "housing_shoulder_retention",
+        "idler_load_drag",
+        "motor_alignment_reactions",
+        "motor_running_torque_speed",
+        "numerical_convergence",
+        "overload_protection",
+        "physical_mass_inertia",
+        "pin_drum_strength",
+        "qualified_worst_case",
+        "root_palm_strength",
+        "shaft_strength",
+        "stage3_handoff",
+        "static_dynamic_consistency",
+        "tendon_force_stroke",
+        "tendon_stiffness_strength",
+        "terminal_retention"
+      ],
+      "prerequisites": [],
+      "parent_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standard77a/definition.json",
+        "SHA256": "8408ce12cef71ac2de8ed190ba57ae0d3eac8581fd0ee45f7669b3c696c39904"
+      },
+      "target_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standard77a/definition.json",
+        "SHA256": "8408ce12cef71ac2de8ed190ba57ae0d3eac8581fd0ee45f7669b3c696c39904"
+      },
+      "target_revision": "primaryP1_standard77a",
+      "target_parts": 90,
+      "product_brief": {
+        "path": "product_prototype/stage12_integrated/reports/GOAL_ENGINEERING_BRIEF.md",
+        "SHA256": "19aa173f74198e39971d21c81e34cd301c22d1f535e36cbb6a26a05f2794c327"
+      },
+      "primary_state": {
+        "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
+        "SHA256": "2b1f0a72543c6d32acf3b05dbaa8fea50912b52cb395ae38a3e2268b879d36de"
+      },
+      "parent_result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json",
+        "SHA256": "7263cfd1eab8b9c774a788d7dca01af67c79f406af859fe9fa201d731f945ab5"
+      },
+      "concrete_first_step": "Continue same90part primaryP1_standard77a and actualpaired x40Terminalpads (each10mm2,y±4.5,z-91.5mm). Replace legacyworldX/virtualbottom load with explicitfiniteobjectpose/gap/currentnormal/tangentialgravity balance and unilateral physicaltractions pulled back atactualfaces. FinitepadworldX mu.4cone fails20..60deg; do not use these asnormal100g designloads. ExactPET/Terminal BRep intersections and seamJacobianFAILs must reject states; no clearancefitting or materialchange tohide them. Compare actualobjectcontact Root/Motor sixwrenchcuts before compliantstandardRoot/Mount/fixture/prying and independentdrive/duty/protectedpeak. Retain old45/183currentFAILs, newmeshFAILs,1percentmesh/.1percenttime/globalenergy/materialminimum/host/tolerance/final3Finger;NoStage3.",
+      "known_blockers": [
+        "All22UNQUALIFIED;physicalproductequilibria0",
+        "ActualfinitepadworldXmu.4conefails20..60deg;objectgap/normal/verticalfriction/gravityclosureunknown",
+        "ActualBRep/seamKKT/meshFAILspreserved;noeligiblefullstrokephysicaldesignload",
+        "ExistingRootpreload/constitutive/supportbound,duty/protectedpeakandsource-minimumunqualified"
+      ],
+      "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
       "last_run_utc": null,
       "consecutive_runs": 0,
       "result": null,
@@ -6459,5 +6533,9 @@
   "latest_cycle77_summary": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/summary.json",
     "SHA256": "26a4cf1d01fe8de9f26ecb65e0dbc56b37343b75bb04d22edd7faa6201a531c0"
+  },
+  "latest_cycle78_summary": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json",
+    "SHA256": "7263cfd1eab8b9c774a788d7dca01af67c79f406af859fe9fa201d731f945ab5"
   }
 }

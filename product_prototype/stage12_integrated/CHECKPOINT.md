@@ -1,3 +1,81 @@
+# Same P1: actual finite Terminal pads and contact-drive validation — cycle78, 2026-11-28
+
+Starting Git HEAD `f6c0fd2da3005366a358463fbe57cada65f600e0` matches the authorization. Selected task `goal_primary_standard77a_fullstroke_contact_drive78`.
+ONE primary remains **primaryP1_standard77a**, 90 parts: 72 product and 18 fixture,
+separate from failed AO. Exact definition: `product_prototype/stage12_integrated/cad/exports/primaryP1_standard77a/definition.json`. **Changed CAD this cycle: none.**
+Category is ACTUAL_PRODUCT_VALIDATION; no new-solid or DESIGN_CHANGE credit.
+All 90 STEP references, assemblies, BOM, class8 Root nuts and U-Mount are retained.
+The 3-Finger, replaceable cartridge, distal PET sliding and future jamming interfaces
+remain. Official RevAA is unchanged. Prior states are archived exactly in `product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record`.
+
+Implemented a new physical load mapping on the actual product. STEP face inspection
+found two exterior Terminal pads at x=40 mm, y=±4.5 mm, z=-91.5 mm, each 10 mm².
+The initial assumption of one central x40 face failed and is preserved. Their combined
+area-centroid replaces the virtual terminal-bottom load port. Uniform world-X traction
+on the two finite faces has this exact resultant for the rigid Terminal reduction;
+it is not an actual pressure distribution or an object-contact certificate.
+
+The reused separate 77 mm Rail / 86.2 mm PET finite-arc model now solves deformation
+and tension under prescribed cable displacement through the full 24.0671209057 mm
+stroke. It does not prescribe Finger curvature. At commands 0,10,...,60 degrees,
+n8 tensions are [1.868326629, 1.721595979, 1.568010094, 1.432973902, 1.311513733, 1.200113019, 1.097493099] N; n16 tensions are
+[1.867566893, 1.722057017, 1.554669366, 1.427224758, 1.309728301, 1.208026523, 1.113027576] N. Numerical force criterion stays 1e-8 N:
+n8 has 7/7 conditional reduced equilibria;
+n16 has 6/7. These are not physical
+90-body operating equilibria. Original 45/183 current-screen failures are retained.
+
+World-X force 0.8172208333 N is explicitly the legacy 100g/3/.4 contrast, NOT a new
+normal-force demand or vertical holding balance. As the pads rotate, compression is
+N*cos(theta), tangent magnitude N*abs(sin(theta)). The assumed mu=.4 cone fails
+5/7 n8 and
+5/7 n16 cases, at commands20..60.
+Exit0 of the n8 numerical producer does not make those physical branches valid.
+Actual object pose, gap, current normal, friction/gravity equilibrium, duty and
+protected peak are not solved.
+
+Canonical independent audit `product_prototype/stage12_integrated/validation/integrated/primaryP1_faceaudit78_816/summary.json` rejects **14/14** local
+states and accepts 0/14. It checks complex-step energy and
+port derivatives, original contact Jacobians, actual deformed PET/Rail/Terminal BRep
+intersections, and both support-on-body cut wrenches reconstructed from source points.
+All 7 n8/n16 pairs fail at least one unchanged 1% metric; invalid states cannot certify
+convergence. Raw contact-point displacement is compared without fitted alignment.
+Normal-load and tendon-load removal are explicit numerical negative controls.
+The independent whole-body source-force/moment balances are finite and near roundoff;
+this algebraic balance is not physical compliant contact or global energy closure.
+
+Failures are immutable: missing OCP/skfem imports; central-face selection assertions;
+KKT, seam derivative, actual BRep and mesh failures; mu=.4 traction-cone failures;
+and the unchanged golden release rejection. The original virtual-bottom producer
+mixed Root support-on-Finger with wire-on-Motor signs in one loop diagnostic, and
+the first audit omitted a seam-Jacobian acceptance check. Original outputs are kept.
+Separate canonical audits correct the conventions and include all rejection checks;
+no force is fitted to cancel a residual and no failed state is relabelled PASS.
+The virtual-bottom0-degree PET/Terminal overlap0.1079839189 mm³ is preserved too.
+
+New system gates qualified: **0**. All22 remain UNQUALIFIED:
+bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Actual physical product equilibria0; physical mass/inertia null; hardware NOT_MEASURED.
+Root preload/prying/constitutive upper bounds, Mount/fixture mesh failures, external
+host, material minima, process/tolerance, 1% mesh, .1% time, global stored energy,
+protected peak and final same-revision3-Finger release remain open. **No Stage3.**
+
+Executed 15 bounded4GiB/420s analysis children, total
+335.461261s. Exit codes in execution-directory order:
+[2, 2, 2, 2, 1, 2, 2, 1, 2, 1, 1, 2, 0, 0, 2]. Timeouts 0;
+STOP events 0. All children reaped; RUNNING tasks0.
+Exact commands, logs, outputs and failures: `product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json`. Source pins match.
+Manager/security/save/guard/gate/criteria/SDK remain unchanged. No Git add/commit/push,
+history rewrite/deletion, subagents/recursive workers, purchase/hardware/credentials
+or provider selection. Workspace and child Git boundaries remain intact.
+
+Concrete NEXT `goal_primary_standard77a_finitepad_object_contact79`: Continue same90part primaryP1_standard77a and actualpaired x40Terminalpads (each10mm2,y±4.5,z-91.5mm). Replace legacyworldX/virtualbottom load with explicitfiniteobjectpose/gap/currentnormal/tangentialgravity balance and unilateral physicaltractions pulled back atactualfaces. FinitepadworldX mu.4cone fails20..60deg; do not use these asnormal100g designloads. ExactPET/Terminal BRep intersections and seamJacobianFAILs must reject states; no clearancefitting or materialchange tohide them. Compare actualobjectcontact Root/Motor sixwrenchcuts before compliantstandardRoot/Mount/fixture/prying and independentdrive/duty/protectedpeak. Retain old45/183currentFAILs, newmeshFAILs,1percentmesh/.1percenttime/globalenergy/materialminimum/host/tolerance/final3Finger;NoStage3.
+
+Save request: `runtime/goal_authorized_20261127_7/save_request78.json`.
+Supervisor alone verifies and saves exact bytes. This cycle advances actual product
+validation and preserves rejected loads; it does not release the product.
+
+---
+
 # Same P1 class8 standard Root and actual finite support fields — cycle77, 2026-11-28
 
 Actual HEAD `af48d901061eec0473539c5948d180beb0e84017`. Selected `goal_primary_standard76h_root_joint_mount_stiffness77`. ONE primary **primaryP1_standard77a**, 90 actual parts (**72 product / 18 fixture**), separate from failed AO. This is the same P1 evolved from standard76h; no unrelated specimen. Official RevAA/golden unchanged; working design NOT released. Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_standard77a/definition.json`. Original states, reports and failures preserved under `product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record`. Replaceable Finger/cartridge, distal PET sliding,3-Finger extension and future layer-jamming interface retained.

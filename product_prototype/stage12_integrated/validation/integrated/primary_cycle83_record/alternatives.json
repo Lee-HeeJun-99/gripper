@@ -1,0 +1,39 @@
+{
+  "status": "SAME_P1_EXECUTED_PHYSICAL_ALTERNATIVES",
+  "A": {
+    "mechanism": "Retain original thin tab backing and infer Front/Back pitch transfer from unspecified bolt restraint",
+    "decision": "REJECT_UNSPECIFIED_MOMENT_TIE",
+    "evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_signedtabs83c_n8/summary.json",
+      "SHA256": "df910d13192f10dbcbbbf29474a82c68d6da3cee887814b6ceac6bcdd355703e"
+    },
+    "blocker": "Sole lower1.767mm2 actualsplitseat below two upper bolts; declared axialconnector mechanism has missing/elevated-demand branches. Does notprove fullassemblyimpossible when other qualified mechanisms exist."
+  },
+  "B": {
+    "mechanism": "Retain1mmoutboard backing and add integral upper split compression lands above bolt axes",
+    "decision": "ADOPT_SAME_P1_WORKING_CAD",
+    "evidence": [
+      {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/definition.json",
+        "SHA256": "92219b834ff7c2a2c9d31b38c8327ec16460bc177e8b40c64c62b05f9e73ddf3"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_splitlandsinterface83/summary.json",
+        "SHA256": "7e6a54fce22dd6a4cbc8c6fe7e77a90edfd0772e00304dbd7bd4e7bf18d5e4e9"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_verifysignedlands83/summary.json",
+        "SHA256": "ff6bb3487156be2745b60633096be8b150323767049ea7ce6542926fffc1a2ee"
+      }
+    ],
+    "blocker": "Finite8mm2 newseat permits positive signedprying transfer under conditionalrigid loads; elasticpressure/preload/allowable/actualoperatingequilibrium stillunqualified."
+  },
+  "C": {
+    "mechanism": "Rely on nominalbolt bending/shear or friction across the .5mm split gap without newlands",
+    "decision": "DO_NOT_ASSUME_QUALIFIED_CONNECTOR",
+    "blocker": "Need source-backed head/thread/engagement/material, coupledpreload and contact laws; currentactualpositive compression lands provide explicit alternative without extra parts."
+  },
+  "externally_blocked": false,
+  "strategy_change": true,
+  "next_mechanism": "Continue ONE same90part primaryP1_splitlands83b,72product/18fixture, source-backed drive/Root/Mount and cartridge/3Finger/jamming interfaces. Actual1mm tab backing and two4mm2 upper Front/Back compression lands are adopted working CAD; do not remove the positive signed prying path or treat prescribed T0/1/2N allocations as actual operating loads. The next mechanism is admissible Finger/contact-to-split-joint force transfer: use existing exact finite-face/corner normalcone and Jacobians over ALL PET material, independently reject actual90part overlap>1e-8mm3, force>1e-8N or Jacobian>1e-9m before accepting a load cut. Do not repeat unchanged cached28mm420s run or seed from rejected states. Then apply that signed Front/Back/cable/gravity force cut through actual upper seats and source-backed M3 head/core/thread/engagement connector bounds, recording required preload, strain/pressure and support uncertainty rather than an arbitrary tie or uniform unitfield capacity. New split pressure subdivisions4/8/16 are conditional rigid allocations and still change; they are not elastic contact mesh convergence. Final Front P2 capopening is only a whole-solid unitreference, not coupled operating/capacity; global/local/curvedgeometry spatial1percent and time.1percent remain. Preserve all22, Mountseat804.353066mm2loss,45of183 currentFAIL,duty/protectedpeak/source minima/process/tolerance/host/globalenergy/final3Finger. NoStage3."
+}

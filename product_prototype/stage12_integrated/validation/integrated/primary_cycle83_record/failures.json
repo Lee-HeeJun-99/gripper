@@ -1,0 +1,88 @@
+{
+  "status": "CYCLE83_ALL_FAILURES_PRESERVED",
+  "failed_executions": [
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_invariants_execution/execution.json",
+        "SHA256": "c090c32728e64a13cd37d5ff36a4d37c7baa054548fbf276950320abd328ef97"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/verify_backing83.py",
+        "primaryP1_backinginvariants83"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 1.4032290640752763,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_invariants_execution/analysis.log",
+        "SHA256": "d0ec7df8dfd272474edf17e08835f973dcc354bb131a2ccbacdd55f95f97cc71"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_release_execution/execution.json",
+        "SHA256": "2fa94891a150b909dca139802379fcf147db1f7221f88b4bce5bda1fd2afb027"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/primary_release_audit83.py",
+        "primaryP1_release83"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.6025936990045011,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_release_execution/analysis.log",
+        "SHA256": "330f65ddca57ce3413b17c984e527695700e94b7ccb4306a816a4a63d771becf"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_signed2_execution/execution.json",
+        "SHA256": "ec3e8560683438bfd14665a43ae2b9943887b301ce88dad81220f52eb226d036"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/primary_signed_tabs83.py",
+        "primaryP1_signedtabs83_n2",
+        "primaryP1_backing83a",
+        "2"
+      ],
+      "exit_code": 1,
+      "elapsed_s": 1.8049642159603536,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary83_signed2_execution/analysis.log",
+        "SHA256": "63990fbe7d34593108102de8bcd7a5e51403e83c46e9fe89bcecc33b6413dbc3"
+      }
+    }
+  ],
+  "implementation_failures": [
+    "First reused CAD invariant verifier tested old interface planes and reported finite_original_material_connections=false. Actual23.04mm3 addition/single solid/unchangedPET/89STEP checks passed; separate83b includes true former outer planes Y+-11 andZ-100.5/-94.5, verifies two9.6mm2 andtwo11.84mm2 connections. OriginalFAIL not overwritten.",
+    "First signed tab producer used abs(list) and raised TypeError; exact source/log preserved, separate83b fixes ndarray conversion.",
+    "Sequential minimum-tab-pressure then uniform1.767mm2 jointseat allocation found allsix split joint states infeasible. This is a restricted allocation-model FAIL, NOT proof full physical assembly impossible; preserved83b. Separate83c resolves actual circular seat with BRep clipped cells and simultaneously solves tab+split equations."
+  ],
+  "physical_numerical_failures": [
+    "Preliminary backing83a sole lower splitseat model:5of6 coupled conditional branches feasible only with high required discrete pressure, tendon-only1N infeasible under declared axial connectors. No implicit bolt bending/shear added to pass.",
+    "New actual upper compression lands make allsix declared conditional branches feasible; this is rigid equilibrium only, NOT an actual Finger/object equilibrium, preload/strain/source/strength pass.",
+    "Final4->8->16 pressure and total bolt allocations still vary; individual bolts may be nonunique. No contact/spatial convergence transferred.",
+    "Preliminary backing83a independent farfield/local P2 contrasts do not pass all existing1percent metrics; localcompliance FAIL. These are NOT final changed Front FEM. Final newFront capopening mesh count1, unqualified.",
+    "Pinned officialgolden audit remainsINTEGRATED_NOT_QUALIFIED, not a currentP1 release."
+  ],
+  "metadata_caveats": [
+    "New CAD producer retains inherited freeRail/PET/guard descriptions; explicit boxdimensions and independent delta/seat audits define the1mm stock and final upper lands. Inherited .5mm-stock comment in the thickening producer is historical wording, not a second geometry.",
+    "All reference FEMs use typicalE69GPa/nu.3 with no source minimum strength. No fixedphysicalDOF; neutralgauges, finiteface loads and independent force/energy do not certify global dynamic energy."
+  ],
+  "historical_failures": "OldAO/28mmcontacttimeout/Mountseatloss804.353066mm2/45of183 currentFAIL/oldfixtureFEMinvalidation/time/globalenergy/preload/source/process/host/protectedpeak/final3Finger retained.",
+  "existing_evidence_overwritten": false
+}

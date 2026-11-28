@@ -1,3 +1,69 @@
+# Same P1 upper split compression load path — cycle83, 2026-11-28
+
+Start actual HEAD `57e3fab6cb937f5e8c15ca31c29fb0f810ce249c`. Selected `goal_primary_capture82a_bearing_lips_and_admissible_load83`.
+ONE primary: **primaryP1_splitlands83b**,90parts:72product/18fixture,
+separate from failedAO; Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Source-backed standard drive/Root, replaceable cartridge, distal PET sliding,
+3Finger and future jamming interfaces retained. Working Stage2, NOT released.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/definition.json` SHA256 `92219b834ff7c2a2c9d31b38c8327ec16460bc177e8b40c64c62b05f9e73ddf3`.
+
+Changed actual CAD: F0_TERMINAL_FRONT STEP/STL only, in coherent intermediate
+backing83a then final splitlands83b. Outboard stock .5→1mm adds23.04mm³;
+two integral upper splitcompression lands add4mm³, total27.04mm³, removed0.
+Central PET slot exact and89otherSTEPs exact. No newpart. True finite material
+connections independently verified. Initial reusedplane invariant FAIL preserved;
+separate corrected audit checks actual newplanes, no evidence overwrite.
+
+Actual Front/Back planar inventory had only1.767145868mm² lower locatingseat.
+Restricted sequential/uniform-seat model's six joint FAILs are NOT proof of full
+physical impossibility. Simultaneous actual finite pressure cells show severe
+conditionalpressure demand and tendon-only1N infeasible under declared axial
+connectors. No unqualified bolt bending/friction tie is added to make PASS.
+New upper lands atX50..50.5,Youter11.5..13.5,Z-86..-84 lie above boltZ-88:
+two4mm² compressive seats make total9.767145868mm² actual planar splitarea.
+Final18conditional4/8/16-cell allocations satisfy Front+Back physicalN/Nmm
+sums, maximum independent residual2.8422e-13. This is explicit rigid transfer,
+NOT actualFinger/objectequilibrium, preload/source/strain/capacity or closure.
+For hypothetical100g/3,mu=.4 necessaryN=0.817220833N only;
+n16 prescribedT0/1/2N gives maxcellpressure .752634/.497007/1.249395MPa and
+sumBoltT8.50256/4.14459/.439590N. Notactualpressure/preload ordesignloads.
+Pressure/cell andbolt allocations still change; n8→16 guardpressure2.805%FAIL1%,
+base→finest differences also retained. Individualbolt allocation may be nonunique.
+
+Fresh final90reimport/242exactfinalpairs/orderedassembly/RFdriver/tendonroutes,
+16bareTerminalapproaches,fixtureinstall and23Root/Mount/fixture seats pass
+nominal sampled scopes. NotCCD/threadtightening/tolerance/preload/hostproof.
+FinalwholeactualFrontP2 capopening unitreference: compliance
+2.74356190764e-05mm/N, independentforce residual
+1.04677e-12N; finitefaceP1restriction,
+freebody6wrench and independentstress-force/energy localchecks pass, fixedDOF0.
+FinalFrontmeshcount1: NO mesh/strength/operating/globalenergy qualification.
+Intermediatebacking83a (differentFront) separate local/farfield tests completed;
+localcompliance1percentFAIL,farfieldsharpstressFAIL. Cannotvalidate finalFront.
+TypicalE69GPa is NOT a source minimum. No performance credit for failed criteria.
+
+Preserve TypeError in firstLPproducer, restricteduniformjointFAIL, initialCAD
+invariantFAIL and officialgolden INTEGRATED_NOT_QUALIFIED. Historical28mm420s
+contacttimeout not repeated; actual90bodyoperatingequilibria0. Mountseatloss
+804.353066mm²,45of183currentFAIL,oldfixtureFEMinvalidation,duty/protectedpeak,
+time.1%,globalenergy/source/process/preload/host/final3Finger remainopen.
+Newsystemgatesqualified0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+HardwareNOT_MEASURED. **NoStage3.** Existingcriteria/pins unchanged.
+
+Execution/source/results/failures: `product_prototype/stage12_integrated/validation/integrated/primary_cycle83_record/summary.json`, `product_prototype/stage12_integrated/validation/integrated/primary_cycle83_record/receipt.json`.
+Executed38bounded4GiB/420schildren; sum1424.055961s,
+timeouts0,STOPevents0.
+All ownedchildren reaped; RUNNINGtasks0. NoGitadd/commit/push/rewrite/deletion,
+subagents/recursivelaunches/SDK/purchase/hardware/credentials/providerselection.
+Workspace and childGitreadonly boundaries retained; protectedsourcepins intact.
+
+Concrete NEXT `goal_primary_splitlands83b_admissible_contact_and_joint_bound84`: Continue ONE same90part primaryP1_splitlands83b,72product/18fixture, source-backed drive/Root/Mount and cartridge/3Finger/jamming interfaces. Actual1mm tab backing and two4mm2 upper Front/Back compression lands are adopted working CAD; do not remove the positive signed prying path or treat prescribed T0/1/2N allocations as actual operating loads. The next mechanism is admissible Finger/contact-to-split-joint force transfer: use existing exact finite-face/corner normalcone and Jacobians over ALL PET material, independently reject actual90part overlap>1e-8mm3, force>1e-8N or Jacobian>1e-9m before accepting a load cut. Do not repeat unchanged cached28mm420s run or seed from rejected states. Then apply that signed Front/Back/cable/gravity force cut through actual upper seats and source-backed M3 head/core/thread/engagement connector bounds, recording required preload, strain/pressure and support uncertainty rather than an arbitrary tie or uniform unitfield capacity. New split pressure subdivisions4/8/16 are conditional rigid allocations and still change; they are not elastic contact mesh convergence. Final Front P2 capopening is only a whole-solid unitreference, not coupled operating/capacity; global/local/curvedgeometry spatial1percent and time.1percent remain. Preserve all22, Mountseat804.353066mm2loss,45of183 currentFAIL,duty/protectedpeak/source minima/process/tolerance/host/globalenergy/final3Finger. NoStage3.
+
+Exact-byte request `runtime/goal_authorized_20261127_7/save_request83.json`.
+Supervisor alone verifies/saves. Original state in `primary_cycle83_record`.
+
+---
+
 # Same P1 actual positive tab capture — cycle82, 2026-11-28
 
 Starting actual HEAD `54d7aa4c97dc6c543eee4b0aaa9115cd48c9eb41`. Selected `goal_primary_shoulders80d_exact_corner_and_structural_transfer82`.

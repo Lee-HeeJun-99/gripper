@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_signed_tabs83.py", line 64, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_signed_tabs83.py", line 32, in main
+    for f in common_faces(rail,part[owner],axis,plane):cells_on(f,normal,owner,k+'_'+str(axis)+'_'+str(plane))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_signed_tabs83.py", line 22, in cells_on
+    area,c,cov=surface_moment(face);bb=np.array(bounds(face));axis=int(np.argmax(abs(normal)));other=[i for i in range(3) if i!=axis];assert abs(np.prod(bb[3:][other]-bb[:3][other])-area)<1e-6
+TypeError: bad operand type for abs(): 'list'

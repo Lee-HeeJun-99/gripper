@@ -1,0 +1,51 @@
+{
+  "task_id": "goal_primary_capture82a_bearing_lips_and_admissible_load83",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/definition.json",
+    "SHA256": "92219b834ff7c2a2c9d31b38c8327ec16460bc177e8b40c64c62b05f9e73ddf3"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/F0_TERMINAL_FRONT.step",
+    "SHA256": "4deb7fd01a2088c089d974b7a7938d0cf51f7b15f7a4dbc65405944122521d77"
+  },
+  "mesh_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_splitlandscapmesh83_A/summary.json",
+    "SHA256": "bf2fa8ff6ca0e09bb92a075a96e8511c05b2912245415d7cce4c34fb8d5a5314"
+  },
+  "mesh_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_splitlandscapmesh83_A/field.npz",
+    "SHA256": "fd7c677fd86fb64b2fa609a68ef370b2d5674fb15eadbe2dea2fefe9e3fc1fc7"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_backing_mesh83.py",
+      "SHA256": "324ea95cb59a6e658662dde85d61e51742a2e57a99a691531610f9c2f1004a0c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_backing_capmesh83.py",
+      "SHA256": "4289f40e6441e0c874e629e68398e1e4c8664fc67a753261284aadde220dcf95"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_quotient57.py",
+      "SHA256": "e0a1e9bb2bd5fdeac0383757691559f70e5d985e64c3d77dc1acc4ae61b48068"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+      "SHA256": "73e2bf4dfaabb153db78e8d2c8c747f57a531b997bf5dac7877f437a390ddf2e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "physical_fixed_DOF": 0,
+  "criteria": {
+    "force_N": 1e-08,
+    "energy_absolute_Nmm": 1e-10,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "load": "Same opposing 1N cap opening finite tractions, exact polynomial clipped-face integration; not operating edgecontact"
+}

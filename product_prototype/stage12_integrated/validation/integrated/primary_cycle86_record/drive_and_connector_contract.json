@@ -1,0 +1,66 @@
+{
+  "status": "SOURCE_BACKED_DIMENSIONAL_REUSE_WITH_EXPLICIT_MISSING_CAPACITY_DUTY",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "actual6_20_load_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitearealoadpath85c/loads.json",
+    "SHA256": "9fc1fb029294a73e1d6a23ef53ee5f516dd6722269684c162961e7c6408e7f03"
+  },
+  "motor_source_facts": {
+    "path": "product_prototype/stage12_integrated/models/standard_drive/batch6_sources1/reviewed.json",
+    "SHA256": "467e1bdc306f5e8c99ea30742785367564f8c6ec1a7bdf727e08289a15d63a2d"
+  },
+  "fastener_source_facts": {
+    "path": "product_prototype/stage12_integrated/models/standard_drive/primary_retention_sources2/reviewed.json",
+    "SHA256": "828df2b576c39a8b88a55b79c56b0e9e243321a0eabff6f8d314e3a7f599fe8d"
+  },
+  "actual_local_curve_points": [
+    {
+      "command_deg": 6,
+      "drum_running_torque_Nm": 0.028610721377681423,
+      "conditional_motor_current_A": 0.35742485106308197,
+      "conditional_motor_rpm": 256.79886411362975
+    },
+    {
+      "command_deg": 20,
+      "drum_running_torque_Nm": 0.029642476017994916,
+      "conditional_motor_current_A": 0.3667080593090486,
+      "conditional_motor_rpm": 254.8803344094633
+    }
+  ],
+  "motor_continuous_duty_rating": null,
+  "motor_temperature_rise": null,
+  "protected_peak_Nm": null,
+  "M5_source_property_class_minimum": null,
+  "installed_preload_N": null,
+  "effective_thread_engagement_capacity": null,
+  "actual_M5_stiffness_bounds_N_mm": null,
+  "conditional_stiffness_references_N_mm": [
+    202857.14285714287,
+    101428.57142857143
+  ],
+  "engineering_decision": "RetainnominalM5/M3sourcegeometry. Finitecompressivehead/nuttraces andAs14.2/E200GPaspringsareexplicitreferences,not guarantee. No motorpurchase/replacement/currentlimiterorclutchselection.",
+  "alternatives": [
+    {
+      "id": "A",
+      "mechanism": "Use motorstall/holdingvalue or old.4A screen ascontinuous/protectedlimit",
+      "decision": "REJECT",
+      "blocker": "No sourceguaranteedduty/thermal/installedprotection. Prior45of183currentFAIL immutable."
+    },
+    {
+      "id": "B",
+      "mechanism": "Retain motor anddefine installedcurrentlimitincludingtolerance,responseenergyandworstcaseload",
+      "decision": "REQUIRES_SOURCE_AND_ACTUAL_IMPLEMENTATION",
+      "blocker": "No actualprotectionhardware/model/rating; idealcap notinstalleddevice."
+    },
+    {
+      "id": "C",
+      "mechanism": "Sourcebackedmechanicallimiterorlowerdrive matchedtomeasuredload",
+      "decision": "NOT_ADOPTED_PENDING_VALID_LOAD_AND_INTERFACE",
+      "blocker": "Local6/20points notfullstroke;30/40distributedPETcontact, inertia/selfweight andjammingpeak unknown."
+    }
+  ],
+  "whole_system_release": false
+}

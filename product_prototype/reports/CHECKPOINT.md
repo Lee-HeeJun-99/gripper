@@ -1,3 +1,74 @@
+# Same P1 actual compliant product-to-ground transfer — cycle86, 2026-11-28
+
+Start actual HEAD `499e45712b50524a832dafab5ba87d5a55391762`. Selected `goal_primary_threadreserve84a_seated_product_ground_compliance86`.
+ONE primary **primaryP1_threadreserve84a**,90 parts:72 product/18 fixture,
+separate from failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json` SHA256 `be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95`.
+Actual changed CAD: **none; all90 input STEP hashes verified unchanged**.
+ACTUAL_PRODUCT_VALIDATION uses real full Mount AND fixture elasticity, not coupons.
+Replaceable cartridge/distal PET sliding/3Finger/jamming extension retained.
+
+New actual516.765949mm² Root/Mount,80mm² motorfloor sharedface sixwrench Neumann
+cuts reuse independently admissible6/20deg n32Fingerstates. Actual31989.686822mm²
+fixture/externalplate return. Full12bodyworldforce/moment equations, restored
+quotientnullmodes and no fixed physicalmeshDOF. TypicalE69/200GPa only; realRoot,
+motor andultimatehostjointlaws remainconditional. No hiddencompensatingmoment.
+UniformM5head/nutpressure after+.1mmkeytakeup makes eccentricresultants and
+all8conesinfeasible(rank7). PreserveFAIL. Actualfullfinitebearingaffinepressure
+with nonnegativeenclosingrectanglebound transfers purely through realboltaxes.
+M5As14.2/E200GPa andL14/28mm plus0/100Nfreeshorteningforce are references,
+NOT installedpreload/stiffnessbounds/capacity. Head/nut/thread/locking remainopen.
+
+86b originalsavedrigidfieldoriginbug independently rejected(.001283349mm average
+pullbackerror); separate86c fixes world-to-quotient translation with noalignmentfit.
+Independent elementforce,energy,all6worldbalance andfieldaveragegap thenreproduce.
+Actualbothmesh-overlay area matches5555.833877mm² seat and17.975543/24mm² keys
+within about1e-9mm². But finitefacesFAIL all8cases onh6n2,h6n4,h4n4:
+worst gaps -0.001574134/-0.001655698/-0.001738698mm. Averagedgap/SLSQPsuccess
+is NOT finitecontact ormeshPASS. Original complementarityFAILs retained.
+Pressure/bulk separated andbasefinest1percent differences fail; time/globalopen.
+
+86d pairedP1virtualworkfinitepoint exchange retainsall20originalports,12iterations,
+93ports;4casesstillFAIL. Independentforce/energy/wrench/pullbackreproduce.
+86e diverse2mmphysicalsurfacecellselection is a newboundedcontrast,notrelaxedtol:
+10exchanges,452ports,ONLY2 actual100Nfree-shorteningcases.
+Independent final exactfinitegap mm: {"d6_L14_P100": -1.485832622574474e-11, "d20_L14_P100": -3.3577695338809013e-12}.
+Acceptedfiniteconditionalreferences 2/2;
+this never certifies a wholeproduct, strength, truepreload or bulkconvergence.
+Independenttwo-bodyplusspringstaticwork identity includesactualrest-shorteningwork;
+omittingit is independentlyrejected. Thisis notglobalproductstored-energyclosure.
+Pointnormalreactions arediscretization andcanhave localstresssingularities.
+Bothoriginalanddiverseresults andallintermediatefields remainimmutable.
+
+Fresh90bodyreimport/allvalid;64productbodiestranslate,8Mountfastenersstayfixtureaxes.
+Five actualposes x=0/.025/.05/.075/.1mm,160exactBReppairs clear. Eight declared
+4AFdriver/8AFsocketenvelopes withengagementdepthreference clear. Sampledposes,
+notCCD/measuredtolerances/threadtightening. Originalshorttoolapproachresult retained
+but not used as engagedtoolvalidation; corrected86b is actualreference.
+
+Newlyqualifiedsystemgates0. ALL22 UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Source-conditional6/20deg torque/current carriedunchanged; no continuousduty,
+protectedpeak,source-minimumstrength,physicalmass/selfgravity,fullstroke,energy,
+actual90bodyequilibrium orfinalsame-revision3Finger qualification. HardwareNOT_MEASURED.
+Pinnedgoldenaudit INTEGRATED_NOT_QUALIFIED. NoStage3.
+
+Results `product_prototype/stage12_integrated/validation/integrated/primary_cycle86_record/summary.json`; independent `product_prototype/stage12_integrated/validation/integrated/primaryP1_groundaudit86e/summary.json`;
+failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle86_record/failures.json`; spatial `product_prototype/stage12_integrated/validation/integrated/primary_cycle86_record/spatial_comparison.json`.
+Executed22boundedchildren,4GiB/420s each,total626.327753s; timeouts0,
+STOPevents0; allownedchildrenreaped,RUNNINGtasks0. Sourcepins unchanged.
+OriginalverifierTypeError andreleaseimporterror retainedwithlogs/copiedsources.
+No git add/commit/push, deletion/historyrewrite, SDK/criteria/security/manager
+changes,subagents/recursive launches,hardware/purchase/credentials/providerselection.
+Originaluseruntracked preserved. Managercheckpoint86 is solemanifestbaseline.
+Supervisor savesexactbytes; no newcommit claimed.
+
+Concrete NEXT `goal_primary_threadreserve84a_finite_seat_and_source_connector_closure87`: Continue ONE90part primaryP1_threadreserve84a,72product18fixture, source-backedstandardM3/M5 envelopes andcartridge/PETsliding/3Finger/jamming preserved. Use cycle86 exactRoot/Motor loadcuts, trueMount/fixture finiteBRep and independently audited86e fields as the ground-transfer startingpoint, not rejecteduniformpressure or86bfield. First perform an evidence-led finiteSEAT/CONNECTORclosure: 86e finitepointwise reference passed onlyits two100Nfreeshorteningcases; independently test a separated bulk/contact refinement and zero-shortening branch against unchanged1percent/finitegapcriteria before any physicalcapacityclaim. Use actualM5A2/unassignedpropertyclass andA4-70nutsourceidentity; close effectiveengagement/head/nut/core/rest-shortening/compliance and installationuncertainty, never use nominalEAs/Lreferences as guaranteedbounds. Root/Motor/hostNeumanncuts remainconditional; realRootM3 andfixture/externalplatejoint mustreplace them before continuous_load_path gate. Retain h6n2/n4/h4finitegapandcomplementarityFAIL,86d/86eexecutions, allpressure/bulk>1percent and historicalfullstroke/currentFAILs. Carry actual6/20drumtorque/currentpoints into source-backedduty/protectedpeak alternatives independently; no stall/idealcap substitution. Globalenergy/time.1percent, physicalmass/selfgravity/process/source/host andfinalsame-revision3Finger stillopen. NoStage3.
+
+Exact-byte request `runtime/goal_authorized_20261127_7/save_request86.json`;
+read-only preflightandsealverification mandatorybeforehandoff.
+
+---
+
 # Same P1 motion, finite conical preload and product-to-ground loads — cycle85, 2026-11-28
 
 Start actual HEAD `0fb3d520dbc44bc3d3d2bb6e779880468431ee45`. Selected `goal_primary_threadreserve84a_preloaded_transfer_and_motion_envelope85`.

@@ -1,0 +1,38 @@
+{
+  "status": "ACTUAL_P1_INDEPENDENT_FULL_BODY_FORCE_ENERGY_FINITE_CONTACT_AUDIT",
+  "task_id": "goal_primary_threadreserve84a_seated_product_ground_compliance86",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcompliant86c_h6n4/summary.json",
+    "SHA256": "d859575b389dfd66062991317a20a4709045ad4eb4dc9a7f778f7b5faa7f20fd"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundaudit86c_h6n4/verifier.py",
+    "SHA256": "2e9a17295aad0c13faa144db8a3fde0db806b0017bd10e5a0080593cc94227d5"
+  },
+  "field_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcompliant86c_h6n4/fields.npz",
+    "SHA256": "c138a3783a1fd43e87aedf2b94cc27115a51669b6ce8123e09a97c1cf87d335e"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundaudit86c_h6n4/audits.json",
+    "SHA256": "9809c690188e8c097242ea6b9545fd0bf891040f6e386d77084d6e2167bec257"
+  },
+  "coverage": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundaudit86c_h6n4/coverage.json",
+    "SHA256": "f5398f80497fa2569d7d3c5adcd841348f4b0dbb07da4a268f04c21b53b0310a"
+  },
+  "rows": 8,
+  "accepted_references": 0,
+  "all_original_criteria_unchanged": true,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Finiteaffineextrema evaluated onexactBRepoverlay of bothP1triangles. Uncoveredactualsurfacearea reported separately; no finitecontactclaim outsidecommonFEcoverage.",
+    "Elementstress recomputed fromsaveddisplacement, independentnodalforce/energy/all6worldbalance. Originalfieldrigidcoordinate mismatch ifpresent isrejected, notsilentlyrealigned.",
+    "Prescribed sourcecuts/conditional bolt law/material/preload andfiniteportpressureapproximation remain unqualified; capacity/dynamics/globalassembly notcertified."
+  ]
+}

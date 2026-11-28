@@ -1,0 +1,70 @@
+{
+  "task_id": "goal_primary_threadreserve84a_seated_product_ground_compliance86",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "all90_STEP_hashes_verified": true,
+  "load_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitearealoadpath85c/loads.json",
+    "SHA256": "9fc1fb029294a73e1d6a23ef53ee5f516dd6722269684c162961e7c6408e7f03"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcompliant86_h6n2/producer.py",
+    "SHA256": "80fbd59be5245ca815848f59b59d796065638884b7773b3a06bcb884e20ca915"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_anchor_contact38.py",
+      "SHA256": "8cce9f6c81ec176758eeedfb9182ee3c3489893696a8b0f3f37e78072c9668ef"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_keeper_finite72.py",
+      "SHA256": "1da3b31ed038600fc075760c1243eb59a11ab373a53d82cf6593f7deac03c1df"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_finite_body34.py",
+      "SHA256": "f5e2b0b08ab40ee03b1181fe19ee07a181b2c5efa225b55640af63986abc39ec"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_loadpath85c.py",
+      "SHA256": "fbf63437ffbf31f02e7355447d55865ad38603887346ba814a7ff55ee60e5f46"
+    }
+  ],
+  "h_mm": 6.0,
+  "patch_divisions": 2,
+  "explicit_takeup_x_mm": 0.1,
+  "materials_assumed": {
+    "Mount": [
+      69000,
+      0.33
+    ],
+    "fixture": [
+      200000,
+      0.3
+    ]
+  },
+  "conditional_bolt": {
+    "nominal_M5_thread_tensile_area_mm2": 14.2,
+    "E_assumed_MPa": 200000,
+    "effective_length_references_mm": [
+      14,
+      28
+    ],
+    "rest_shortening_equivalent_free_force_N": [
+      0,
+      100
+    ],
+    "installed_preload": null
+  },
+  "criteria": {
+    "force_N": 1e-08,
+    "moment_Nmm": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "physical_fixed_DOF": 0,
+  "source_scope": "Signed exact six-resultant Neumann cuts on actual Root/Mount and motorfloor shared faces. Fixture return on actual externalplate sharedface. Not source-certified connector/friction/host law."
+}

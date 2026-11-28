@@ -1,3 +1,62 @@
+# P1 four integral ground lands — cycle88, 2026-11-28
+
+Actual starting HEAD `551cbd257e827c1ed82ea57bbd436d61ca2d999f`. Selected `goal_primary_threadreserve84a_ground_seat_architecture_and_real_connector88`.
+ONE primary evolves to **primaryP1_groundlands88c**,90parts:72product/18fixture,
+separate from failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_groundlands88c/definition.json` SHA256 `1f201f1b68583325af3d8180b44589c2a721746c3499e7b4e7186e810f3bd037`.
+Actual changed CAD: BENCH_SUPPORT.step and.stl plus actual90part assembly,
+separate product/fixture exports and BOMs.89partSTEPs unchanged.
+Fixture open face relief .5mm leaves four integral radius6 bolt-adjacent lands.
+Retained cartridge,distal PET sliding,3Finger/jamming interfaces unchanged.
+Root/Motor datums,14mm M5grip and all standardpartidentities preserved.
+Two positive keys retain2.5mm versus3mm engagement; actual +X takeup faces
+14.979619/20mm2. No equivalence/strength credit for reduced keyareas.
+
+A/B/C actual mechanism review selects B: broadseat did not resolve spatial
+qualification; washer/spacer adds engagement risk against1.3mm nominaltipreserve.
+Independent STEP audit matches actual landarea335.245510mm2 from old5566.133756.
+One land is clipped to67.228387mm2 by original productgeometry; three89.339041.
+First idealfullannulus audit FAIL retained, corrected independent oldsharedface
+intersection proves actualgeometry. Two initial pathTypeErrors retained before
+solids. All finalCAD valid/single,90assembly count,changedpair interference and
+7sampled insertionposes pass locally; continuous sweep/tools/process NOTcertified.
+
+Actual fresh fullMount/fixture h6n2 uses3281/6190nodes and9561/21100tetra.
+Eight averagegap material/axialspring references retainFAILs; independentfinite
+surfaceaudit rejects all8. New exactfinitepairedpoint exchange retains28original
+ports, reaches240ports in6exchanges. Independent force/elementenergy/worldwrench,
+finiteBRep overlay and rest-shorteningstaticwork verify4/4 conditionalreferences:
+`[{"case":"d6_L14_P0","bolt_tension_N":[1.864066578273437,1.2894777641116981,0.16669518353386603,1.5738978803445116],"gap_mm":-1.356223076551255e-14,"accepted":true},{"case":"d6_L14_P100","bolt_tension_N":[81.4837506670872,81.71956355421655,70.09025077193826,80.81869168537749],"gap_mm":-7.135432091107813e-10,"accepted":true},{"case":"d20_L14_P0","bolt_tension_N":[2.019694579592496,1.4031704730205656,0.18131911474171306,1.7214341995680793],"gap_mm":-6.025204207088519e-14,"accepted":true},{"case":"d20_L14_P100","bolt_tension_N":[81.49715141623105,81.72722672479273,70.08974463654542,80.82584778792014],"gap_mm":-5.545922204547998e-10,"accepted":true}]`.
+This is actualtwofullbody loadvalidation, not idealcoupon orcomplete90bodyPASS.
+Typical69/200GPa;M5As14.2E200GPaL14/28and0/100Nfreeshortening remainconditional.
+Root/Motor/host signedNeumanncuts remainopenjointlaws. Finitepointforces can be
+locallysingular; no supportedstrength,realpreload,globalenergy ormesh/timePASS.
+Independent land/key/bolt sixwrench reconstruction and actualmeanpressure/nominal
+M5stress requirements saved in primaryP1_landrequirements88; noallowables inferred.
+Centered335.245510mm2 area differs from .1mm takeup333.045631mm2; both explicit.
+Fresh h4n2 exchange282ports/7exchanges: producer2/4accepted; two100Nreferences
+failoriginalaveragegap/complementarity,20deg alsofinitegap-1.040979e-9mm.
+Independenth4audit3/4finitegeometryreferences doesNOToverride producerfailures.
+Bulk contrast FAIL: zero-shortening energy differences26.08/26.24percent and
+boltforce-vector17.69/17.86percent exceed1percent; both states admissible.
+100Nbranches failadmissibility and gain no convergencecredit.
+Fresh bulkcontrast evidence: `product_prototype/stage12_integrated/validation/integrated/primary_cycle88_record/spatial_comparison.json`; all failures saved.
+
+Newlyqualifiedsystemgates0. All22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Complete90bodyoperatingequilibria0. NoStage3; hardwareNOT_MEASURED.
+Result `product_prototype/stage12_integrated/validation/integrated/primary_cycle88_record/summary.json`; failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle88_record/failures.json`.
+Executed16 bounded4GiB/420s children, total273.267744s;
+timeouts0, STOPevents0.
+Allownedchildrenreaped;RUNNINGtasks0. Sourcepinsverifiedunchanged.
+No gitadd/commit/push/historyrewrite/deletion/SDK/criteria/manager/security
+changes/subagents/recursivelaunches/hardware/purchase/credentials/providerselection.
+Originaluserfiles and historicalfailures preserved. Supervisor saves exactbytes.
+Managercheckpoint88 is originalbaseline. Save request `runtime/goal_authorized_20261127_7/save_request88.json`.
+
+Concrete NEXT `goal_primary_groundlands88c_real_clamp_interval_and_load_envelope89`: Continue SAME primaryP1_groundlands88c90parts,72product18fixture. Four integral ground lands are now realSTEP; 89totalSTEPs unchanged: all72product plus17otherfixtureparts. Preserve clipped67.228mm2land, actual14.9796/20mm2keyfaces and .5mmrelief; do not call fourfullannuli or reuse broadseatoperators. Next close a source-backed REAL M5 clamp interval on this exact14mmgrip: choose a standard property-class/length/locking installation with verified head/nut/core and effective incomplete-thread engagement; compare minimumclamp to measured-model lift/slip demand and maximumclamp to finitearea bearing/key/fixture strength. No nominalA2=propertyclass or100Nreference=installedpreload. If currentstandard length cannot furnish certifiable engagement, implement ONE actual same-P1 standardstack CAD change and recheck tools/insertion/loads. Use h6finite saved fields and h4contrast without granting meshPASS; avoid another unchanged point-exchange retag. Carry local6/20 torque/current to source-backed fullstroke speed/duty/protectedpeak as independent mandatory gate evidence. Root/Motor/host signedcuts must become justified jointlaws before continuous_load_path. Material/process/flatness, complete90bodyoperation, physicalmass/selfgravity, separatedmesh1percent/time.1percent/globalenergy and final3Finger remain open. NoStage3.
+
+---
+
 # P1 actual finite seat and source connector contrast — cycle87, 2026-11-28
 
 Start actual HEAD `98b3c25ae4c852f1620ce2bb6721ec577177d521`. Selected `goal_primary_threadreserve84a_finite_seat_and_source_connector_closure87`.

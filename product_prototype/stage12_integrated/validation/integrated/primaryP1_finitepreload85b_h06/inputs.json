@@ -1,0 +1,54 @@
+{
+  "task_id": "goal_primary_threadreserve84a_preloaded_transfer_and_motion_envelope85",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/F0_TERMINAL_FRONT.step",
+    "SHA256": "4deb7fd01a2088c089d974b7a7938d0cf51f7b15f7a4dbc65405944122521d77"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitepreload85b_h06/producer.py",
+    "SHA256": "b55a190918240bd6e4fe9a0b38bc64261289db5d598d741752640a90a29973d2"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_keeper_finite72.py",
+      "SHA256": "1da3b31ed038600fc075760c1243eb59a11ab373a53d82cf6593f7deac03c1df"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_preload_elastic85.py",
+      "SHA256": "4864ba23b1e3387b6eb9b68034a7aaf9732d5e5901b32b52b10f163152451a66"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/preload_finite_features85.py",
+      "SHA256": "a2f3edcf87d8bf8116300df7c51af636bf081a0c44a52b983da220207f249452"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/verify_preload85.py",
+      "SHA256": "d4c5212d5e66a88c85303b12d7840f24a14552487efa6989b4e44a2b27112c3e"
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "prescribed_each_head_axial_N": 10.0,
+  "physical_fixed_Front_DOF": 0,
+  "explicit_rigid_cuts": [
+    "F0_TERMINAL_BACK",
+    "F0_RAIL_L captured terminal tab",
+    "F0_RAIL_R captured terminal tab"
+  ],
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "spatial_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "limits": "P1 faceted cone traction and nodal mating contact discretization. Typical Front modulus; mating Back/Rail rigid. Not actual installed preload, full assembly or exact curved contact certification."
+}

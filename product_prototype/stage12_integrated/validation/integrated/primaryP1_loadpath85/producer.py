@@ -1,0 +1,43 @@
+"""Same P1 independently admissible local states -> Root/Motor/Mount cuts.
+Reuse documented standard connector cones; not physical joint stiffness/capacity.
+"""
+import sys,json,shutil
+import numpy as np
+from scipy.optimize import linprog
+from baseline_registry import ROOT,REPO,S1,ref,dump,sha
+from primary_tabs_independent80 import independent
+sys.path.insert(0,str(S1/'scripts'))
+from incremental_stage1 import read
+from primary_root_connector77 import inside
+TASK='goal_primary_threadreserve84a_preloaded_transfer_and_motion_envelope85'
+def W(p,f,o):return np.r_[f,np.cross(np.array(p)-o,f)]
+def cone(pts,norms,origin,applied,bolts):
+ A=np.array([W(p,n,origin) for p,n in zip(pts,norms)]).T;fit=linprog(np.ones(len(pts)),A_eq=A,b_eq=-applied,bounds=(0,None),method='highs');r=dict(necessary_cone_feasible=bool(fit.success),solver_message=fit.message,actual_joint_equilibrium=False)
+ if fit.success:
+  sums=np.sum([W(p,f*n,origin) for p,n,f in zip(pts,norms,fit.x)],axis=0)+applied;upper=[]
+  for b in bolts:
+   obj=np.zeros(len(pts));obj[b]=-1;u=linprog(obj,A_eq=A,b_eq=-applied,bounds=(0,None),method='highs');upper.append(dict(index=b,status=int(u.status),upper_axial_N=None if u.status==3 else -float(u.fun)))
+  r.update(allocation_N=fit.x.tolist(),direct_force_N_moment_Nmm_residual=sums.tolist(),maximum_direct_residual=float(abs(sums).max()),connector_upper_bounds=upper,actual_installed_preload_N=None)
+ return r
+
+def main(tag):
+ out=ROOT/'validation/integrated'/tag;out.mkdir();shutil.copyfile(__file__,out/'producer.py');cp=ROOT/'cad/exports/primaryP1_threadreserve84a/definition.json';cad=json.loads(cp.read_text());assert all(sha(REPO/q['path'])==q['SHA256'] for q in cad['part_references'].values());parts={k:read(REPO/cad['part_references'][k]['path']) for k in ['F0_ROOT_BACK','PRODUCT_MOUNT','BENCH_SUPPORT']};ro=np.array([64.,0,-7.]);mo=np.array([30.,-6.,-20.]);rp=[];rn=[]
+ for x in [61.,67.]:
+  for y in [-18.,18.]:rp.append([x,y,-7.]);rn.append([0.,0,1])
+ for y in [-16.,16.]:rp.append([64.,y,-3.]);rn.append([0.,0,-1])
+ for y in [-16.,16.]:
+  for n in [[1.,0,0],[-1.,0,0],[0,1.,0],[0,-1.,0]]:rp.append([64.,y,-7.]);rn.append(n)
+ mp=[];mn=[]
+ for x in [-32.,30.,92.]:
+  for y in [-53.,40.]:mp.append([x,y,-20.]);mn.append([0.,0,1])
+ for x,y in cad['mount_ports_xy_mm']:mp.append([x,y,-20.]);mn.append([0.,0,-1])
+ for x,y in cad['key_centres_xy_mm']:mp.append([x+4.1,y,-21.5]);mn.append([-1.,0,0])
+ rp=np.array(rp);rn=np.array(rn);mp=np.array(mp);mn=np.array(mn);rw=[dict(point_mm=p.tolist(),Root_above=inside(parts['F0_ROOT_BACK'],p+[0,0,.001]),Mount_below=inside(parts['PRODUCT_MOUNT'],p-[0,0,.001])) for p in rp[:4]];mw=[dict(point_mm=p.tolist(),Mount_above=inside(parts['PRODUCT_MOUNT'],p+[0,0,.001]),Fixture_below=inside(parts['BENCH_SUPPORT'],p-[0,0,.001])) for p in mp[:6]];rows=[];facts=ROOT/'models/standard_drive/batch6_sources1/reviewed.json';mf=json.loads(facts.read_text())['motor']
+ for deg in [6,20]:
+  assert not(ROOT/'runtime/STOP').exists();src=ROOT/'validation/integrated'/f'primaryP1_motion85_{deg}deg_n32/cases.json';aud=ROOT/'validation/integrated'/f'primaryP1_motionaudit85_{deg}n32/audits.json';r=json.loads(src.read_text())[0];a=json.loads(aud.read_text())[0];assert a['source']==ref(src) and a['accepted_local_branch'];v=np.array(r['state']);data,P,_=independent(v,32);th=data[0][1][-1];R=np.array([[np.cos(th),np.sin(th)],[-np.sin(th),np.cos(th)]]);B=data[0][0][-1]+R@[-.0224,-.009];C=np.array([0.,.020]);D=P-C;u=D/np.linalg.norm(D);ratio=.01125/np.linalg.norm(D);nr=ratio*u+np.sqrt(1-ratio**2)*np.array([-u[1],u[0]]);Q=C+.01125*nr;t=(Q-P)/np.linalg.norm(Q-P);F=r['tension_N']*t;G=np.array([r['normal_N'],-.1*9.80665/3]);p3=np.array([P[0]*1000,0,P[1]*1000]);b3=np.array([B[0]*1000,0,B[1]*1000]);c3=np.array([0.,0,20.]);q3=np.array([Q[0]*1000,0,Q[1]*1000]);ft=np.array([F[0],0,F[1]]);fg=np.array([G[0],0,G[1]]);rootap=W(p3,ft,ro)+W(b3,fg,ro);motorap=W(q3,-ft,mo);root_at_mount=np.r_[rootap[:3],rootap[3:]+np.cross(ro-mo,rootap[:3])];mountap=root_at_mount+motorap;external=W(b3,fg,mo);balance=mountap-external;rootfit=cone(rp,rn,ro,rootap,[4,5]);mountfit=cone(mp,mn,mo,mountap,list(range(6,10)));centred=cone(mp[:10],mn[:10],mo,mountap,list(range(6,10)));tau=r['tension_N']*.01125;stall=mf['extrapolated_stall_torque_kgcm']*.0980665;current=mf['no_load_current_A']+(mf['extrapolated_stall_current_A']-mf['no_load_current_A'])*tau/stall;rpm=mf['no_load_rpm']*(1-tau/stall)
+  rows.append(dict(command_deg=deg,source=ref(src),independent_BRep_audit=ref(aud),normal_N=r['normal_N'],tension_N=r['tension_N'],root_applied_sixwrench_N_Nmm=rootap.tolist(),motor_applied_at_mount_origin_sixwrench_N_Nmm=motorap.tolist(),mount_applied_sixwrench_N_Nmm=mountap.tolist(),independent_external_only_sixwrench_N_Nmm=external.tolist(),direct_root_motor_external_balance=balance.tolist(),Root_necessary_standard_connector=rootfit,Mount_necessary_seated_cone=mountfit,Mount_centred_frictionless_cone_feasible=centred['necessary_cone_feasible'],drum_running_torque_Nm=tau,conditional_motor_current_A=current,conditional_motor_rpm=rpm,current_general_recommendation_screen=bool(current<=.4),guaranteed_continuous_rating=False,protected_peak_Nm=None,actual_full90body_equilibrium=False))
+ checks=dict(all90hashes=True,actual_Root_lands=all(q['Root_above'] and q['Mount_below'] for q in rw),actual_Mount_fixture_lands=all(q['Mount_above'] and q['Fixture_below'] for q in mw),all_local_states_independently_admissible=True,root_motor_internal_cancellation=max(max(abs(v) for v in q['direct_root_motor_external_balance']) for q in rows)<1e-8,necessary_cones=all(q['Root_necessary_standard_connector']['necessary_cone_feasible'] and q['Mount_necessary_seated_cone']['necessary_cone_feasible'] for q in rows),direct_all6_residuals=max(q[k].get('maximum_direct_residual',1e9) for q in rows for k in ['Root_necessary_standard_connector','Mount_necessary_seated_cone'])<1e-8,centred_mount_shear_negative_control=all(not q['Mount_centred_frictionless_cone_feasible'] for q in rows))
+ dump(out/'ports.json',dict(root_origin_mm=ro.tolist(),root_points_mm=rp.tolist(),root_directions=rn.tolist(),mount_origin_mm=mo.tolist(),mount_points_mm=mp.tolist(),mount_directions=mn.tolist(),Root_lands=rw,Mount_fixture_lands=mw));dump(out/'loads.json',rows)
+ dump(out/'summary.json',dict(status='ACTUAL_P1_VERIFIED_LOCAL_LOADS_THROUGH_ROOT_MOTOR_MOUNT_NECESSARY_CUTS_NOT_RELEASE',task_id=TASK,candidate_reference=ref(cp),producer=ref(out/'producer.py'),dependencies=[ref(ROOT/'scripts'/x) for x in ['primary_tabs_independent80.py','primary_root_connector77.py','primary_mount_load76c.py']],manufacturer_facts=ref(facts),ports=ref(out/'ports.json'),loads=ref(out/'loads.json'),checks=checks,rows=2,max_running_torque_Nm=max(r['drum_running_torque_Nm'] for r in rows),max_conditional_current_A=max(r['conditional_motor_current_A'] for r in rows),actual_full_product_equilibria=0,physical_selfweight=None,physical_mass_kg=None,installed_preload_N=None,source_strength_minima=None,newly_qualified_system_gate_ids=[],whole_system_release=False,limitations=['Only independently geometry/force-admissible6/20degree32elementlocalstates. IdealRoot,rigidTerminal,typicalmoduli,mu.4 andhypotheticalequal3Finger100gshare. Not a continuousmotion interval or actual3Finger closure.','Reuse existing necessary Rootstandard signed-shear connector after takeup and finite Mount seated keycone after .1mm slip. These are explicit connector requirements, not physicaljoint fixation, elasticpreload, stiffness, friction or capacity.','All six N/Nmm wrenches include actual deformed cableport/objectedge and motor return; tendon internal forces/torque cancel only across wholeproduct. Unknown selfweight/inertia/host/protectedpeak remainnull.','Bolt upperforces unbounded without elastic/preload/sourceclosure; minima allocations cannot certify strength. Current/speed interpolation is conditional, not duty/thermal/bearing or guaranteed limiter proof.']))
+ print(json.dumps(dict(checks=checks,loads=rows)),flush=True);return 0 if all(checks.values()) else 2
+if __name__=='__main__':sys.exit(main(sys.argv[1]))

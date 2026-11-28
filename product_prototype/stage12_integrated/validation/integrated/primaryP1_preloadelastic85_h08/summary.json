@@ -1,0 +1,150 @@
+{
+  "status": "ACTUAL_P1_CONICAL_PRELOAD_ELASTIC_REFERENCE_CHECKS_PASS",
+  "task_id": "goal_primary_threadreserve84a_preloaded_transfer_and_motion_envelope85",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/F0_TERMINAL_FRONT.step",
+    "SHA256": "4deb7fd01a2088c089d974b7a7938d0cf51f7b15f7a4dbc65405944122521d77"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_preloadelastic85_h08/producer.py",
+    "SHA256": "4864ba23b1e3387b6eb9b68034a7aaf9732d5e5901b32b52b10f163152451a66"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_preloadelastic85_h08/inputs.json",
+    "SHA256": "9d2e7e70582dcaed4c32963625b7fa6ba2f36629c2e1f82fa83f492eaca18316"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_preloadelastic85_h08/ports.json",
+    "SHA256": "2d234fbaec9182b679e925d30b9db381b244fc7f41ce714a1384850a6e031424"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_preloadelastic85_h08/field.npz",
+    "SHA256": "38552d39aed6d803ae8482fa32e8658203ba226f07ab2135368ec8ac93244455"
+  },
+  "checks": {
+    "all6_original_rigid_balance": true,
+    "original_force": true,
+    "independent_element_force": true,
+    "independent_energy": true,
+    "all_sampled_gaps": true,
+    "nonnegative_force": true,
+    "complementarity": true,
+    "zero_gauge_force": true,
+    "sixwrench": true,
+    "finite": true
+  },
+  "h_mm": 0.8,
+  "nodes": 5403,
+  "tetra": 17413,
+  "contact_rows": 292,
+  "active_rows": 140,
+  "rigid_reaction_rank": 6,
+  "physical_fixed_Front_DOF": 0,
+  "head_axial_force_N": [
+    10,
+    10
+  ],
+  "head_wrenches": [
+    {
+      "y_mm": -9.5,
+      "triangles": 135,
+      "faceted_area_mm2": 27.102265920106667,
+      "force_N": [
+        10.0,
+        0.002746197318647935,
+        -0.00203135290168234
+      ],
+      "moment_Nmm": [
+        -0.006791021961173538,
+        94.98808238193818,
+        94.98288075537023
+      ]
+    },
+    {
+      "y_mm": 9.5,
+      "triangles": 135,
+      "faceted_area_mm2": 27.103052614242806,
+      "force_N": [
+        9.999999999999998,
+        -0.0021293865073851014,
+        -0.0013853673299213665
+      ],
+      "moment_Nmm": [
+        0.0070681821858972205,
+        94.99091468940217,
+        -94.98551661349926
+      ]
+    }
+  ],
+  "cut_reactions": {
+    "F0_RAIL_L": {
+      "normal_sum_N": 11.940846738465996,
+      "wrench_N_Nmm": [
+        2.651558473491694,
+        0.28687581526345385,
+        0.0031089219124305345,
+        -1.7049336122452388,
+        -6.733999084802305,
+        27.292345871693747
+      ]
+    },
+    "F0_RAIL_R": {
+      "normal_sum_N": 11.931905721234727,
+      "wrench_N_Nmm": [
+        2.7752169575483316,
+        -0.28749262607472215,
+        0.00030779831917456674,
+        1.7046564520205,
+        -6.548358829766386,
+        -28.093983237207595
+      ]
+    },
+    "F0_TERMINAL_BACK": {
+      "normal_sum_N": 25.42677543104003,
+      "wrench_N_Nmm": [
+        -25.426775431040042,
+        0.0,
+        0.0,
+        0.0,
+        -176.69663915677125,
+        0.8042732236432157
+      ]
+    }
+  },
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "energy_Nmm": 0.00611352528337958,
+  "independent_energy_Nmm": 0.006113525283389368,
+  "max_element_vonMises_MPa": 17.89252191801225,
+  "maximum_displacement_mm": 0.0030136343441416824,
+  "force_residual_N": 6.891931469965584e-12,
+  "independent_force_residual_N": 6.9731425494934385e-12,
+  "minimum_gap_mm": -5.989930773608876e-14,
+  "complementarity_Nmm": 2.3935795262128195e-14,
+  "sixwrench_residual_N_Nmm": [
+    -8.95877027674629e-15,
+    -5.396724733763847e-15,
+    1.429412144204889e-15,
+    -1.3766765505351941e-14,
+    4.826909460025192e-13,
+    3.5656961040510143e-13
+  ],
+  "gauge_reaction_N": 2.2026824808563106e-14,
+  "solver_status": "solved",
+  "installed_preload_N": null,
+  "allowable_MPa": null,
+  "actual_full_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 3.9335499519947916,
+  "limitations": [
+    "Actual entire Front solid under faceted conical normal traction; prescribed10N/head axial reference, not installed torque/preload or bolt connector stiffness. Back/Rail surfaces are explicit rigid mating cuts, not physical whole-product fixation.",
+    "All sampled mating-node unilateral gaps and six balances checked; curvedhead traction and inter-node finite contact geometry/spatial convergence remain unqualified. Mesh changes geometry approximation, not material.",
+    "Typical elastic Front modulus only; no reduced-head/thread/material minimum, preload uncertainty, Back/Rail compliance, operating+preload coupling, source capacity or assembly energy closure.",
+    "Gauge eliminates only elasticnull modes; actual sixforcebalance and zero gauge reactions mandatory. No bolt bending/frictional tie or fabricated compensating load."
+  ]
+}

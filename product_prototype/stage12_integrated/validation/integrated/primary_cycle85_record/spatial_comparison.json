@@ -1,0 +1,80 @@
+{
+  "status": "ACTUAL_P1_PRELOAD_SPATIAL_FAIL_AND_LOCAL_MOTION_METRICS_NOT_SYSTEM_CONVERGENCE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "preload": [
+    {
+      "meshes_mm": [
+        1.2,
+        0.8
+      ],
+      "relative": {
+        "energy_Nmm": 0.20421775299698736,
+        "maximum_displacement_mm": 0.2530224618209274,
+        "max_element_vonMises_MPa": 0.15998714771188793
+      },
+      "all_below1percent": false,
+      "eligible_for_full_system": false
+    },
+    {
+      "meshes_mm": [
+        0.8,
+        0.6
+      ],
+      "relative": {
+        "energy_Nmm": 0.1337878637932337,
+        "maximum_displacement_mm": 0.15389800153492145,
+        "max_element_vonMises_MPa": 0.1777789530353664
+      },
+      "all_below1percent": false,
+      "eligible_for_full_system": false
+    },
+    {
+      "meshes_mm": [
+        1.2,
+        0.6
+      ],
+      "relative": {
+        "energy_Nmm": 0.3106837598680999,
+        "maximum_displacement_mm": 0.36798081213816214,
+        "max_element_vonMises_MPa": 0.3093237531279204
+      },
+      "all_below1percent": false,
+      "eligible_for_full_system": false
+    }
+  ],
+  "motion": [
+    {
+      "command_deg": 6,
+      "meshes": [
+        16,
+        32
+      ],
+      "relative": {
+        "normal_N": 0.004649514186238125,
+        "tension_N": 0.004062621619528199,
+        "stored_energy_J": 0.003421037202616791
+      },
+      "local_scalar_metrics_below1percent": true,
+      "geometry_eligibility": "6degree16/32 actualBRep pass;20degree16BRepFAIL/32pass; no base4/8tofinest or fullinterval/time/globalcertificate"
+    },
+    {
+      "command_deg": 20,
+      "meshes": [
+        16,
+        32
+      ],
+      "relative": {
+        "normal_N": 0.0051868043587225895,
+        "tension_N": 0.0039888294076752245,
+        "stored_energy_J": 0.004663205449701669
+      },
+      "local_scalar_metrics_below1percent": true,
+      "geometry_eligibility": "6degree16/32 actualBRep pass;20degree16BRepFAIL/32pass; no base4/8tofinest or fullinterval/time/globalcertificate"
+    }
+  ],
+  "global_spatial_qualified": false,
+  "time_convergence_qualified": false
+}

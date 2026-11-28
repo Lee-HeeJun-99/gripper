@@ -1,0 +1,14 @@
+{"phase": "mesh", "nodes": 26619, "tetra": 112110}
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+{"phase": "condense", "DOF": 79857, "rows": 729}
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_preload_elastic85.py", line 67, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_preload_elastic85.py", line 54, in main
+    print(json.dumps(dict(phase='condense',DOF=N,rows=len(pts))),flush=True);L=.001;OBJ=.0001;G=np.linalg.qr(RB)[0];P=K*(L*L/OBJ);f=F.ravel()*L/OBJ;aug=sparse.bmat([[P,sparse.csc_matrix(G)],[sparse.csc_matrix(G.T),None]],format='csc');fac=splu(aug);rhs=np.c_[f,A.T.toarray()];ans=fac.solve(np.r_[rhs,np.zeros((6,rhs.shape[1]))]);del fac,aug,rhs;U=ans[:N];C=np.asarray(A@U[:,1:]);C=(C+C.T)/2;hd=np.asarray(A@U[:,0]);B=np.asarray(A@RB);eq=B.T;target=-RB.T@f;_,r,piv=qr(eq.T,mode='economic',pivoting=True);rank=int(np.sum(abs(np.diag(r))>1e-10));sel=piv[:rank]
+  File "/tmp/regrip_stage2_fem/scipy/sparse/_compressed.py", line 1167, in toarray
+    out = self._process_toarray_args(order, out)
+  File "/tmp/regrip_stage2_fem/scipy/sparse/_base.py", line 1354, in _process_toarray_args
+    return np.zeros(self.shape, dtype=self.dtype, order=order)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 444. MiB for an array with shape (79857, 729) and data type float64

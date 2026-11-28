@@ -1,3 +1,59 @@
+# Actual P1 material-owned gravity feedback and free-swivel imbalance — cycle101
+
+Actual starting HEAD `d20359479517448e91097b686bfa5fae2c661651`. Selected `goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101`.
+ONE primary primaryP1_relief97a remains102parts/84product/18fixture, separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate retained;
+cartridge/PET distal sliding/3Finger/jamming extension retained. Nominal CAD changed: NONE.
+ACTUAL_PRODUCT_VALIDATION: actual new loadedshaft/Terminal/object STEP+STL from two fresh
+102sourcehashed actualproduct BRep audits. These are solvedposes, not newmanufacturingdesign.
+Candidate definition SHA256 `4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0`.
+
+All102actualSTEP mass coefficients mapped to an explicit conditional materialledger.
+Supplier1101motor9.5g and1996singlehub2.8g (excludessetscrew) rechecked primaryspecspages.
+Their physicalCOM/inertia remainNULL; nominalenvelope COM intervals areconditional only.
+Conditional product.575579137563kg/fixture5.758001947609kg are NOT actualmass or upperbounds.
+PET1400/Al2700/othermetal7900 are sensitivities, not deliveredmaterialassignments/sourceallowables.
+Exact40/80slab quadrature of actualskin/tabbedRails preservesvolume<9.93e-14relative,
+centroid<2.29e-12mm. Fixedproximalmaterial and rotatingcapturedcontinuation separated.
+Nineactualskin/Rails/FramefixedTerminal/flushfastenerparts12.218611269g conditionalmass
+now feed distributedgravity and currentdeformedcentroids back into existing nonlinearrod/contact.
+Freecarrier/swivel/cablegravity are explicitly omitted; no fullproductselfweight claim.
+Zero-gravitycontrol recoverspriorstate<4.0e-14, tension<2.85e-14N.
+
+Threeactive40/80branches forceclose but thirdreaction~-.1317N FAIL, preservedexit2.
+Initialreleasedroot negative~1e-30 inactivevariable FAIL strictnonnegative, also preserved.
+Newreducedrelease algebra removes inactiveDOF exactly at0; originalgap/force/reactioncriteria unchanged.
+At40degrees bothmassquadraturelevels passalllocalchecks: fineT2.435467579177N,
+N1.452804041903N, force3.26712e-15N; zero-gravityT2.350787103061N.
+40→80massquadrature is independent of SAME64rodmesh; it is NOT body/rod/contact/time convergence.
+Fresh30/50continuations FAIL; allrawstates/checks retained, no fullstroke/netload certification.
+Independent complexstep gravity/elastic/contact pullback force=4.90671597e-15N,
+generalizedgravitygradienterror=1.70219741e-17; negativecontroldropgravity rejects.
+Fineexactrelease actualloadedshaft/Terminal/PET/Rail/rigid/object BRep has0hits.
+Audit101a onlychecks force/geometry on rejectedthreeactivebranch; its exit0 isNOT branchPASS.
+Audit101b also requiresallsourcebranchchecks. Discreteposes areNOT continuousstroke/CCD certification.
+
+FreshpartialgravityRoot appliedF[.640314127366,0,1.849232810128]N,
+Mx.000698736884Nmm/My-5.867226421160Nmm. Physicalcable actionreaction and necessary
+Root/drive/Mount/fixturecuts close without compensation. M3axial maxima remainunbounded.
+Drivetorque.027399010266Nm/archivedtypicalcurrent.346522485A/speed259.052020rpm;
+not protectedpeak/runningduty/strengthPASS. Retainedpreload/compliance remainunknown.
+Separate actualswivel11.1265gconditionalmass has gravityMy-.383978174032Nmm in current
+cablealignedpose; cablemomentatpivot0. Independentpotentialrotationerror3.56e-14Nm.
+No balancingfriction/torque invented. This pose isNOT freeswivelgravityequilibrium.
+
+New summaries/exactcommands/sourcehashes/failures/loadedCAD:
+`validation/integrated/primary_cycle101_record/summary.json` (15actualanalysischildren).
+Allbounded4GiB/420s children reaped; total733.781431s,
+0timeout/STOP; queueRUNNING0. Sourcepinsunchanged; no gitadd/commit/subagents/SDK/guardedits.
+Newlyqualifiedgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Priorfinitehardwarepenetrations/contactpartition/bodymesh/history/time/globalenergy failures remain.
+No actualintegratedrelease, Stage3 or hardwareclaim. Supervisor alone saves exactverifiedbytes.
+
+Concrete NEXT `goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102`: Continue ONE102part P1 relief97a. Add free swivel rotation to existing actual nipple/cable-tangent geometry and unilateral nested100/10/20micrometre carrier equilibrium; current cable-aligned swivel has conditionalgravity My=-.383978174Nmm with no cablebalancingmoment, so do not impose cablealignment or fabricate bearingfriction. Include actual11.1265g swivel group plus shaft/sleeve/spacers and cable in force/moment/virtualwork and iterate rod at40degrees before fullstroke30/50 branch transitions. Keep finiteYlands/axialtilt/normalrelease and existing wholeFrontBack objectiveBiot/split/movingBack1.7-nut1.5 laws; no new general solver. Retain existing loadedCAD checks and independently verify newly solved poses. Then feed physicalmaterial/sourceownedmass into Root/Motorhost/Mount retainedpreload/compliance; supplierCOM/inertia/sourceallowables/protectedpeak remainunknown. Body1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 required; noStage3.
+
+---
+
 # Actual P1 geometric mass and Root gravity demands — cycle100
 
 Starting actual Git `e3d5a3b90d1ee6f57f06d74260438948654f7b7c`; selected `goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100`.

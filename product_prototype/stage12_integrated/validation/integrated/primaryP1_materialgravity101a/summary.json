@@ -1,0 +1,128 @@
+{
+  "status": "ACTUAL102PART_CONDITIONAL_MATERIAL_MASS_AND_MATERIAL_QUADRATURE_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity101a/producer.py",
+    "SHA256": "ff001ea256bfd867ad7418484dff4e38c002f78007c43f0a9a0e539abd3d2339"
+  },
+  "source_mass_coefficients": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100b/mass_coefficients.json",
+    "SHA256": "a44c3ed0d1dc0625d3172332f7402b9de0de4c839840f6bdb799e15ef5b9bdb2"
+  },
+  "material_ledger": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity101a/material_ledger.json",
+    "SHA256": "1b85fe9a227b2486087ce0380742db00cbc754f5cbc019d003068037c188b9f9"
+  },
+  "quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity101a/quadratures.json",
+    "SHA256": "1595ad8e60fefbd12876f4ea8c56abf75718fddfdb8b7c492642b1466ecadfd6"
+  },
+  "checks": {
+    "all102_identity": true,
+    "partition_volume": true,
+    "partition_centroid": true,
+    "all_masses_positive": true
+  },
+  "partition": [
+    {
+      "part_ID": "F0_SKIN",
+      "bins": 40,
+      "relative_volume_error": 4.551914400963142e-14,
+      "centroid_error_mm": 1.311149191699337e-12
+    },
+    {
+      "part_ID": "F0_RAIL_L",
+      "bins": 40,
+      "relative_volume_error": 2.9753977059954195e-14,
+      "centroid_error_mm": 1.875380478145974e-12
+    },
+    {
+      "part_ID": "F0_RAIL_R",
+      "bins": 40,
+      "relative_volume_error": 9.481304630298837e-14,
+      "centroid_error_mm": 2.2227903133277915e-12
+    },
+    {
+      "part_ID": "F0_SKIN",
+      "bins": 80,
+      "relative_volume_error": 4.907185768843192e-14,
+      "centroid_error_mm": 1.3322317653881646e-12
+    },
+    {
+      "part_ID": "F0_RAIL_L",
+      "bins": 80,
+      "relative_volume_error": 2.5757174171303632e-14,
+      "centroid_error_mm": 1.916968262875014e-12
+    },
+    {
+      "part_ID": "F0_RAIL_R",
+      "bins": 80,
+      "relative_volume_error": 9.9253938401489e-14,
+      "centroid_error_mm": 2.2870323540603775e-12
+    }
+  ],
+  "conditional_product_mass_kg": 0.5755791375633472,
+  "conditional_fixture_mass_kg": 5.75800194760873,
+  "supplier_host_COM_cases": [
+    {
+      "part_ID": "F0_MICRO_MOTOR",
+      "conditional_weight_N": [
+        0.0,
+        0.0,
+        -0.09316317499999999
+      ],
+      "productMount_origin_mm": [
+        0.0,
+        0.0,
+        -20.0
+      ],
+      "conditional_COM_envelope_moment_min_Nm": [
+        4.65815875e-05,
+        -0.00046581587499999993,
+        0.0
+      ],
+      "conditional_COM_envelope_moment_max_Nm": [
+        0.0032700274424999993,
+        0.00046581587499999993,
+        0.0
+      ],
+      "scope": "Assumes actual COM inside nominal CAD envelope and supplier nominal mass exact; neither is a guaranteed bound. No motor internal inertia assigned."
+    },
+    {
+      "part_ID": "F0_STOCK_HUB",
+      "conditional_weight_N": [
+        0.0,
+        0.0,
+        -0.02745862
+      ],
+      "productMount_origin_mm": [
+        0.0,
+        0.0,
+        -20.0
+      ],
+      "conditional_COM_envelope_moment_min_Nm": [
+        6.8646547254138e-05,
+        -0.000240262927745862,
+        0.0
+      ],
+      "conditional_COM_envelope_moment_max_Nm": [
+        0.000205939652745862,
+        0.000240262927745862,
+        0.0
+      ],
+      "scope": "Assumes actual COM inside nominal CAD envelope and supplier nominal mass exact; neither is a guaranteed bound. No motor internal inertia assigned."
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "physical_mass_kg": null,
+  "limitations": [
+    "All density values explicit conditional sensitivities; no delivered material assignment/minimum/certificate. Smooth fastener envelopes are not actual thread metal.",
+    "Motor9.5g and singlehub2.8g are source nominal, not guaranteed maxima; actual COM/internal inertia null.",
+    "Partial rod gravity excludes freely seated hardware and swivel; hinge/stack gravity equilibrium must precede complete selfweight validation."
+  ]
+}

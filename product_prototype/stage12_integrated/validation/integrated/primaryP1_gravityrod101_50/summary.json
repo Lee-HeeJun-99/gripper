@@ -1,0 +1,115 @@
+{
+  "status": "ACTUAL_P1_PARTIAL_MATERIAL_SELFWEIGHT_REEQUILIBRIUM_NOT_RELEASE",
+  "gravity_factor": 1.0,
+  "gravity_bins": "40",
+  "gravity_positions": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/gravity_positions.json",
+    "SHA256": "79e75f11a3171d0eb6a8ba438d08ce1653a545af3b8781097b8acd217cece355"
+  },
+  "gravity_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity101a/quadratures.json",
+    "SHA256": "1595ad8e60fefbd12876f4ea8c56abf75718fddfdb8b7c492642b1466ecadfd6"
+  },
+  "gravity_producer": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+    "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+  },
+  "actual_swivel_shift_XZ_mm": [
+    -0.1297745075329156,
+    -0.007653589173788036
+  ],
+  "actual_axle_shift_XZ_mm": [
+    -0.09982654425608894,
+    -0.005887376287529259
+  ],
+  "actual_sleeve_shift_XZ_mm": [
+    -0.10980919868169783,
+    -0.006476113916282184
+  ],
+  "actual_shaft_radius_mm": 1.0,
+  "actual_bore_radius_mm": 1.1,
+  "seating_rule": "Three rigid coaxial bodies: Front1.1/shaft1, sleeve1.01/shaft1, swivel1.52/sleeve1.5. Local translation unknown aligns with actual cableforce and touches bore; ideal rigidthinshaft/no axialroll contrast, NOT elasticbearingpressure solution.",
+  "task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/producer.py",
+    "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/inputs.json",
+    "SHA256": "d335da002635ada30f1677b003b87327878d92155dbcf6dd2f99a4d52095e6c2"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/cases.json",
+    "SHA256": "2e51f8c70350d92578a42c1b572e5f9e5cd3ad1ac3ae9ee70515535ae2552fc7"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/state.npz",
+    "SHA256": "5f70a193cb08125559679ee040a0793930c7498ef897dca1a13e40e3415216bc"
+  },
+  "checks": {
+    "actual_shaft_seating": true,
+    "shaft_force_alignment": true,
+    "solver": false,
+    "force": false,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": false,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": false,
+    "contact_island_gaps": false,
+    "all_dense_Rail_interface": false,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true
+  },
+  "normal_N": 1.568839862829044,
+  "tendon_N": 2.1422388604233134,
+  "stored_energy_J": 0.03287341002720745,
+  "force_N": 1.0814710129511084e-05,
+  "contact_error_m": 3.6424349040414805e-10,
+  "contact_local_XZ_mm": [
+    48.98220392617208,
+    -84.36779158481468
+  ],
+  "contact_force_XZ_N": [
+    0.9843666706840145,
+    0.26988851190980206
+  ],
+  "contact_angle_rad": 0.26759884542018986,
+  "legacy_sharp_dense_minimum_m": -9.493315115067028e-05,
+  "legacy_sharp_worst_witness": [
+    "terminal_1_0",
+    0.07329428009264849
+  ],
+  "actual_dense_Rail_gap_m": -7.014164033094473e-08,
+  "legacy_sharp_constraints_are_geometry_contrast_only": true,
+  "root_nfev": 1910,
+  "root_message": "The number of calls to function has reached maxfev = 1800.",
+  "physical_fixed_DOF": 0,
+  "actual_CAD_changed": [],
+  "historical_changed_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/F0_TERMINAL_FRONT.step",
+      "SHA256": "e94b7b102faf2817f0e414639ee63d2dbb9da2e3874a5b5c2da955b35e2d81d2"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/F0_TERMINAL_FRONT.stl",
+      "SHA256": "6ee1f6db351a389013b90e63513f30dc5ead35eed5e69eae39bae8fa1d6239c3"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "elapsed_s": 75.98478085291572,
+  "limitations": [
+    "Actual nested 100+10+20micrometre clearances now seat under cable load; nominal zero-clearance owner97c bore primitive is excluded as actual hardwarecontact evidence. No elasticshaft/tilt/finiteYpatch/friction proof.",
+    "Actual R.5quartercircle loadnormal and material station updated. Full taperedPET/transverse pressure/elasticFrame contact not solved. Finite Y ends remain.",
+    "All original unchanged physical gap/force/mesh/time criteria apply; old sharp-wall SDF reported as contrast, cannot qualify or reject changed curved geometry alone. Independent actual BRep/arc audit required.",
+    "Old sharpFront elastic condensedoperator deliberately NOT reused for newCAD. Partial selfweight of actual skin/rails/FramefixedTerminal only; free carrier/swivel/cable mass feedback omitted. Densities are sensitivities. No Terminalelasticfeedback/globalenergy/physicalmass/strength/fullstroke/Stage1/3Finger qualification."
+  ]
+}

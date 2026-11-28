@@ -1,0 +1,58 @@
+{
+  "task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "seed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101exact80/cases.json",
+    "SHA256": "cc755e78b5676cf14cf962eb41f08cad6eda52588d9a84ce92158b39872c1725"
+  },
+  "command_deg": 50.0,
+  "mesh": 64,
+  "radius_m": 0.0005,
+  "PET_axis_center_XZ_m": [
+    0.0485,
+    -0.0845
+  ],
+  "guard_axis_offset_m": [
+    -0.0219,
+    -0.0085
+  ],
+  "guard_contact_rule": "Actual world-X support tangent of R.5 cylinder, moving local normal. Force pullback holds material contact parameter fixed; derivative of closest-position alone is invalid for tangent gravity.",
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_m": -1e-09,
+    "cable_m": 1e-09,
+    "contact_position_m": 1e-12,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_islands92c.py",
+      "SHA256": "55e19ed256eb26ffa7b27912d8e39f2cffbe6ff8472d3d746092ce3bb7595e8a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+      "SHA256": "9926f1673474d116615788ccac84a887550b8583c15a4c0fae2c7579b3a24832"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_material_projection81b.py",
+      "SHA256": "dabd978191d75c5b89e52d6d4f5be26186d762da176bec5eba5f8083d591ae8d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_tabs_tangent80.py",
+      "SHA256": "3cc23c67b36019ac8f8ad8531373cfb1bb198f652e39241508e6fca712dfb9c7"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_tabs_rod80.py",
+      "SHA256": "d3b598ce7e8fd47ea83c6d3dc008f1b4236f733b9ba791c1bafef0c0e59c13e0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_module_design.py",
+      "SHA256": "0762305474bea15e6b1d8cd74660138aa9a8f364d0624497f67551d5e40ce1e5"
+    }
+  ],
+  "scope": "Actual rounded geometry in existing nonlinear arc rod and three material-owned Rail contact islands. PET c=C+R*f/|f| and ds.f=0. Guard at actual rotated circle support tangent; fixed-material virtual-work pullback for normal and prescribed tangential weight. Rigid Terminal, no historical sharp FEM/pressure/elastic feedback. Conditional100g3way, typicalmaterials, idealRoot, no installedfriction/physicalselfgravity."
+}

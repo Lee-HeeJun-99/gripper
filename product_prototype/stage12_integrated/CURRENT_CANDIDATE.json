@@ -1,5 +1,5 @@
 {
-  "status": "ACTUAL_P1_GEOMETRIC_MASS_AND_GRAVITY_SENSITIVITY_ALL22_UNQUALIFIED",
+  "status": "ACTUAL_P1_PARTIAL_GRAVITY_AND_FREE_SWIVEL_IMBALANCE_ALL22_UNQUALIFIED",
   "primary_id": "P1",
   "primary_product": true,
   "revision": "primaryP1_relief97a",
@@ -490,7 +490,7 @@
   },
   "actual_changed_CAD": [],
   "current_cycle_actual_CAD_changed_files": [],
-  "CAD_this_cycle": "No nominal CAD change; actual102STEP mass and selfweight sensitivity validation.",
+  "CAD_this_cycle": "No nominal manufacturingCAD change. New actual loadedshaft/Terminal/object STEP+STL on gravitysolved/rejectedposes; actual102part identity retained.",
   "historical_previous_state": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle99_record/prior_product_prototype__stage12_integrated__PRIMARY_PRODUCT.json",
     "SHA256": "bad65547c9e53b7314eadcbb194466109a27172053f5f10c9ca1e0042b193cf9"
@@ -597,6 +597,10 @@
     {
       "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle100_record/summary.json",
       "SHA256": "fd2d12bd4fb398df40d503cd936b1ce41ea2e8fbb31e77cbef58459ffa616eb9"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
+      "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
     }
   ],
   "current_geometry_contract": {
@@ -611,8 +615,8 @@
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle97_record/summary.json",
     "SHA256": "5e9411409e5a1e41c0732a87d5b57f453ec04389a219a2a9e6a0954614920153"
   },
-  "selected_task_id": "goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100",
-  "next_task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "selected_task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "next_task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
   "current_physics_status": {
     "command_length_equivalent_deg": 40,
     "normal_N": 1.4182926799035518,
@@ -637,7 +641,7 @@
     "idealRoot_rigidTerminal": true,
     "complete_product_equilibrium": false
   },
-  "next_mechanism": "Continue ONE102part P1 relief97a; map actual BOM materials and supplier motor mass/centroid to the new102STEP mass-coefficient ledger, retaining envelope/internal-void unknowns. Then transform distal material centroids with current nonlinear rod/terminal pose and include distributed gravity in rod/contact equilibrium, not just postprocessed Root demands. Couple actual100/10/20micrometre carrier clearances to wholeFrontBack finitehardware normalrelease/reactivation using existing objectiveBiot/split/movingBack1.7-nut1.5 model. Close Root/Motorhost retainedpreload/compliance before bounding M3axial maxima, which remain unbounded in all9gravity contrasts. Fullstroke,protectedpeak/sourceallowables,body1percent/time.1percent/globalenergy/Stage1/final3Finger and all22gates remain required. NoStage3.",
+  "next_mechanism": "Continue ONE102part P1 relief97a. Add free swivel rotation to existing actual nipple/cable-tangent geometry and unilateral nested100/10/20micrometre carrier equilibrium; current cable-aligned swivel has conditionalgravity My=-.383978174Nmm with no cablebalancingmoment, so do not impose cablealignment or fabricate bearingfriction. Include actual11.1265g swivel group plus shaft/sleeve/spacers and cable in force/moment/virtualwork and iterate rod at40degrees before fullstroke30/50 branch transitions. Keep finiteYlands/axialtilt/normalrelease and existing wholeFrontBack objectiveBiot/split/movingBack1.7-nut1.5 laws; no new general solver. Retain existing loadedCAD checks and independently verify newly solved poses. Then feed physicalmaterial/sourceownedmass into Root/Motorhost/Mount retainedpreload/compliance; supplierCOM/inertia/sourceallowables/protectedpeak remainunknown. Body1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 required; noStage3.",
   "historical_fields_not_current_evidence": "All earlier field/operator/scalar/proof records preserved in prior state; no inherited scalar reused as current geometry/load certification.",
   "historical_design_changed_CAD": [
     {
@@ -702,5 +706,60 @@
   "latest_cycle100": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle100_record/summary.json",
     "SHA256": "fd2d12bd4fb398df40d503cd936b1ce41ea2e8fbb31e77cbef58459ffa616eb9"
-  }
+  },
+  "latest_cycle101": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
+    "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
+  },
+  "current_cycle_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_SHAFT.step",
+      "SHA256": "ce98799a0d48a1b7088dcba27839348c58db9bf250a87df22e490dd573acd370"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_SHAFT.stl",
+      "SHA256": "1348a8863ccadd919b747de26547523568ca3e6bdf5780b2b64ebf727e9636bb"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_TERMINAL.step",
+      "SHA256": "517feb07a3c06c7feb26885530843db5d3183009ea1bbecff9f48de57a5e64c3"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_TERMINAL.stl",
+      "SHA256": "bf7276715f0fe66a3961da3be924c0c1b537198e4c008286b5cba7e14f8985eb"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/OBJECT.step",
+      "SHA256": "86deea07fae63e8b41c8f262e975f26c92a127829b887097bd73ec5bf166911a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/OBJECT.stl",
+      "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_SHAFT.step",
+      "SHA256": "3e82650868182e4a3aefab234a3242884dacc92511ebce50e83086982fe348f9"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_SHAFT.stl",
+      "SHA256": "567633480b26e63287e042e1427bbf2bcb6d8a1e0a619dddf6b9eabe203de824"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_TERMINAL.step",
+      "SHA256": "d09e6b3f66cc19e820354da0bed4ed314982c10038e709ba8e184528790bddf9"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_TERMINAL.stl",
+      "SHA256": "db39236ebe676910f98a4f575ab8e64654b385dadff7a56d7f74e58cfae77179"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/OBJECT.step",
+      "SHA256": "e0377a73a1cf6079417f6eaa2641b50d925ff07de499262146ee55668c66df55"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/OBJECT.stl",
+      "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    }
+  ],
+  "accepted_physical_product_equilibria": 0
 }

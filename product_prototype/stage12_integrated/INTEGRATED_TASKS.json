@@ -8079,7 +8079,7 @@
       "id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
       "track": "C",
       "priority": -3001,
-      "status": "READY",
+      "status": "ACTUAL_PRODUCT_VALIDATION_COMPLETED_UNQUALIFIED",
       "execution_class": "PRODUCT_IMPLEMENTATION",
       "selection_policy": "goal_product_continuation",
       "hypothesis": "Continue ONE102part P1 relief97a; map actual BOM materials and supplier motor mass/centroid to the new102STEP mass-coefficient ledger, retaining envelope/internal-void unknowns. Then transform distal material centroids with current nonlinear rod/terminal pose and include distributed gravity in rod/contact equilibrium, not just postprocessed Root demands. Couple actual100/10/20micrometre carrier clearances to wholeFrontBack finitehardware normalrelease/reactivation using existing objectiveBiot/split/movingBack1.7-nut1.5 model. Close Root/Motorhost retainedpreload/compliance before bounding M3axial maxima, which remain unbounded in all9gravity contrasts. Fullstroke,protectedpeak/sourceallowables,body1percent/time.1percent/globalenergy/Stage1/final3Finger and all22gates remain required. NoStage3.",
@@ -8140,6 +8140,82 @@
       "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
       "last_run_utc": null,
       "consecutive_runs": 0,
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
+        "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
+      },
+      "reason": "Actual materialmass/partialdistributedgravityfeedback/loadedCAD and RootdriveGround demands; free swivelgravitymoment blocks fullselfweight and wholeFrontBack/carrier coupling remains incomplete. No gates qualified.",
+      "next": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+      "user_priority_reset": "2026-11-28 product engineering, not microscopic thread/keeper solver development"
+    },
+    {
+      "id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+      "track": "C",
+      "priority": -3002,
+      "status": "READY",
+      "execution_class": "PRODUCT_IMPLEMENTATION",
+      "selection_policy": "goal_product_continuation",
+      "hypothesis": "Continue ONE102part P1 relief97a. Add free swivel rotation to existing actual nipple/cable-tangent geometry and unilateral nested100/10/20micrometre carrier equilibrium; current cable-aligned swivel has conditionalgravity My=-.383978174Nmm with no cablebalancingmoment, so do not impose cablealignment or fabricate bearingfriction. Include actual11.1265g swivel group plus shaft/sleeve/spacers and cable in force/moment/virtualwork and iterate rod at40degrees before fullstroke30/50 branch transitions. Keep finiteYlands/axialtilt/normalrelease and existing wholeFrontBack objectiveBiot/split/movingBack1.7-nut1.5 laws; no new general solver. Retain existing loadedCAD checks and independently verify newly solved poses. Then feed physicalmaterial/sourceownedmass into Root/Motorhost/Mount retainedpreload/compliance; supplierCOM/inertia/sourceallowables/protectedpeak remainunknown. Body1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 required; noStage3.",
+      "criteria": "All original22systemphysicalcriteria unchanged; actual102partCAD/BOM/load/BC/source/strength. Originalmesh1percent/time.1percent/force/gap/globalenergy checks unchanged.",
+      "system_gate_ids": [
+        "bearing_ratings_reactions",
+        "cad_model_match",
+        "changed_stage1_revalidation",
+        "continuous_load_path",
+        "coupling_capacity",
+        "finger_structure",
+        "housing_shoulder_retention",
+        "idler_load_drag",
+        "motor_alignment_reactions",
+        "motor_running_torque_speed",
+        "numerical_convergence",
+        "overload_protection",
+        "physical_mass_inertia",
+        "pin_drum_strength",
+        "qualified_worst_case",
+        "root_palm_strength",
+        "shaft_strength",
+        "stage3_handoff",
+        "static_dynamic_consistency",
+        "tendon_force_stroke",
+        "tendon_stiffness_strength",
+        "terminal_retention"
+      ],
+      "prerequisites": [],
+      "parent_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+        "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+      },
+      "target_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+        "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+      },
+      "target_revision": "primaryP1_relief97a",
+      "target_parts": 102,
+      "product_brief": {
+        "path": "product_prototype/stage12_integrated/reports/GOAL_ENGINEERING_BRIEF.md",
+        "SHA256": "19aa173f74198e39971d21c81e34cd301c22d1f535e36cbb6a26a05f2794c327"
+      },
+      "primary_state": {
+        "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
+        "SHA256": "a144d3719e7878283c5fcbca35b03f41fa47425691a81c729e9a1c2e4a840630"
+      },
+      "parent_result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
+        "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
+      },
+      "concrete_first_step": "Continue ONE102part P1 relief97a. Add free swivel rotation to existing actual nipple/cable-tangent geometry and unilateral nested100/10/20micrometre carrier equilibrium; current cable-aligned swivel has conditionalgravity My=-.383978174Nmm with no cablebalancingmoment, so do not impose cablealignment or fabricate bearingfriction. Include actual11.1265g swivel group plus shaft/sleeve/spacers and cable in force/moment/virtualwork and iterate rod at40degrees before fullstroke30/50 branch transitions. Keep finiteYlands/axialtilt/normalrelease and existing wholeFrontBack objectiveBiot/split/movingBack1.7-nut1.5 laws; no new general solver. Retain existing loadedCAD checks and independently verify newly solved poses. Then feed physicalmaterial/sourceownedmass into Root/Motorhost/Mount retainedpreload/compliance; supplierCOM/inertia/sourceallowables/protectedpeak remainunknown. Body1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 required; noStage3.",
+      "known_blockers": [
+        "Threeactive gravitycontact branches40/80fail thirdnormalnegative~-.1317N although forcebalance closes. Preservedexit2.",
+        "Initialreleasedroot leaves negative inactive multiplier~1e-30; strictnonnegativeFAIL preserved. Exactreducedrelease removes inactiveDOF at0 without changing criteria;40/80 localchecks pass.",
+        "30/50degree partialgravity continuations fail physicalbranch checks; no fullstroke certificate.",
+        "Current cable-aligned actualswivel group has nonzero conditionalgravity moment; partial9part12.2186g rodfeedback is NOT fullproductselfweight.",
+        "Independent audit101a checks derivatives/geometry on rejectedthreeactive state; exit0 does not override negative multiplier. Audit101b requires sourcebranch too.",
+        "Physicalmaterials/COM/inertia/preload/sourceallowables/protectedpeak and priorfinitehardwarepenetration/contactpartition/bodymesh/history/time/globalenergy/Stage1/final3Finger failures remain. Selected wholeFrontBack/carrier coupling incomplete."
+      ],
+      "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
+      "last_run_utc": null,
+      "consecutive_runs": 0,
       "result": null,
       "reason": null,
       "next": null,
@@ -8165,7 +8241,7 @@
     "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
     "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
   },
-  "latest_cycle": 100,
+  "latest_cycle": 101,
   "active_primary_policy": "ONE83shape primaryP1_clocked62a; actual validation continues; all22UNQUALIFIED",
   "latest_cycle76_summary": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record/summary.json",
@@ -8271,5 +8347,9 @@
   "latest_cycle100": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle100_record/summary.json",
     "SHA256": "fd2d12bd4fb398df40d503cd936b1ce41ea2e8fbb31e77cbef58459ffa616eb9"
+  },
+  "latest_cycle101": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
+    "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
   }
 }

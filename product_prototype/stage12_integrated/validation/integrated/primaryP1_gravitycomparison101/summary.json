@@ -1,0 +1,183 @@
+{
+  "status": "ACTUAL_P1_PARTIAL_GRAVITY_FEEDBACK_AND_CONTACT_BRANCH_COMPARISON_NOT_FULLSTROKE",
+  "task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravitycomparison101/producer.py",
+    "SHA256": "31ae862256a06c02c34756b6d42386c63bac0080f6eca5d909925e3917db889d"
+  },
+  "sources": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99a/cases.json",
+      "SHA256": "b924028a4ebe7fdb564d05b860b8291deb0d5dc20a8d9bddc92bda99eb2b3ed2"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101zero/cases.json",
+      "SHA256": "0385e76b1f65d44cbc851e2cf467b6ec1c95b4280172f49748239364be440195"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101a/cases.json",
+      "SHA256": "51f9049875caa5ecf98c7fa383e3dae9967e5fa26e5b3e0a6df5cb0b8060d5ae"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101b/cases.json",
+      "SHA256": "01f266385a05fa320de53c9732503b8b96c8ee81062a050870a8d12af506b17c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101release/cases.json",
+      "SHA256": "093ab3f75e9bceec4d760336d1263ded684cf61d6e646850018dd6919a9c922d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101release80/cases.json",
+      "SHA256": "cfa4587ecd4c18ce20ba0510ab33c5c20bee2c5fc14f289a275c6280bac069b1"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101exact40/cases.json",
+      "SHA256": "f2acc70742db8e7a25fa5b863773914e129acdca82e5bb8e551ee3d73a606bd0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101exact80/cases.json",
+      "SHA256": "cc755e78b5676cf14cf962eb41f08cad6eda52588d9a84ce92158b39872c1725"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_30/cases.json",
+      "SHA256": "738f8984eccfae9b215e95990e2ede1432568652ce847cffc73b4fdf14fd4d7c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/cases.json",
+      "SHA256": "2e51f8c70350d92578a42c1b572e5f9e5cd3ad1ac3ae9ee70515535ae2552fc7"
+    }
+  ],
+  "checks": {
+    "zero_gravity_recovers_prior": true,
+    "exact_release_both_local_checks": true,
+    "slab_quadrature_load_energy_contrast": true,
+    "slab_quadrature_motion_contrast": true,
+    "gravity_changes_operating_tension": true,
+    "failed_fullstroke_preserved": true
+  },
+  "quadrature_contrast": {
+    "independent_parameter": "Actual CAD material-mass slab quadrature40to80 with SAME64mechanicalrodmesh; not a mechanical mesh or time convergence study",
+    "rail_motion_difference_m": 4.1843171705302495e-09,
+    "PET_motion_difference_m": 2.3651564734494812e-09,
+    "normal_relative": 1.3285120521030643e-07,
+    "tension_relative": 4.923755033516598e-07,
+    "elastic_energy_relative": 4.772016548190128e-08,
+    "gravity_potential_relative": 1.3188461844821407e-06,
+    "secondary_contact_relative": 1.1688301212132374e-05,
+    "additional_contact_relative": 4.7003504233982395e-06
+  },
+  "zero_control_max_state_error": 3.9968028886505635e-14,
+  "gravity_tension_change_N": 0.08468047611943019,
+  "gravity_tension_relative_change": 0.03602217997932596,
+  "failed_trials": [
+    {
+      "tag": "primaryP1_gravityrod101a",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101a/cases.json",
+        "SHA256": "51f9049875caa5ecf98c7fa383e3dae9967e5fa26e5b3e0a6df5cb0b8060d5ae"
+      },
+      "failed_checks": [
+        "nonnegative"
+      ],
+      "normal_N": 1.4528487479128587,
+      "tension_N": 2.435604881613605,
+      "secondary_normal_N": 0.2981593933313248,
+      "additional_normal_N": 0.38098010890533485,
+      "third_normal_N": -0.1317074295596963
+    },
+    {
+      "tag": "primaryP1_gravityrod101b",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101b/cases.json",
+        "SHA256": "01f266385a05fa320de53c9732503b8b96c8ee81062a050870a8d12af506b17c"
+      },
+      "failed_checks": [
+        "nonnegative"
+      ],
+      "normal_N": 1.4528489411324588,
+      "tension_N": 2.4356060815136806,
+      "secondary_normal_N": 0.29815984926995653,
+      "additional_normal_N": 0.38098177864187,
+      "third_normal_N": -0.13170994633147798
+    },
+    {
+      "tag": "primaryP1_gravityrod101release",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101release/cases.json",
+        "SHA256": "093ab3f75e9bceec4d760336d1263ded684cf61d6e646850018dd6919a9c922d"
+      },
+      "failed_checks": [
+        "nonnegative"
+      ],
+      "normal_N": 1.4528038488961945,
+      "tension_N": 2.43546638001197,
+      "secondary_normal_N": 0.18102935602718173,
+      "additional_normal_N": 0.36528946518339944,
+      "third_normal_N": -6.045628280467834e-30
+    },
+    {
+      "tag": "primaryP1_gravityrod101release80",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101release80/cases.json",
+        "SHA256": "cfa4587ecd4c18ce20ba0510ab33c5c20bee2c5fc14f289a275c6280bac069b1"
+      },
+      "failed_checks": [
+        "nonnegative"
+      ],
+      "normal_N": 1.452804041903033,
+      "tension_N": 2.435467579176773,
+      "secondary_normal_N": 0.18102724012626958,
+      "additional_normal_N": 0.36529118217988943,
+      "third_normal_N": -3.4885848043345894e-29
+    },
+    {
+      "tag": "primaryP1_gravityrod101_30",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_30/cases.json",
+        "SHA256": "738f8984eccfae9b215e95990e2ede1432568652ce847cffc73b4fdf14fd4d7c"
+      },
+      "failed_checks": [
+        "nonnegative",
+        "domains"
+      ],
+      "normal_N": 1.3012037494497588,
+      "tension_N": 2.6236309438267336,
+      "secondary_normal_N": -1.0904863272683727,
+      "additional_normal_N": 1.447730045023347,
+      "third_normal_N": 0.0
+    },
+    {
+      "tag": "primaryP1_gravityrod101_50",
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityrod101_50/cases.json",
+        "SHA256": "2e51f8c70350d92578a42c1b572e5f9e5cd3ad1ac3ae9ee70515535ae2552fc7"
+      },
+      "failed_checks": [
+        "solver",
+        "force",
+        "actual_cylinder_contact",
+        "material_stationarity",
+        "contact_island_gaps",
+        "all_dense_Rail_interface"
+      ],
+      "normal_N": 1.568839862829044,
+      "tension_N": 2.1422388604233134,
+      "secondary_normal_N": 0.7002725563879543,
+      "additional_normal_N": 0.3378097996055174,
+      "third_normal_N": 0.0
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Only9actualparts/12.2186g conditionalmaterialmass in gravityfeedback. Freecarrier/swivel/cable omitted. Manufacturer mass and material scenarios are not physical mass certification.",
+    "Originalthreeactive branch has negative thirdforce~-.1317N and is rejected. Firstrelease algebra leaves negative~1e-30 rootnoise and is retained as failed strictnonnegative check. Newreducedequations ELIMINATE inactive variable exactly; no tolerance change.",
+    "Independent audit101a verifies force/geometry only on rejectedthreeactive state; its exit0 never overrides nonnegativeFAIL. Audit101b also checks sourcebranch for exactrelease state.",
+    "40to80massquadrature is independent from mechanicalbody/rod/contact/history/dt convergence. Priorcontactpartition/bodymesh/time/globalenergy failures remain.",
+    "Inherited inputs no physicalselfgravity wording means no COMPLETEphysicalselfgravity; newgravity_positions/summary define partial scope. No fullstroke/RootMotorhost strength/protection/Stage1/final3Finger qualification."
+  ]
+}

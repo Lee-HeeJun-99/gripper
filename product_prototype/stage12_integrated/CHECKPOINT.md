@@ -1,3 +1,52 @@
+# Actual P1 objective Front/Back and finite split contact — cycle105
+
+Started actualGit `dda9be00272fd00012d26397a839aae420b33123`; selected `goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105`.
+ONE102part **primaryP1_endfloat103a** (84product/18fixture), separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→Mount→fixture→Ground; cartridge/distalPETslide,
+3Finger and future jamming extension preserved. Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json`
+SHA256 `879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f`; all102originalSTEP references hashverified.
+ACTUAL_PRODUCT_VALIDATION, actual changed manufacturing/loaded CAD: **NONE**.
+New actualproduct numerical fields/force maps/results in `primary_cycle105_record/summary.json`.
+
+Implemented totalLagrangian objective StVK elasticity on actual FrontBack tetra,
+same conditional E69GPa/nu.3, exact analytical tangent, all767/1370contactrows.
+No residualforces/fictitiousfixation. At h1/h.5,c.25 eachbodyfinitewrench closes below1e-8;
+independent elementforce/energy and direct constitutiverotation verify. This fixes the
+previous LINEAR internalmoment defect only. Actual affine bolt pairmoments still
+.00215467645/.00285525208Nmm FAIL1e-8. No retainedpreload/sourcecapacity inferred.
+Mesh pair: `{'from_h_mm': 1.0, 'to_h_mm': 0.5, 'contact_sizes_mm': [0.25, 0.25], 'relative': {'energy_Nmm': 0.2530576855493285, 'maximum_displacement_mm': 0.22861860426951905}, 'original_onepercent_pass': False, 'system_convergence_qualified': False}`. Original1percent FAIL retained.
+Coordinate-reconstructed rotationforce relativecheck stillFAIL; direct materialrotation
+PASS is separate and does not erase it. No stress/material qualification.
+
+Implemented full derivative of actual Back-triangle signedgap for ALL84FrontBack
+split trace rows, including normalvariation. Complexstepgradient error
+2.22045e-16, finitepairwrench
+3.10862e-15N/Nmm. This is fixedmaterialtrace,
+not closestpoint sliding/pressureconvergence. Updating these ports alone changes actual
+forces 0.000423457411N and leaves sameorder residual: NOT equilibrium.
+Actual coupled18iteration and40iteration active-pruning trials BOTH FAIL with negative
+multipliers/gaps/nonzero forces. Fullfields/iterations/exits preserved; not adopted as
+product equilibrium or coupledenergy. Bolthead/hexnut/rigidRail/rod counterbody feedback
+remains incomplete. No general solver campaign or criteria change.
+
+Failures: numpybool finalprint exec01(exit1 aftersavedresult), coordinatecovariance/
+earlydirectionalcheck FAIL, strictprivateNewton1e-11 roundoff/linesearch exec03FAIL,
+all bolt/pair/coupled/mesh/source blockers preserved. Correctednewoutputs use unique tags.
+All10analysischildren4GiB/420s reaped, 109.386460s,
+0timeout/STOP; queueRUNNING0. NoSOFA/hardware/purchase/SDK/subagents/recursive launch.
+Pins/security/save/gate/criteria unchanged; no gitadd/commit/push.
+
+Newlyqualifiedgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specific updates: `primary_cycle105_record/system_gate_updates.json` and
+`models/primary_system_gate_state105_objective.json`. Original103wireFAIL,104discrete
+assemblyscope, finitecable/source/physicalmass/preload/protectedpeak/duty/allowables,
+mesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger remain. NoStage3.
+
+Concrete NEXT `goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106`: Continue ONE102part endfloat103a,84product/18fixture, MotorDrumTendonFingerRootMountGround, cartridge/distalPETslide/3Finger/jamming. Actual105 totalLagrangian FrontBack body finitewrenches close at h1/h.5, but affine bolt row torques .00215468/.00285525Nmm remain and mesh energy/motion FAIL1percent. Implement objective conicalhead/hexnut bolt footprint and actual rigidRail counterbody pose/work pullbacks using original source-backed geometry, not a pointtie or residual couple. Keep original unilateral/contact/cone rows and model all released/active states; actual split84row gradient is verified, but both18/40iteration recouplings FAIL with negative multipliers/gaps and incomplete Frame/rod/port model. Do not use failed split field as product equilibrium. Recouple updated physical ports and all unilateral contacts with actual rod/carrier before loaded assembly/stroke checks; use existing mechanics, no general solver campaign. Preserve source finishedcable/nipple bounds, finite shaft/axialstack, deliveredmass/preload/allowables/protectedpeak/duty, mesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 blockers. NoStage3.
+Supervisor exact-byte save PENDING; no commitclaimed.
+
+---
+
 # Actual P1 coupled spatial carrier, real Front/Back and full assembly — cycle104
 
 Started actual Git `fcda105a751b6a20e4106d714c90794edb77d5c1`; selected `goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104`.

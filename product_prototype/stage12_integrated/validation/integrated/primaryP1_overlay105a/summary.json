@@ -1,0 +1,54 @@
+{
+  "status": "ACTUAL_P1_DEFORMED_FRONT_BACK_SPLIT_TRACE_OBJECTIVE_CONTACT_PULLBACK_IMPLEMENTED_NOT_RECOUPLED",
+  "task_id": "goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_overlay105a/producer.py",
+    "SHA256": "af8dedcd60cfe63827e0c745e332d4167da146611156875345e17a724bde62f7"
+  },
+  "source_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h1c25/summary.json",
+    "SHA256": "f13a2bfd96603dfe0b1681474998690e840a50831400418dab9bf793bf4f2ea5"
+  },
+  "source_features": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierframe104_h1c25/capture_features.json",
+    "SHA256": "d779ffa0becf7df15a042a97f426eabdbdc8926eb3b896fad44628d9d6f97062"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_overlay105a/ports.json",
+    "SHA256": "128ea5a063ed7b032dd8e7dd700a07734f84fce9e6764a46f9dd236033a16616"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_overlay105a/overlay_field.npz",
+    "SHA256": "561d6631a12c6797b3141d0bf6a4c082d43fbdefe2a388a21bb8ffd9d2b019be"
+  },
+  "checks": {
+    "all_overlay_rows_preserved": true,
+    "analytic_vs_complex_gradient": true,
+    "zero_translation_virtual_work": true,
+    "finite_pair_force_moment": true,
+    "rigid_rotation_gradient": true,
+    "rigid_rotation_gap": true
+  },
+  "overlay_rows": 84,
+  "active_overlay_rows": 10,
+  "maximum_gradient_complex_error": 2.220446049250313e-16,
+  "maximum_finite_pair_wrench_N_Nmm": 3.1086244689504383e-15,
+  "maximum_rigid_rotation_gradient_error": 3.3306690738754696e-16,
+  "maximum_rigid_rotation_gap_mm": 2.1104672913788147e-17,
+  "original_overlay_pair_maximum_wrench_N_Nmm": 0.00025938471032316973,
+  "force_field_change_N": 0.0004234574112914613,
+  "uncoupled_force_residual_N": 0.0004234574111923184,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "limitations": [
+    "Actual split surface triangle material weights and all original overlay rows preserved. Full scalar-gap derivative includes Back triangle normal variation; no added residual counterforce or torque.",
+    "Reference Front/Back trace pair is held material-owned. Closest-point sliding, current surface overlap, contact integration and pressure convergence remain unimplemented.",
+    "This independently evaluates physical port forces at the new nonlinear Frame solution; multipliers were NOT recoupled. Updated force residual is mandatory evidence against treating this port audit as equilibrium.",
+    "Conical head/hexnut distributed bolt pullback, capturedRail/rod/PET/Guard/finite shaft/counterbody feedback still need objective coupled treatment. Original source, mesh, cable, mass, time/history/globalenergy/Stage1/final3Finger/all22 blockers persist."
+  ]
+}

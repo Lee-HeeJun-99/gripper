@@ -1,0 +1,16 @@
+{"iteration": 0, "residual": 0.005288558383495962, "force_N": 0.005288558383495962, "active_rows": 69, "minimum_all_normal_gap_mm": -4.0389868389631967e-14, "minimum_active_normal_N": 0.004818935935111212, "cone_margin_N": -1.0191157592963042e-12, "energy_Nmm": 0.0025802205642194236, "minimum_detF": 0.9998859404238535}
+{"iteration": 1, "residual": 1.0587825338692625e-09, "force_N": 1.0587825338692625e-09, "active_rows": 69, "minimum_all_normal_gap_mm": -1.180410292217016e-16, "minimum_active_normal_N": 0.004809664660945213, "cone_margin_N": -1.0191157592963042e-12, "energy_Nmm": 0.0025806433737559126, "minimum_detF": 0.9998858347814505}
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_objective_frame105.py", line 87, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_objective_frame105.py", line 86, in main
+    print(json.dumps(dict(checks=checks,body=body,pair_torque=pairmax)),flush=True);return 0 if all(checks.values()) else 2
+  File "/usr/lib/python3.10/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.10/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

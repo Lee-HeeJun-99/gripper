@@ -1,0 +1,57 @@
+{
+  "status": "ACTUAL_P1_OBJECTIVE_FRAME_INDEPENDENT_FORCE_ENERGY_AND_FINITE_PORT_VERIFICATION_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveaudit105b/verifier.py",
+    "SHA256": "e9c78fd57f7890999f38e4770b32d423f7c3ddfae86365e777f580d160937900"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveaudit105b/audits.json",
+    "SHA256": "7e15735a69c8c9a623c528f8b24cc550b77d19cab6493a8cfaafbc2b9ac6f0f0"
+  },
+  "checks": {
+    "independent_nonlinear_audits": true
+  },
+  "mesh_pairs": [
+    {
+      "from_h_mm": 1.0,
+      "to_h_mm": 0.5,
+      "contact_sizes_mm": [
+        0.25,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.2530576855493285,
+        "maximum_displacement_mm": 0.22861860426951905
+      },
+      "original_onepercent_pass": false,
+      "system_convergence_qualified": false
+    },
+    {
+      "from_h_mm": 0.5,
+      "to_h_mm": 1.0,
+      "contact_sizes_mm": [
+        0.25,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.3826760566123611,
+        "maximum_displacement_mm": 0.9528106181556987
+      },
+      "original_onepercent_pass": false,
+      "system_convergence_qualified": false
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Independent totalLagrangian actualproduct tetra forces and constitutive objectivity; direct F rotation avoids coordinate reconstruction cancellation but does not override failed coordinate-rotation check.",
+    "Mesh1percent requirement unchanged. Finite body resultant alone does not certify pairwise port torque/rigid counterbody/rod feedback or full physical equilibrium.",
+    "No sourceallowable/material/preload/time/history/globalenergy/Stage1/final3Finger or all22 release."
+  ]
+}

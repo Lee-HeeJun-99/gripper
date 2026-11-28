@@ -1,0 +1,119 @@
+{
+  "status": "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h05c25/producer.py",
+    "SHA256": "455ffc6318cc82f6a541486e4d4be1bf434932aeb6e7d09de9b68b8ae0d187b2"
+  },
+  "source_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierframe104_h05c25/summary.json",
+    "SHA256": "54767ab8e7fa228fa330351ceb8e6a40c57953e4cf1e0beb045b526f64559f5f"
+  },
+  "source_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierframe104_h05c25/field.npz",
+    "SHA256": "75bc35afbe94c7dd65f8f4014251eb06aed2481d148aea5ef91754fb1504f56c"
+  },
+  "source_operator": {
+    "path": "product_prototype/stage12_integrated/build/raw/primaryP1_carrierframe104_h05c25/operator.npz",
+    "SHA256": "0899a4c451a0910f43862cedbddfa9bc14e37904b7f00a97f501d0497455e18c"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h05c25/field.npz",
+    "SHA256": "cfcbba8d40551fde2c7df8b9675524318e8f2b612698cc7320fec0ea2d572389"
+  },
+  "iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h05c25/iterations.json",
+    "SHA256": "0caea20fd3438f51964b1a6f2fedcd8e36f9e50469c914b052d2bdbd74c373f4"
+  },
+  "finite_ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h05c25/finite_ports.json",
+    "SHA256": "8935ebbba8a80223dfe927df0ae11f07aea7da17c40c73b8c4f6269fe3a9088f"
+  },
+  "objective": {
+    "energy_relative_error": 1.5617180705681188e-12,
+    "force_covariance_relative_error": 1.2233437155936226e-08,
+    "analytic_tangent_relative_error": 5.5456068453657326e-11,
+    "energy_force_directional_relative_error": 4.050211318737113e-09,
+    "stiffness_symmetry_relative_error": 1.7949190535385005e-16
+  },
+  "checks": {
+    "objective_energy": true,
+    "objective_force": false,
+    "analytic_tangent": true,
+    "energy_force": true,
+    "all_rows_retained": true,
+    "nonlinear_affine_equilibrium": true,
+    "normal_gaps": true,
+    "nonnegative": true,
+    "conditional_cones": true,
+    "finite_body_wrenches": true,
+    "internal_pair_torques": false
+  },
+  "nonlinear_affine_equilibrium": true,
+  "failure": null,
+  "body_wrenches": [
+    {
+      "body": 0,
+      "external_finite_wrench": [
+        -8.958018826648675e-15,
+        3.920475055707584e-16,
+        1.1527237497865883e-15,
+        -5.273559366969494e-16,
+        -7.456673462887993e-14,
+        1.7794823577593436e-14
+      ],
+      "objective_internal_finite_wrench": [
+        1.782578814543769e-14,
+        -4.4819702847667035e-17,
+        7.328208927512259e-15,
+        8.486399963649733e-15,
+        -8.425097773951508e-14,
+        -6.504673583651409e-14
+      ],
+      "force_residual_N": 7.900407758554273e-12
+    },
+    {
+      "body": 1,
+      "external_finite_wrench": [
+        -5.551115123125783e-17,
+        0.0,
+        0.0,
+        0.0,
+        -3.064215547965432e-14,
+        3.552713678800501e-15
+      ],
+      "objective_internal_finite_wrench": [
+        -6.318659851631779e-15,
+        1.6008795648164188e-16,
+        -7.04350141410195e-16,
+        -4.614983042381405e-15,
+        -6.93185898552376e-15,
+        -2.4381063712799603e-15
+      ],
+      "force_residual_N": 8.639972418067465e-12
+    }
+  ],
+  "internal_pair_maximum_torque_Nmm": 0.0028552520826215233,
+  "energy_Nmm": 0.0034549432246745518,
+  "maximum_displacement_mm": 0.00920112349706834,
+  "original_energy_Nmm": 0.003454004638041557,
+  "original_finite_wrench_error_Nmm": 0.0019617578481230247,
+  "all_contact_rows": 1370,
+  "active_rows": 118,
+  "h_mm": 0.5,
+  "contact_size_mm": 0.25,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "elapsed_s": 20.61161497491412,
+  "limitations": [
+    "Same actual102part candidate; actual Front/Back tetra and load/contact rows. No manufacturing CAD changed. Same conditional E69GPa/nu.3; StVK is objective geometric extension, not delivered material qualification.",
+    "All affine capture/bolt/PET/Guard rows retained. Updated nodal positions measured. Affine row directions and dead carrier bore force are not yet finite objective contact pullbacks; external rail counterpart not deformed.",
+    "Active-set static allstick precursor only; cone violation is FAIL, not removed. No rod/Frame feedback, finite shaft pressure/axialstack, fullstroke or physical assembly release.",
+    "Original103wire and104mesh/finitetotalwrench failures preserved. No globalenergy/history/time.1percent/sourceallowables/preload/Stage1/final3Finger/all22 certification."
+  ]
+}

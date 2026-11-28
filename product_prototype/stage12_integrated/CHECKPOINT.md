@@ -1,3 +1,76 @@
+# Same P1 standard-length reserve and admissible local load cut — cycle84, 2026-11-28
+
+Start HEAD `e9850a036a8d61c07c2a448163d356916508e54f`. Selected `goal_primary_splitlands83b_admissible_contact_and_joint_bound84`.
+ONE actual primary **primaryP1_threadreserve84a**,90parts:72product/18fixture,
+separate from failedAO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Actual definition `product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json` SHA256 `be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95`.
+Cartridge/PETsliding/3Finger/jamming preserved. WorkingStage2, NOTrelease.
+
+Changed CAD: TWOactualTerminalcountersunk bolts, nominalM3x10→M3x12;
+new STEP/STL each,2mm tail extensionX57→59,28.2743338823mm³total added,removed0.
+Both originalheads/socket/body retained;88otherSTEPs byteexact. Conditional
+shorteststock.30mm/maxstack.25mm fullnut tipreserve .05→2.05mm, not measuredparts.
+Independent32bolt/nutapproaches,2AFdrivers andmaximumstockX59.3tails clear.
+Fresh90bodyreimport/242exactpairs/orderedassembly/RFtools/
+5tendonroutes andfixtureinstall nominalchecks pass; notCCD/threadtightening.
+Headconical projectedarea≈19.195131mm²,nutbearing17.118066mm²,nominalnut2.4mm.
+BN20 steel010.9 mustnotstandinfor inheritedA2-70. ManufacturerBN6161076485
+DIN7991A2 drawing dimensionmatches current12mmCAD; property70/lot/reducedhead/
+thread/preload and capacity unqualified. No materialstrength substitution.
+
+Fresh4element scalarSDF10°/2° solves FAILforce/materialgap; independent10°
+PET/Front1.781835mm³intersectionFAIL. States never seeded/adopted. Witnesses
+identify a nonsmooth Frontcorner seam. Reused existing free-material corner
+normalcone construction on actualplanarFront with ONEfresh declaredS-shaped
+geometry seed permesh. AlloriginalPETmaterial inequalities retained.
+2°force1.26e-13N butrequiredmu.452272>.4 FAIL, no performancecredit.
+10°n4/8/16/32 root force<8e-13N; hypothetical100g/3,mu.4,idealRoot/rigidTerminal,
+typicalmoduli. This is specialized localreference, NOTcompleteproductoperation.
+Fine16→32 force/energy metrics<1%; coarse/base→finestFAIL retained in spatialcomparison.
+Corrected independent16force2.68355e-13N,
+primitiveJacobian1.85972e-12m, actualBRepintersections0.
+Corrected independent32force1.9717e-14N,
+primitiveJacobian1.52813e-12m, actualBRepintersections0.
+Movingrigid/fixedrigid anddeformedPET/Rail/object representations checked;
+notcomplete90bodyCCD/dynamicSkin/tendon/manufacturing/host verification.
+Firstindependentauditor scalar-gradient extractionbug preserved;84b separatelycorrects.
+
+Only independentlyadmissible16localcut used: N0.940723353N,
+T2.624149424N, gravityshare.326888333N. Directions pulledback
+through currentTerminalrotation to actualguard/cableports and4/8/16finite
+Front/Back/tabseats. Requiredminimaxpressure1.629664642MPa;
+n16axialbolt requirements .958214909/1.297380717N (notinstalledpreload),
+directphysicalN/Nmm residual4.90274e-13.
+Boltallocationchanges/nonunique; rigidpressure is NOTelasticcontact/stress/capacity.
+Separate9installationpreloadreferencecases,5/10/25Neachbolt, explicitnormal
+pressure; deletingupperseats negativecontrolinfeasible. Not installedtorque/preload.
+Firstcutproducer unconditionalexit0/SyntaxWarning preserved;84b directphysical
+sums/negativecontrol/conditionalexit validatesactualresults, not exit0alone.
+Root/Motor6wrenches includeobject/tendon/gravity and globalN/Nm balance.
+Drumtorquepoint0.029521681Nm;
+conditionalmotorcurveI0.365621A,
+notcontinuousduty/rating/protectedpeak orfullstroke certificate.
+
+Newsystemgatesqualified0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Completeactual90bodyoperatingequilibria0. Physicalmass/inertia,selfgravity,
+source minima,elasticpreload/head/thread,Mountseatloss804.353066mm²,
+45of183conditionalcurrentFAIL,protectedpeak/time.1percent/globalenergy/
+process/tolerance/host/final3Finger remainopen. HardwareNOT_MEASURED. NoStage3.
+Nooldfailure/raw/evidence overwritten, SDK/criteria/protectedsourcepinsunchanged.
+
+Results/failures/nextmechanism: `product_prototype/stage12_integrated/validation/integrated/primary_cycle84_record/summary.json`, `product_prototype/stage12_integrated/validation/integrated/primary_cycle84_record/failures.json`.
+Executed25bounded4GiB/420schildren,sum651.322125s,
+timeouts0,STOPevents0.
+Allownedchildrenreaped;RUNNINGtasks0. NoGitadd/commit/push/rewrite/deletion,
+subagents/recursivelaunches/purchase/hardware/credentials/providerselection.
+Workspace/childGitreadonlyboundaries retained. Supervisoralone saves exactbytes.
+
+Concrete NEXT `goal_primary_threadreserve84a_preloaded_transfer_and_motion_envelope85`: Continue ONE primaryP1_threadreserve84a, same90parts72product18fixture, actual source-dimensional DIN7991 M3x12 tails and all88otherSTEPs. Retain1mm outboard tab backing/upper split compression lands, replaceablecartridge/PETsliding/3Finger/jamming. Existing free-material planar corner construction now independently verifies16element local10degree/28mm state;32element audit scope/results must be honored. Use accepted local-state hashes, never scalarSDF rejected states, and retain2degree mu.452FAIL plus4to32/base differences and coarseBRepFAIL. Next mechanism is ELASTIC PRELOADED TRANSFER AND MOTION ENVELOPE: apply the signed localframe guard/cable/gravity cut through actual finite Front/Back seats and measured CAD conicalhead/nut/nominalcore/engagement bounds using source-compatible BN6161076485 A2 dimensional identity; property70/reducedhead/thread/minimumallowables and installedpreload remain unknown. Conditional LP pressure1.6297MPa/boltallocation is not elasticstress/preload/capacity. Carry actual Root/Motor sixwrenches and running torque point into existing Root/Mount/host checks and source-backed motor duty/protectedpeak bounds; do not extrapolate one10degreepoint to fullstroke. Extend declared fresh geometric corner branches over physicalcontact transitions with primitive normalcones/allPET finitegeometry; explicit0..targetmotion friction/cable/sliding andcontact-loss conditions, spatial1percent andtime.1percent. No new general simulator or hidden Root/ties. Preserve Mountseatloss804.353066mm2,45of183conditionalcurrentFAIL,typicalmaterial/source/process/preload/host/globalenergy/final3Finger and all22UNQUALIFIED. NoStage3.
+
+Exact-byte request `runtime/goal_authorized_20261127_7/save_request84.json`.
+
+---
+
 # Same P1 upper split compression load path — cycle83, 2026-11-28
 
 Start actual HEAD `57e3fab6cb937f5e8c15ca31c29fb0f810ce249c`. Selected `goal_primary_capture82a_bearing_lips_and_admissible_load83`.

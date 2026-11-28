@@ -1,0 +1,364 @@
+{
+  "status": "ACTUAL_P1_SOURCE_LENGTH_DELTA_AND_FASTENER_APPROACH_CHECKS",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "parent": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/definition.json",
+    "SHA256": "92219b834ff7c2a2c9d31b38c8327ec16460bc177e8b40c64c62b05f9e73ddf3"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_threadinvariants84/verifier.py",
+    "SHA256": "5e3f195bbcb7fedb604a4aece409cb6e138522379d67da4abfeec8802ffaa839"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage1_manufacturing/scripts/incremental_stage1.py",
+      "SHA256": "bcfef4cdd359bfd0399ee6f5e4b49f566cb94958039172adac4f4c49808cd1f4"
+    },
+    {
+      "path": "product_prototype/stage1_manufacturing/scripts/mechanisms_stage1.py",
+      "SHA256": "97096628a01f7eaf24e86920fccba965fba26ad0ac8e9ecbeb60d06001b60dbb"
+    }
+  ],
+  "checks": {
+    "exact88unchanged": true,
+    "onlytwo_source_length_changes": true,
+    "all_CAD_delta_checks": true,
+    "all_sampled_screw_and_nut_approaches_clear": true,
+    "nominal2AF_driver_clear": true,
+    "maximum_stock_tail_clear": true
+  },
+  "delta": [
+    {
+      "part_ID": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "added_mm3": 14.137166941154064,
+      "removed_mm3": 0.0,
+      "added_bounds_mm": [
+        57.0,
+        -11.0,
+        -89.5,
+        59.0,
+        -8.0,
+        -86.5
+      ],
+      "new_length_including_head_mm": 12.0,
+      "checks": {
+        "valid_single": true,
+        "nominal_source12": true,
+        "added_only_tail": true,
+        "expected_cylindrical_delta": true,
+        "no_removal": true
+      }
+    },
+    {
+      "part_ID": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "added_mm3": 14.137166941154064,
+      "removed_mm3": 0.0,
+      "added_bounds_mm": [
+        57.0,
+        8.0,
+        -89.5,
+        59.0,
+        11.0,
+        -86.5
+      ],
+      "new_length_including_head_mm": 12.0,
+      "checks": {
+        "valid_single": true,
+        "nominal_source12": true,
+        "added_only_tail": true,
+        "expected_cylindrical_delta": true,
+        "no_removal": true
+      }
+    }
+  ],
+  "unchanged_part_IDs": [
+    "F0_SKIN",
+    "F0_RAIL_L",
+    "F0_RAIL_R",
+    "F0_ROOT_FRONT",
+    "F0_ROOT_BOLT_-16",
+    "F0_ROOT_BOLT_16",
+    "F0_ROOT_NUT_-16",
+    "F0_ROOT_NUT_16",
+    "F0_TERMINAL_FRONT",
+    "F0_TERMINAL_BACK",
+    "F0_TERMINAL_FLUSH_NUT_-9.5",
+    "F0_TERMINAL_FLUSH_NUT_9.5",
+    "F0_SWIVEL_AXLE",
+    "F0_SWIVEL_SPACER_L",
+    "F0_SWIVEL_SPACER_R",
+    "F0_SWIVEL_AXLE_NUT",
+    "F0_SWIVEL_SLEEVE",
+    "F0_SWIVEL_SPACER_OUT",
+    "F0_SWIVEL_LOWER",
+    "F0_SWIVEL_UPPER",
+    "F0_TIP_FACTORY_NIPPLE",
+    "F0_SWIVEL_BOLT_39_-86.5",
+    "F0_SWIVEL_NUT_39_-86.5",
+    "F0_SWIVEL_BOLT_39_-74.5",
+    "F0_SWIVEL_NUT_39_-74.5",
+    "F0_SWIVEL_BOLT_47_-86.5",
+    "F0_SWIVEL_NUT_47_-86.5",
+    "F0_SWIVEL_BOLT_47_-74.5",
+    "F0_SWIVEL_NUT_47_-74.5",
+    "F0_MICRO_MOTOR",
+    "F0_STOCK_HUB",
+    "F0_SPOOL",
+    "F0_SPOOL_BOLT_0",
+    "F0_SPOOL_BOLT_1",
+    "F0_SPOOL_BOLT_2",
+    "F0_SPOOL_BOLT_3",
+    "F0_SET_SCREW",
+    "F0_ROOT_BACK",
+    "F0_RF0_BOLT",
+    "F0_RF0_NUT",
+    "F0_RF1_BOLT",
+    "F0_RF1_NUT",
+    "MOTOR_CAP_BOLT_-7_-29.5",
+    "MOTOR_CAP_NUT_-7_-29.5",
+    "MOTOR_CAP_BOLT_-7_-13.5",
+    "MOTOR_CAP_NUT_-7_-13.5",
+    "MOTOR_CAP_BOLT_7_-29.5",
+    "MOTOR_CAP_NUT_7_-29.5",
+    "MOTOR_CAP_BOLT_7_-13.5",
+    "MOTOR_CAP_NUT_7_-13.5",
+    "MOTOR_CAP",
+    "F0_DRUM_NIPPLE_CAP",
+    "F0_DRUM_FACTORY_NIPPLE",
+    "F0_DRUM_CAP_BOLT_69_26",
+    "F0_DRUM_CAP_BOLT_91_26",
+    "F0_DRUM_CAP_BOLT_80_33",
+    "F0_TENDON_WIRE",
+    "BENCH_THROUGH_BOLT_0",
+    "BENCH_THROUGH_NUT_0",
+    "BENCH_THROUGH_BOLT_1",
+    "BENCH_THROUGH_NUT_1",
+    "BENCH_THROUGH_BOLT_2",
+    "BENCH_THROUGH_NUT_2",
+    "BENCH_THROUGH_BOLT_3",
+    "BENCH_THROUGH_NUT_3",
+    "EXTERNAL_BENCH_PLATE",
+    "BENCH_THROUGH_SOCKET_KEY_0",
+    "BENCH_THROUGH_SPLIT_PIN_0",
+    "BENCH_THROUGH_SOCKET_KEY_1",
+    "BENCH_THROUGH_SPLIT_PIN_1",
+    "BENCH_THROUGH_SOCKET_KEY_2",
+    "BENCH_THROUGH_SPLIT_PIN_2",
+    "BENCH_THROUGH_SOCKET_KEY_3",
+    "BENCH_THROUGH_SPLIT_PIN_3",
+    "CAP_SOCKET_KEEPER_-7",
+    "CAP_SOCKET_KEEPER_7",
+    "CAP_SOCKET_KEEPER_-7_INSTALLED_SPLIT_PIN",
+    "CAP_SOCKET_KEEPER_7_INSTALLED_SPLIT_PIN",
+    "PRODUCT_MOUNT",
+    "BENCH_SUPPORT",
+    "MOUNT_BOLT_0",
+    "MOUNT_NUT_0",
+    "MOUNT_BOLT_1",
+    "MOUNT_NUT_1",
+    "MOUNT_BOLT_2",
+    "MOUNT_NUT_2",
+    "MOUNT_BOLT_3",
+    "MOUNT_NUT_3"
+  ],
+  "installation_paths": [
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -20,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -10,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -2,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -0.5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": -0.1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "shift_X_mm": 0,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 20,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 10,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 2,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 0.5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 0.1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "shift_X_mm": 0,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -20,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -10,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -2,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -0.5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": -0.1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "shift_X_mm": 0,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 20,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 10,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 2,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 0.5,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 0.1,
+      "hits": []
+    },
+    {
+      "moving": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "shift_X_mm": 0,
+      "hits": []
+    }
+  ],
+  "tools": [
+    {
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "tool": "Exact2AF hex prism X35..48.1, excludes handle and operator",
+      "hits": []
+    },
+    {
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "tool": "Exact2AF hex prism X35..48.1, excludes handle and operator",
+      "hits": []
+    }
+  ],
+  "maximum_stock_tail_checks": [
+    {
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "maximum_stock_plus_mm": 0.3,
+      "tail_end_X_mm": 59.3,
+      "hits": []
+    },
+    {
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "maximum_stock_plus_mm": 0.3,
+      "tail_end_X_mm": 59.3,
+      "hits": []
+    }
+  ],
+  "pose_count": 32,
+  "actual_operating_equilibria": 0,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "Finite straight approaches with real nominal solids, not continuousCCD/thread engagement/helical tightening or incoming inspection. Screw is inserted before nuts; whole inner-module service/locking and socket handle access remain unqualified.",
+    "A2-70/BN20 steel source conflict unresolved, no strength/allowable/preload assigned. Tail stock allowance uses existing explicit procurement requirement, not vendor guarantee.",
+    "88unchanged geometries preserve interface identity only, not inherited operating loads, FEM, manufacturing or release."
+  ]
+}

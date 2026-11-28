@@ -1,0 +1,173 @@
+{
+  "status": "ACTUAL_P1_REJECTED_CONTACT_WITNESS_LOCALIZATION_NOT_EQUILIBRIUM",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contactwitness84/producer.py",
+    "SHA256": "33f6e88688984c0b2cd64b566786eb9f0ac97be00958b5aa05a8dc833a6cac7a"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_material_projection81b.py",
+      "SHA256": "dabd978191d75c5b89e52d6d4f5be26186d762da176bec5eba5f8083d591ae8d"
+    }
+  ],
+  "unchanged_contact_parts": {
+    "F0_SKIN": {
+      "path": "product_prototype/stage12_integrated/cad/exports/revAO_root2/F0_SKIN.step",
+      "SHA256": "7df0c82035daa7ba5a8130b05ce3dd2fcb582c4b10c01eacccf28a308448d39e"
+    },
+    "F0_RAIL_L": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_tabs80c/F0_RAIL_L.step",
+      "SHA256": "1e3bedebc833da8b96ad64185776cf4146199d6d425256d2f13d275c58bb7eeb"
+    },
+    "F0_RAIL_R": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_tabs80c/F0_RAIL_R.step",
+      "SHA256": "58811131e344160e7d7da6554522bf1043b4c46a987987940aee3bb5e86404f8"
+    },
+    "F0_TERMINAL_FRONT": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_splitlands83b/F0_TERMINAL_FRONT.step",
+      "SHA256": "4deb7fd01a2088c089d974b7a7938d0cf51f7b15f7a4dbc65405944122521d77"
+    },
+    "F0_TERMINAL_BACK": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/F0_TERMINAL_BACK.step",
+      "SHA256": "673464ccf9a70ebe5686b2aac5c4624602e99047ec49d884e38262af09535fc1"
+    }
+  },
+  "rows": [
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contact84_n4/cases.json",
+        "SHA256": "6f9391b16e5277fded6037f64fa3f1263adeef72e507aff25c98f4e85a184dea"
+      },
+      "diagnostic_only_rejected": true,
+      "command_deg": 10.0,
+      "worst_analytic_numerical_error_m": 0.00784719001212705,
+      "row": 107,
+      "DOF": 2,
+      "label": [
+        "terminal_1_0",
+        0.07632640437747419
+      ],
+      "gap_at_worst_m": -1.3099732762943128e-06,
+      "difference_tests": [
+        {
+          "step": 0.0001,
+          "forward": 0.021152486089914824,
+          "backward": 0.005458581003280061,
+          "central": 0.013305533546597442,
+          "analytic": 0.02115230686668355,
+          "forward_backward_difference": 0.015693905086634763
+        },
+        {
+          "step": 1e-05,
+          "forward": 0.021152324790330024,
+          "backward": 0.00545794391314247,
+          "central": 0.013305134351736246,
+          "analytic": 0.02115230686668355,
+          "forward_backward_difference": 0.015694380877187553
+        },
+        {
+          "step": 1e-06,
+          "forward": 0.021152308647687246,
+          "backward": 0.005457880227627276,
+          "central": 0.013305094437657261,
+          "analytic": 0.02115230686668355,
+          "forward_backward_difference": 0.01569442842005997
+        },
+        {
+          "step": 1e-07,
+          "forward": 0.021152306989291603,
+          "backward": 0.005457874256709072,
+          "central": 0.013305090623000337,
+          "analytic": 0.02115230686668355,
+          "forward_backward_difference": 0.01569443273258253
+        },
+        {
+          "step": 1e-08,
+          "forward": 0.021152306295402212,
+          "backward": 0.005457876858794286,
+          "central": 0.01330509157709825,
+          "analytic": 0.02115230686668355,
+          "forward_backward_difference": 0.015694429436607926
+        }
+      ],
+      "dense100_min_gap_m": -1.3099732762943128e-06,
+      "dense100_witness": [
+        "terminal_1_0",
+        0.07632640437747419
+      ],
+      "prescribed_load_adopted": false
+    },
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contact84_2deg_n4/cases.json",
+        "SHA256": "9dec34499fa6add581f9ffa82f023c8a4564c1c63c7b5a8be025b9d754a56e15"
+      },
+      "diagnostic_only_rejected": true,
+      "command_deg": 2.0,
+      "worst_analytic_numerical_error_m": 0.012691689764115378,
+      "row": 186,
+      "DOF": 8,
+      "label": [
+        "terminal_1_0",
+        0.08067245791507072
+      ],
+      "gap_at_worst_m": -1.282592970892893e-07,
+      "difference_tests": [
+        {
+          "step": 0.0001,
+          "forward": 0.004434187161721226,
+          "backward": -0.020950030034730394,
+          "central": -0.008257921436504584,
+          "analytic": -0.020949854361079826,
+          "forward_backward_difference": 0.02538421719645162
+        },
+        {
+          "step": 1e-05,
+          "forward": 0.004433563156533427,
+          "backward": -0.02094987192891029,
+          "central": -0.008258154386188432,
+          "analytic": -0.020949854361079826,
+          "forward_backward_difference": 0.025383435085443714
+        },
+        {
+          "step": 1e-06,
+          "forward": 0.004433500757489162,
+          "backward": -0.02094985610684441,
+          "central": -0.008258177674677625,
+          "analytic": -0.020949854361079826,
+          "forward_backward_difference": 0.025383356864333573
+        },
+        {
+          "step": 1e-07,
+          "forward": 0.004433494370237323,
+          "backward": -0.02094985449008213,
+          "central": -0.008258180059922404,
+          "analytic": -0.020949854361079826,
+          "forward_backward_difference": 0.025383348860319455
+        },
+        {
+          "step": 1e-08,
+          "forward": 0.004433492115096804,
+          "backward": -0.020949853657414863,
+          "central": -0.00825818077115903,
+          "analytic": -0.020949854361079826,
+          "forward_backward_difference": 0.025383345772511667
+        }
+      ],
+      "dense100_min_gap_m": -1.282592970892893e-07,
+      "dense100_witness": [
+        "terminal_1_0",
+        0.08067245791507072
+      ],
+      "prescribed_load_adopted": false
+    }
+  ],
+  "accepted_physical_product_equilibria": 0,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "scope": "Read-only sensitivity/localization of rejected4element states on unchanged contact bodies; new screw tails do not validate rejected state. No source/load/BC or physical criterion change."
+}

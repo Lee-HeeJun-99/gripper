@@ -1,0 +1,8 @@
+"""One bounded save-only recovery: preserve incomplete analysis bytes and no physics credit."""
+import json,sys,shutil
+from baseline_registry import ROOT,ref,dump
+V=ROOT/'validation/integrated';out=V/sys.argv[1];out.mkdir();shutil.copyfile(__file__,out/'producer.py');rows=[]
+for execution,partial in [('primary92_islandsaudit64_execution','primaryP1_islandsaudit92c_40n64'),('primary92_frontP2_h05_execution','primaryP1_front92_P2_h05')]:
+ ep=V/execution/'execution.json';e=json.loads(ep.read_text());assert e['timeout'] and e['reaped'];rows.append(dict(execution=ref(ep),plan=ref(V/execution/'plan.json'),log=e['log'],elapsed_s=e['elapsed_s'],exit_code=e['exit_code'],retained_partial_files=[ref(p) for p in sorted((V/partial).rglob('*')) if p.is_file()],complete_product_result=False,performance_credit=False))
+dump(out/'summary.json',dict(status='ACTUAL_P1_TWO_ANALYSIS_TIMEOUTS_PRESERVED_SAVE_ONLY_RECOVERY_NO_PASS',task_id='goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92',producer=ref(out/'producer.py'),candidate_reference=ref(ROOT/'cad/exports/primaryP1_gusset92a/definition.json'),rows=rows,timeout_s=420,memory_limit_bytes=4*1024**3,all_owned_timeout_children_reaped=True,finest_P2_field_available=False,original_n64_BRep_audit_complete=False,whole_system_release=False,newly_qualified_system_gate_ids=[],interpretation='Original n64 verifier and finest P2 reference incomplete; no exit-code-only or partial-field acceptance. Independent direct-scalar derivative adapter retains original thresholds and has a separate live trial; no old result overwrite. No retry of the timedout P2 solve.'))
+print('Original timeout bytes preserved; no field/geometry/mesh credit',flush=True)

@@ -1,3 +1,87 @@
+# Actual P1 ribs and two physical contact islands — cycle92, 2026-11-29 KST
+
+Starting actual HEAD `7d7685adce02cf8721da19edfe29c40f99eb7af3`. Selected `goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92`.
+ONE primary **primaryP1_gusset92a**, 102 parts: 84 product / 18 fixture, separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→Mount→fixture→external plate. Standard drive,
+M3/M5/DIN982/four disc stacks, replaceable cartridge, distal PET sliding,
+3-Finger and jamming extension retained. No Stage3 or hardware/purchase action.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json` SHA256 `15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a`.
+
+Actual CAD change: F0_TERMINAL_FRONT STEP/STL, full assembly and separate product/
+fixture CAD/BOM. 101 part STEPs unchanged. Two finite triangular ribs X32..49,
+Z-100..-91, Y±[7.5,9.7]mm join relocated guards to Uland. Added actual material
+265.452156865mm3; positive original overlap35.573921569mm3/rib.
+All102 valid single solids and nominal all-pair intersections0. Original Front
+is a subset; two X28 guard faces26mm2 and four Rail capture seats16mm2 each,
+central Back/PET through-passage preserved. Independent10 split insertion samples,
+20 fastener approach and10 nominal finite2AF shaft poses clear. These do not
+certify threads, full commercial key/handle, continuous assembly, cutter radii,
+tolerances, locking, material minima or changed Stage1. Actual STEP review:
+`product_prototype/stage12_integrated/validation/integrated/primaryP1_review92a_svg/actual_CAD_review.svg`.
+
+The finite material interval8/32 candidates reduced penetration but still FAILED
+continuous/dense gaps (-7.9203e-7/-3.4312e-8m); retained without load credit.
+Two-island solve then identifies a lower flexible Rail contact and upper actual
+captured Rail continuation contact, not two flexible-arc contacts. Local40n64:
+PET/Rail .0800921551/.0839589178m, normal .303490756N; PET/capturedRail
+.0853080289/.0891844748m, normal .291269656N. PET tip normal is exactly inactive.
+Conditional N=1.430000401N, tendon=2.343601842N.
+Independent force 1.05027778526e-12N, primitive Jacobian error
+2.2292326405e-12m, dense minimum gap -3.12250225676e-17m.
+Actual both ±Y flexible Rail sides/PET/rigid/object BRep intersections0;
+complete actual wrapped cable, factory tail, rotor/shaft and both flexible Rails
+also clear, wire valid single and volume constant. Separate32/128 mathematical
+checks pass original force/stationarity/gap tests;128 has no inherited BRep credit.
+All are reduced static references with ideal Root, rigid Terminal, typical
+materials, assumed mu.4 and hypothetical100g three-way gravity share. NOT actual
+100g grasp performance, a SOFA trial, full dynamic operation or complete102body equilibrium.
+
+Fresh actual40 conditional loads balance through Root/Motor/Mount/fixture.
+Mount wrench N/Nmm=[1.4300004014161647, 0.0, -0.3268883333333332, -1.9613300000000002, -69.86775872768015, -8.580002408496988]; direct cancellation
+error <=1.4211e-14N/Nmm. Necessary standard connector/key/compression allocations
+are feasible, axial upper loads remain unbounded without joint laws/preload.
+Running demand 0.026365521Nm; source-curve conditional
+0.337223667A / 260.973775rpm,
+NOT duty/rating/protected peak. Actual40 split Terminal finite tab allocation
+pressure1.043185640MPa / bolt4.177422244,3.161709238N independently balances all
+six resultants per half; this is not installed preload, elastic contact capacity
+or grasp wrench closure. Calibrated whole-stack installed clamp remains null;
+previous91 nonlinear field force/gap/complementarity failures stay blocking.
+
+Contact mesh64→128 individual lower/upper reactions still FAIL1% at3.7823%/2.9684%,
+despite total N/T/energy stability. 45degree continuation FAILS root/force/cable/
+gaps/corner; direct60 FAILS root/cable (9.085746mm error). Both preserved. Fullstroke
+is unqualified; do not repeat unchanged free-point angle scans.
+Actual whole Front 3D unit1N finite-face normal transfer used zero physical fixed
+DOFs, six neutral rigid gauges, assumed69GPa/.3, independent element force/energy.
+P1 old/new h2/1/.5 references suggest16–19% compliance reduction, not converged
+continuum improvement or strength. P2 h2→h1 compliance2.675% FAIL; sharp peak/
+displacement convergence also unqualified. Finest h.5 P2 times out420s with no
+complete field. Both that timeout and old64 all-gap derivative auditor timeout
+are preserved by one bounded save-only recovery; no P2 retry. Direct scalar tip
+gap adapter verifies exact value equivalence0, retains original derivative test,
+and completes the independent BOTH-Rail64 audit in215.154s. Local elastic work
+identity is never global stored-energy closure.
+
+Three setup/serialization errors and all rejected/partial sources/outputs/logs
+are preserved under `product_prototype/stage12_integrated/validation/integrated/primary_cycle92_record/failures.json`. New actual summary `product_prototype/stage12_integrated/validation/integrated/primary_cycle92_record/summary.json`.
+Newly qualified system gates0; all22 UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Changed Stage1, contact/structure mesh1%, time0.1%, coupled global energy, actual
+Root/Motor/host/Terminal joint laws, retained clamp, physical mass/selfgravity,
+source allowables, guaranteed protection/running duty and final same-revision
+3-Finger remain open. Official unchanged golden gate also returns NOT_QUALIFIED;
+its result is not transferred to P1. New SOFA runs0; no C++/SDK/env changes.
+
+36 bounded children; cumulative actual child time
+2030.106951s; timeouts2, STOP events0.
+All owned children reaped; RUNNING tasks0. Trusted source pins unchanged.
+No git add/commit/push/history rewrite/deletion/subagents/recursive worker launches.
+Supervisor saves exact bytes via runtime/goal_authorized_20261127_7/save_request92.json.
+
+Concrete NEXT `goal_primary_gusset92a_compliant_terminal_contact_and_joint93`: Keep ONE primaryP1_gusset92a102parts84product18fixture,101STEPs unchanged; finite two2.2mmY outboard triangular ribs X32..49/Z-100..-91, originalX28guards26mm2each/four16mm2Railcaptureseats/centralPETpassage remain. Preserve source-backed standard drive/fasteners/fourdiscstacks/cartridge/distalPETsliding/3Finger/jamming. Local40n64 lowerPET/Rail.080092155/.083958918m(.303490756N), upperPET/capturedRail.085308029/.089184475m(.291269656N), tipnormal exactlyinactive. Independent BOTH-Rail BRep/force/Jacobian and complete actual wire/rotor clear; N1.4300004/T2.34360184N conditional only. Mesh64to128 individual contact normals3.7823/2.9684percent FAIL1percent despite stable totals.45root/gap/cable and direct60root/cable FAIL; do not repeat unchanged angle scans. Next build material-owned contact interval/event continuation with paired virtualwork/tip reactivation and actual flexible/captured face ownership, while coupling full actual ribbedFront finite3D compliance to physical guard/cable/axle/PET/tab traction ports using existing contact/finitebody models. Unitnormal fullFront P2 h2to1 compliance2.675percent FAIL; h.5/420s incomplete, no identical retry or limit increase. New changedStage1 notch/radius/cutter/tolerance/material/locking and fullhardware/tool continuous paths unqualified. Calibrated whole-stack installed clamp remainsnull; original91 nonlinear force/gap/complementarity FAILs stay blocking. Actual Root/Motor/host jointlaws,source allowables/physicalmass/selfgravity,protectedpeak/runningduty,mesh1percent/time.1percent/globalenergy/fullsame-revision3Finger/all22 gates required;NoStage3.
+
+---
+
 # P1 real sliding passage / outward guard load path — cycle91, 2026-11-29 KST
 
 Actual starting HEAD `7ff296d3e2a9f68c010289954234d64b0c8f2c1f`. Selected `goal_primary_indicator90a_coupled_stack_compliance_and_terminal_contact91`.

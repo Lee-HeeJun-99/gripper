@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_loaded_drive92.py", line 70, in <module>
+    if __name__=='__main__':main()
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_loaded_drive92.py", line 53, in main
+    mirror=gp_Trsf();mirror.SetMirror(gp_Ax2(gp_Pnt(0,0,0),gp_Dir(0,1,0)));right=sectors(dict(n=n,state=state['state']),True)[:-1];flex=sectors(dict(n=n,state=state['state']))+right+[BRepBuilderAPI_Transform(q,mirror,True).Shape() for q in right]
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_tabs_independent80.py", line 52, in sectors
+    data,_,_=independent(np.array(row['state']),row['n']);p,a,e,U=data[0 if rail else 1];n=row['n'];h=(LR if rail else .0862)/n;shapes=[]
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_tabs_independent80.py", line 22, in independent
+    a=np.r_[0,v[j:j+n]];e=v[j+n:j+2*n]*1e-4;h=length/n;mid=(a[:-1]+a[1:])/2;d=np.diff(a)
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

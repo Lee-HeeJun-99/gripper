@@ -1,0 +1,36 @@
+{
+  "status": "ACTUAL_P1_CHANGED_TERMINAL_CAD_AND_SPLIT_INSERTION_AUDIT_NOT_RELEASE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gussetcadaudit92a/verifier.py",
+    "SHA256": "05bb4ce6cf0cb04fecfe71dd4706cc4f7d8c21aeb4a49f4e5efcc27663995a7a"
+  },
+  "checks": {
+    "hash102": true,
+    "actual_two_valid_single": true,
+    "assembly102": true,
+    "unchanged101": true,
+    "actual_guard_faces_26_each": true,
+    "opened_actual_PET_passage": true,
+    "outer_four_capture_faces_identical": true,
+    "reverse_changed_pair_intersections_clear": true,
+    "sampled_split_insertion_clear": true,
+    "original_front_subset": true,
+    "new_material_added": true
+  },
+  "rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gussetcadaudit92a/rows.json",
+    "SHA256": "38ba34b3baa09f2f66d3262b16898d3f8dcbae5c943cd24c6951ca7d9b760f27"
+  },
+  "all_original_criteria_unchanged": true,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Discretesplitinsertiononly; hardware/clamshell/tool/continuoussweeps and cutterradius/tolerances not certified.",
+    "Guardfaces26each and allfour16mm2captureseats preserved geometrically, but newloadpath/stiffness/material/mass/strength and changedStage1 unqualified.",
+    "Model retains idealRoot/rigidTerminal; no complete102bodyassemblyoperation/globalenergy or3Fingercredit."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "status": "ACTUAL_P1_FINITE_SEATED_MOUNT_LOCAL_LOADPATH_CONTRAST_NOT_RELEASE",
+  "task_id": "goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loadpath92_40n64/producer.py",
+    "SHA256": "1feca3a7ad301e4cb0ebc981695ad8bc30d4036811161c3fe2ffbf3126733d78"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_tabs_independent80.py",
+      "SHA256": "670f20fda4d22dfd503af0b796b884f48779ac00339bb3b73a45dc479e19b0fa"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_root_connector77.py",
+      "SHA256": "d7bceac2cca4f21c050562cec03c586b84da26e3190db0f32ac62754e36a31ae"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_mount_load76c.py",
+      "SHA256": "82138d453a14ca779222489a5a0ffb976459c221b4b45f4495f713c62b323413"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_loadpath85.py",
+      "SHA256": "329b710e0f3a87c3f2f06b95850e8d39e345439cace6c0594962ba4ea23aad5f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_loadpath85b.py",
+      "SHA256": "5ad34b39ee4a76c45f8990324b0ff6fcdd03485335b8e55787fb3621d0b30f62"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_anchor_contact38.py",
+      "SHA256": "8cce9f6c81ec176758eeedfb9182ee3c3489893696a8b0f3f37e78072c9668ef"
+    }
+  ],
+  "manufacturer_facts": {
+    "path": "product_prototype/stage12_integrated/models/standard_drive/batch6_sources1/reviewed.json",
+    "SHA256": "467e1bdc306f5e8c99ea30742785367564f8c6ec1a7bdf727e08289a15d63a2d"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loadpath92_40n64/ports.json",
+    "SHA256": "411447f4ad0db74272cc3b097ba461f7ebcdc0e39b0a36bcbb90f815df26e4c0"
+  },
+  "loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loadpath92_40n64/loads.json",
+    "SHA256": "5420ea5cd17f8836ccfe3946c191c530901a96b56fc3c4d24b69be34f0e642c5"
+  },
+  "checks": {
+    "all102hashes": true,
+    "actual_Root_lands": true,
+    "actual_Mount_fixture_shared_area": true,
+    "actual_Mount_fixture_shared_area_moment": true,
+    "all_local_states_independently_admissible": true,
+    "root_motor_internal_cancellation": true,
+    "necessary_cones": true,
+    "direct_all6_residuals": true,
+    "centred_mount_shear_negative_control": true
+  },
+  "rows": 1,
+  "max_running_torque_Nm": 0.026365520718906618,
+  "max_conditional_current_A": 0.3372236671235991,
+  "actual_full_product_equilibria": 0,
+  "physical_selfweight": null,
+  "physical_mass_kg": null,
+  "installed_preload_N": null,
+  "source_strength_minima": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "New independently force/geometry-admissible40degree64element localstate with bothRail sides explicitly checked. IdealRoot,rigidTerminal,typicalmoduli,mu.4 andhypotheticalequal3Finger100gshare. Not a continuousmotion interval or actual3Finger closure.",
+    "Reuse existing necessary Rootstandard signed-shear connector. Mountcompression uses exactBRep clippedsharedpatches after explicit .1mmpositivex takeup; two realkeywall commonfaces. Historicalsample30,40,-20 has nofixture and is excluded by actualabsence, not a relaxedgate. M5axialconnector remains a conditional fixedaxis model; shift/tilt/preload not resolved. These are explicit connector requirements, not physicaljoint fixation, elasticpreload, stiffness, friction or capacity.",
+    "All six N/Nmm wrenches include actual deformed cableport/objectedge and motor return; tendon internal forces/torque cancel only across wholeproduct. Unknown selfweight/inertia/host/protectedpeak remainnull.",
+    "Bolt upperforces unbounded without elastic/preload/sourceclosure; minima allocations cannot certify strength. Current/speed interpolation is conditional, not duty/thermal/bearing or guaranteed limiter proof."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "status": "ONE_ACTUAL_P1_RIBBED_LOAD_PATH_AND_TWO_CONTACT_ISLANDS",
+  "selected": "B",
+  "A": {
+    "mechanism": "Keep original rigid guard/Uland with one drifting contact, or both contact islands on flexible Rail",
+    "decision": "REJECTED",
+    "blockers": [
+      "Historical40 penetration; actual upper foot exits flexible Rail length; finite cell8/32 sampled-only candidates still penetrate between cells."
+    ]
+  },
+  "B": {
+    "mechanism": "Actual outboard triangular guard-to-Uland ribs and fixed-material interval used to locate lower flexible / upper captured physical contact islands",
+    "decision": "IMPLEMENTED_ON_SAME_PRIMARY",
+    "candidate_reference": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+      "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+    },
+    "changed_parts": [
+      "F0_TERMINAL_FRONT"
+    ],
+    "unchanged_STEPs": 101,
+    "added_volume_mm3": 265.45215686491883,
+    "physical_contact_lower64_m": [
+      0.08009215511477963,
+      0.08395891776664419
+    ],
+    "physical_contact_upper64_m": [
+      0.08530802889951439,
+      0.08918447480771186
+    ],
+    "load_adoption_scope": "Only conditional local40 static demands; complete product equilibria0."
+  },
+  "C": {
+    "mechanism": "Bond PET to Rail, freeze swivel, or replace product by an ideal test coupon",
+    "decision": "NOT_SELECTED",
+    "blockers": [
+      "Would change distal sliding/replaceable cartridge function or impose unsupported moment/fixity; does not establish required real load transfer."
+    ]
+  },
+  "externally_blocked": false,
+  "strategy_change": true,
+  "hardware_status": "NOT_MEASURED",
+  "next_physical_mechanism": "Finite actual Front compliance/contact coupling and material-owned contact event transition, not another unchanged free-point angle scan."
+}

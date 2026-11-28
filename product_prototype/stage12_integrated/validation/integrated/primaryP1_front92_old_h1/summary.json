@@ -1,0 +1,90 @@
+{
+  "status": "ACTUAL_FULL_TERMINAL_GUARD_TO_TAB_NORMAL_TRANSFER_REFERENCE",
+  "task_id": "goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/definition.json",
+    "SHA256": "73942f3f0f1f2399592f5212a483a45828a25acbd9fa7ad7e0b838acad391917"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/F0_TERMINAL_FRONT.step",
+    "SHA256": "7b1096de790fe6532427dfbad306f7fe3beb25f88256729face897a5aae06e77"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_front92_old_h1/inputs.json",
+    "SHA256": "40e6cf4b96d62b5b0b83866c247b8eb236c24839d963dbabf30bb179682e5a10"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_front92_old_h1/producer.py",
+    "SHA256": "09e8c712bff375d784004e70829c1440ec39be199244ca8a3bfa0e30cc98915c"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_front92_old_h1/ports.json",
+    "SHA256": "ede1f003e61df66e680eb93cfb9f5c85075ce1a7d89365863d9329d54a8c78ed"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_front92_old_h1/field.npz",
+    "SHA256": "c47d301fad797d596018e2d4744e714b7be519b06115d97419305415ce0d0ddb"
+  },
+  "h_mm": 1.0,
+  "nodes": 3674,
+  "tetra": 11347,
+  "source_CAD_volume_mm3": 1556.6777602271247,
+  "mesh_volume_mm3": 1560.2020080447332,
+  "K_rigid_null_error": 1.0531948646530509e-08,
+  "physical_fixed_DOF": 0,
+  "volume_integral_gauge": true,
+  "gauge_origin_mm": [
+    28.0,
+    0.0,
+    -97.5
+  ],
+  "rows": [
+    {
+      "guard_normal_N": 1,
+      "checks": {
+        "free_body_six_wrench": true,
+        "zero_gauge_reaction": true,
+        "original_force": true,
+        "independent_force": true,
+        "independent_energy": true,
+        "normal_tractions_nonnegative": true,
+        "positive_strain_energy": true
+      },
+      "port_tractions_N": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "static_energy_Nmm": 2.085961827553651e-05,
+      "independent_energy_Nmm": 2.0859618275557357e-05,
+      "normal_work_compliance_mm_N": 4.171923655107302e-05,
+      "maximum_displacement_mm": 0.00025605223002458027,
+      "max_element_vonMises_MPa": 0.9659531779979572,
+      "max_original_force_residual_N": 1.2444916211646392e-13,
+      "max_independent_force_residual_N": 1.163316947112858e-13,
+      "gauge_reaction_N": 1.8789594668783616e-15,
+      "six_wrench_residual_N_Nmm": [
+        8.534839501805891e-16,
+        0.0,
+        0.0,
+        0.0,
+        6.938893903907228e-17,
+        -2.1371793224034263e-15
+      ]
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "actual_fixture_stiffness_N_mm": null,
+  "actual_100g_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 1.4119399581104517,
+  "limitations": [
+    "Full actual Terminal Front STEP, not a coupon. Unit X-normal traction on both real26mm2 guard faces and opposing Rail-tab seats. Exact finite-face P1 pullback, no physical fixed nodes; six neutral rigid-body gauges.",
+    "Only the 1N normal branch with equal symmetric finite-face tractions is prescribed. This is a fresh structural sensitivity on actual product CAD, NOT adopted operating26 loads. Actual operating normal/tendon/gravity/preload/contact distribution not certified; rejected rod states are NOT design loads.",
+    "Assumed69GPa/.3 typical aluminum reference only; actual material and minimum allowables unknown. Unit stress/compliance is NOT strength/capacity or worst-case bound.",
+    "Actual relocated guards, U bridge and all installed gussets are included in the full STEP solid; nonlinear contact, tab strip compliance, bolt path, source minima, process/tolerance,1percent mesh and global/time/system release remain."
+  ]
+}

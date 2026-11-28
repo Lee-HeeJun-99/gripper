@@ -1,0 +1,65 @@
+{
+  "task_id": "goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/definition.json",
+    "SHA256": "73942f3f0f1f2399592f5212a483a45828a25acbd9fa7ad7e0b838acad391917"
+  },
+  "seed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flexfree91_40n32/cases.json",
+    "SHA256": "bbb87c8ca6a7188215fe59c57fde81a95ef7a1b1951b408d75bcaac5c603505a"
+  },
+  "seed_accepted": false,
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_interval92b_40c8/producer.py",
+    "SHA256": "3fc31a82168bf2695e890eedd4a7d21423eb020e3f0842bcd1887c8ef29462e6"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+      "SHA256": "9926f1673474d116615788ccac84a887550b8583c15a4c0fae2c7579b3a24832"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_slidephysics91.py",
+      "SHA256": "0be4eaf50ec6cbaf1664fecb8a09ecb3855261603d6e0608393cda1ed5ea7c39"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_material_projection81b.py",
+      "SHA256": "dabd978191d75c5b89e52d6d4f5be26186d762da176bec5eba5f8083d591ae8d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_projection_cache82.py",
+      "SHA256": "7fcbcf06a803b7e6b8ed5560913c7f3aaa40df51dd88b294cbbe308d2dfe185c"
+    }
+  ],
+  "contact_material_stations_m": [
+    0.0766375,
+    0.0779125,
+    0.0791875,
+    0.08046249999999999,
+    0.0817375,
+    0.0830125,
+    0.0842875,
+    0.0855625,
+    0.0862
+  ],
+  "cell_widths_m": [
+    0.001275,
+    0.001275,
+    0.001275,
+    0.001275,
+    0.001275,
+    0.001275,
+    0.001275,
+    0.001275,
+    0.0
+  ],
+  "mechanism": "Finite fixed-PET-material interval midpoint force collocation plus unilateral tip; paired Rail/PET gap pullback, active nonnegative resultants, density=resultant/cellwidth. No elastic penalty or artificial tie. No cell/mesh convergence credit.",
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_m": -1e-09,
+    "cable_m": 1e-09,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "assumptions": "Same actual102parts, typical moduli, idealRoot/rigidTerminal, hypothetical100g3waygravityshare/mu.4. All22 unqualified."
+}

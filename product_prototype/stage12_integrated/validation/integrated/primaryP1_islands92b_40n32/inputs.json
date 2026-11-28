@@ -1,0 +1,41 @@
+{
+  "task_id": "goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_islands92b_40n32/producer.py",
+    "SHA256": "b78952185dd692815f4c85f8a998a1988d89abfd6e4bb39b2bd0e9664f4e4138"
+  },
+  "seed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_interval92c_40c32/cases.json",
+    "SHA256": "02a8296fb26a546c210727101d90ef5470b06f4c18b84f2192ab246af69b5bdd"
+  },
+  "seed_accepted": false,
+  "mechanism": "Two free PET material contact islands seeded by the newly resolved fixed-material interval with 32 cells, rather than the old one-contact branch. Lower free PET station against actual flexible Rail arc (0..088m); upper station against actual rigid captured continuation (.088..093m) with the paired rotating-plane pullback, face normal and stationarity dg/ds=0; historical tip contact RELEASED: inactive multiplier eliminated from unknowns and identically zero, original tip inequality still checked, nonnegative normal reaction and stationarity dg/ds=0. Existing tip/corner/object/cable retained.",
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+      "SHA256": "9926f1673474d116615788ccac84a887550b8583c15a4c0fae2c7579b3a24832"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_material_projection81b.py",
+      "SHA256": "dabd978191d75c5b89e52d6d4f5be26186d762da176bec5eba5f8083d591ae8d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_projection_cache82.py",
+      "SHA256": "7fcbcf06a803b7e6b8ed5560913c7f3aaa40df51dd88b294cbbe308d2dfe185c"
+    }
+  ],
+  "command_deg": 40.0,
+  "mesh": 32,
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_m": -1e-09,
+    "cable_m": 1e-09,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "physical_assumptions": "Same typicalmoduli/idealRoot/rigidTerminal/hypothetical100g3waygravityshare/mu.4. No full102body or globalenergy claim."
+}

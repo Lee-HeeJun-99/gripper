@@ -1,0 +1,31 @@
+{
+  "errors": [
+    {
+      "type": "error",
+      "message": "Selected model is at capacity. Please try a different model."
+    },
+    {
+      "type": "turn.failed",
+      "error": {
+        "message": "Selected model is at capacity. Please try a different model."
+      }
+    }
+  ],
+  "log": {
+    "path": "product_prototype/stage12_integrated/runtime/goal_authorized_20261127_7/run75.jsonl",
+    "SHA256": "bdb968e4e01db857614a5cd11f606be3aa6e2d399951ca0feaeac83debdfedf1"
+  },
+  "stderr": {
+    "path": "product_prototype/stage12_integrated/runtime/goal_authorized_20261127_7/run75.stderr",
+    "SHA256": "ca217edc1fac5ea621d8124dffd19488f83a36662bfcac755c5e5781797e92b5"
+  },
+  "classification": "MODEL_CAPACITY_SERVICE_ERROR",
+  "quota_limit_observed": false,
+  "context_limit_observed": false,
+  "inference": "Capacity was reported; transient recovery must be established by a real resumed worker, not inferred from login.",
+  "unavailable_execution_records": [
+    "primary75_boltcontact_execution",
+    "primary75_threadaudit_execution"
+  ],
+  "missing_record_policy": "Interrupted or unrecorded completion; no fabricated exit code, timeout or PASS. Preserve partial producers/logs."
+}

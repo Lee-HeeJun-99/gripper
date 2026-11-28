@@ -1,5 +1,28 @@
 # Goal-driven product continuation — latest user instruction
 
+## Operator priority reset — 2026-11-28, after capacity interruption
+
+Read CURRENT_CANDIDATE/NEXT_TASK and reports/PRODUCT_ENGINEERING_RESET76.md.
+Do NOT continue microscopic keeper/thread/pin contact simply because the old
+task was next. First examine removing angle-matched custom keepers using
+source-backed standard locknuts/captive nuts/positive root shoulders and a
+justified bolt connector, then implement the chosen finite CAD and assembly.
+No substitute for a required physical function without equivalence evidence.
+Product and test fixture MUST have separate CAD/BOM/mass/result ledgers.
+BENCH_SUPPORT currently mixes both; inventory separation alone is NOT a
+manufacturable split or permission to impose arbitrary fixed nodes. Design
+a real product Mount/fixture interface and justify its stiffness/load bound.
+Keep product compact rather than tripling the external bench into a Palm.
+Use actual fullstroke/contact demand, motor current/speed/duty, protected peak
+and structural margin before more local contact or mesh-only refinements.
+Root, operating load/drive and overload are independent system tracks; do not
+spend every cycle on keepers. Standard supplier ratings/engineering bounds
+and verified connectors are preferred where their assumptions are satisfied.
+No new general solver; no transfer of partial/coupon PASS to22system gates.
+Preserve1% mesh/.1% time requirements WHERE numerical verification applies.
+Capacity errors are not permission to change accounts/billing/models or retry
+forever; unchanged manager safely pauses if service failure persists.
+
 There is no fixed total session/time completion limit. This does NOT authorize
 unbounded paid API spending, account-limit bypass, worker authority changes or
 physics shortcuts. Existing global account/service/resource limits may pause

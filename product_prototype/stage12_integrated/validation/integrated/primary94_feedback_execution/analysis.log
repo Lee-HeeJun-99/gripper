@@ -1,0 +1,28 @@
+{"iteration": 0, "solver_success": true, "solver_message": "The solution converged.", "force_N": 2.5622779199279236e-15, "normal_N": 1.4300004014159287, "tendon_N": 2.343601841679974, "coefficients_N": [1.0009687239620857, 1.0722960151790528, 2.3039989902537346, 0.42902009887130055, 0.5994842383658163, 0.16603849514760075], "shift_used_m": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "shift_QP_m": [[-3.5150788655927506e-06, 5.664455250421611e-06], [-9.318953819920023e-07, 1.337346956422716e-06], [7.437692450262699e-07, 4.512642101168393e-07]], "feedback_error_m": 5.664455250421611e-06, "QP_iterations": 14100, "QP_status": "solved", "QP_min_gap_mm": -5.963111948670274e-19, "QP_all12_rigid_error": 2.6645352591003757e-15}
+{"iteration": 1, "solver_success": true, "solver_message": "The solution converged.", "force_N": 2.915688208407156e-14, "normal_N": 1.4298613224017762, "tendon_N": 2.343221281081761, "coefficients_N": [1.0009283824827633, 1.0721481972705267, 2.3036033003134326, 0.4290662033993262, 0.6001023647278704, 0.1661129590529296], "shift_used_m": [[-3.5150788655927506e-06, 5.664455250421611e-06], [-9.318953819920023e-07, 1.337346956422716e-06], [7.437692450262699e-07, 4.512642101168393e-07]], "shift_QP_m": [[-3.51358778522189e-06, 5.661782605457303e-06], [-9.317551552054038e-07, 1.336588165370359e-06], [7.429410573492072e-07, 4.510862955934571e-07]], "feedback_error_m": 2.6726449643083307e-09, "QP_iterations": 8075, "QP_status": "solved", "QP_min_gap_mm": -4.472333961502706e-19, "QP_all12_rigid_error": 5.329070518200751e-15}
+{"iteration": 2, "solver_success": true, "solver_message": "The solution converged.", "force_N": 3.639924513430301e-15, "normal_N": 1.4298613591698353, "tendon_N": 2.3432214155245132, "coefficients_N": [1.0009283797586228, 1.0721482488491183, 2.3036034445956686, 0.4290661629861683, 0.6001017396459921, 0.1661128825660007], "shift_used_m": [[-3.51358778522189e-06, 5.661782605457303e-06], [-9.317551552054038e-07, 1.336588165370359e-06], [7.429410573492072e-07, 4.510862955934571e-07]], "shift_QP_m": [[-3.5135888060973816e-06, 5.661784517444948e-06], [-9.317551729649547e-07, 1.3365887519456413e-06], [7.42941756843806e-07, 4.510864160755924e-07]], "feedback_error_m": 1.9119876453369358e-12, "QP_iterations": 17925, "QP_status": "solved", "QP_min_gap_mm": -7.792703114739563e-19, "QP_all12_rigid_error": 5.329070518200751e-15}
+{"iteration": 3, "solver_success": true, "solver_message": "The solution converged.", "force_N": 4.543728267301775e-15, "normal_N": 1.4298613591510974, "tendon_N": 2.343221415440549, "coefficients_N": [1.0009283797659398, 1.0721482488172978, 2.303603444504119, 0.4290661630191408, 0.6001017401671427, 0.16611288262984666], "shift_used_m": [[-3.5135888060973816e-06, 5.661784517444948e-06], [-9.317551729649547e-07, 1.3365887519456413e-06], [7.42941756843806e-07, 4.510864160755924e-07]], "shift_QP_m": [[-3.513588805301441e-06, 5.661784515940622e-06], [-9.317551729640861e-07, 1.3365887514771845e-06], [7.429417562763475e-07, 4.510864159818912e-07]], "feedback_error_m": 1.5043262791589011e-15, "QP_iterations": 6175, "QP_status": "solved", "QP_min_gap_mm": -2.0599841277224584e-18, "QP_all12_rigid_error": 3.1086244689504383e-15}
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_feedback94.py", line 54, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_feedback94.py", line 51, in main
+    state=dict(old);state.update(state=z[:4*n].tolist(),normal_N=float(z[4*n]),tension_N=float(z[4*n+1]),corner_force_local_XZ_N=z[4*n+2:4*n+4].tolist(),corner_station_m=float(z[4*n+4]*m.LP),secondary_contact_normal_N=float(z[4*n+5]),secondary_contact_station_m=float(z[4*n+6]*m.LP),additional_contact_normal_N=float(z[4*n+7]),additional_contact_station_m=float(z[4*n+8]*m.LP),port_shift_XZ_m=shift.tolist(),conditional_active_branch_accepted=False,conditional_three_port_feedback_checks=checks);dump(out/'cases.json',[state])
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 429, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

@@ -1,0 +1,90 @@
+{
+  "status": "ACTUAL_P1_FRESH_COUPLED_RODENERGY_AND32_64_128_LEDGER_ALL22_UNQUALIFIED",
+  "task_id": "goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_ledger94/producer.py",
+    "SHA256": "1b7f1f11ee4adefd7ee7560ba86a7a89177e8a2aa053f7e5919688e611a232d0"
+  },
+  "fresh_cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_ledger94/fresh_cases.json",
+    "SHA256": "2a6dd465f56e81f3f5833e5b4241298dd32c63e2be305ed8250167e8095f9bda"
+  },
+  "convergence": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_ledger94/convergence.json",
+    "SHA256": "44df1d1448617557c9b003559bb2faa9c04db235e6d6985e9765891a410f3ec5"
+  },
+  "metadata_corrections": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_ledger94/metadata_corrections.json",
+    "SHA256": "76be00ceaa8ce02021627ff90ca86045f47c929f2b5935b6bc4e353400658932"
+  },
+  "mesh_pairs": [
+    {
+      "meshes": [
+        32,
+        64
+      ],
+      "relative": {
+        "normal_N": 0.0013992614115232048,
+        "tension_N": 0.0009286299442419455,
+        "rod_stored_energy_J": 0.001261560548434679
+      },
+      "absolute_motion_m": {
+        "port_shift_XZ_m": 1.796304239143855e-08,
+        "actual_shifted_axle_XZ_m": 3.341979076192103e-06,
+        "rail_tip_XZ_m": 7.140042113551459e-06
+      },
+      "scalar_demands_energy_below1percent": true,
+      "whole_system_mesh_pass": false,
+      "reason": "Only rodmesh varied; actual Terminalcontactmesh1percentFAIL remains, finitefootprint/moment/fullstroke remain. Adjacent-only results cannot override base-to-quarter."
+    },
+    {
+      "meshes": [
+        64,
+        128
+      ],
+      "relative": {
+        "normal_N": 0.0003118994843726809,
+        "tension_N": 0.00014794421293107474,
+        "rod_stored_energy_J": 0.00027745347356604227
+      },
+      "absolute_motion_m": {
+        "port_shift_XZ_m": 8.979413266018327e-10,
+        "actual_shifted_axle_XZ_m": 2.031386960782422e-06,
+        "rail_tip_XZ_m": 4.343029551122368e-06
+      },
+      "scalar_demands_energy_below1percent": true,
+      "whole_system_mesh_pass": false,
+      "reason": "Only rodmesh varied; actual Terminalcontactmesh1percentFAIL remains, finitefootprint/moment/fullstroke remain. Adjacent-only results cannot override base-to-quarter."
+    },
+    {
+      "meshes": [
+        32,
+        128
+      ],
+      "relative": {
+        "normal_N": 0.0017115973248086425,
+        "tension_N": 0.0010767115425992255,
+        "rod_stored_energy_J": 0.0015393640463569984
+      },
+      "absolute_motion_m": {
+        "port_shift_XZ_m": 1.7138276115616344e-08,
+        "actual_shifted_axle_XZ_m": 5.373366036974525e-06,
+        "rail_tip_XZ_m": 1.1483071664673827e-05
+      },
+      "scalar_demands_energy_below1percent": true,
+      "whole_system_mesh_pass": false,
+      "reason": "Only rodmesh varied; actual Terminalcontactmesh1percentFAIL remains, finitefootprint/moment/fullstroke remain. Adjacent-only results cannot override base-to-quarter."
+    }
+  ],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "Currentrodenergy recomputed; no seedenergy transferred. Scalar rod comparison does not qualify Terminal contact or original fullsystem spatialconvergence.",
+    "Three averagedports do not resolve local finite contacttrace/taperedfootprint/moment. Globalenergy/dt/duty/fullstroke/physicalmass/sourceallowables/clamp/final3Finger and all22 remain unqualified."
+  ]
+}

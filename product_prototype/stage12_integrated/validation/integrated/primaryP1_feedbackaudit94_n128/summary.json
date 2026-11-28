@@ -1,0 +1,150 @@
+{
+  "status": "ACTUAL_P1_COUPLED_FIELD_INDEPENDENT_FORCE_WORK_PASS_FINITE_CONTACT_WRENCH_FAIL",
+  "task_id": "goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94_n128/summary.json",
+    "SHA256": "8921e9f1b9fcbecfaae5506c0c3674a0db9782db079de41e944d83e92821485c"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedbackaudit94_n128/verifier.py",
+    "SHA256": "2655a25cd9958aaaf02c63e5385ad315dbaa93bca66868c1087b7ce0f8d134d7"
+  },
+  "operator_provenance": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93d_ports_h1/operator_provenance.json",
+    "SHA256": "69c6b3eaa8a64854461ca0a3d6563415977faced367b70f0f39acf96ac1038d6"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedbackaudit94_n128/field.npz",
+    "SHA256": "52817872e4a2c7c291249906befcdfbd14e256bf67bf0708874d952a2dd3fb5c"
+  },
+  "checks": {
+    "independent_original_element_force": true,
+    "independent_local_elastic_bolt_work": true,
+    "all12_reference_force_moments": true,
+    "all_nominal_contact_gaps": true,
+    "independent_contact_gap_reconstruction": true,
+    "independent_work_conjugate_port_reconstruction": true,
+    "positive_deformed_elements": true,
+    "negative_control_stale_loads": true,
+    "negative_control_omit_PET": true
+  },
+  "finite_physical_checks": {
+    "finite_deformed_all_body_wrenches": false,
+    "finite_contact_mean_translation_exact": false,
+    "actual_tapered_PET_pressure_footprint_updated": false,
+    "original_mesh1percent_qualified": false,
+    "whole102body_equilibrium": false
+  },
+  "independent_force_N": 7.636348151041084e-13,
+  "independent_energy_error_Nmm": 4.497270611469872e-16,
+  "static_terminal_elastic_energy_Nmm": 0.002285758072031019,
+  "conditional_bolt_energy_Nmm": 8.834188612239368e-05,
+  "external_halfwork_Nmm": 0.0023740999581538624,
+  "independent_contact_gap_error_mm": 8.559776151773058e-17,
+  "independent_port_work_error_mm": 2.417770844642675e-17,
+  "reference_wrenches_N_Nmm": [
+    [
+      -2.581268532253489e-15,
+      2.2896904047310677e-17,
+      -8.951173136040325e-16,
+      -7.41073868937292e-15,
+      -2.398081733190338e-14,
+      3.3806291099836017e-14
+    ],
+    [
+      -1.5845652392298847e-16,
+      0.0,
+      0.0,
+      0.0,
+      9.933244582194497e-17,
+      6.6082697088768234e-15
+    ]
+  ],
+  "finite_deformed_wrenches_N_Nmm": [
+    [
+      -2.581268532253489e-15,
+      2.2896904047310677e-17,
+      -8.951173136040325e-16,
+      -8.016454639742099e-06,
+      0.0007521964855336516,
+      -1.8135176542616316e-05
+    ],
+    [
+      -1.5845652392298847e-16,
+      0.0,
+      0.0,
+      0.0,
+      0.0011892197848317868,
+      2.1067519486290537e-06
+    ]
+  ],
+  "max_finite_deformed_wrench_N_Nmm": 0.0011892197848317868,
+  "actual_edge_displacement_traces": [
+    {
+      "port": "guard",
+      "loaded_nodes": 6,
+      "mean_XZ_mm": [
+        -0.0035127335698841317,
+        0.005660959749707113
+      ],
+      "minimum_XZ_mm": [
+        -0.003519985889824757,
+        0.00565379513133299
+      ],
+      "maximum_XZ_mm": [
+        -0.003505888092275163,
+        0.005669117649646223
+      ],
+      "max_local_departure_from_mean_mm": 8.1578999391093e-06,
+      "all_nodes_equal_mean_below1e9m": false
+    },
+    {
+      "port": "PET",
+      "loaded_nodes": 6,
+      "mean_XZ_mm": [
+        0.0007438396976200728,
+        0.00045096236370981645
+      ],
+      "minimum_XZ_mm": [
+        0.0007017713906408423,
+        0.0004461535788212996
+      ],
+      "maximum_XZ_mm": [
+        0.0007836202281584792,
+        0.0004550341711890896
+      ],
+      "max_local_departure_from_mean_mm": 4.206830697923048e-05,
+      "all_nodes_equal_mean_below1e9m": false
+    }
+  ],
+  "actual_PET_material_footprint": {
+    "original_half_width_mm": 7.199765380569066,
+    "updated_half_width_mm": 7.200308959466597,
+    "boundary_shift_mm": 0.000543578897531205,
+    "actual_new_two_edge_length_mm": 3.0006179189331945,
+    "frozen_operator_two_edge_length_mm": 2.999530761138132,
+    "operator_footprint_reintegrated": false
+  },
+  "conditional_bolt_N": [
+    3.4112393929129454,
+    3.4056948879620896
+  ],
+  "minimum_deformed_det_ratio": [
+    0.9999189762903982,
+    0.9999867028578283
+  ],
+  "physical_fixed_DOF": 0,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 0.31574476696550846,
+  "limitations": [
+    "Independent actualwholeFrontBack elementforces and load/contact/bolt pullbacks under freshly coupled rod forces. Not ideal coupon. Typicalmaterials and nominallinearcontact assumptions retained.",
+    "All finite contact edges require displacement/contact interpolation and material footprint update; work-conjugate mean ports do not guarantee these inequalities. Finite-deformed moments FAIL separately even when nominalforce/work pass. No compensating force or tolerance change.",
+    "All22 mesh/time/source/preload/physicalmass/globalenergy/fullstroke/final3Finger remain unqualified."
+  ]
+}

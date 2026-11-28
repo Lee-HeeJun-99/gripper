@@ -1,0 +1,79 @@
+{
+  "status": "ACTUAL_P1_ROTATING_THREE_PORT_ROD_TERMINAL_FEEDBACK_CONDITIONAL_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/producer.py",
+    "SHA256": "a9bc8fdc413e739de29ddfc1129e324ee23fab9e4f35ee3f1d17de4987892ed2"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/inputs.json",
+    "SHA256": "91bcf169592bb101b31217be272ef302a17e157b30291b4b8dceda30eecc0a8c"
+  },
+  "iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/iterations.json",
+    "SHA256": "0430144d7c464bd6c26732cb0b6627fb8d8c2928318c54b29fb7bf7d3b93178b"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/coupled_state.npz",
+    "SHA256": "620746f6e9688491bbad8f8f33f1a99ea1322a0c16f3578bfb5b0970581073f3"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/cases.json",
+    "SHA256": "805c39926cbddb3df81ad679a160d9cb27d0977b6ce83e4327ff507783329007"
+  },
+  "checks": {
+    "rod_solver": true,
+    "rod_force": true,
+    "updated_object_gap": true,
+    "updated_cable": true,
+    "updated_corner": true,
+    "feedback": true,
+    "rotating_primitive_jacobian": true,
+    "QP_rigid_force": true,
+    "QP_gap": true,
+    "QP_nonnegative": true,
+    "QP_complementarity": true,
+    "nonnegative_rod": true,
+    "material_contact_stationarity": true,
+    "contact_domains": true,
+    "original_dense_gaps": true,
+    "tip_inactive_gap": true
+  },
+  "conditional_feedback_checks_pass": true,
+  "force_N": 4.543728267301775e-15,
+  "normal_N": 1.4298613591510974,
+  "tendon_N": 2.343221415440549,
+  "updated_object_gap_m": 1.734723475976807e-17,
+  "updated_cable_error_m": 1.3877787807814457e-17,
+  "updated_corner_error_m": 1.9444329518492108e-17,
+  "feedback_error_m": 1.5043262791589011e-15,
+  "primitive_jacobian_error_m": 1.4345249597577658e-11,
+  "original_dense_gap_m": 0.0,
+  "worst_dense_witness": [
+    "interface",
+    0.0
+  ],
+  "tip_inactive_gap_m": 8.881973086595323e-08,
+  "finite_shifted_external_port_moment_Nmm": -0.006607657506823976,
+  "finite_shifted_external_moment_below1e8": false,
+  "conditional_reference_bolt_N": [
+    3.4134900400977406,
+    3.4080164532709643
+  ],
+  "physical_fixed_DOF": 0,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "actual_CAD_changed": [],
+  "elapsed_s": 50.16929779900238,
+  "limitations": [
+    "Same actual102partP1 verified. Frozen pressure shape/nominal planar smallstrain contact, typicalmaterial,zero preload/assumedbolt law and idealRoot/rigidcapturedRail. Not full finite contact, capacity or102body equilibrium.",
+    "All physical external portforces and rotation pullbacks updated every feedback step; finite shifted moment separately reported, never cancelled by correction force. Contact reactions remain nominal material traces.",
+    "Deformed capturedRail surface and taperedPET shifted material footprint not yet transferred; original dense inequalities alone are not a deformed-surface audit. Strict1mmoverlay extra1 and originalmesh1percentFAIL retained.",
+    "Conditional100g3way/mu.4; no physicalmass/selfgravity,retainedclamp/sourceallowables/protectedpeak/duty/fullstroke/time/globalenergy/final3Finger/all22 qualification."
+  ]
+}

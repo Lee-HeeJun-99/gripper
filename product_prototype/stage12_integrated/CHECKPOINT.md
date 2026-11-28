@@ -1,3 +1,76 @@
+# Actual P1 nonlinear rod/Terminal feedback — cycle94, 2026-11-29 KST
+
+Starting actual HEAD `b50aad705a042916c8c5639f7d9b323b857ac978`. Selected `goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94`.
+ONE primary **primaryP1_gusset92a**,102parts:84product/18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate.
+Standarddrive/fasteners/discstacks/cartridge/distalPETsliding/3Finger/jamming retained.
+Actual design CAD changed: **none**; all102partSTEP hashes preserved. Actual new loaded
+cable CAD: `product_prototype/stage12_integrated/validation/integrated/primaryP1_drive94/WIRE_40.0.step` and STL,24.3564094745mm3,
+validsingle;27exactwire/rotorcomparisons clear against statednominalenvelopes.
+Front/Back local FEM deformation is NOT represented by the rigid BRep pose screen.
+102validsingle nominalsolids/fullassembly and270exactpaircomparisons clear.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json` SHA256`15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a`.
+
+Implemented the EXISTING nonlinearrod/contactQP feedback with rotating work-conjugate
+Guard/axle/PETports and **all6fresh physical forcecomponents**, including movedgravityguard
+and cablemoment arms. SameactualwholeFrontBackcontact/bolt/pressureloadpath retained.
+At64elements40degrees fourfeedbacksteps reduce shift mismatch5.664455µm→
+1.50432627916e-15m. N=1.42986135915N,T=2.34322141544N;
+rodforceresidual4.5437282673e-15N, object/cable/corner errors~2e-17m,
+independentrotatingprimitiveJacobianerror1.43452495976e-11m.
+Contacttip remainsinactive withgap8.8819730866e-08m. Fresh32/64/128
+nonlinear solves pass all original localbranchforce/gap/cable/cone/domain tests **within
+this conditional meanport model**. This is not6DOFwrenchclosure or actualproductrelease.
+
+Independent ORIGINAL wholeFrontBack elements/actualcontact/boltloads under freshforces:
+force7.42413075461e-13N, localelastic+boltworkerror
+4.51461784623e-16Nmm. Negativecontrols rejectstaleexternal
+loads/omittedPET. Fine128rod forcefield independently verified too.
+Onlyrodmesh scalar32→128 relativeN.1711597%,T.1076712%,rodenergy.1539364%.
+Absoluteaxle/Railtip differences5.37337/11.4831µm retained. These are NOT wholemesh
+PASS: Terminalcontactmesh original1% FAIL and1mmstrictsetextra1 remain unchanged.
+No dt/time/globalenergy claim; freshrodenergy recomputed, no seedenergy transferred.
+
+**Physical failures remain blocking.** LoadedPET edge displacements differ from mean
+by42.0300nm,guard8.16203nm. Updatedmaterialstation changes PET halfwidth from
+7.199765381 to7.199579958mm; frozenoperator footprint not reintegrated.
+Averagedportclosure therefore does not establish completefinitecontact inequalities.
+ActualFE finite-deformed wrench residual0.00118889444746Nmm
+FAIL; shiftedexternalportmoment-0.00660765750682Nmm
+separately FAIL, not the same residual and not arbitrarily compensated.
+Typical69GPa/.3/boltcore2.386mm/E200GPa/leff6.8mm/zero preload/idealRoot/rigidRailcut
+remain conditional assumptions. No calibratedclamp/headnutthread/bearingcapacity.
+
+Fresh40drive screen: drumtorque.02636124092Nm,typicalinterpolatedcurrent.33718516A,
+availablerpm260.98173,routeStroke14.98137478mm; assumed1secondmean12.71659rpm.
+No guaranteedmotorcurve/thermalduty or installedlimiter. Existing160..240mV comparator
+and general.4Aguidance implyR>=.6ohm andR<=.47451673ohm: incompatibleevenzerotolerance.
+No nominalresistor/PWM/stalltorque relabelled asprotectedpeak.
+
+First94a converged but boolserialization failed; originalsource/log/partialcases/npz
+preserved, new94b correctsserializationonly. Originalcase dictionaries inheritedsome
+seedenergy/checkfields; fresh normalizedledger recomputescurrentgeometry/rodenergy,
+and explicitly denies those inheritedfields currentmeasurementcredit. Cableproducer
+legacytext says32elements; actualinput/sectorloops are64, documentedmetadatafailure,
+not32meshcredit. All failures/historicalraw remainimmutable.
+New summary `product_prototype/stage12_integrated/validation/integrated/primary_cycle94_record/summary.json`; failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle94_record/failures.json`;
+fresh states `product_prototype/stage12_integrated/validation/integrated/primaryP1_ledger94/fresh_cases.json`.
+
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Sourceallowables/materialminima/retainedclamp/mass/selfgravity/RootMotorhost/
+protectedpeak/duty/fullstroke/changedStage1/mesh/time/globalenergy/finalsame-revision
+3Finger remainrequired. Officialunchangedgoldenaudit againINTEGRATED_NOT_QUALIFIED.
+No Stage3,hardware/purchase/provider/SDK/C++/manager/security/gatechanges.
+
+11 bounded4GiB/420s children; cumulativeactualchildtime390.761711s;
+timeouts0,STOPevents0; allownedchildrenreaped, RUNNINGtasks0. Sourcepinsunchanged.
+No gitadd/commit/push/historyrewrite/deletion/subagents/recursivelaunches.
+Supervisor alone saves exactbytes via runtime/goal_authorized_20261127_7/save_request94.json.
+
+Concrete NEXT `goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95`: Continue ONE primaryP1_gusset92a102parts84product18fixture with source-backed drive/standardparts/cartridge/distalPETsliding/3Finger/jamming preserved. Use fresh primaryP1_ledger94/fresh_cases.json and primaryP1_feedbackaudit94/field.npz, not inherited seed energy/checks. At40 degrees rod/three-mean-port feedback now converges with ALL external force coefficients and rotation Jacobians updated; do not repeat rigidrod or averagedport correction as a new mechanism. Replace frozen PET/guard edge pressure footprints with material-owned finite edge contact modes from actual Front mesh/STEP and current tapered PET station/width. Reintegrate physical nodal loads, add reciprocal surface displacement/contact trace coupling to existing rod/contact KKT including finite rotating moment terms, and check each active local inequality/contact transition instead of only a mean. At n64 PET trace departs mean42.0300nm/guard8.16203nm; updatedPET halfwidth7.199579958mm differs old7.199765381mm. Nominal FEM force7.42413e-13N/localwork passes but finite-deformed moment.00118889445Nmm FAIL; no arbitrary correctionforce. Keep all10 Railcontactfaces/full8mm2splitoverlay/positiveactualbore/conicalhead/hexnutload paths and actual102body hashes guarded. Nominal1mmstrictsetextra1 and Terminalmeshenergy/motion/rightboltFAIL1percent remain; before blind finerP1 use source-backed finite edge/seat lands/radii and existing higherorder/contacttrace FEM where actual design warrants, with new actualCAD/assembly validation if geometry changes. Rod32/64/128 scalarloads/energy comparisons alone are not wholemesh1percent/time.1percent/globalenergy certification. Fresh40conditional drumtorque.02636124Nm/current.337185A, comparatorresistor boundsR>=.6 andR<=.474517ohm incompatible evenzero tolerance; protectedpeak/duty/fullstroke still unqualified. Retainedclamp/materialminima/sourceallowables/physicalmass/selfgravity/RootMotorhostlaws/changedStage1/final3Finger/all22 remain required. No Stage3.
+
+---
+
 # Actual P1 full split-Terminal contact and work-conjugate ports — cycle93, 2026-11-29 KST
 
 Starting actual HEAD `c0dcc082b597af1f9c4d0670655e7268d1468efa`. Selected `goal_primary_gusset92a_compliant_terminal_contact_and_joint93`.

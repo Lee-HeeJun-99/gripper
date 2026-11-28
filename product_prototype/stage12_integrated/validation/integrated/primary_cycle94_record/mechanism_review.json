@@ -1,0 +1,36 @@
+{
+  "status": "ACTUAL_P1_ROTATING_PORT_FEEDBACK_AND_FINITE_SURFACE_STRATEGY_REVIEW",
+  "task_id": "goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "A": {
+    "mechanism": "Reuse old rigid Terminal or update only constraint values with stale force and rotation",
+    "decision": "REJECTED",
+    "negative_control": true,
+    "reason": "Updatedactual40 forces differ; gravityguard and axle moment arms move. Oldrigid equilibrium not a coupled result."
+  },
+  "B": {
+    "mechanism": "Existing nonlinear rod and wholeFrontBack unilateral contact QP with rotating work-conjugate ports and fresh6force coefficients",
+    "decision": "IMPLEMENTED_AND_INDEPENDENTLY_VERIFIED_CONDITIONALLY",
+    "result": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedback94b/summary.json",
+      "SHA256": "6a42c9f7ad387f24248761cd32fd94ff37f8a2c6cab340bf9109f07e65aa3e55"
+    },
+    "independent_actual_field": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_feedbackaudit94/summary.json",
+      "SHA256": "a84f36b25bb42b95f9ab9651bb0dcb907f4f21fe65d85eb891973707c69acd2c"
+    },
+    "limitations": "Conditional nominal smallstrain Terminalcontact/typicalmaterials/zero preload, not realfinitecontact or productcapacity."
+  },
+  "C": {
+    "mechanism": "Material-owned actual finite-edge pressure/trace modes and updated tapered PET footprint; finite rotating load moments; physical land/radius if sharp geometry cannot converge",
+    "decision": "SELECTED_NEXT_PHYSICAL_MECHANISM",
+    "reason": "Freshfield proves localtrace variation and footprint migration; finite-deformedwrench still FAIL. Extra meanport iterations cannot fix this.",
+    "next_task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95"
+  },
+  "externally_blocked": false,
+  "strategy_change": true,
+  "next_mechanism": "Continue ONE primaryP1_gusset92a102parts84product18fixture with source-backed drive/standardparts/cartridge/distalPETsliding/3Finger/jamming preserved. Use fresh primaryP1_ledger94/fresh_cases.json and primaryP1_feedbackaudit94/field.npz, not inherited seed energy/checks. At40 degrees rod/three-mean-port feedback now converges with ALL external force coefficients and rotation Jacobians updated; do not repeat rigidrod or averagedport correction as a new mechanism. Replace frozen PET/guard edge pressure footprints with material-owned finite edge contact modes from actual Front mesh/STEP and current tapered PET station/width. Reintegrate physical nodal loads, add reciprocal surface displacement/contact trace coupling to existing rod/contact KKT including finite rotating moment terms, and check each active local inequality/contact transition instead of only a mean. At n64 PET trace departs mean42.0300nm/guard8.16203nm; updatedPET halfwidth7.199579958mm differs old7.199765381mm. Nominal FEM force7.42413e-13N/localwork passes but finite-deformed moment.00118889445Nmm FAIL; no arbitrary correctionforce. Keep all10 Railcontactfaces/full8mm2splitoverlay/positiveactualbore/conicalhead/hexnutload paths and actual102body hashes guarded. Nominal1mmstrictsetextra1 and Terminalmeshenergy/motion/rightboltFAIL1percent remain; before blind finerP1 use source-backed finite edge/seat lands/radii and existing higherorder/contacttrace FEM where actual design warrants, with new actualCAD/assembly validation if geometry changes. Rod32/64/128 scalarloads/energy comparisons alone are not wholemesh1percent/time.1percent/globalenergy certification. Fresh40conditional drumtorque.02636124Nm/current.337185A, comparatorresistor boundsR>=.6 andR<=.474517ohm incompatible evenzero tolerance; protectedpeak/duty/fullstroke still unqualified. Retainedclamp/materialminima/sourceallowables/physicalmass/selfgravity/RootMotorhostlaws/changedStage1/final3Finger/all22 remain required. No Stage3."
+}

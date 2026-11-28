@@ -1,3 +1,69 @@
+# Actual P1 free-swivel gravity, contact release and finite wire outlet — cycle102
+
+Starting actual HEAD `4a0d166eabceff6022ec4df5f381ad7fe59aaf09`. Selected `goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102`.
+ONE primary **primaryP1_relief97a**,102parts/84product/18fixture remains separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate preserved;
+source-backed standard drive/fasteners,cartridge/PET distal sliding/3Finger/jamming retained.
+Nominal manufacturing CAD changed: **NONE**. ACTUAL_PRODUCT_VALIDATION.
+Actual NEW CAD: 28 loaded shaft/Terminal/object/wire/tiltedcarrier STEP+STL files;
+exact paths/hashes in `validation/integrated/primary_cycle102_record/summary.json`.
+These are actual solved/contrast poses, not newmanufacturingdesign or integratedrelease.
+Candidate definition SHA256 `4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0`.
+
+Free independent swivel angle now replaces imposed cablealignment. Actual16mmnippleexit
+and drumtangent/freecablelength are coupled to prior nonlinearrod/materialcontacts.
+Swivel/sleeve/axle/spacers use actualSTEP conditionalmaterialmass and gravity pullback,
+plus priorninepart distributedgravity; not physicalmaterialcertification/fullproductselfweight.
+At40degrees T=2.544032803889N/N=1.488287140678N.
+Cable/gravity My=0.000392571009138/-0.000392571009142Nm,
+residual-3.71968e-15Nm, wireaxis misalignment0.00964455663164rad.
+Three distinct nested100/10/20micrometre seatingdirections follow cumulativegravity+cableforce.
+No friction/residualcountertorque or arbitrary force invented.
+Independentcomplexstep force3.52072e-13N,
+gravitypullbackerror2.11555e-17, freeanglepotential residual
+3.72501e-15Nm; dropgravity negativecontrol rejects.
+40actualdiscrete moving/fixed/PET/Rail/object BRep and fullwire/rotor checks pass locally.
+
+Initial30secondaryactive branch FAILS solver/force/nonnegative (force1.64793431N,
+secondarynormal-.17141265N); originalraw/exit2 preserved. ExactsecondaryRELEASE
+then passes same localforce/gap/nonnegative and ALLdenseRailinequalities; physical
+inactive reaction exactly0. Its independentCAD and wirechecks are recorded separately.
+50secondaryactive localrod/independentparallelaxisBRep pass. But actual COMPLETEwire
+intersects F0_TIP_FACTORY_NIPPLE **2.9623755422076927e-8mm3 > unchanged1e-8**:
+wire50 exit2 preserved. BRep audit excludeswire and cannot override this failure.
+No30→40→50continuousbranch/CCD/fullstroke certification from isolatedposes.
+
+FiniteYvectornormal contrast uses actual twoFrontlands and sleeve/swivel spans,
+12free radialtranslation/twoaxialtilt variables, actualgravity/cablefirstmoments.
+Zero-tilt firstmoment incompatible up to.002652790740Nmm. Frozenrod normalcontrast
+closes and gives maxslope~5.151024e-6; it is NOT coupledrod/contactforceequilibrium.
+New exact tiltedcarrier/Terminal solids FAIL6Front-to-axle/spacer/sleeve/nut
+interferences1.414392126e-6..1.757049957e-5mm3 (exit2 preserved). The reduced
+endpointcenterline constraints omit actual finiteaxialfaces/shoulders. These are NOT
+physicaltiltassemblyPASS. Allrawrigidintersections are recorded;
+deformedPET/Rail/object/wire are explicitly absent from that tiltedcontrast.
+Endpointcenterline support is not a finiteelasticpressure or completeexacttiltcontact solver.
+
+Fresh40Rootapplied `[0.6437309670872806, 0.0, 1.834812118355373, -0.006942874531688905, -5.986082646913794, 0.0]` N/Nmm. Physical cablepair acts at
+actualexit and drumtangent and cancels without compensation through necessaryRoot/drive/
+Mount/fixturecuts. All M3axialmaxima stillunbounded; minimumLP allocation is NOT capacity.
+Drive torque0.028620369044Nm/archivedtypicalcurrent
+0.357511655900A/rpm256.780924447;
+not installedprotectedpeak, actualduty or strengthPASS. Legacy cable_port_mm is hingeaxis;
+actualcableforce is applied at E=axis+rotated16mmexit in equations/cuts.
+Cable distributedgravity/strandbend law/hysteresis remain omitted, not secretlyzero physicalterms.
+
+All14bounded4GiB/420s children reaped; total741.410450s,
+0timeouts/STOP; queueRUNNING0. Sourcepins unchanged; no gitadd/commit/subagents/SDK/guardedits.
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Eachgate evidence/blocker updated in `primary_cycle102_record/system_gate_updates.json`.
+Prior finitehardware/contactpartition/bodymesh/history/time/globalenergy/physicalmaterial/
+protectedpeak/retainedpreload/Stage1/final3Finger failures remain. NoStage3/hardwareclaim.
+
+Concrete NEXT `goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103`: Continue ONE102part P1 relief97a. First implement actual Front/spacer axialshoulder clearance for freecarrier tilt: current exacttiltedCAD has6Front-to-axle/spacer/sleeve/nut penetrations1.414e-6..1.75705e-5mm3. Use actualSTEP shoulder/retention geometry and sourcebacked connector bounds; retain requiredbearinglands/radialclearances and do not remove retentionfunction. Rebuild ONEcoherent candidate, massledger and loadedhardwarechecks. Resolve actual finitewire/factorynipple outlet at50degrees: newfreehinge rodforce closes but straightwire penetrates actualnipple2.962375542e-8mm3 above unchanged1e-8. Extract actualbore/endface and use archivedwireconstruction/source bendradius to formulate physically admissible finiteendcontact/force/moment/length pullback; do NOT prescribe an arbitrary circularbend as equilibrium, clip wire, enlarge bore, relax tolerance or add bearingfriction. Cablebendstiffness/strandhysteresis and cablegravity need sourceowned bounds, not fittedmoduli. Couple this outlet and finiteYvectorcarrier translation/twoaxialtilts into existing rod/freehinge: conditional40frozenrod tilts reach5.151e-6 and zerotilt firstmoment residual2.653e-3Nmm. Keep30secondaryrelease and40/50secondaryactive branches, ALLdenseRailgaps, actualnested100/10/20micrometreclearances, wholeFrontBack objectiveBiot/split/movingBack1.7nut1.5 laws. Independently recheck actualtiltedhardware/PET/Rail/object/wholewire and forcevirtualwork before continuousstroke. Then Root/Motorhost/Mount retainedpreload/compliance/sourceprotectedpeak and originalmesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22. NoStage3.
+
+---
+
 # Actual P1 material-owned gravity feedback and free-swivel imbalance — cycle101
 
 Actual starting HEAD `d20359479517448e91097b686bfa5fae2c661651`. Selected `goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101`.

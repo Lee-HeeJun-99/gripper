@@ -1,5 +1,5 @@
 {
-  "status": "ACTUAL_P1_PARTIAL_GRAVITY_AND_FREE_SWIVEL_IMBALANCE_ALL22_UNQUALIFIED",
+  "status": "ACTUAL_P1_FREE_SWIVEL_GRAVITY_BRANCH_RELEASE_AND_FINITE_WIRE_FAILURE_ALL22_UNQUALIFIED",
   "primary_id": "P1",
   "primary_product": true,
   "revision": "primaryP1_relief97a",
@@ -490,7 +490,7 @@
   },
   "actual_changed_CAD": [],
   "current_cycle_actual_CAD_changed_files": [],
-  "CAD_this_cycle": "No nominal manufacturingCAD change. New actual loadedshaft/Terminal/object STEP+STL on gravitysolved/rejectedposes; actual102part identity retained.",
+  "CAD_this_cycle": "ONE102part84product18fixture P1. Newloadedposes are actualCAD but not changedmanufacturingdesign; ACTUAL_PRODUCT_VALIDATION.",
   "historical_previous_state": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle99_record/prior_product_prototype__stage12_integrated__PRIMARY_PRODUCT.json",
     "SHA256": "bad65547c9e53b7314eadcbb194466109a27172053f5f10c9ca1e0042b193cf9"
@@ -601,6 +601,10 @@
     {
       "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle101_record/summary.json",
       "SHA256": "d1a4f719b241bdff335d2a68ec45057c3ba98878dcd7b419d6ff2b2c7e72d876"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle102_record/summary.json",
+      "SHA256": "92aa4f08bfdb4d792b50914ea892007adad1b6002fda3cdfc0592d644e5cd8b6"
     }
   ],
   "current_geometry_contract": {
@@ -615,8 +619,8 @@
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle97_record/summary.json",
     "SHA256": "5e9411409e5a1e41c0732a87d5b57f453ec04389a219a2a9e6a0954614920153"
   },
-  "selected_task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
-  "next_task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+  "selected_task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+  "next_task_id": "goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103",
   "current_physics_status": {
     "command_length_equivalent_deg": 40,
     "normal_N": 1.4182926799035518,
@@ -641,7 +645,7 @@
     "idealRoot_rigidTerminal": true,
     "complete_product_equilibrium": false
   },
-  "next_mechanism": "Continue ONE102part P1 relief97a. Add free swivel rotation to existing actual nipple/cable-tangent geometry and unilateral nested100/10/20micrometre carrier equilibrium; current cable-aligned swivel has conditionalgravity My=-.383978174Nmm with no cablebalancingmoment, so do not impose cablealignment or fabricate bearingfriction. Include actual11.1265g swivel group plus shaft/sleeve/spacers and cable in force/moment/virtualwork and iterate rod at40degrees before fullstroke30/50 branch transitions. Keep finiteYlands/axialtilt/normalrelease and existing wholeFrontBack objectiveBiot/split/movingBack1.7-nut1.5 laws; no new general solver. Retain existing loadedCAD checks and independently verify newly solved poses. Then feed physicalmaterial/sourceownedmass into Root/Motorhost/Mount retainedpreload/compliance; supplierCOM/inertia/sourceallowables/protectedpeak remainunknown. Body1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 required; noStage3.",
+  "next_mechanism": "Continue ONE102part P1 relief97a. First implement actual Front/spacer axialshoulder clearance for freecarrier tilt: current exacttiltedCAD has6Front-to-axle/spacer/sleeve/nut penetrations1.414e-6..1.75705e-5mm3. Use actualSTEP shoulder/retention geometry and sourcebacked connector bounds; retain requiredbearinglands/radialclearances and do not remove retentionfunction. Rebuild ONEcoherent candidate, massledger and loadedhardwarechecks. Resolve actual finitewire/factorynipple outlet at50degrees: newfreehinge rodforce closes but straightwire penetrates actualnipple2.962375542e-8mm3 above unchanged1e-8. Extract actualbore/endface and use archivedwireconstruction/source bendradius to formulate physically admissible finiteendcontact/force/moment/length pullback; do NOT prescribe an arbitrary circularbend as equilibrium, clip wire, enlarge bore, relax tolerance or add bearingfriction. Cablebendstiffness/strandhysteresis and cablegravity need sourceowned bounds, not fittedmoduli. Couple this outlet and finiteYvectorcarrier translation/twoaxialtilts into existing rod/freehinge: conditional40frozenrod tilts reach5.151e-6 and zerotilt firstmoment residual2.653e-3Nmm. Keep30secondaryrelease and40/50secondaryactive branches, ALLdenseRailgaps, actualnested100/10/20micrometreclearances, wholeFrontBack objectiveBiot/split/movingBack1.7nut1.5 laws. Independently recheck actualtiltedhardware/PET/Rail/object/wholewire and forcevirtualwork before continuousstroke. Then Root/Motorhost/Mount retainedpreload/compliance/sourceprotectedpeak and originalmesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22. NoStage3.",
   "historical_fields_not_current_evidence": "All earlier field/operator/scalar/proof records preserved in prior state; no inherited scalar reused as current geometry/load certification.",
   "historical_design_changed_CAD": [
     {
@@ -713,53 +717,125 @@
   },
   "current_cycle_loaded_CAD": [
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_SHAFT.step",
-      "SHA256": "ce98799a0d48a1b7088dcba27839348c58db9bf250a87df22e490dd573acd370"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/LOADED_SHAFT.step",
+      "SHA256": "3529ea5ec416ab3ace928fe4682d5fdc1fc3b00aa7a8551dfe19d44acefd3d98"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_SHAFT.stl",
-      "SHA256": "1348a8863ccadd919b747de26547523568ca3e6bdf5780b2b64ebf727e9636bb"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/LOADED_SHAFT.stl",
+      "SHA256": "bea93348207c4d4317caa325cf38f1b8287dba74092cab30e760de303544f705"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_TERMINAL.step",
-      "SHA256": "517feb07a3c06c7feb26885530843db5d3183009ea1bbecff9f48de57a5e64c3"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/LOADED_TERMINAL.step",
+      "SHA256": "ba5cb4d58b2b1036af4f2d9edb81768e7ce02bcf9a22d9e90f35db1d502f345a"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/LOADED_TERMINAL.stl",
-      "SHA256": "bf7276715f0fe66a3961da3be924c0c1b537198e4c008286b5cba7e14f8985eb"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/LOADED_TERMINAL.stl",
+      "SHA256": "1b460fff757dff0c3230d7b023359068aa4ba8cc6a5ecaacfc76b7804f9329ad"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/OBJECT.step",
-      "SHA256": "86deea07fae63e8b41c8f262e975f26c92a127829b887097bd73ec5bf166911a"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/OBJECT.step",
+      "SHA256": "c5f9c3a3231dbbe1ec5a89921bff04a4b453ff377287fb3b78e7a14ede174bcd"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101a/OBJECT.stl",
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102a/OBJECT.stl",
       "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_SHAFT.step",
-      "SHA256": "3e82650868182e4a3aefab234a3242884dacc92511ebce50e83086982fe348f9"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102a/WIRE_40.0.step",
+      "SHA256": "22df9df6ffe3e4b1a4dffede66e0934d3b8d383d77533dbddf5519795e4d19c8"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_SHAFT.stl",
-      "SHA256": "567633480b26e63287e042e1427bbf2bcb6d8a1e0a619dddf6b9eabe203de824"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102a/WIRE_40.0.stl",
+      "SHA256": "715ff613e66feeadd666abdcc2430cb82c064d6c7a3474402fd66e472ce85e3f"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_TERMINAL.step",
-      "SHA256": "d09e6b3f66cc19e820354da0bed4ed314982c10038e709ba8e184528790bddf9"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/LOADED_SHAFT.step",
+      "SHA256": "7212fa52cee31c90dd42c7347d4b03113eba4bce5e3dc12e5d6ec9d20d0d33ab"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/LOADED_TERMINAL.stl",
-      "SHA256": "db39236ebe676910f98a4f575ab8e64654b385dadff7a56d7f74e58cfae77179"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/LOADED_SHAFT.stl",
+      "SHA256": "9cd9dfa4f29deff1347fe1cd1ee73874cf4f9d21d540b07dd10c843400db6b66"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/OBJECT.step",
-      "SHA256": "e0377a73a1cf6079417f6eaa2641b50d925ff07de499262146ee55668c66df55"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/LOADED_TERMINAL.step",
+      "SHA256": "381bdc412ed9255fa03a296d012f7e143388374921707fb100c6fedd6686576e"
     },
     {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_gravityaudit101b/OBJECT.stl",
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/LOADED_TERMINAL.stl",
+      "SHA256": "603b6c0abed366c65d1a309029841235cd623788f20b89e6e37b10de6459dd80"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/OBJECT.step",
+      "SHA256": "162e2ec7466110ca965996bc257934f901f0470d196b66613362eeccf1a893b0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_50/OBJECT.stl",
       "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102_50/WIRE_50.0.step",
+      "SHA256": "5cfffc392f20cc8aabe97c0a22df5f77bbd3b33119873928bcedd22807fdca2b"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102_50/WIRE_50.0.stl",
+      "SHA256": "6bcd21d1dd42d2f15c670bdad0d1bd22f996255790866e2179e63295912a346c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/LOADED_SHAFT.step",
+      "SHA256": "f30d2c89c13cd9c5f10b39a8591627700b0b70b6eac052befd789bd79283010a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/LOADED_SHAFT.stl",
+      "SHA256": "537d1c8c583ff78422b47d1ee793de8da055f6b1e648508f8c2697405449de48"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/LOADED_TERMINAL.step",
+      "SHA256": "13a5cd4eac6a7e2694305a46eab674317e91099bf3832953f3a3ac8c7793774d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/LOADED_TERMINAL.stl",
+      "SHA256": "7250d5c78522c750daa46299885b917e43399bf943d43432063e444b35d2e564"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/OBJECT.step",
+      "SHA256": "d0d1dd7f063a3d089d4dad267f884f08e89e10c192573bc5e9000b2a3a537a17"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/OBJECT.stl",
+      "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102_30/WIRE_30.0.step",
+      "SHA256": "29fc9811b8ecf0b34aac5f9f6c51502a9b366ccfbd72a2a00a99b33ed62dcff9"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freewire102_30/WIRE_30.0.stl",
+      "SHA256": "57b6faf23b8868c3005615002f88c8b6d35a1f19effacc643f45d481fb33b5f3"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_CARRIER.step",
+      "SHA256": "7d844458e23e04410e84edb9cdfe7537418ec667e5b0b68bd1a61c399de78f09"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_CARRIER.stl",
+      "SHA256": "ecfb184271beaea23e74c576d9ad2653714f3b323353065c6f93ca4964b7ebfd"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_TERMINAL.step",
+      "SHA256": "25c63d523c74e046d3f5308b813d97b57838cc7a51229dbfd545ee410b11b830"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_TERMINAL.stl",
+      "SHA256": "9b80d04c941c27b932743182ff6c8505ef80de8350e44048a8f7da8c0400b392"
     }
   ],
-  "accepted_physical_product_equilibria": 0
+  "accepted_physical_product_equilibria": 0,
+  "latest_cycle102": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle102_record/summary.json",
+    "SHA256": "92aa4f08bfdb4d792b50914ea892007adad1b6002fda3cdfc0592d644e5cd8b6"
+  },
+  "current_cycle_gate_updates": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle102_record/system_gate_updates.json",
+    "SHA256": "737f63773ec7cd0690283670ac2381b0ed0223e7ec4d6c39baac758d7c99f34e"
+  }
 }

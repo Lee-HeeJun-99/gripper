@@ -1,0 +1,82 @@
+{
+  "status": "ACTUAL_P1_FREE_SWIVEL_CARRIER_GRAVITY_INDEPENDENT_FORCE_AND_LOADED_BREP_NOT_RELEASE",
+  "gravity_error_generalized": 2.8406096919120216e-17,
+  "gravity_drop_residual_N": 0.028448736738850428,
+  "gravity_potential_J": -0.009073515893100074,
+  "gravity_scope": "Actual material skin/rails/FramefixedTerminal plus free carrier/swivel; massless cable, conditional densities, not full physical selfweight",
+  "task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+  "shaft_local_shift_XZ_mm": [
+    -0.11840146809647349,
+    0.05367577372732994
+  ],
+  "shaft_group_shifted": [
+    "F0_SWIVEL_AXLE",
+    "F0_SWIVEL_SPACER_L",
+    "F0_SWIVEL_SPACER_R",
+    "F0_SWIVEL_AXLE_NUT",
+    "F0_SWIVEL_SLEEVE",
+    "F0_SWIVEL_SPACER_OUT"
+  ],
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/verifier.py",
+    "SHA256": "233caf51060204313cf46f1df7153f31b0cc7774153f14bee40f3a4b94d58d16"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freerelease102_30/cases.json",
+    "SHA256": "4bd5b5837cb52c4781c05c821b3f9e17c1a9ec93ada274531fde251f1f6605b0"
+  },
+  "checks": {
+    "source_all_branch_checks": true,
+    "independent_gravity_pullback": true,
+    "independent_gravity_potential": true,
+    "negative_control_drop_gravity": true,
+    "all_actual_material_Rail_gaps": true,
+    "actual_rotated_Guard_tangent": true,
+    "hashes102": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "quarter_arc": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true,
+    "BRep_construction": true,
+    "actual_loaded_BRep_clear": true
+  },
+  "independent_force_N": 3.005626267431157e-12,
+  "primitive_Jacobian_error_m": 2.7484525072507537e-16,
+  "actual_material_Rail_gap_m": -2.6430680560851627e-14,
+  "Guard_normal_error": 1.3648438822690062e-14,
+  "Guard_virtual_work_scope": "Complex derivative holds actual material contact point fixed for tangent force; full closest-position derivative would omit contact torque. Normal support location follows actual rotated cylinder. Tangent weight is prescribed, not a conservative potential or proved Coulomb stick history.",
+  "energy_error_J": 0.0,
+  "circle_gap_m": 1.1117192236231865e-14,
+  "normal_error_N": 1.2092531103716987e-11,
+  "material_tangent_virtual_work_N": -3.1090408025846727e-13,
+  "PET_contact_local_mm": [
+    48.98443861318478,
+    -84.37622912270358
+  ],
+  "PET_axis_XZ_mm": [
+    48.5,
+    -84.5
+  ],
+  "PET_radius_mm": 0.5,
+  "geometry": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeaudit102_30/geometry.json",
+    "SHA256": "f3e4c3c2a8c996b2ed91c0099cadc7d72dcddae58f0ca1e5aafa02787d1bec63"
+  },
+  "exact_pair_queries": 328,
+  "intersections": 0,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex-step cableport includes frozen actualshafttranslation in Terminal frame; seating direction checked separately. Fullshaft axialtilt/elasticbearingpressure not solved. Independent local arc force/work/actual nominal curvedcontact only. Variablewidthboundary derivative, transversePET/Guardcounterbody and elasticFramefeedback not qualified.",
+    "Conservative sector overlap is a retained rejection, not proof of exact tapered shape overlap. No strength/pressure/time/globalenergy/physicalmass or fullstroke certification."
+  ]
+}

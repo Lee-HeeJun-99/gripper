@@ -1,0 +1,99 @@
+{
+  "status": "ACTUAL_P1_EXACT_TILTED_CARRIER_SOLID_CONTRAST_NOT_COUPLED_EQUILIBRIUM",
+  "task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel102a/cases.json",
+    "SHA256": "7963bf229e11acaba3e7f60cb537daa3c95d07f3bae4b8dd3c4940df27d43f3f"
+  },
+  "land_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_vectorlands102a/summary.json",
+    "SHA256": "a24fc1b22c27cdc89cdc58375e1da7d0799bc5fd2d3f0e7d6a1b07a911eddb13"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/producer.py",
+    "SHA256": "9a120b764c606272f2240d664f0717be151c036fc8cc2433fa6cf3af6f7de81f"
+  },
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_CARRIER.step",
+      "SHA256": "7d844458e23e04410e84edb9cdfe7537418ec667e5b0b68bd1a61c399de78f09"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_CARRIER.stl",
+      "SHA256": "ecfb184271beaea23e74c576d9ad2653714f3b323353065c6f93ca4964b7ebfd"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_TERMINAL.step",
+      "SHA256": "25c63d523c74e046d3f5308b813d97b57838cc7a51229dbfd545ee410b11b830"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcad102a/TILTED_TERMINAL.stl",
+      "SHA256": "9b80d04c941c27b932743182ff6c8505ef80de8350e44048a8f7da8c0400b392"
+    }
+  ],
+  "actual_tilt_slope": [
+    [
+      -6.769904867766662e-07,
+      -3.906716884612166e-06
+    ],
+    [
+      -7.353312253624905e-07,
+      -4.241415366800946e-06
+    ],
+    [
+      -8.941620688849197e-07,
+      -5.151024073391639e-06
+    ]
+  ],
+  "exact_queries": 80,
+  "intersections": [
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_AXLE",
+      "common_mm3": 1.4612465876504083e-05
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SPACER_L",
+      "common_mm3": 1.1306006132795643e-05
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SPACER_R",
+      "common_mm3": 1.1303002685168033e-05
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_AXLE_NUT",
+      "common_mm3": 1.4143921262906439e-06
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SLEEVE",
+      "common_mm3": 1.1729830057450417e-05
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SPACER_OUT",
+      "common_mm3": 1.7570499571498735e-05
+    }
+  ],
+  "checks": {
+    "source_branch": true,
+    "source_land_reduction": true,
+    "proper_rotations": true,
+    "valid_exact_solids": true,
+    "actual_rigid_intersections": false
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "New rigid exact tiltedposes from frozenrod endpointcenterline supportcontrast. No updatedrod/freeangle/cable/elasticFrame forceclosure at theseposes.",
+    "Rigid moving/fixed actualsolids checked. DeformedPET/Rail/skin,finitewire and object not present in THIScontrast; prior parallelaxis audits do not qualify tilted assembly.",
+    "Nominal manufacturingCAD/sourceparts unchanged; theseare solvedcontrastposes,not changedmanufacturingdesign. Axialretention/preload/material/sourceallowables and all22 remain."
+  ]
+}

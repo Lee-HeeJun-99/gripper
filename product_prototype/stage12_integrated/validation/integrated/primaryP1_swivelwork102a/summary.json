@@ -1,0 +1,51 @@
+{
+  "status": "ACTUAL_P1_INDEPENDENT_FREE_SWIVEL_AND_NESTED_TRANSLATION_VIRTUAL_WORK_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel102a/cases.json",
+    "SHA256": "7963bf229e11acaba3e7f60cb537daa3c95d07f3bae4b8dd3c4940df27d43f3f"
+  },
+  "material_ledger": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity101a/material_ledger.json",
+    "SHA256": "1b85fe9a227b2486087ce0380742db00cbc754f5cbc019d003068037c188b9f9"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_swivelwork102a/verifier.py",
+    "SHA256": "174504d39e35c7a0e844116ebb9f3f4d45a304f15ac3aa8bd13023ed7d98f872"
+  },
+  "independent_gradient_J": [
+    0.0002397101938080746,
+    -4.153668606537936e-05,
+    2.403175239912817e-05,
+    -4.188936172530592e-06,
+    4.809974541401439e-05,
+    -8.398917212304768e-06,
+    3.725008211377996e-15
+  ],
+  "translation_gradient_error_J": 1.0842021724855044e-19,
+  "freehinge_residual_Nm": 3.725008211377996e-15,
+  "translation_tangent_virtual_work_J": [
+    5.759824041329242e-19,
+    5.336307567702092e-20,
+    1.0842021724855044e-19
+  ],
+  "negative_control_drop_gravity_axis_Nm": -0.00039257100913820005,
+  "checks": {
+    "source_local_branch": true,
+    "actual_part_hashes": true,
+    "independent_freehinge": true,
+    "independent_translation_gradient": true,
+    "independent_seating_virtual_work": true,
+    "negative_control_omit_gravity_rejected": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Frozenrod and no axialtilt derivative. New vectorfiniteYcontrast identifies missingtilts; this localcheck cannot qualify completebodyequilibrium.",
+    "Masslesscable/conditionalsolid densities/rigidcarrier; no globalenergy/history/dynamics/strength/sourcebounds."
+  ]
+}

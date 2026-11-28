@@ -1,0 +1,105 @@
+{
+  "status": "ACTUAL_P1_NESTED_LOADED_POSE_ROOT_DRIVE_TO_GROUND_NECESSARY_WRENCH_CHAIN_NOT_CAPACITY_RELEASE",
+  "task_id": "goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedloadchain99a/producer.py",
+    "SHA256": "2b81531785a83f0540f5e15ac3e6b4e1b0d988576f018233ddefaadcb9436a21"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99a/cases.json",
+    "SHA256": "b924028a4ebe7fdb564d05b860b8291deb0d5dc20a8d9bddc92bda99eb2b3ed2"
+  },
+  "loadchain": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedloadchain99a/loadchain.json",
+    "SHA256": "17dce4b5bf640e2dfbfd56efcc0c83ff09ee8eb3c9b8a202499922be4babc160"
+  },
+  "source_connector": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_root_connector77.py",
+    "SHA256": "d7bceac2cca4f21c050562cec03c586b84da26e3190db0f32ac62754e36a31ae"
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/source_review.json",
+    "SHA256": "8bd138d4ee03c17a91d494ac6358a4f5d9fc901fb80dce22a1c9bf6a23284c34"
+  },
+  "motor_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "checks": {
+    "actual_current_Root_lands": true,
+    "cable_force_moment_action_reaction": true,
+    "actual_Root_connector_necessary_six_wrench": true,
+    "centred_frictionless_no_shear_rejected": true,
+    "unbounded_preload_detected": true,
+    "all_network_cuts_close": true,
+    "drum_torque_matches_radius": true
+  },
+  "drive": {
+    "drum_radius_mm": 11.25,
+    "cable_port_mm": [
+      45.74893596413545,
+      0.0,
+      -75.42423863005915
+    ],
+    "drum_tangent_mm": [
+      10.603946386981407,
+      0.0,
+      23.757501965671334
+    ],
+    "cable_direction": [
+      -0.33400017472634097,
+      0.0,
+      0.9425730121761251
+    ],
+    "tendon_N": 2.350787103057906,
+    "torque_Nm": 0.02644635490940145,
+    "archived_typical_current_A": 0.3379509724289861,
+    "archived_typical_speed_rpm": 260.82346569800956,
+    "protected_peak_A": null,
+    "actual_winding_L_H": null,
+    "shutdown_delay_s": null,
+    "fault_energy_J": null
+  },
+  "Root_applied_N_Nmm": [
+    0.6331293767377822,
+    0.0,
+    1.8889001473807445,
+    0.0,
+    -5.471135500441505,
+    0.0
+  ],
+  "section_sizing": [
+    {
+      "bolt": 0,
+      "additional_axial_N": 0.8304680840978409,
+      "signed_shear_N": 0.3165646883688911,
+      "conditional_fullgrip9mm_bending_Nmm": 2.8490821953200203,
+      "conditional_combined_section_MPa": 2.3032760722320478,
+      "source_allowable_MPa": null,
+      "margin": null
+    },
+    {
+      "bolt": 1,
+      "additional_axial_N": 2.8821438967634054,
+      "signed_shear_N": 0.3165646883688911,
+      "conditional_fullgrip9mm_bending_Nmm": 2.8490821953200203,
+      "conditional_combined_section_MPa": 2.7106054304194425,
+      "source_allowable_MPa": null,
+      "margin": null
+    }
+  ],
+  "physical_mass_inertia": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Fresh actual nonlinearrod pose/Guardcircle/cabletangent, not prescribed commoncurvature or archived route40 loads. Equal100g/3 and mu.4 remain hypothetical. IdealRoot, rigidTerminal, source typical materials remain.",
+    "Physical cable action-reaction cancels in combined Root+drive cuts; no compensating force/moment is added. This is necessary equilibrium bookkeeping, not solved Root/Motorhost/Mount/fixture contact/strength.",
+    "Actual current Root/Mount opposingmaterial witnesses and existing M3 standardconnector are reused. MinimumLP allocation is not an upper force bound; preload selfstress leaves axial maxima unbounded. No source allowable/margin.",
+    "Motor typical interpolation not a protected peak, duty, continuous torque/speed or installed hardware qualification.",
+    "Missing physicalselfweight/inertia/preload/contact/compliance are null, not zero. Originalbody1percent/time.1percent/history/globalenergy/fullstroke/Stage1/final3Finger/all22 remain."
+  ]
+}

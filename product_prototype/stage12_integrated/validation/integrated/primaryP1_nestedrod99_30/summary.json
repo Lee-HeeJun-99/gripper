@@ -1,0 +1,101 @@
+{
+  "status": "ACTUAL_P1_NESTED_THREE_CLEARANCE_SEATING_ROD_NOT_RELEASE",
+  "actual_swivel_shift_XZ_mm": [
+    -0.07171742816034084,
+    0.018160955366521663
+  ],
+  "actual_axle_shift_XZ_mm": [
+    -0.05516725243103141,
+    0.013969965666555126
+  ],
+  "actual_sleeve_shift_XZ_mm": [
+    -0.060683977674134554,
+    0.01536696223321064
+  ],
+  "actual_shaft_radius_mm": 1.0,
+  "actual_bore_radius_mm": 1.1,
+  "seating_rule": "Three rigid coaxial bodies: Front1.1/shaft1, sleeve1.01/shaft1, swivel1.52/sleeve1.5. Local translation unknown aligns with actual cableforce and touches bore; ideal rigidthinshaft/no axialroll contrast, NOT elasticbearingpressure solution.",
+  "task_id": "goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_30/producer.py",
+    "SHA256": "cb2d8922095e4a50799af0e93e06a8f636779efe2fe92fe561e4efe82757722f"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_30/inputs.json",
+    "SHA256": "122c67959de4283cad7b6ed8a0d28ddc5dcfa524bec316aa32447d08c8706c38"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_30/cases.json",
+    "SHA256": "83f682c8270d1bae0546ba6ca0baf766b2ecde53a33da4423553767b855aa68e"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_30/state.npz",
+    "SHA256": "335034ba02f09867689734c9bfda9dab3e536f22c6f844720d21c5f464ea58ba"
+  },
+  "checks": {
+    "actual_shaft_seating": false,
+    "shaft_force_alignment": false,
+    "solver": false,
+    "force": false,
+    "object": false,
+    "cable": false,
+    "actual_cylinder_contact": false,
+    "actual_quarter_arc": true,
+    "nonnegative": false,
+    "material_stationarity": false,
+    "contact_island_gaps": false,
+    "all_dense_Rail_interface": false,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true
+  },
+  "normal_N": 1.3800788860378679,
+  "tendon_N": 2.4101671329457193,
+  "stored_energy_J": 0.02386718194593188,
+  "force_N": 1.0881939151640831,
+  "contact_error_m": 6.183074959289201e-07,
+  "contact_local_XZ_mm": [
+    48.98116905412357,
+    -84.36456280072612
+  ],
+  "contact_force_XZ_N": [
+    0.482504162739079,
+    0.13510541162945042
+  ],
+  "contact_angle_rad": 0.27301686335518405,
+  "legacy_sharp_dense_minimum_m": -9.592375604078676e-05,
+  "legacy_sharp_worst_witness": [
+    "terminal_1_0",
+    0.07280245864291005
+  ],
+  "actual_dense_Rail_gap_m": -1.1970528737906142e-06,
+  "legacy_sharp_constraints_are_geometry_contrast_only": true,
+  "root_nfev": 1910,
+  "root_message": "The number of calls to function has reached maxfev = 1800.",
+  "physical_fixed_DOF": 0,
+  "actual_CAD_changed": [],
+  "historical_changed_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/F0_TERMINAL_FRONT.step",
+      "SHA256": "e94b7b102faf2817f0e414639ee63d2dbb9da2e3874a5b5c2da955b35e2d81d2"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/F0_TERMINAL_FRONT.stl",
+      "SHA256": "6ee1f6db351a389013b90e63513f30dc5ead35eed5e69eae39bae8fa1d6239c3"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "elapsed_s": 72.24674005107954,
+  "limitations": [
+    "Actual nested 100+10+20micrometre clearances now seat under cable load; nominal zero-clearance owner97c bore primitive is excluded as actual hardwarecontact evidence. No elasticshaft/tilt/finiteYpatch/friction proof.",
+    "Actual R.5quartercircle loadnormal and material station updated. Full taperedPET/transverse pressure/elasticFrame contact not solved. Finite Y ends remain.",
+    "All original unchanged physical gap/force/mesh/time criteria apply; old sharp-wall SDF reported as contrast, cannot qualify or reject changed curved geometry alone. Independent actual BRep/arc audit required.",
+    "Old sharpFront elastic condensedoperator deliberately NOT reused for newCAD. No Terminalelasticfeedback/globalenergy/mass/strength/fullstroke/Stage1/3Finger qualification."
+  ]
+}

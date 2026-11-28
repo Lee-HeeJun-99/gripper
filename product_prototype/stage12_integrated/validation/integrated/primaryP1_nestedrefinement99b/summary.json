@@ -1,0 +1,43 @@
+{
+  "status": "ACTUAL_P1_RELEASED_CONTACT_REFINEMENT_INDEPENDENT_FORCE_AND_SPATIAL_CONTRAST_NOT_SYSTEM_RELEASE",
+  "task_id": "goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrefinement99b/verifier.py",
+    "SHA256": "e45d2e0369dd33da984101b76e1d87beb826adaa376105fbc013516cc388da59"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_h128release/cases.json",
+    "SHA256": "59dede63027aedd2cbd56e310344c64bc9bfab9500c91dca7be581b74a6d0281"
+  },
+  "checks": {
+    "independent_force": true,
+    "primitive_Jacobians": true,
+    "energy": true,
+    "real_cylinder_gap": true,
+    "normal_error": true,
+    "material_virtual_work": true
+  },
+  "independent_force_N": 1.6263908165455756e-10,
+  "primitive_Jacobian_error_m": 2.3727764544845265e-16,
+  "comparison": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrefinement99b/comparison.json",
+    "SHA256": "757785f2ff9e073fa6ed304538fffc63ea1f42abe64d5404e32849f43a419d11"
+  },
+  "original_one_percent_checks": {
+    "net_load_energy": true,
+    "motion": true,
+    "contact_partition": false
+  },
+  "overall_mesh_pass": false,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Independentcomplexstepforce/Jacobian/energy checks only; no fine128BRep/CCD validation.40coarse64actualloadedBRepis separate.",
+    "Releasedthirdcontactzero multiplier retains alldenseRailnormalinequalities; no proofallothersurfacecontacts absent.",
+    "Not objectiveelasticFrame/bodymesh/history/time/globalenergy/sourcecapacity/fullstroke/Stage1/final3Finger certification."
+  ]
+}

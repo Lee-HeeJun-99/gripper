@@ -1,0 +1,454 @@
+{
+  "status": "ACTUAL_P1_NESTED_FINITE_CYLINDER_CONTACT_SIX_FREE_TRANSLATION_TILT_VARIABLES_NOT_PRESSURE_RELEASE",
+  "task_id": "goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlands99b/producer.py",
+    "SHA256": "14a64d64475da721263ab7b7673ebebf934a6a3895f272e54387b966794fe9a0"
+  },
+  "surface_receipt": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_shaftprobe99/summary.json",
+    "SHA256": "ecbc3c4c2c1f93b0d5069436f6d5819a21a22cc6a1f8425cd5ab22aa5aaf15b7"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99a/cases.json",
+    "SHA256": "b924028a4ebe7fdb564d05b860b8291deb0d5dc20a8d9bddc92bda99eb2b3ed2"
+  },
+  "front_lands_Y_mm": [
+    [
+      -5.5,
+      -3.5
+    ],
+    [
+      3.5,
+      5.0
+    ]
+  ],
+  "sleeve_inner_Y_mm": [
+    -3.5,
+    3.5
+  ],
+  "swivel_bore_Y_mm": [
+    -3.0,
+    3.0
+  ],
+  "radial_clearances_mm": [
+    0.10000000000000009,
+    0.010000000000000009,
+    0.020000000000000018
+  ],
+  "total_swivel_travel_mm": 0.13000000000000012,
+  "checks": {
+    "all_trials": true,
+    "actual_clearances_match_rod": true,
+    "all_actual_ylands_straddle_cable": true,
+    "actual_sleeve_covers_swivel": true
+  },
+  "contacts": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlands99b/contacts.json",
+    "SHA256": "dbd7e83495399d7a813ebd7d95e8dea2d3318bc03e7c23880ac8918c6750cf98"
+  },
+  "operators": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlands99b/operators.npz",
+    "SHA256": "2522a8f378ac998f686a7493c04cc3aa6aff683cdd6062a4c9c64630d7fa446b"
+  },
+  "current_actual_case": {
+    "actual_cable_eccentricity": true,
+    "eccentricity_mm": 0.0,
+    "translation_mm": [
+      0.10000000000000009,
+      0.1100000000000001,
+      0.13000000000000012
+    ],
+    "tilt_rad": [
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "force_N": 2.350787103057906,
+    "checks": {
+      "actual_two_cylinder_surface_points": true,
+      "primal_gap": true,
+      "nonnegative": true,
+      "complementarity": true,
+      "stationarity": true,
+      "independent_each_body_six_wrench": true,
+      "virtual_work": true,
+      "zero_tilt_exact_cylinders": true,
+      "nested_clearance_sum": true
+    },
+    "each_body_six_wrench_N_Nmm": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.842170943040401e-14,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "stationarity": [
+      0.0,
+      -3.3306690738754696e-16,
+      0.0,
+      5.551115123125783e-16,
+      0.0,
+      0.0
+    ],
+    "virtual_work_Nmm": -1.7763568394002505e-15,
+    "contacts": [
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": -5.5,
+        "sign": -1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.20000000000000018,
+        "point_mm": [
+          43.882864145626506,
+          -5.5,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": -5.5,
+        "sign": 1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 1.1194224300275744,
+        "gap_mm": 0.0,
+        "point_mm": [
+          41.920943822012056,
+          -5.5,
+          -91.78637002844626
+        ],
+        "child_force_N": [
+          1.0981088080904826,
+          -0.0,
+          -0.21740198353036835
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": -3.5,
+        "sign": -1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.20000000000000018,
+        "point_mm": [
+          43.882864145626506,
+          -3.5,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": -3.5,
+        "sign": 1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.0,
+        "point_mm": [
+          41.920943822012056,
+          -3.5,
+          -91.78637002844626
+        ],
+        "child_force_N": [
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": 3.5,
+        "sign": -1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.20000000000000018,
+        "point_mm": [
+          43.882864145626506,
+          3.5,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": 3.5,
+        "sign": 1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.0,
+        "point_mm": [
+          41.920943822012056,
+          3.5,
+          -91.78637002844626
+        ],
+        "child_force_N": [
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": 5.0,
+        "sign": -1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.20000000000000018,
+        "point_mm": [
+          43.882864145626506,
+          5.0,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "Front_to_shaft",
+        "owner": null,
+        "child": 0,
+        "y_mm": 5.0,
+        "sign": 1,
+        "clearance_mm": 0.10000000000000009,
+        "multiplier_N": 1.2313646730303318,
+        "gap_mm": 0.0,
+        "point_mm": [
+          41.920943822012056,
+          5.0,
+          -91.78637002844626
+        ],
+        "child_force_N": [
+          1.207919688899531,
+          -0.0,
+          -0.2391421818834052
+        ]
+      },
+      {
+        "interface": "shaft_to_sleeve",
+        "owner": 0,
+        "child": 1,
+        "y_mm": -3.5,
+        "sign": -1,
+        "clearance_mm": 0.010000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.020000000000000018,
+        "point_mm": [
+          41.90132461877592,
+          -3.5,
+          -91.78248584714528
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "shaft_to_sleeve",
+        "owner": 0,
+        "child": 1,
+        "y_mm": -3.5,
+        "sign": 1,
+        "clearance_mm": 0.010000000000000009,
+        "multiplier_N": 1.175393551528953,
+        "gap_mm": 0.0,
+        "point_mm": [
+          43.8828641456265,
+          -3.5,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          1.1530142484950068,
+          -0.0,
+          -0.22827208270688676
+        ]
+      },
+      {
+        "interface": "shaft_to_sleeve",
+        "owner": 0,
+        "child": 1,
+        "y_mm": 3.5,
+        "sign": -1,
+        "clearance_mm": 0.010000000000000009,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.020000000000000018,
+        "point_mm": [
+          41.90132461877592,
+          3.5,
+          -91.78248584714528
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "shaft_to_sleeve",
+        "owner": 0,
+        "child": 1,
+        "y_mm": 3.5,
+        "sign": 1,
+        "clearance_mm": 0.010000000000000009,
+        "multiplier_N": 1.175393551528953,
+        "gap_mm": 0.0,
+        "point_mm": [
+          43.8828641456265,
+          3.5,
+          -92.17478815854396
+        ],
+        "child_force_N": [
+          1.1530142484950068,
+          -0.0,
+          -0.22827208270688676
+        ]
+      },
+      {
+        "interface": "sleeve_to_swivel",
+        "owner": 1,
+        "child": 2,
+        "y_mm": -3.0,
+        "sign": -1,
+        "clearance_mm": 0.020000000000000018,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.040000000000000036,
+        "point_mm": [
+          41.38141573301809,
+          -3.0,
+          -91.67955504266939
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "sleeve_to_swivel",
+        "owner": 1,
+        "child": 2,
+        "y_mm": -3.0,
+        "sign": 1,
+        "clearance_mm": 0.020000000000000018,
+        "multiplier_N": 1.175393551528953,
+        "gap_mm": 0.0,
+        "point_mm": [
+          44.363534624912035,
+          -3.0,
+          -92.2699506004179
+        ],
+        "child_force_N": [
+          1.1530142484950068,
+          -0.0,
+          -0.22827208270688676
+        ]
+      },
+      {
+        "interface": "sleeve_to_swivel",
+        "owner": 1,
+        "child": 2,
+        "y_mm": 3.0,
+        "sign": -1,
+        "clearance_mm": 0.020000000000000018,
+        "multiplier_N": 0.0,
+        "gap_mm": 0.040000000000000036,
+        "point_mm": [
+          41.38141573301809,
+          3.0,
+          -91.67955504266939
+        ],
+        "child_force_N": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "interface": "sleeve_to_swivel",
+        "owner": 1,
+        "child": 2,
+        "y_mm": 3.0,
+        "sign": 1,
+        "clearance_mm": 0.020000000000000018,
+        "multiplier_N": 1.175393551528953,
+        "gap_mm": 0.0,
+        "point_mm": [
+          44.363534624912035,
+          3.0,
+          -92.2699506004179
+        ],
+        "child_force_N": [
+          1.1530142484950068,
+          -0.0,
+          -0.22827208270688676
+        ]
+      }
+    ],
+    "pressure_unique": false
+  },
+  "conditional_cable_force_N": 2.350787103057906,
+  "physical_fixed_DOF": 0,
+  "normal_pressure_unique": false,
+  "physical_mass_inertia": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Exact radius/axial bounds read from current STEP; unilateral normal release/reactivation and both axial tilt freedoms in the applied radial plane. Three translational plus three tilt unknowns. Orthogonal unloaded plane/axial retention/spin/friction are not solved.",
+    "Rigid coaxial radial plane model: all optimum tilts zero so exact cylinder contact applies. Opposite sign rows retained; no ideal zero-clearance ties, centroid support choice or residual cancellation.",
+    "HiGHS selects one admissible nonunique pressure measure on endpoint rows; do not interpret it as elastic pressure or actual per-land measured reaction. Total transmitted load and pose are determined; pressure distribution is not.",
+    "No shaft/sleeve/Front compliance, retained axial clamp, stress allowable, preload, dynamics or full objective Frame/rod equilibrium. Original mesh/time/energy/22 gates remain."
+  ]
+}

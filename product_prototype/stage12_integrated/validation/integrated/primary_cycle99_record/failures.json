@@ -1,0 +1,107 @@
+[
+  {
+    "kind": "PRESERVED_NONZERO_ANALYSIS_EXECUTION",
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec05/execution.json",
+      "SHA256": "a88ef5b161f56359133a013338c16a6f2f1bd3c820b214b3a8a13d170408d212"
+    },
+    "exit_code": 2,
+    "log": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec05/analysis.log",
+      "SHA256": "d033c0ab683f97cf8fb78a35035219b02cf6d2d5cb0a47586dab0353eb4b016b"
+    },
+    "timeout": false
+  },
+  {
+    "kind": "PRESERVED_NONZERO_ANALYSIS_EXECUTION",
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec06/execution.json",
+      "SHA256": "7a8d14eda7d2b89e835986458d17c47701369af7e2dacbd24639d215df8c90a8"
+    },
+    "exit_code": 2,
+    "log": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec06/analysis.log",
+      "SHA256": "d1ca5f092da94c6e588c126cb8e495cf99f115978196e7e3d44b6357b094244f"
+    },
+    "timeout": false
+  },
+  {
+    "kind": "PRESERVED_NONZERO_ANALYSIS_EXECUTION",
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec07/execution.json",
+      "SHA256": "c22bcc7a7ab4a813a226fe7ba78045ef0575945bd5ca726f94eb640b04b3b1e1"
+    },
+    "exit_code": 2,
+    "log": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec07/analysis.log",
+      "SHA256": "3b10a375fb013b5afd86090565e62aa7647a16c21403e01853e6c0037bef2835"
+    },
+    "timeout": false
+  },
+  {
+    "kind": "PRESERVED_NONZERO_ANALYSIS_EXECUTION",
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec13/execution.json",
+      "SHA256": "ec1fb4b07aa6b33b6f81eb37d7b739fe632df02e208be260816b657e04174208"
+    },
+    "exit_code": 1,
+    "log": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary99_exec13/analysis.log",
+      "SHA256": "7c291eb5346b7a641cd392c16cd8c7f8b1ca39d5e607fbb089dd82cd9a7a2993"
+    },
+    "timeout": false
+  },
+  {
+    "kind": "INITIAL_NESTED_CONTACT_POINTS_WRONG_SIDE_RADIUS",
+    "result": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlands99a/summary.json",
+      "SHA256": "424532bd0a2d1538be15690752eeacf454f20369759bc4b74e2c78a1d23ee7f5"
+    },
+    "independent_oracle": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/summary.json",
+      "SHA256": "4228af8ce57f8dd56addf0e884a2443dd12818d75ecc91945a2da295563eabe0"
+    },
+    "actual_STEP_error_mm": 0.020000000000001822,
+    "reason": "Inner sleeve/swivel wall points were incorrectly placed on external radius/side. Collinear six-wrench cannot detect this. Initial data preserved and excluded as actualcontactgeometry. Corrected99b passes independentSTEP distance, not elasticpressure."
+  },
+  {
+    "kind": "LEGACY_METADATA_ALIAS",
+    "results": [
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99a/summary.json",
+        "SHA256": "341a532db5dc2f198b528ed29726f4d5e6c92a930940602fbbed56cef04d0336"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedaudit99a/summary.json",
+        "SHA256": "d776c758d7d09a81aeab827f41f2e376e3c83afe5905c7fc3797fbd99af2c621"
+      }
+    ],
+    "reason": "Inherited shaft_local_shift_XZ field/check label is totalSWIVEL130micrometres, NOT actualAXLE100micrometres. Cases explicitly store actual_axle_shift/actual_sleeve_shift/actual_swivel_shift; loadedCAD applies separate shifts. Use those explicit fields. Definition changedCAD array in firstrod summary is historical97 provenance, NOT99designchange. No nominaldesignCAD changed."
+  },
+  {
+    "kind": "FIXED_CONTACT_BRANCH_FULLSTROKE_AND_REFINEMENT_REJECTED",
+    "results": [
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_30/summary.json",
+        "SHA256": "e3d8086d66bd3c26f7e0c7d49f06d972659643c54eba6533bbf5a57babe6722d"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_50/summary.json",
+        "SHA256": "344ec6d418b4e0d594815da17f9208b7ec318b438d878f04d414631e3ced38ad"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99_h128/summary.json",
+        "SHA256": "9d5ee960e3ff0c33ee06d76231fd519a827184d5832a156ef04f4aa5c7c285eb"
+      }
+    ],
+    "reason": "30/50 and interpolated128 three-activecontact roots fail originalforce/gap/nonnegative/solver checks; no demand envelope or convergence qualified. One separatelydeclared released-third-contact128branch uses prior accepted128two-island solution as seed; all physical dense normal inequalities retained."
+  },
+  {
+    "kind": "HISTORICAL_OBJECTIVE_FRAME_AND_SYSTEM_FAILURES_REMAIN",
+    "source": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle98_record/summary.json",
+      "SHA256": "78ce6852b34b290bd384eac30274563c4b17a0896fb07d0e16bc802a4d2697e8"
+    },
+    "reason": "Three actualboltpenetrations min-.000725522mm,16outsidecone/14shaftspanrows, finitewrench.001739593NmmFAIL; body1to.5energy25.226percent/motion22.847percentFAIL1percent. Allstick/frozenfrictionFAIL; no newobjectiveFrame/history/plasticloss/time/globalenergy PASS."
+  }
+]

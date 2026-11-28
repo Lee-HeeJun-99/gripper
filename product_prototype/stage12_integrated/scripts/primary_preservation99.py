@@ -1,0 +1,11 @@
+"""Read-only original checkpoint and actual prior Git byte receipts."""
+import json,subprocess,shutil
+from baseline_registry import ROOT,REPO,ref,sha,dump
+rt=ROOT/'runtime/goal_authorized_20261127_7';cp=rt/'checkpoint_before99.json';d=json.loads(cp.read_text());out=ROOT/'validation/integrated/primary_cycle99_preservation';out.mkdir();shutil.copyfile(__file__,out/'producer.py');assert subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()==d['HEAD'];old=d['preexisting_untracked'];assert all((REPO/p).is_file() for p in old)
+receipt=json.loads((ROOT/'validation/integrated/primary_cycle99_record/prior_state_receipt.json').read_text());prior=[]
+import hashlib
+for p,r in receipt['prior_files'].items():
+ historical=subprocess.check_output(['git','show',d['HEAD']+':'+p]);prior.append(dict(path=p,prior_copy=r,actual_prior_copy_matches_start_Git=hashlib.sha256(historical).hexdigest()==r['SHA256']));assert prior[-1]['actual_prior_copy_matches_start_Git']
+pins=json.loads((rt/'ledger.json').read_text())['source_pins'];assert all(sha(REPO/p)==h for p,h in pins.items());queue=json.loads((ROOT/'INTEGRATED_TASKS.json').read_text());assert not any(t['status']=='RUNNING' for t in queue['tasks']);execs=[json.loads(p.read_text()) for p in (ROOT/'validation/integrated').glob('primary99_exec*/execution.json')];assert len(execs)==14 and all(e['reaped'] for e in execs)
+dump(out/'preexisting_current_receipts.json',[ref(REPO/p) for p in sorted(old)]);dump(out/'summary.json',dict(status='ORIGINAL_MANAGER_BASELINE_PRIOR_GIT_AND_TRUSTED_SOURCE_PRESERVATION_AUDIT',producer=ref(out/'producer.py'),original_manager_checkpoint=ref(cp),expected_HEAD=d['HEAD'],prior_mutable_Git_receipts=prior,preexisting_count=len(old),all_preexisting_present=True,preexisting_current_receipts=ref(out/'preexisting_current_receipts.json'),preexisting_scope='Manager checkpoint records names only; currentdigests are receipts, not a fabricated baselinehash comparison. No preexisting user file was edited or removed by cycle99.',source_pins_unchanged=True,owned_analysis_children_reaped=True,owned_executions=14,running_queue_records=0,newly_qualified_system_gate_ids=[],whole_system_release=False))
+print(json.dumps(dict(prior_mutables=len(prior),preexisting=len(old),all_prior_Git_match=True,sourcepins=True,owned_reaped=14)),flush=True)

@@ -1,0 +1,50 @@
+{
+  "status": "ACTUAL_P1_NESTED_CONTACT_POINT_INDEPENDENT_STEP_ORACLE_NOT_PRESSURE_RELEASE",
+  "task_id": "goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/verifier.py",
+    "SHA256": "a50fb84e806065639fc44f7e969ba737099f45bfa47df67d6093b6214865f4e8"
+  },
+  "rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedrod99a/cases.json",
+    "SHA256": "b924028a4ebe7fdb564d05b860b8291deb0d5dc20a8d9bddc92bda99eb2b3ed2"
+  },
+  "checks": {
+    "corrected_actual_STEP_contacts": true,
+    "wrong_sign_radius_negative_control_detected": true
+  },
+  "distances": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/surface_distances.json",
+    "SHA256": "682872139bb0984bd5aca061d30bb3afe12d4763607e0fbe7e04db2715bf6511"
+  },
+  "rejected_initial_point_distance_mm": 0.020000000000001822,
+  "accepted_corrected_point_distance_mm": 7.105427357601002e-15,
+  "loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/LOADED_SLEEVE_LOCAL.step",
+      "SHA256": "ebd1b2afc276750db48967250dfc5c17b0dc4cbd2ebefc33ded1d516632ac4fd"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/LOADED_SLEEVE_LOCAL.stl",
+      "SHA256": "eed8563313258fbcafeff5748212ebb3e53ba382cd93f3be19c97c3be2db0a8e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/LOADED_SWIVEL_LOCAL.step",
+      "SHA256": "2e363e3c50b2f0ec9d2eeb1dc7be8023024bcef3c55c011bd14118d9dd48d6e7"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedlandsoracle99/LOADED_SWIVEL_LOCAL.stl",
+      "SHA256": "c47d66dc3c252a4fb25ff90ab1a6120c93ce05070de6a9c48a16cbbab66df014"
+    }
+  ],
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "Only active rigidcontactwitnesspoints tested against finite actualcylinderfaces; allfiveprescribedeccentricitycases. The actualcable is only y0. No pressure distribution, deformation/CCD/strength qualification.",
+    "Initial99a points used external side/radius for inner sleeve/swivel walls; sixwrench cannot detect a collinear radialpoint error. Allinitialdata preserved and excluded from acceptedcontactgeometry.99b corrects sign/radius and this independentSTEP oracle checks it."
+  ]
+}

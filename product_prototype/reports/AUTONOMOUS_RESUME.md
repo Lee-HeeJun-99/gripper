@@ -1,3 +1,81 @@
+# Actual P1 nested carrier seating and Motor-to-Ground load cuts — cycle99, 2026-11-29 KST
+
+Starting actual HEAD `d2e11eb03466702c82541f84961194b5210cb8eb`; selected `goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99`.
+ONE primary **primaryP1_relief97a**,102parts:84product/18fixture, separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate retained.
+Source-backed standard drive/fasteners, cartridge/PET distal sliding/3Finger/jamming retained.
+Nominal design CAD changed this cycle: **none**. Same102STEPs/definition preserved.
+This is ACTUAL_PRODUCT_VALIDATION, not new-solid DESIGN_CHANGE.
+Definition SHA256 `4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0`.
+Actual newly generated loaded CAD: nestedloadedshaft/Terminal STEP+STL, sleeve/swivel local
+STEP+STL and complete40wire STEP+STL; all10refs in new summary. These are new solved poses,
+not a changed manufacturing definition. Historical97CAD-change fields are excluded as99designchange.
+
+ActualSTEP reveals three distinct radial clearances: Front1.1-shaft1=.100mm,
+sleeve1.01-shaft1=.010mm, swivel1.52-sleeve1.5=.020mm.
+Previous98 moved all carrier hardware only.100mm and omitted inner takeup.
+New40rod carries.130mm totalSWIVELtravel, actualAXLE.100mm/SLEEVE.110mm separately.
+N=1.4182926799N,T=2.35078710306N; force=1.85529e-13N,
+independent complexstep force=1.85571e-13N/Jacobianerror=1.45398e-16m.
+Fullactual loadedshaft/spacer/sleeve/swivel/PET/Rail/rigid/object screen0hits;
+complete finitewire volumeerror7.77156e-16,27wire/rotorqueriesclear.
+Conditional100g/3,mu.4,typicalmaterials,idealRoot/rigidTerminal,40commandlength only.
+No completeelasticFrame/freeobject/fullstroke/selfgravity claim.
+Inherited `shaft_local_shift_XZ` field in first99rod/audit is a legacy totalSWIVEL alias;
+explicit cases.actual_axle/sleeve/swivel_shift and loaded CAD are the actual separate poses.
+
+FiniteactualFrontY[-5.5,-3.5]/[3.5,5],sleeve[-3.5,3.5],swivel[-3,3] normalconstraints
+have six free radialtranslation/axialtilt unknowns. No shaftnodefixed or inventedcentroidpressure.
+Actualy0 and conditional±1/±2mm eccentricloads close eachbody6wrench/nonnegative/complementarity;
+alloptimumtilts0, givingexactcylindergeometry. Normalpressure remainsnonunique/rigid.
+Initial99a contactpoints used wrong externalradius/side forinnerwalls. Wrenchcheck alone missed it.
+IndependentactualSTEP oracle catches.020mmerror; corrected99b maxdistance
+7.10543e-15mm. Initialevidence preserved/excluded.
+No elasticpressure/contactpatch/sourceallowable/shaftgroove/retainedclamp strength certification.
+
+New actual nonlinearpose RootappliedF=[.633129376738,0,1.888900147381]N,
+My=-5.47113550044Nmm. Existing M3connector/actualopposingRootmaterial necessarysixwrench
+and physicalcableactionreaction close through Root/drive/Mount/fixture/externalplate cuts.
+No residualcounterforce was added. LP minimumforceallocation isNOTmaximumboltload:
+axialmaxima remainunbounded without retainedpreload/compliance. Conditional9mmgripsections
+are not sourceallowables/pryingbounds. Physicalselfweight/inertia/pressure/preload staynull.
+Freshdrive torque=0.0264463549094Nm/archivedtypicalcurrent
+0.337950972429A/rpm260.823466.
+Installedprotectedpeak/recirculation/powerfail/ARM/windingL/delay/faultenergy/duty remainunknown.
+
+Fresh30/50andinterpolated128 three-active roots FAIL originalsolver/force/gap/nonnegativechecks.
+All rejectedstates retained, nofullstroke/netload/convergencecredit.
+Oneexplicit128third-contactRELEASE branch: alloriginalchecksPASS=True,
+force=1.62639e-10N; zero multiplier replaces onlythat contactequality, allphysical
+denseRailnormalinequalities retained. Detailedcontacts/netcontrasts in mesh_branch_comparison.json.
+Independent128force1.62639e-10N passes. Rail/PETmotionerror.0748145/.0998653percent,
+netN/T/energyerror.0313815/.0160384/.0269552percent arebelow1percent locally.
+Butsecondarycontactpartition4275.233percent andthirdcontact100percentFAIL;
+no overallmeshPASS. Initialindependentcheckerfailed numpyboolJSONserialization;
+rawtrace/producer preserved, corrected99b iscurrent.
+This is notbodymesh/pressure/elasticFrameconvergence, even ifnetloadsstable.
+HistoricalFrontBack1→.5energy25.226percent/motion22.847percentFAIL1percent,
+finitewrench.001739593NmmFAIL,3actualboltpenetrations min-.000725522mm,
+16outsidecone/14shaftspanrows/allstick/27frozenfrictionFAIL remain.
+No newobjectiveFrameequilibrium/historyreturn/committedplasticloss/time/globalenergyPASS.
+Plasticloss remainsnull. Physicalmass/selfgravity/RootMotorhost/materialminima/retainedclamp/
+fullstroke/continuousCAM/changedStage1/finalsame-revision3Finger remainunqualified.
+
+Summary `validation/integrated/primary_cycle99_record/summary.json` records allcommands,
+producer/versionhashes, priorstatereceipts, failures/scopes andactualloadedCAD.
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Officialunchangedgate remainsINTEGRATED_NOT_QUALIFIED; noStage3/hardware/SOFAclaim.
+All14bounded4GiB/420s analysischildrenreaped; total748.224702s,
+timeouts0/STOPevents0; RUNNINGqueue0.
+Sourcepinsunchanged. NoSDK/manager/security/gateedits,subagents/recursiveworkers,
+purchase/credentials/paidprovider/hardware/push/historyrewrite/deletion/gitadd/commit.
+Supervisoralone savesexactbytes via `runtime/goal_authorized_20261127_7/save_request99.json`.
+
+Concrete NEXT `goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100`:
+Continue ONE102part primaryP1_relief97a84product18fixture Motor-to-Ground, cartridge/PETslide/3Finger/jamming retained. Use actual nested100/10/20micrometre radial clearances: axle100,sleeve110,swivel130micrometre travel; zero tilt follows finite-land unilateral normal inequalities with six free radial translation/tilt unknowns, not a fixed shaft. Correct innerwall contactpoints99b have exactSTEPdistance7.11e-15mm; pressuredistribution remainsnonunique. Fresh40rod T2.350787103N/N1.418292680N, torque.02644635491Nm/typicalcurrent.337950972A; separate loadedaxle/sleeve/swivel/wireCAD clear. Next couple this actual carrier stack and current rod cableport into existing wholeFrontBack objectiveBiot/split/finitebolt/movingBack1.7-nut1.5 normalrelease/reactivation equilibrium; retain all physical normalinequalities, no residualcounterforce or general solver. Thirdcontact release is an explicit finitebranch, not pressure/mesh certification; failed30/50/128threeactive results stay rejected. Independently use fresh actual Root/drive/Mount/fixture cut loads (Root F[.633129377,0,1.888900147]N/My-5.4711355Nmm) to close real Root/Motorhost clearances/retainedclamp/compliance and physicalmass/selfgravity. M3axial maxima areunboundedwithoutpreloadclosure. Sourceprotectedpeak/recirculation/powerfail/ARM/L/delay/energy/sourceallowables/fullstroke/Stage1/final3Finger/time.1percent/globalenergy remain required. All22unqualified/NoStage3.
+
+---
+
 # Actual P1 shaft seating and material-owned hardware contact — cycle98, 2026-11-29 KST
 
 Starting actual HEAD `cdb1b036c62a295f4d800a7ad07a002f237429c2`; selected `goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98`.

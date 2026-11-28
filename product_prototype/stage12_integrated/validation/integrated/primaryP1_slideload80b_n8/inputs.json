@@ -1,0 +1,80 @@
+{
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slide80b/definition.json",
+    "SHA256": "71ef54432a5d083c486e4567bd97c60cbdd74a9a5bb4c45a928734201834c2bc"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_slideload80b_n8/producer.py",
+    "SHA256": "5401a161a950602fd3c0f658106f2644f07ca6cd022fb999abf01db5e468e51e"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_finger_equilibrium_v7.py",
+      "SHA256": "a484c592698817b2cba43f877de83ba5a689b18ede4188aad946e76aa88cd0e6"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_finger_tangent_v7.py",
+      "SHA256": "c3a25682e947af9d7b53830aa25bcf2009b20dbfcb341fc56494da99625ca372"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_slide_model80b.py",
+      "SHA256": "d4d1f819a721d2cf25646ae4ac63aba28227c7aa5bdadcc8319880e105aa992a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_module_design.py",
+      "SHA256": "0762305474bea15e6b1d8cd74660138aa9a8f364d0624497f67551d5e40ce1e5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/rod_point_jacobian.py",
+      "SHA256": "83b81236cac1bc55daedf047e7ab85ab91f0c23c6c652f10a5f24f48244777ac"
+    },
+    {
+      "path": "product_prototype/stage2_load_transfer/scripts/finger_structure.py",
+      "SHA256": "4f51859b56314389fd6b6bf3c1165b3323d63feaca7909222dc04410dd7dd444"
+    }
+  ],
+  "actual_pad_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_contactface78d/summary.json",
+    "SHA256": "57d0d68ba3fd8bba21258fcee883dd8695803184fb3e479409431c97692c1ade"
+  },
+  "object": {
+    "shape": "Finite regular triangular prism, three identical radial faces; hypothetical other two modules, not installed P1 hardware",
+    "local_face_X_m": 0.028,
+    "local_face_Y_range_m": [
+      -0.04849742261192856,
+      0.04849742261192856
+    ],
+    "Z_range_m": [
+      -0.12,
+      -0.02
+    ],
+    "mass_kg": 0.1,
+    "gravity_m_s2": 9.80665,
+    "center_of_mass_XYZ_m": [
+      0,
+      0,
+      -0.07
+    ],
+    "pose": "Fixed for every command and both meshes; radial copies120degrees cancel horizontal force and moments only conditionally on equal contact states.",
+    "traction_on_finger_N": [
+      null,
+      0,
+      -0.32688833333333334
+    ],
+    "friction_coefficient_assumed": 0.4
+  },
+  "contact": "Two actual finite integral guard faces x28,y[-5.5,-3.5]/[3.5,5.5],z[-104,-91]mm. A rotated flat pad against a vertical plane touches its material edge, never a fictitious rotated uniform pressure. Both endpoint inequalities retained.",
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_m": -1e-09,
+    "cable_m": 1e-09,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "limitations": [
+    "Single product only; symmetric3Finger object balance is a necessary conditional load construction, not actual3Finger release.",
+    "Equal traction across two2mm edge lines, zero torsional moment; edge pressure/stress and physical friction minimum unqualified.",
+    "Static friction force is imposed from gravity and tested against mu*N after equilibrium; no sticking trajectory or friction work/energy certificate.",
+    "IdealRoot,typical moduli,internal legacy contact witnesses; independent BRep/seam checks required."
+  ]
+}

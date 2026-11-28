@@ -1,3 +1,76 @@
+# Same P1 actual open PET guide and outboard Rail capture — cycle80, 2026-11-28
+
+Starting actual HEAD `7c8bedfe00f05e6d9ae5042d8df9fb205a02c5f1`. Selected `goal_primary_window79e_distal_slide_guide80`. ONE primary is now
+**primaryP1_shoulders80d**, same **90 parts: 72 product / 18 fixture**, separate
+from failed AO. Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json`. Working Stage2 design, NOT released.
+Motor → Drum → Tendon → Finger → Root → product Mount → separate fixture →
+external plate remains the actual assembly path. Source-backed standard Motor,
+hub, Root nuts/bolts, cartridge,3-Finger and future jamming interfaces retained.
+
+Actual changed solids: **Terminal Front, Terminal Back, Rail L, Rail R**.
+Continuous central PET slot X49,Y±7.3,Z[-101,-84]mm replaces the curved front
+funnel. Two .2mm lower Rail flanges occupy |Y|[2.5,10.5],Z[-100,-95]mm.
+Actual front U shoulders and back bridge route the Rail capture around the PET
+slot. Independent clipped commonfaces give **four16mm² tab seats**. Original
+free Rail blanks are exact;86 other window79e STEP references remain exact.
+Product/fixture CAD and BOM ledgers remain disjoint; physical mass/inertia null.
+
+Fresh reimported90solid/finalpairs/orderedmoduleassembly/RFtool/Tendonroute,
+fixture installation and8tool envelopes pass finite nominal checks. Both bare
+Terminal halves approach actual PET/Rail tabs in16 sampled poses without volume
+interference. All23Root/Mount/fixture nominal seats remain positive. No CCD,
+thread tightening, manufacturing tolerance, preload, capacity or hardware claim.
+The unchanged26mm² guard faces and6mm² roots retain the rigid0..90deg support
+bound. New front/back/tab/bridge strength and process minima remain unqualified.
+
+Failures drove actual revisions and remain immutable. Fullslot80a removed Rail
+capture; retainedgrip80b kept a lower contact seam. Tab-only80c had NO outboard
+seats;80d adds the actual U/back seats. First seat verifier rejected merged back
+faces by centroid. The separate canonical verifier clips the declared outboard
+Rail solid before exact face intersection; it measures16mm² each, without
+changing the positive-area criterion. Every earlier failure/source is preserved.
+
+The inherited model omitted PET material s<RailLength from Terminal contact.
+Full-material-domain experiments expose that missing interaction. Outboard tab
+support atZ-95 also invalidates transfer of the77mm idealcuff: new independent
+rod/analytic/sector sources use **88mm**, correct cable/guard offsets and actual
+posed captured Rail tabs. This remains an ideal connector/support contrast.
+Original feature/tangent row synchronization IndexError and partialn16 output
+are preserved; a separate producer synchronizes both station sets.
+
+Final n8/n16 static branches under fixed finite object and100g/3vertical traction
+are numerical contrasts only. **Independent audit accepts0/10**. PET/Rail/Terminal
+BRep intersections, contact Jacobian/KKT/friction failures remain. Loaded8→16
+mesh comparisons all fail at least one unchanged1% metric; the0degree numerical
+pair is ineligible. At10degrees T=2.680568522/2.638944241N differs1.577308%,
+normal differs1.861631%, raw contact displacement1.009787%. These are NOT design
+loads. Root/Motor sixwrenches, material-relative PET travel and source-backed
+motor current/speed diagnostics are retained with rejection flags. No admissible
+fullstroke demand, real friction, drive duty or protected peak is established.
+Original45/183 current failures remain; no invalid state earns performance credit.
+
+New system gates qualified **0**; all **22 UNQUALIFIED**:
+bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Window Mountseat804.353066mm²lossFAIL and oldfixtureFEM invalidation remain.
+No source minimum/preload/prying/host/1%mesh/.1%time/globalenergy/final3Finger
+release. Hardware NOT_MEASURED. **No Stage3.**
+
+Executed42 bounded4GiB/420s analysis children, actual sum
+1274.597903s; timeout0,STOPevents0.
+All children reaped; RUNNING tasks0. Commands/exits/logs/results and intake hashes:
+`product_prototype/stage12_integrated/validation/integrated/primary_cycle80_record/summary.json` and `primary_cycle80_record/receipt.json`. Source pins match. Manager,
+security/save/guard/gate/criteria/SDK unchanged. No Gitadd/commit/push/history
+rewrite/deletion/subagents/recursive workers/purchase/hardware/credentials/provider
+selection. Workspace and child Git read-only boundaries retained.
+
+Concrete NEXT `goal_primary_shoulders80d_full_material_contact_load81`: Continue SAME90part primaryP1_shoulders80d, continuous X49 PET guide and actual outboard Rail tabs/front U shoulders/back bridge; four16mm2 nominal seats and original free Rail blanks retained. Use the existing planar arc solver with exact finite arc/plane/corner contact extrema over ALL PET material and material-relative Rail normal projection, rather than same-material Rail pairing or a77mm rigid cuff. Current88mm tab-support reduction is conditional: independently reject PET/Rail/Terminal intersections and nonsmooth Jacobian failures before accepting loads. At10deg newtensions2.6805685/2.6389442N differ1.5773percent; no state is independently accepted. Do not fit clearance/material, propagate failed seeds or use rejected Root/Motor cuts as design loads. Then bound actual tab/bridge/6mm2guard and windowfixture/Mount/host/preload compliance under justified forces; Mountseat804.353066mm2 lossFAIL, protectedpeak/duty/source minima/tolerance/1percentmesh/.1percenttime/globalenergy/final3Finger remain. NoStage3.
+
+Exact-byte save request: `runtime/goal_authorized_20261127_7/save_request80.json`.
+Supervisor alone verifies and saves. Prior state files are archived in
+`primary_cycle80_record`; original candidates/evidence remain untouched.
+
+---
+
 # Same P1 actual contact guard and fixture window — cycle79, 2026-11-28
 
 Actual starting HEAD `1ffc83ec08047475fe9ad0c43cf0f4e4a13d4e2f`. Selected `goal_primary_standard77a_finitepad_object_contact79`.

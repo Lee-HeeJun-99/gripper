@@ -1,0 +1,16 @@
+"""Source-backed motor screen on actual candidate's newly computed static rows.
+Rejected states are never design loads. No duty, peak protection or rating claim.
+"""
+import sys,json,shutil,math
+from baseline_registry import ROOT,REPO,ref,dump,sha
+
+def main(tag):
+ out=ROOT/'validation/integrated'/tag;out.mkdir();shutil.copyfile(__file__,out/'producer.py');cp=ROOT/'cad/exports/primaryP1_shoulders80d/definition.json';d=json.loads(cp.read_text());facts=ROOT/'models/standard_drive/batch6_sources1/reviewed.json';f=json.loads(facts.read_text())['motor'];auditpath=ROOT/'validation/integrated/primaryP1_shouldersaudit80_816/summary.json';a=json.loads(auditpath.read_text());audits=json.loads((REPO/a['audits']['path']).read_text());lookup={(q['mesh'],q['command_deg']):q for q in audits};rows=[]
+ for n in [8,16]:
+  src=ROOT/'validation/integrated'/f'primaryP1_shouldersload80_n{n}'/'cases.json'
+  for q in json.loads(src.read_text()):
+   accepted=lookup[n,q['command_angle_deg']]['independently_accepted_local_branch'];T=q['tension_N'];torque=T*.01125;stall=f['extrapolated_stall_torque_kgcm']*.0980665;current=f['no_load_current_A']+(f['extrapolated_stall_current_A']-f['no_load_current_A'])*torque/stall;rpm=f['no_load_rpm']*(1-torque/stall)
+   rows.append(dict(mesh=n,command_deg=q['command_angle_deg'],raw_static_tension_N=T,raw_ideal_torque_Nm=torque,raw_ideal_linear_current_A=current,raw_ideal_available_rpm=rpm,general_current_recommendation_A=f['general_brushed_motor_current_recommendation_fraction_stall']*f['extrapolated_stall_current_A'],raw_current_screen_pass=bool(current<=.4),independent_local_state_accepted=accepted,eligible_system_design_load=False,reason='Independent static state acceptance alone would still not certify mesh, compliant support, realfriction or full90body equilibrium; rejected states are never loads.'))
+ dump(out/'summary.json',dict(status='ACTUAL_NEW_STATIC_DRIVE_SCREEN_NOT_QUALIFIED',task_id='goal_primary_window79e_distal_slide_guide80',candidate_reference=ref(cp),producer=ref(out/'producer.py'),source_facts=ref(facts),canonical_audit=ref(auditpath),rows=rows,row_count=len(rows),raw_current_screen_failures=sum(not q['raw_current_screen_pass'] for q in rows),independently_accepted_local_states=sum(q['independent_local_state_accepted'] for q in rows),eligible_system_design_loads=0,retained_historical_current_screen=dict(failures=45,total=183,source=ref(ROOT/'validation/integrated/primaryP1_shouldersassembly80/loads.json')),actual_required_dynamic_speed_rpm=None,actual_duty=None,protected_peak_torque_Nm=None,physical_friction_minimum=None,measured_motor_current_A=None,physical_mass_kg=None,newly_qualified_system_gate_ids=[],whole_system_release=False,limitations=['Reuse immutable manufacturer factreceipt, no new catalog verification/certificate or purchase.','Linear current/speed expressions are diagnostics, not rated or measuredmotor performance.','100g/3/.4 traction is hypothetical symmetric3contact loading; actual3Finger physical operatingequilibria0.','No source-backed bearingreaction rating, hub capacity, installed overload limiter or dynamictime/globalenergy closure.']))
+ print(json.dumps(dict(raw_current_failures=sum(not q['raw_current_screen_pass'] for q in rows),accepted=sum(q['independent_local_state_accepted'] for q in rows))));return 0
+if __name__=='__main__':sys.exit(main(sys.argv[1]))

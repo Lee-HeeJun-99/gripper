@@ -1,0 +1,32 @@
+{
+  "status": "ACTUAL_SAME_PRODUCT_ALTERNATIVES_EXECUTED",
+  "A": {
+    "mechanism": "Full-depth central slot without new Rail retention",
+    "candidate": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slide80a/definition.json",
+      "SHA256": "b44b854e3d74f461aaf60cd9c1e2675443dcf333a25993715dabdf46bef8e3cc"
+    },
+    "decision": "REJECT",
+    "blocker": "Actual valid CAD and assembly do not restore removed lower Rail capture; explicit retention audit FAIL."
+  },
+  "B": {
+    "mechanism": "Planar upper guide retaining lower5mm original grip",
+    "candidate": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slide80b/definition.json",
+      "SHA256": "71ef54432a5d083c486e4567bd97c60cbdd74a9a5bb4c45a928734201834c2bc"
+    },
+    "decision": "PRESERVED_INTERMEDIATE",
+    "blocker": "Retained originalgrip but lower contact/seam and inherited PETdomain/77mmcuff problems remain; numerical states rejected."
+  },
+  "C": {
+    "mechanism": "Continuous central PET guide plus outboard .2mm Rail flanges and actual Terminal U/back seats",
+    "candidate": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+      "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+    },
+    "decision": "ADOPT_WORKING_DESIGN_NOT_RELEASE",
+    "blocker": "Tab-only80c lacked seats; actual80d gives four16mm2 clipped seats. Preload/strength/compliance and all10canonical loadstates remain unqualified."
+  },
+  "externally_blocked": false,
+  "next_mechanism": "Continue SAME90part primaryP1_shoulders80d, continuous X49 PET guide and actual outboard Rail tabs/front U shoulders/back bridge; four16mm2 nominal seats and original free Rail blanks retained. Use the existing planar arc solver with exact finite arc/plane/corner contact extrema over ALL PET material and material-relative Rail normal projection, rather than same-material Rail pairing or a77mm rigid cuff. Current88mm tab-support reduction is conditional: independently reject PET/Rail/Terminal intersections and nonsmooth Jacobian failures before accepting loads. At10deg newtensions2.6805685/2.6389442N differ1.5773percent; no state is independently accepted. Do not fit clearance/material, propagate failed seeds or use rejected Root/Motor cuts as design loads. Then bound actual tab/bridge/6mm2guard and windowfixture/Mount/host/preload compliance under justified forces; Mountseat804.353066mm2 lossFAIL, protectedpeak/duty/source minima/tolerance/1percentmesh/.1percenttime/globalenergy/final3Finger remain. NoStage3."
+}

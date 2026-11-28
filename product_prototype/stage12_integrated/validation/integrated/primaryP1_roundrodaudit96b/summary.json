@@ -1,0 +1,60 @@
+{
+  "status": "ACTUAL_P1_ROUNDED_ROD_INDEPENDENT_FORCE_AND_BREP_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_roundland96a/definition.json",
+    "SHA256": "3f66c2ef009c1e4a5d8fd4bc6c93be9bae78eac1c894a97a9655165f38715a20"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrodaudit96b/verifier.py",
+    "SHA256": "f2d79d31e49e377f356bfdc5393c0d3c3c232655997c145e753d87e995674882"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrod96b_40/cases.json",
+    "SHA256": "3f4e30dd42e2789081343e04e7d276c1d06942e71de4b2b2646c43384f27172a"
+  },
+  "checks": {
+    "actual_rotated_Guard_tangent": true,
+    "hashes102": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "quarter_arc": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true,
+    "BRep_construction": true,
+    "actual_loaded_BRep_clear": false
+  },
+  "independent_force_N": 3.953180752810517e-12,
+  "primitive_Jacobian_error_m": 2.9848085808525937e-16,
+  "Guard_normal_error": 1.9517767671073786e-14,
+  "Guard_virtual_work_scope": "Complex derivative holds actual material contact point fixed for tangent force; full closest-position derivative would omit contact torque. Normal support location follows actual rotated cylinder. Tangent weight is prescribed, not a conservative potential or proved Coulomb stick history.",
+  "energy_error_J": 0.0,
+  "circle_gap_m": 5.685556192513985e-16,
+  "normal_error_N": 2.3959541469059255e-13,
+  "material_tangent_virtual_work_N": 1.154909501366319e-13,
+  "PET_contact_local_mm": [
+    48.981192862495405,
+    -84.36415660088159
+  ],
+  "PET_axis_XZ_mm": [
+    48.5,
+    -84.5
+  ],
+  "PET_radius_mm": 0.5,
+  "geometry": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrodaudit96b/geometry.json",
+    "SHA256": "8784fcb41e1e64eb57868f81733a6fa864bfa9e7b18ebefbab81f901ba505d2e"
+  },
+  "exact_pair_queries": 324,
+  "intersections": 2,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "limitations": [
+    "Independent local arc force/work/actual nominal curvedcontact only. Variablewidthboundary derivative, transversePET/Guardcounterbody and elasticFramefeedback not qualified.",
+    "Conservative sector overlap is a retained rejection, not proof of exact tapered shape overlap. No strength/pressure/time/globalenergy/physicalmass or fullstroke certification."
+  ]
+}

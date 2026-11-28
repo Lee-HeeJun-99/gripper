@@ -1,0 +1,52 @@
+{
+  "status": "PRIMARY_MANUFACTURER_REVIEW_DESIGN_ONLY",
+  "retrieved": "2026-11-29",
+  "INA300": {
+    "url": "https://www.ti.com/lit/ds/symlink/ina300.pdf",
+    "revision": "SBOS613C June2021",
+    "pages": [
+      5,
+      12,
+      19,
+      20
+    ],
+    "ILIMIT_A": [
+      1.985e-05,
+      2.015e-05
+    ],
+    "offset_max10us_V": 0.00065,
+    "offset_drift_max_V_C": 5e-07,
+    "CMRR_min_dB": 100,
+    "PSRR_max_V_V": 0.00015,
+    "NAF10us_V": 0.0005,
+    "supply_V": [
+      2.7,
+      5.5
+    ],
+    "response_nominal10us_s": 1e-05,
+    "guaranteed_entire_shutdown_s": null,
+    "scope": "Resistor-set comparator with latch. Numerical threshold bounds do not bound whole circuit shutdown."
+  },
+  "DRV8833": {
+    "url": "https://www.ti.com/lit/ds/symlink/drv8833.pdf",
+    "revision": "SLVSAR1E July2015",
+    "pages": [
+      6,
+      7,
+      10,
+      11
+    ],
+    "trip_V": [
+      0.16,
+      0.24
+    ],
+    "nSLEEP_low_max_V": 0.5,
+    "nSLEEP_high_min_V": 2.5,
+    "nSLEEP_input_high_max_A": 1.3e-05,
+    "scope": "Low sleep disables bridge. Current sense is low-side, recirculation observability differs from powered drive."
+  },
+  "motor": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  }
+}

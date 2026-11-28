@@ -1,0 +1,74 @@
+{
+  "status": "UNINSTALLED_SCHEMATIC_CONTRAST_NOT_PRIMARY_BOM",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarprotection96/sources.json",
+    "SHA256": "54f52ad9022d70aa74ed1f28a9066db6a65d0efc14c7e8133a6b089b4e4deee1"
+  },
+  "components": [
+    {
+      "ref": "U_OC",
+      "model": "INA300",
+      "pins": {
+        "VS": "V3V3",
+        "GND": "GND",
+        "INPLUS": "AISEN_KELVIN_HI",
+        "INMINUS": "GND_KELVIN",
+        "LIMIT": "RLIMIT_HI",
+        "DELAY": "OPEN_10US",
+        "HYS": "OPEN_2MV",
+        "ENABLE": "V3V3",
+        "LATCH": "V3V3",
+        "ALERT": "NSLEEP"
+      }
+    },
+    {
+      "ref": "R_SENSE",
+      "ohm": 0.2,
+      "tolerance_ASSUMED": 0.01,
+      "between": [
+        "AISEN",
+        "GND_KELVIN"
+      ]
+    },
+    {
+      "ref": "R_LIMIT",
+      "ohm": 3740.0,
+      "tolerance_ASSUMED": 0.01,
+      "between": [
+        "RLIMIT_HI",
+        "GND"
+      ]
+    },
+    {
+      "ref": "C_BYPASS",
+      "F": 1e-07,
+      "between": [
+        "V3V3",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R_PULL",
+      "ohm": 10000,
+      "between": [
+        "MANUAL_ARMED_3V3",
+        "NSLEEP"
+      ]
+    }
+  ],
+  "connections": [
+    "Existing DRV8833 bridge AISEN to Kelvin shunt; remove incompatible carrier sense shorts/pullups if this design is implemented later.",
+    "INA300 latched open-drain ALERT directly inhibits nSLEEP; no software loop in trip path. Manual ARM remains open through startup/reset."
+  ],
+  "unresolved": [
+    "Not a selected/installed carrier modification or final electricBOM/PCB/mechanical integration.",
+    "Low-side AISEN is blind during recirculation; this circuit cannot certify continuous winding current or mechanical torque.",
+    "Sensor supply failure/ARM/reset sequencing and latch-clear operations need a hardware fail-off design; schematic is not a released interlock.",
+    "10us is not a guaranteed complete shutdown maximum; comparator/logic/bridge latency and motor winding L/R/backEMF/inductive/clampenergy unknown.",
+    "Resistor tolerance includes no source-backed lot/TCR/aging, no output loading/power/thermal PCB qualification."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "ACTUAL_P1_CONTINUOUS_BAR_INDEPENDENT_WHOLE_FRAME_FORCE_CURVE_WORK_AND_MESH_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarbodyaudit96/verifier.py",
+    "SHA256": "0b1574c367d8c70f3ba2682a98e4f1444d96fe7e24d2a5385b369165f93e7190"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarbodyaudit96/audits.json",
+    "SHA256": "7a639dedf9f78357b063fa2357b566412eda22e4180ecb0b66e75ff69cc5718c"
+  },
+  "local_audits_pass": false,
+  "mesh_pairs": [
+    {
+      "from_mesh": [
+        1.0,
+        0.25
+      ],
+      "to_mesh": [
+        0.5,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.2540606423603011,
+        "maximum_displacement_mm": 0.22717716245446137,
+        "left_bolt": 0.012156253870707194,
+        "right_bolt": 0.016347710655098213,
+        "contact_point_shift_over_actual_radius": 0.0018758591061414265
+      },
+      "below_original_1percent": false,
+      "eligible_local_contrast": false,
+      "system_convergence_qualified": false
+    }
+  ],
+  "all_finite_wrenches_pass": false,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Independent actual linear-element force and local work only; no globalenergy/3Dtransversecoupling/rodfeedback or physicalstress certification.",
+    "New geometry surface and body mesh variables recorded separately; no transfer of oldsharpframe mesh/time. All original1percentmesh/.1percenttime criteria retained.",
+    "Actual nodal curve supports/endwidth discretization and conditional allstick are not convergedpressure, sourcefriction or loadinghistory. Finite-deformed wrench failures retained."
+  ]
+}

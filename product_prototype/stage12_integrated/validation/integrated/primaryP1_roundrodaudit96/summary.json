@@ -1,0 +1,57 @@
+{
+  "status": "ACTUAL_P1_ROUNDED_ROD_INDEPENDENT_FORCE_AND_BREP_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_roundland96a/definition.json",
+    "SHA256": "3f66c2ef009c1e4a5d8fd4bc6c93be9bae78eac1c894a97a9655165f38715a20"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrodaudit96/verifier.py",
+    "SHA256": "77887d3a8f0a652ca4a4b66c8a4d45a09a9c888b1c3a63d41dd68901b59ab37b"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrod96_40/cases.json",
+    "SHA256": "781f87a580b18b09937bfdd06b4eb34eed3283fb7dac32cb026cc142e3cad315"
+  },
+  "checks": {
+    "hashes102": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "quarter_arc": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true,
+    "BRep_construction": true,
+    "actual_loaded_BRep_clear": false
+  },
+  "independent_force_N": 8.563229028086944e-12,
+  "primitive_Jacobian_error_m": 3.0856393828937456e-16,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 3.664603343001005e-16,
+  "normal_error_N": 1.9039582214120111e-13,
+  "material_tangent_virtual_work_N": 3.377853552422039e-14,
+  "PET_contact_local_mm": [
+    48.981412851096536,
+    -84.36493828521942
+  ],
+  "PET_axis_XZ_mm": [
+    48.5,
+    -84.5
+  ],
+  "PET_radius_mm": 0.5,
+  "geometry": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_roundrodaudit96/geometry.json",
+    "SHA256": "9c87602ac9dd63e707e4062ea729ca7c332dfb563dae399b6c0aa3f0235282f9"
+  },
+  "exact_pair_queries": 325,
+  "intersections": 1,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "limitations": [
+    "Independent local arc force/work/actual nominal curvedcontact only. Variablewidthboundary derivative, transversePET/Guardcounterbody and elasticFramefeedback not qualified.",
+    "Conservative sector overlap is a retained rejection, not proof of exact tapered shape overlap. No strength/pressure/time/globalenergy/physicalmass or fullstroke certification."
+  ]
+}

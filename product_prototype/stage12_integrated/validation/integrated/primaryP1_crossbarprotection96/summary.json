@@ -1,0 +1,78 @@
+{
+  "status": "ACTUAL_P1_NEW_DEMAND_PRECISION_LATCHED_PROTECTION_ARCHITECTURE_SCREEN_NOT_CAP",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarprotection96/producer.py",
+    "SHA256": "7da80848772a7a5776263d51f5eeab001bae0b017e153a735d4cce256436ff1a"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarrod96c_40/summary.json",
+    "SHA256": "f1fc721fd66f5d68e780929c9cb925fa741a704a153fc1ea0f62affa71042da1"
+  },
+  "sources": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarprotection96/sources.json",
+    "SHA256": "54f52ad9022d70aa74ed1f28a9066db6a65d0efc14c7e8133a6b089b4e4deee1"
+  },
+  "schematic": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarprotection96/schematic.json",
+    "SHA256": "583e8352eefab83589d3d097ccb9520c7cd0a40ab6a0b54930f20ca28b619373"
+  },
+  "threshold_corners": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarprotection96/threshold_corners.json",
+    "SHA256": "c4bb716fb20b238e2a511442f150c30498135f83881a20e8b8b6086f7c48c585"
+  },
+  "conditional_tendon_N": 2.3433083729855686,
+  "conditional_drum_torque_Nm": 0.026362219196087645,
+  "conditional_typical_motor_current_A": 0.33719396168525184,
+  "conditional_typical_motor_rpm": 260.97991458504794,
+  "old_DRV8833_Rs_bounds_ohm": [
+    0.6,
+    0.4745043452152603
+  ],
+  "old_sense_resistor_feasible": false,
+  "new_ASSUMED_precision_resistor_ohm": 0.2,
+  "new_ASSUMED_limit_resistor_ohm": 3740.0,
+  "conservative_extra_input_error_V": 0.00109,
+  "new_threshold_interval_A": [
+    0.3559733168316832,
+    0.38739702020202016
+  ],
+  "static_threshold_separates_fresh_demand_and_guidance": true,
+  "nominal_sense_power_at_guidance_W": 0.03200000000000001,
+  "delay_inductance_sensitivity": [
+    {
+      "ASSUMED_total_delay_s": 1e-05,
+      "required_motor_L_min_H": 0.004760778876247777,
+      "meaning": "Conditional sufficient L for V/L rise from worst threshold to general.4A guidance; zero resistance/backEMF conservative, not actual winding data."
+    },
+    {
+      "ASSUMED_total_delay_s": 5e-05,
+      "required_motor_L_min_H": 0.023803894381238883,
+      "meaning": "Conditional sufficient L for V/L rise from worst threshold to general.4A guidance; zero resistance/backEMF conservative, not actual winding data."
+    },
+    {
+      "ASSUMED_total_delay_s": 0.0001,
+      "required_motor_L_min_H": 0.04760778876247777,
+      "meaning": "Conditional sufficient L for V/L rise from worst threshold to general.4A guidance; zero resistance/backEMF conservative, not actual winding data."
+    }
+  ],
+  "checks": {
+    "actual_new_product_load": true,
+    "all16_tolerance_corners": true,
+    "old_incompatible_threshold_retained": true,
+    "new_static_window": true
+  },
+  "installed_protected_peak_Nm": null,
+  "actual_winding_current_cap_A": null,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Fresh40rigidTerminalconditional demand only; actual102body RootMotorhost/mass/duty/continuouspath not qualified.",
+    "New precision+latch architecture removes old static comparator-window contradiction conditionally; observability/powerfail/dynamicdelays/source-resistor allowances remain blockers. No hardware/cap/systemPASS."
+  ]
+}

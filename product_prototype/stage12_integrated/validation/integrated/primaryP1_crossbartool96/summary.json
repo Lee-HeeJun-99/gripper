@@ -1,0 +1,50 @@
+{
+  "status": "ACTUAL_P1_CONTINUOUS_BAR_SELECTED_SOURCE_CUTTER_APPROACH_SCREEN_NOT_CAM_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbartool96/producer.py",
+    "SHA256": "a3e1795f3608153231c4b5f7478f55148220e49bda47b8b40f4761d193b8945f"
+  },
+  "part": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/F0_TERMINAL_FRONT.step",
+    "SHA256": "ea9f7e4db3cc0e0262c25b6442f39d3444d974e63718f434428cc0f0bec1018e"
+  },
+  "source": {
+    "path": "product_prototype/stage1_manufacturing/config/RECEIVER_CUTTER_SOURCE.json",
+    "SHA256": "cc6e9f191f9a35bbc42aa50b7aaa01a59dfabf2e101caec16218da16ea5b1555"
+  },
+  "rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbartool96/rows.json",
+    "SHA256": "aacd3ff9076eabba6b9a2d4498e458ec91431c904f4f84d710eda7b7020d983d"
+  },
+  "tools": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbartool96/CENTER.step",
+      "SHA256": "f8d741a65a94c9195caadb2e7d0a6d8530ec4425b6b5185f33e918622bcc3052"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbartool96/NEAR_ROOT.step",
+      "SHA256": "4663c1b335efbd112b72c0b92f6cbded3d84440804ac807f65eb298b78f94792"
+    }
+  ],
+  "actual_surface_poses": 25,
+  "failed_poses": 7,
+  "sphere_gouge_poses": 4,
+  "all_sampled_tool_approaches_clear": false,
+  "checks": {
+    "actual_candidate_and_tool_source": true,
+    "only_exposed_surface_tested": true,
+    "all_source_tool_solids_valid": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Source MRB230R.35 dimensions reused; sphere/neck/shank transitions are explicit conservative envelopes, no manufacturer 3D tool/holder/runout/tolerance or actual shop capability.",
+    "Independent radial indexed approaches at25actual surface poses, not continuous CAM/fullassembly or an assertion all manufacturing processes are impossible. Part machined separately, no artificial product load clamp.",
+    "Ball gouge near actualbar/earroot specifically rejects this R.35 finish contact and sharpjoin; resolve real rootblend/radius or source-backed alternative process, then newCAD/mesh/clearance before Stage1credit. Holder/longreach not assumed."
+  ]
+}

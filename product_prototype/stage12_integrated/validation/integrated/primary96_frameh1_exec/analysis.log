@@ -1,0 +1,11 @@
+{"phase": "mesh", "nodes": [4072, 1859], "tetra": [12882, 6220]}
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_crossbar_frame96.py", line 176, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_crossbar_frame96.py", line 141, in main
+    half=(.024-.12*(state['corner_station_m']+.007))*500;petpoint=np.array([state['corner_local_XZ_m'][0]*1000,0,state['corner_local_XZ_m'][1]*1000]);guardpoint=np.array([50.4,0,-95])+np.array([state['guard_offset_XZ_m'][0]*1000,0,state['guard_offset_XZ_m'][1]*1000]);ng=R3.T@np.array([1.,0.,0.]);nt=R3.T@np.array([0.,0.,-1.]);npf=pet/np.linalg.norm(pet);ngmag=state['normal_N'];tmag=.1*9.80665/3;pmask=(abs(np.linalg.norm(pp[:,[0,2]]-[48.5,-84.5],axis=1)-.5)<1e-6)&(pp[:,0]>=48.5-1e-7)&(pp[:,2]>=-84.5-1e-7)&(abs(pp[:,1])<=half+1e-8);gmask=(abs(np.linalg.norm(pp[:,[0,2]]-[28.5,-103.5],axis=1)-.5)<1e-6)&(pp[:,0]<=28.5+1e-7)&(pp[:,2]<=-103.5+1e-7)&(abs(pp[:,1])>=5.7-1e-8)&(abs(pp[:,1])<=7.7+1e-8);pn=np.where(pmask)[0];gn=np.where(gmask)[0];assert len(pn)>2 and len(gn)>2;cols=[];groups=[];g0=[];info=[]
+AssertionError

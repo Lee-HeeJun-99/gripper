@@ -1,0 +1,127 @@
+{
+  "status": "ACTUAL_P1_STATIC_COULOMB_BRANCH_INDEPENDENT_FORCE_AND_SLIP_AUDIT_NOT_HISTORY_OR_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarslipaudit96/verifier.py",
+    "SHA256": "806ce51fd9f88b6d21737bb5afd4838cb3f4fc56aa33a1a0e51cb60121810584"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarslip96/summary.json",
+    "SHA256": "a9c99e63df2c50bea30523b026c729097dc26c80d11d26c99a77ce06a20f11e0"
+  },
+  "checks": {
+    "actual_source_and_operator_identity": true,
+    "independent_element_force": true,
+    "exact_physical_pullback": true,
+    "all_original_normal_gaps": true,
+    "all_original_normal_complementarity": true,
+    "normal_and_bolt_nonnegative": true,
+    "all_original_cones": true,
+    "independent_stick_and_signed_slip": true,
+    "bolt_tensile_law": true,
+    "all18_resultants": true
+  },
+  "force_N": 2.0711826351216267e-12,
+  "pullback_N": 0.0,
+  "minimum_gap_mm": -2.2682557472112277e-17,
+  "Coulomb_margin_N": -1.474514954580286e-17,
+  "bolt_error_mm": 7.531816966985239e-18,
+  "guard_nodes": [
+    {
+      "node": 12085,
+      "state": 0,
+      "normal_N": 0.6388199705104682,
+      "tangent_N": 0.1494012341278957,
+      "relative_tangent_increment_mm": -3.9898639947466563e-17,
+      "cone_margin_N": 0.10612675407629163,
+      "signed_work_Nmm": -5.9609060481760634e-18,
+      "stick_pass": true,
+      "slip_pass": null
+    },
+    {
+      "node": 12086,
+      "state": -1,
+      "normal_N": 0.0075037807365392496,
+      "tangent_N": -0.0030015122946157147,
+      "relative_tangent_increment_mm": 1.1413875229916368e-06,
+      "cone_margin_N": -1.474514954580286e-17,
+      "signed_work_Nmm": -3.4258886831803746e-09,
+      "stick_pass": null,
+      "slip_pass": true
+    },
+    {
+      "node": 12663,
+      "state": 0,
+      "normal_N": 0.5931490986860227,
+      "tangent_N": 0.15081710588151584,
+      "relative_tangent_increment_mm": 5.551115123125783e-17,
+      "cone_margin_N": 0.08644253359289325,
+      "signed_work_Nmm": 8.37203117284945e-18,
+      "stick_pass": true,
+      "slip_pass": null
+    },
+    {
+      "node": 12664,
+      "state": 0,
+      "normal_N": 0.18296406853514366,
+      "tangent_N": 0.02967150561853748,
+      "relative_tangent_increment_mm": 4.597017211338539e-17,
+      "cone_margin_N": 0.04351412179551999,
+      "signed_work_Nmm": 1.3640042201474494e-18,
+      "stick_pass": true,
+      "slip_pass": null
+    }
+  ],
+  "linear_elastic_energy_Nmm": 0.003099532268461945,
+  "actual_committed_plastic_loss_J": null,
+  "actual_loading_history_qualified": false,
+  "reference_wrenches_N_Nmm": [
+    [
+      -4.4738518445441855e-15,
+      1.3444106938820255e-17,
+      7.303185833862358e-16,
+      3.597708068958649e-15,
+      2.8907432003677513e-14,
+      2.55351295663786e-15
+    ],
+    [
+      4.052314039881821e-15,
+      0.0,
+      0.0,
+      0.0,
+      5.0182080713057076e-14,
+      -4.884981308350689e-15
+    ]
+  ],
+  "finite_deformed_wrenches_N_Nmm": [
+    [
+      -4.4738518445441855e-15,
+      1.3444106938820255e-17,
+      7.303185833862358e-16,
+      -0.00027596922256815427,
+      0.0013941552846568894,
+      0.0001793404770155596
+    ],
+    [
+      4.052314039881821e-15,
+      0.0,
+      0.0,
+      0.0,
+      0.0017414811484393056,
+      -6.506554311336288e-06
+    ]
+  ],
+  "finite_deformed_wrench_pass": false,
+  "max_finite_deformed_wrench_N_Nmm": 0.0017414811484393056,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Independent all-original-row static physical Coulomb conditions, not coneQP allstick substitution. Source-conditioned zero initial tangentoffset; path/history/return/committedloss missing.",
+    "Entire actual new Front/Back linear elastic force audited; objectivecorotated/splitprimitives are separately validated but not integratedinto this equilibrium. FinitewrenchFAIL remains. No globalenergy, capacity, convergence or release."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "status": "ACTUAL_P1_R05_NONLINEAR_ROD_CONTACT_CONTRAST_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarrod96c_40n128/producer.py",
+    "SHA256": "37825b3e91ab70c467a9fb18c32ad00e97661ce05c4080b9846938f6ec82f764"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarrod96c_40n128/inputs.json",
+    "SHA256": "6fbfa4e6f2f98fedad3ab11f405da7e31cadddbf913b8a52678579d48550cc1e"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarrod96c_40n128/cases.json",
+    "SHA256": "f69a225652cee73b96b503f8aa7f089c4cf872e35ca3cae22d74d626effa0001"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarrod96c_40n128/state.npz",
+    "SHA256": "518fc87233d1bdc6b5972b0cfbc7dea36062c5f1bfa93cc57279f17d1fbbce32"
+  },
+  "checks": {
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true
+  },
+  "normal_N": 1.4219507633723276,
+  "tendon_N": 2.3428155972231286,
+  "stored_energy_J": 0.026005496345817822,
+  "force_N": 4.778028924026203e-12,
+  "contact_error_m": 3.4466787063314186e-16,
+  "contact_local_XZ_mm": [
+    48.98114607899306,
+    -84.36399099048266
+  ],
+  "contact_force_XZ_N": [
+    0.5459121461183384,
+    0.15431689775498048
+  ],
+  "contact_angle_rad": 0.27548950778992165,
+  "legacy_sharp_dense_minimum_m": -9.646589141578885e-05,
+  "legacy_sharp_worst_witness": [
+    "terminal_1_0",
+    0.07278565283859119
+  ],
+  "actual_dense_Rail_gap_m": 0.0,
+  "legacy_sharp_constraints_are_geometry_contrast_only": true,
+  "root_nfev": 1060,
+  "root_message": "The solution converged.",
+  "physical_fixed_DOF": 0,
+  "actual_CAD_changed": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/F0_TERMINAL_FRONT.step",
+      "SHA256": "ea9f7e4db3cc0e0262c25b6442f39d3444d974e63718f434428cc0f0bec1018e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/F0_TERMINAL_FRONT.stl",
+      "SHA256": "449965505f3debc76a20973ae3eeb3b324ec72a4fa3fab118e45a4d35ae54d8b"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "elapsed_s": 200.16169339092448,
+  "limitations": [
+    "Actual R.5quartercircle loadnormal and material station updated. Full taperedPET/transverse pressure/elasticFrame contact not solved. Finite Y ends remain.",
+    "All original unchanged physical gap/force/mesh/time criteria apply; old sharp-wall SDF reported as contrast, cannot qualify or reject changed curved geometry alone. Independent actual BRep/arc audit required.",
+    "Old sharpFront elastic condensedoperator deliberately NOT reused for newCAD. No Terminalelasticfeedback/globalenergy/mass/strength/fullstroke/Stage1/3Finger qualification."
+  ]
+}

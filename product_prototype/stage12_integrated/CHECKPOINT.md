@@ -1,3 +1,82 @@
+# Actual P1 continuous PET support bar and physical load path — cycle96, 2026-11-29 KST
+
+Starting actual HEAD `b124cbc9c2fee493c9131fb6cad5ee8c4c62e8c0`. Selected `goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96`.
+ONE primary **primaryP1_crossbar96d**,102parts:84product/18fixture, separate from failed AO assembly.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate retained.
+Standard drive, fasteners, cartridge, distal PET sliding and3Finger/jamming extensions preserved.
+Actual changed CAD: `cad/exports/primaryP1_crossbar96d/F0_TERMINAL_FRONT.step` and STL,
+plus new102part assembly/BOM and separate product/fixture exports.101other STEP references unchanged.
+Four actual R.5contactrounds were followed by an integral diameter1mm PET support bar,
+axisX48.5/Z-84.5,Y-7.3..7.3, centralspan11.4mm. It joins the two actual ears,
+not a coupon or purchased shaft. Fresh Front1830.69717284mm3; net+8.56725575mm3 vs gusset92a.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json`, SHA256`22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177`.
+Fresh current geometry contract `models/primary_crossbar96_current_geometry.json` supersedes
+inherited parent proof scalars: actual Guard flats25mm2 each (old cached26 is NOT current evidence).
+
+Actual102validsingle nominal solids/allpair screen PASS; independent10capturefaces/full8mm2split,
+bore/head/nut/slide neighbourhood identity and40sampled split/hardware/tool approaches PASS.
+Fresh actual40 cable STEP/STL and27nominalwire/rotor checks PASS in their statedscope.
+Correct moving Guard circle tangent eliminated the first0.657534mm3 objectoverlap;
+17.029nm PET/Rail gap FAIL then required a third real materialcontact island.
+Fresh64rod40: N1.42243691847N,T2.34330837299N;
+independentforce1.99037e-12N, primitiveJacobian1.90386e-16m and actualloadedPET/Rail/rigid/object
+BRep screen PASS. No fullstroke claim:20/26/60root/cable FAIL preserved.
+64→128 netN/T/energy are stable, but contactpartition changes214.9%/2.33%/84.54%: no meshPASS.
+
+New actual entire Front/Back meshes retain10Railcapturefaces, complete8mm2splitoverlay,
+positive finite bore/conicalhead/hexnut load paths and assumed axial bolt connectors.
+Actual cylindrical nodes carry fresh normal/tangent contact; no reused oldFront FEM operator,
+nearestfacet relocation or arbitrary force/moment compensation. Independent elementforce,
+all-reference-wrench, gap/complementarity/localwork checks pass bounded local scopes.
+Body1→.5mm energy25.406%/maxdisplacement22.718% FAIL1%; curve.25→.125mm contactpoint
+shift6.2658%ofactualradius FAIL. Guard allstick fails at body.5mm despite coneQPsuccess.
+Enumerated81physicalstaticCoulombbranches with all original normal equations retained:
+ONE conditional branch passes independentforce2.07118e-12N and physicalstick/slip checks;
+one node has -0.0030015123N tangential reaction/1.14139nm relative slip. This is static
+zero-initialoffset, NOT actual loadinghistory, incrementalreturn or committedfrictionloss.
+Actual plastic loss stays null. Finite-deformedwrench0.00174148114844Nmm FAIL remains.
+
+Reused existing spectralBiot tetra elasticity and implemented actual deformedBacktriangle
+area-normal/owner-shape torque derivative for every matched split-overlay row.
+Objective internal/split moment tests and finite rigid invariance pass; fixed four-step
+Richardson6 virtualwork error≤7.59e-10N under unchanged1e-8criterion.
+First single Richardson4 check FAILED1.59..3.77e-8N and is preserved.
+Objectiveforce differs0.004864907N from old linearfield: savedfield is NOT newequilibrium.
+Full current bore/head/nut/guide/curvedPET/object/transversewidth pulls and rod feedback remain.
+No local linear or objective scalar identity is globalenergy closure.
+
+Actual manufacture is NOT released. Source MRB230R.35 ball/neck/shank envelope:
+25actualexposedsurface poses,7FAIL including4spheregouges near bar/ear joins.
+AutomaticR.4blend on the two actual joins completed and BRepCheck saidvalidsingle, but
+STEP roundtripvolume/PETband/subset/topprotrusion fail; shape rejected and preserved.
+No original CAD modified and primary96d retained. Use a constructive tool-compatible blend,
+not a repeated blind automaticfillet. Source material minima/process tolerances remain unknown.
+Fresh40 drive demand is about.0263622192Nm/.337194A using archived typical motor values.
+Uninstalled INA300+latch/DRV8833 schematic has conditionalstaticthreshold.35597..387397A,
+removing old staticwindow contradiction only. Senseblindrecirculation, powerfail/ARM,
+windingL/totalshutdown delay and faultenergy remain unknown. No actual protectedpeak/duty cap.
+
+New summary `validation/integrated/primary_cycle96_record/summary.json`.
+Newlyqualified system gates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Unchanged official golden audit remains INTEGRATED_NOT_QUALIFIED. No Stage3/SOFA/hardware claim.
+Materialminima/retainedclamp/physicalmass/selfgravity/RootMotorhost/fullstroke/changedStage1/
+finalsame-revision3Finger/time.1%/globalenergy remain required.
+
+Preserved failures/source scopes/commands/hashes are in the cycle96record and39bounded
+4GiB/420s execution records (1805.578906s cumulative childtime,
+0timeouts/0STOPevents). Full h.5 response allocation first FAILED within4GiB; the verified
+stream16column version completes without memory-limit/row/criterion changes.
+Short interactive preview bytes and unmeasured resource scope are separately preserved,
+never counted as bounded accepted evidence. All39ownedanalysischildren reaped; RUNNINGqueue0.
+Sourcepins unchanged; no SDK/C++/manager/security/gate edits, subagents/recursive workers,
+purchase/credentials/paidprovider/hardware/push/history rewrite/deletion/gitadd/commit.
+Supervisor alone saves exact verified bytes through `runtime/goal_authorized_20261127_7/save_request96.json`.
+
+Concrete NEXT `goal_primary_crossbar96d_constructive_toolcompatible_ear_blend_and_objective_contact_coupling97`:
+Continue ONEprimaryP1_crossbar96d102part84product18fixture Motor-to-Ground, standarddrive/cartridge/distalPETsliding/3Finger/jamming retained; failedAO and every96failure immutable. First fix actualbar-to-ear manufacturing geometry with a constructive source-tool-compatible blend/relief preserving actual upper-rightR.5PETcylindricalsupport and10capturefaces/8mm2split/bore/head/nut paths. R.35source-tool25poses had7fails/4spheregouges; automaticR.4fillet falsely finished/valid but lostPETband and failedSTEProundtrip, so do not repeat blindfillet. NewCAD/STEP/STL/BOM/nominalassembly/approach/tool and loadedBRep before adoption; use freshcurrentgeometrycontract, not inherited26mm2/oldsharp scalarfields. Reuse verified existing objectiveBiotlaw and now-validated actual deformedBacktriangle normal/owner-shape torque pullback; complete matching currentbearing/head/nut/capturedRail/PET-object finitecontact/widthboundary derivatives before re-equilibrating Frame/rod. Savedobjectivefield is NOT equilibrium; currentfinitewrench.001741481NmmFAIL and forcechange.0048649N cannot be corrected by arbitrarymoment or residualcancel. PhysicalstaticCoulomb81branches has1localbranch at zeroinitialoffset (one1.141nmrelative slip), not historyreturn/committedloss/globalenergy. Independent contactsize.25to.125 and body1to.5 plusrodpartition FAIL1percent; keep time.1percent/globalenergy gates. Do not launchfinercontact only tohidefailedbody/motion/physics. In parallel advance READY operatingdrive/protectedpeak using fresh40T2.343308N/.0263622192Nm/.337194A; INA300precisionlatch staticwindow remains uninstalled, low-sidesenseblindrecirculation/powerfail/ARM/windingL/delay/energy unknown; no cap/purchase. Actualretainedclamp/source-minima/physicalmass/selfgravity/RootMotorhost/changedStage1/final3Finger/all22 remain. NoStage3.
+
+---
+
 # Actual P1 material-owned finite edge/rod feedback — cycle95, 2026-11-29 KST
 
 Actual starting HEAD `c1915a9a80d32ac386a7e27dc595a84dc4d5b54e`. Selected `goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95`.

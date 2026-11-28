@@ -1,0 +1,183 @@
+{
+  "status": "ACTUAL_P1_CONTINUOUS_BAR_FULL_FRONT_BACK_CURVED_NODAL_CONTACT_CONTRAST_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_crossbar96d/definition.json",
+    "SHA256": "22616ba2232a3d2054d70b27b5e5db852452c8d99db803947e50d87b61539177"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/producer.py",
+    "SHA256": "062de878b5fb475c3686892901abc559105b828f465d182c077f108cc5e1bd63"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/inputs.json",
+    "SHA256": "ba9d28185599abf37e4ce3ebaf5b7ce5f0525d5ebac4bddfca49b092656e0f42"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/field.npz",
+    "SHA256": "a808eee36f4afae7f35201aab2a63e9d5a859a8b00df771aa23c97c102697060"
+  },
+  "curved_modes": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/curved_modes.json",
+    "SHA256": "c10e6e16b67c72866fed56788930aab5abbfab0e43f873b4ff57463fedbcd941"
+  },
+  "capture_features": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/capture_features.json",
+    "SHA256": "3a60e9f06e5b82720a742b9b04b80c1ad177effba2fc2ee3b696c72ca264cce0"
+  },
+  "bolt_ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/bolt_ports.json",
+    "SHA256": "01bcf48ec2227e08e22e7fb1f318642608f606c0f5f2dbf0681fc0d69cdb0d50"
+  },
+  "operator": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/operator.json",
+    "SHA256": "9b9d06c152502b0457621cf6bbb68455d85c67b1cbae9e199117d71d4b6b9672"
+  },
+  "condensed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/condensed.npz",
+    "SHA256": "a0510103e676f5d7696e0a6777719f004369d6ce1a7da6ef12fc6e1050ef705c"
+  },
+  "qp": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_crossbarframe96d_h05c25/qp.json",
+    "SHA256": "5a84be36b214d413e198c3719184ca73f7e9fdfeefa1b28df2f5901264812eb4"
+  },
+  "checks": {
+    "all102_CAD_hashes": true,
+    "newFront_mesh_no_operator_reuse": true,
+    "original_force": true,
+    "independent_element_force": true,
+    "all18_rigid_and_counterface_resultants": true,
+    "true_normal_gaps": true,
+    "nonnegative": true,
+    "true_normal_complementarity": true,
+    "conditional_Coulomb_cones": true,
+    "actual_contact_tangent_stick": false,
+    "bolt_tensile_law": true,
+    "independent_elastic_bolt_and_surface_work": true,
+    "compliance_reciprocity": true
+  },
+  "h_mm": 0.5,
+  "contact_size_mm": 0.25,
+  "nodes": [
+    20326,
+    9675
+  ],
+  "tetra": [
+    81405,
+    41866
+  ],
+  "contact_nodes": [
+    264,
+    102
+  ],
+  "contact_resultants": [
+    {
+      "group": 0,
+      "node_count": 264,
+      "active": 5,
+      "sum_force_N": 0.5699183791710072,
+      "reaction_weighted_point_mm": [
+        48.98170807801603,
+        1.2954456960128998e-14,
+        -84.36602363767265
+      ],
+      "min_gap_mm": -1.0173936346169477e-14,
+      "max_reaction_N": 0.16457521210429277
+    },
+    {
+      "group": 1,
+      "node_count": 102,
+      "active": 4,
+      "sum_force_N": 1.4224369184681707,
+      "reaction_weighted_point_mm": [
+        28.223189975668515,
+        1.522972302342198e-14,
+        -103.91638438806628
+      ],
+      "min_gap_mm": -2.0240753517697385e-14,
+      "max_reaction_N": 0.6376758582438727
+    },
+    {
+      "group": 2,
+      "node_count": 102,
+      "active": 4,
+      "sum_force_N": 0.32688833333333367,
+      "reaction_weighted_point_mm": [
+        28.223256208121125,
+        1.3767263558900233e-14,
+        -103.91642852076657
+      ],
+      "min_gap_mm": -8.035210036566251e-06,
+      "max_reaction_N": 0.1505951493271405
+    }
+  ],
+  "contact_rows": 899,
+  "bolt_N": [
+    3.4485298823955173,
+    3.470272423097933
+  ],
+  "maximum_independent_force_N": 1.9432901468552366e-12,
+  "maximum_rigid_resultant_error_N_Nmm_scaled": 1.376676550535194e-13,
+  "minimum_normal_gap_mm": -6.179838541939264e-14,
+  "complementarity_Nmm": 3.2121051291825226e-09,
+  "minimum_Coulomb_margin_N": -9.153794945629142e-13,
+  "tangent_stick_error_mm": 9.151715434857835e-07,
+  "elastic_energy_Nmm": 0.0030994452095903647,
+  "bolt_energy_Nmm": 9.100270411973513e-05,
+  "surface_halfwork_Nmm": 0.0031904479134867224,
+  "local_work_error_Nmm": 2.233773062354505e-13,
+  "peak_nonconverged_vonMises_MPa": [
+    13.614131344378439,
+    2.8965797936541273
+  ],
+  "reference_wrenches_N_Nmm": [
+    [
+      -1.376433213473865e-13,
+      1.8414345795792985e-16,
+      -4.283190352202523e-15,
+      1.1892600461427755e-13,
+      3.6677689182598794e-13,
+      -1.1942582662626372e-12
+    ],
+    [
+      -5.10702591327572e-15,
+      0.0,
+      0.0,
+      0.0,
+      4.2099657093785936e-13,
+      3.126388037344441e-13
+    ]
+  ],
+  "finite_deformed_wrenches_N_Nmm": [
+    [
+      -1.376433213473865e-13,
+      1.8414345795792985e-16,
+      -4.283190352202523e-15,
+      -0.00027536864686559447,
+      0.0013940991139419737,
+      0.00017901515826526144
+    ],
+    [
+      -5.10702591327572e-15,
+      0.0,
+      0.0,
+      0.0,
+      0.0017414825524850741,
+      -6.471786720307904e-06
+    ]
+  ],
+  "finite_deformed_wrench_pass": false,
+  "max_finite_deformed_wrench_N_Nmm": 0.0017414825524850741,
+  "actual_PET_halfwidth_mm": 7.195331071666744,
+  "physical_fixed_DOF": 0,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 202.74238676996902,
+  "limitations": [
+    "Whole actual continuousbarFront/Back freshly meshed; actualcylindernodalpoints with all capturedRail/splitoverlay/head/nut paths retained. Nodal curvedcontact is not pressureconverged continuum contact. Taperedwidthendnodes underresolved, no surfaceintegration or widthboundaryshape derivative certification.",
+    "Rigid planar PET/objectcounterface contrasts; force/gap/complementarity and tangential stick independently audited, coneQP is NOT incremental Coulomb return or loadinghistory.",
+    "Typical69GPa/.3, assumedboltcore/E/length,zero retainedpreload,rigidcapturedRail/idealRoot remain assumptions. Rod is a prescribed reference and elastic rodfeedback not yet solved.",
+    "Local energy+bolt+surfacework is not globalenergy. Finite-deformed wrench independently reported; no correctionforces. Fullstroke/mesh1percent/time.1percent/mass/selfgravity/sourcecapacity/Stage1/final3Finger/all22 remain unqualified."
+  ]
+}

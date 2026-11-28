@@ -1,0 +1,85 @@
+{
+  "task_id": "goal_primary_groundlands88c_real_clamp_interval_and_load_envelope89",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standardclamp89b/definition.json",
+    "SHA256": "56f85f79e2887e4a1f449010633cffcb7b4c70a7a5efd0f5b129f01d7b4ad759"
+  },
+  "all90_STEP_hashes_verified": true,
+  "load_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitearealoadpath85c/loads.json",
+    "SHA256": "9fc1fb029294a73e1d6a23ef53ee5f516dd6722269684c162961e7c6408e7f03"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcompliant89_h6n2/producer.py",
+    "SHA256": "b5564c0dde5ad50486d32a517d1fd3da163252c2979be514d2e9b633ef92b14b"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_anchor_contact38.py",
+      "SHA256": "8cce9f6c81ec176758eeedfb9182ee3c3489893696a8b0f3f37e78072c9668ef"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_keeper_finite72.py",
+      "SHA256": "1da3b31ed038600fc075760c1243eb59a11ab373a53d82cf6593f7deac03c1df"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_finite_body34.py",
+      "SHA256": "f5e2b0b08ab40ee03b1181fe19ee07a181b2c5efa225b55640af63986abc39ec"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_loadpath85c.py",
+      "SHA256": "fbf63437ffbf31f02e7355447d55865ad38603887346ba814a7ff55ee60e5f46"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/axial_bearing86.py",
+      "SHA256": "3240bedfa61285bed260f1754b979e70e3b2c85e915f722da81ad535bfaf912d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_ground_compliant86.py",
+      "SHA256": "80fbd59be5245ca815848f59b59d796065638884b7773b3a06bcb884e20ca915"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_ground_compliant86b.py",
+      "SHA256": "11b8ee661da9190791f07c2cb723d330f15b63ba3f16356232614cb514bdacb9"
+    }
+  ],
+  "h_mm": 6.0,
+  "patch_divisions": 2,
+  "explicit_takeup_x_mm": 0.1,
+  "materials_assumed": {
+    "Mount": [
+      69000,
+      0.33
+    ],
+    "fixture": [
+      200000,
+      0.3
+    ]
+  },
+  "conditional_bolt": {
+    "nominal_M5_thread_tensile_area_mm2": 14.2,
+    "E_assumed_MPa": 200000,
+    "effective_length_references_mm": [
+      14,
+      28
+    ],
+    "rest_shortening_equivalent_free_force_N": [
+      0,
+      100,
+      1000,
+      4000
+    ],
+    "installed_preload": null
+  },
+  "criteria": {
+    "force_N": 1e-08,
+    "moment_Nmm": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "physical_fixed_DOF": 0,
+  "bearing_law": "Nonnegative affine head/nut pressure at actual boltaxis, actualfiniteface lowerbound checked; previous uniformpressure eccentricity FAIL preserved.",
+  "source_scope": "Signed exact six-resultant Neumann cuts on actual Root/Mount and motorfloor shared faces. Fixture return on actual externalplate sharedface. Not source-certified connector/friction/host law."
+}

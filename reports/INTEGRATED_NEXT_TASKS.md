@@ -1,3 +1,73 @@
+# P1 real standard clamp and socket access — cycle89, 2026-11-28
+
+Actual starting HEAD `e86b32db569a396d0fb685557f15d49061d2ccb9`. Selected `goal_primary_groundlands88c_real_clamp_interval_and_load_envelope89`.
+ONE primary evolves to **primaryP1_standardclamp89b**,90parts:72product/18fixture,
+separate from failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_standardclamp89b/definition.json` SHA256 `56f85f79e2887e4a1f449010633cffcb7b4c70a7a5efd0f5b129f01d7b4ad759`.
+Actual new CAD: four MOUNT_BOLT and four MOUNT_NUT STEP/STL plus BENCH_SUPPORT
+STEP/STL; full90part assembly and separate product/fixture CAD/BOM regenerated.
+81inputSTEPs unchanged. Replaceable cartridge/distal PET sliding/3Finger/jamming
+preserved. Same14mmgrip, four integral lands, clipped67.228mm2land and
+14.9796/20mm2keyfaces/2.5mm engagement retained.
+
+Supplier-dimensional DIN933M5x25 class8.8 and DIN982M5 class8nylonlocking
+packages replace20mmunclassifiedA2caps/plainA4nuts. Nominaltipprojection
+1.3→4.7mm; nutmetalhex4.4mm differs from6.3mm overallpackage.
+Sharphex/cylinders are conservative dimensionalpackages, not vendorthreads,
+nyloninsert, fillet/chamfer or effectiveengagement models. Sourceconformity,
+actualboltlength/grip/endrunout/locking/runontorque/friction/relaxation remainopen.
+Bossard M5class8.8 proof8230N is conditionalconformity data, not jointallowable.
+Realinstalledclampinterval remainsnull; no100Nreference=installedpreload.
+Source review and twooriginal404retrievals retained in `product_prototype/stage12_integrated/validation/integrated/primary_cycle89_record/source_review.json`.
+
+First89a has zerochangedpartcollisions but rear nutOD14serviceenvelopehits
+fixture8.023717mm3each. Failure/solids preserved. Actual89b fixture twoR7.25
+undersidescallops Z-55.5to-26.01 remove28.152780423mm3;
+Z-26nutseats/upperland/keyareas independentlyidentical. Actual90validsingle
+STEPs,81hashidentities, allpair positivevolume intersections0,48discrete
+fastenerinsertionposes and8requiredserviceenvelopes clear locally.
+Actualcommercialsocket/extensioncontinuoussweep, tolerances andmachiningstrength
+remainunqualified. No existingevidence overwritten or toolcriterion reduced.
+
+Fresh fullMount/modifiedfixture h6n2 uses3281/6206nodes,9561/21158tetra.
+Sixteen originalaveragegap/conditionalaxialspring references plus eightL14
+finitecontactreferences(6/20degrees;0/100/1000/4000Nfreeshortening) saved.
+Finiteexchange retains28originalports and reaches269ports after7exchanges.
+Producer and independent elementforce/energy/worldwrench/BRepoverlay accept
+ONLY2zero-shorteningreferences. All6positive-shorteningreferencesFAILoriginal
+force1e-8N and some nonnegative criteria; highclamp fields also fail independent
+mechanism sixwrench1e-8N/Nmm. No failedreference strength/convergencecredit.
+Actualpeak vonMises at4000reference ~126.57MPaMount/105.31MPafixture is rejected,
+meshdependent requirement, not strengthPASS. Staticworkidentity alone gives no
+acceptance/globalenergy. SourceE69/200GPa, boltspringE200GPaAs14.2L14/28,
+Root/Motor/hostNeumanncuts remainconditional; nofull90bodyoperatingequilibrium.
+Brief actualreferences `[{"case":"d6_L14_P0","bolt_tension_N":[1.859535854196327,1.2817998145643057,0.17729898431730431,1.5523812824085053],"accepted":true,"force_residual_N":[1.6283143650266993e-10,2.2033136772386355e-10]},{"case":"d6_L14_P100","bolt_tension_N":[81.5571274465142,81.58458228300671,69.64078304007963,80.79964486622013],"accepted":false,"force_residual_N":[2.958472578029614e-09,1.1901647667400539e-08]},{"case":"d6_L14_P1000","bolt_tension_N":[814.5993680292327,815.3193493735878,696.4012959435421,807.3688846085571],"accepted":false,"force_residual_N":[2.9178522709116805e-08,6.49221874482464e-07]},{"case":"d6_L14_P4000","bolt_tension_N":[3258.10290862188,3261.106425943945,2785.593950006798,3229.2769391732722],"accepted":false,"force_residual_N":[1.2609791610884713e-07,3.386813977580838e-06]},{"case":"d20_L14_P0","bolt_tension_N":[2.0146832080454637,1.3932745500838675,0.1929624685782492,1.6983623539923343],"accepted":true,"force_residual_N":[1.6825683574995858e-10,5.638867150992155e-11]},{"case":"d20_L14_P100","bolt_tension_N":[81.57039645884684,81.59242119416915,69.6404707447043,80.80659834879286],"accepted":false,"force_residual_N":[2.8297790777287446e-09,2.7044247906437072e-08]},{"case":"d20_L14_P1000","bolt_tension_N":[814.6074861525092,815.3263894293319,696.4014111206469,807.3758900078284],"accepted":false,"force_residual_N":[3.3158073620143114e-08,8.10594080207297e-07]},{"case":"d20_L14_P4000","bolt_tension_N":[3258.110898856275,3261.112941207017,2785.594115624519,3229.284030457505],"accepted":false,"force_residual_N":[1.2037452279400895e-07,2.2783506324272618e-06]}]`.
+Priorh6/h4bulkcontrastFAIL preserved; no unchangedmeshretag orrelaxedcriterion.
+
+Independent motorreview uses actualdeformed6/20n32ports: strokes
+1.925153/6.883787mm;
+localtorques0.028610721/0.029642476Nm;
+conditionalcurrents0.357425/0.366708A.
+Worstlocalcurrentreserve0.033292A to general0.4Arecommendation. Theoreticalstall
+5.624127timesworstlocaltorque is a faultdemandcontrast, not protectedpeak.
+Endpoint/geometricstrokes/illustrativedutyRMS are not integratedfullstroke,
+thermal/duty/dynamic/time/globalenergy orfinal3Finger evidence.
+
+Newlyqualifiedsystemgates0. All22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+NoStage3; hardwareNOT_MEASURED. Result `product_prototype/stage12_integrated/validation/integrated/primary_cycle89_record/summary.json`;
+failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle89_record/failures.json`. Executed11bounded4GiB/420schildren,
+total119.598063s,timeouts0,STOPevents0.
+Allownedchildrenreaped;RUNNINGtasks0. Pinnedmanager/security/guard/gate/criteria
+sources unchanged. No gitadd/commit/push/historyrewrite/deletion/SDK/subagents/
+recursivelaunch/hardware/purchase/credentials/providerselection.
+Originaluserfiles andimmutablecampaigns preserved. Supervisor saves exactbytes.
+Originalmanagercheckpoint89 used for completefilemanifest;
+request `runtime/goal_authorized_20261127_7/save_request89.json`.
+
+Concrete NEXT `goal_primary_standardclamp89b_direct_clamp_indicator_and_fullstroke90`: Continue SAME primaryP1_standardclamp89b90parts,72product18fixture. Preserve actualsource-dimensionalM5x25class8.8/DIN982class8stack,4.7mm nominaltipreserve, fourgroundlands and two realunderside service scallops;81otherSTEPs unchanged. Close a practical installedclamp DESIGN interval through a source-backed directload indicator or standard calibrated spring/loadwasher with finite source tolerances and an inspectable installedheight/elongation procedure, rather than assigning preload from unknownfriction/nylonrunontorque. Review A current torque-only stack, B directloadindicator, C positive mechanical retention/seat architecture; select one and implement actualstack/tool/assemblyCAD if geometrically needed. Do not claim overall6.3mmnut is metalengagement; metalhex4.4mm/endchamfer/core/head/nut/sourceconformity and realMount/fixturematerial/bearingcapacity stay explicit. Current100/1000/4000Nreferences FAILforce/nonnegative and highbranches sixwrench; nocapacity ormeshcredit. Reuse savedactual fullbodyfields to compare indicatorrange to actuallift/slip/bearing demand only after admissibility; no unchanged point-exchange retag ornewgeneralsolver. Independently advance actual fullstroke operatingpath with source-backed running current/speed/duty and a realprotectedpeak device/limit: 6/20staticposes alone and theoreticalstall5.624timeslocaltorque are insufficient. Replace Root/Motor/host signedcuts with justifiedrealjointlaws before continuous_load_path. All22gates,mesh1percent/time.1percent/globalenergy/mass/selfgravity/final3Finger remainunqualified. NoStage3.
+
+---
+
 # P1 four integral ground lands — cycle88, 2026-11-28
 
 Actual starting HEAD `551cbd257e827c1ed82ea57bbd436d61ca2d999f`. Selected `goal_primary_threadreserve84a_ground_seat_architecture_and_real_connector88`.

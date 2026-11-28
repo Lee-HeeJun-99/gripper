@@ -1,0 +1,85 @@
+{
+  "status": "PRIMARY_SUPPLIER_AND_ENGINEERING_SOURCE_REVIEW_NOT_RECEIVED_HARDWARE",
+  "review_date": "2026-11-28",
+  "method": "Web primary pages and PDF text. No supplier CAD/PDF downloaded to filesystem, certificate received, purchase, hardware action or credential use.",
+  "bolt": {
+    "url": "https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/Hex-Bolt-Full-Thread-M5x25-Bright-Zinc-Plate-8.8.html",
+    "item": "WF15393",
+    "standard": "DIN933 / ISO4017 dimensional family",
+    "property_class": "8.8",
+    "finish": "bright zinc plated",
+    "underhead_length_mm": 25,
+    "pitch_mm": 0.8,
+    "head_height_max_mm": 3.5,
+    "head_AF_mm": 8,
+    "source_across_corners_value_mm": 8.79,
+    "CAD_across_corners_mm": 9.237604307034013,
+    "interpretation": "Sharp unchamfered nominal AF8 hex is a conservative package; catalogue corner value is not modelled as an exact chamfer. Fullthread product does not certify end incomplete-thread dimensions."
+  },
+  "nut": {
+    "url": "https://www.accu.co.uk/high-nylon-locking-nuts/495576-HNHN-M5-C8-Z",
+    "item": "HNHN-M5-C8-Z",
+    "standard": "DIN982",
+    "property_class": "8",
+    "overall_height_mm": [
+      6,
+      6.3
+    ],
+    "metal_hex_height_mm": 4.4,
+    "AF_mm": [
+      7.78,
+      8
+    ],
+    "pitch_mm": 0.8,
+    "material": "Carbon steel class8 / nylon",
+    "CAD": "Fullheight6.3mm sharphex conservative envelope, bore diameter5mm; actual crown/insert/chamfer/helix absent.",
+    "availability": "Web listing has conflicting discontinued/outofstock/offline labels; procurement NOT confirmed or attempted.",
+    "installed_clamp_N": null
+  },
+  "proof": {
+    "url": "https://assets.eu.ctfassets.net/0vp0u5uh75zd/1VPwGxSRcAQdDRArMtTqeY/8fe01cf6ef692e134b45f895fb69fe97/012_016_Screws_property_class46_Fastening_EN_01_2025.pdf",
+    "publisher": "Bossard",
+    "date": "01-2025",
+    "pages_reviewed": [
+      12,
+      14
+    ],
+    "M5_As_mm2": 14.2,
+    "class8_8_nominal_proof_MPa": 580,
+    "class8_8_tabulated_proof_N": 8230,
+    "application": "Conditional conformity requirement for fullsize class8.8 fastener. Not a design safety allowable, nut/head/thread/fixture capacity or certificate for delivered hardware."
+  },
+  "prevailing_torque": {
+    "url": "https://www.boltscience.com/pages/torque-control-and-torque-angle-control-tightening-methods.pdf",
+    "supporting_url": "https://www.boltscience.com/pages/BOLTCALC%20Torque%20Analysis%20Screenshots.pdf",
+    "finding": "Prevailing run-on torque consumes part of applied torque before clamp is generated. Actual coating/thread/seat friction, run-on torque, relaxation and reuse must be bounded separately; nylon locking does not certify retained preload."
+  },
+  "motor": {
+    "url": "https://www.pololu.com/product/1101",
+    "facts": {
+      "V": 6,
+      "no_load_rpm": 310,
+      "no_load_A": 0.1,
+      "theoretical_stall_kgcm": 1.7,
+      "theoretical_stall_A": 1.6,
+      "general_current_fraction_stall": 0.25,
+      "general_instantaneous_gearbox_kgcm": 2
+    },
+    "limits": "Theoretical stall is not guaranteed running torque or an installed limiter; general current guidance is not a thermal/duty certificate."
+  },
+  "retrieval_failures": [
+    {
+      "url": "https://media.bossard.com/ca-en/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf",
+      "result": "404; laterpublisherCDNPDF successfully read"
+    },
+    {
+      "url": "https://media.bossard.com/global-en/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf",
+      "result": "404; laterpublisherCDNPDF successfully read"
+    }
+  ],
+  "unresolved": [
+    "Actual bolt length/grip tolerances and incomplete threads; effective metal engagement cannot equal overall6.3mm nylon nut package.",
+    "Bolt/nut lot conformity and bearingface/fillet/core/loadsharing, realfixture/Mount material/process/flatness and allowable safety factors.",
+    "No actual friction/runon/installation/relaxation bounds: certified installed clamp interval remainsnull."
+  ]
+}

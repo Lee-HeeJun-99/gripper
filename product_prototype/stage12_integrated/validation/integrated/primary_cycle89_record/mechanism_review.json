@@ -1,0 +1,36 @@
+{
+  "status": "ONE_PRIMARY_STANDARD_STACK_AND_SERVICE_CUT_DESIGN_IMPLEMENTED_NOT_RELEASE",
+  "externally_blocked": false,
+  "selected": "B",
+  "A": {
+    "mechanism": "Keep old20mmA2 cap/plainA4nut",
+    "decision": "NOT_SELECTED",
+    "blocker": "1.3mm nominalprojection, unspecifiedboltclass and no prevailingtorque mechanism; no installedclamp interval.",
+    "reference": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_connector87/summary.json",
+      "SHA256": "2ab3e22286c1ae33ce6bbca1f154c86a9f159007cc417a96bdd650020aceaed3"
+    }
+  },
+  "B": {
+    "mechanism": "M5x25DIN933class8.8 plusDIN982class8 nylonlocking stack and realunderside socketaccess cuts",
+    "decision": "IMPLEMENTED_SAME_PRIMARY",
+    "candidate": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standardclamp89b/definition.json",
+      "SHA256": "56f85f79e2887e4a1f449010633cffcb7b4c70a7a5efd0f5b129f01d7b4ad759"
+    },
+    "tradeoff": "Increasednominaltipreserve4.7mm; smaller/clippedheadseat and fixturematerialremoval require freshloadchecks. Supplierclassintent replacesunclassifiedA2 but neither locking norclamp certified."
+  },
+  "C": {
+    "mechanism": "Disc spring/direct tension indicator or wedge-locking washer stack",
+    "decision": "NEXT_SOURCE_DIMENSION_REVIEW_REQUIRED",
+    "blocker": "Could make preload inspectable or change locking mechanism, but actualcalibration/tolerances, lowloadrange, additionalstackheight and remainingthreadengagement not yet sourceclosed; no inferredcapacity."
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle89_record/source_review.json",
+    "SHA256": "9e2fb7c3ce48e39e207c4c6a0a0afd1de97768d14add84dcf4bda2cb29938ba9"
+  },
+  "installed_clamp_interval_N": null,
+  "clamp_interval_qualified": false,
+  "next_task_id": "goal_primary_standardclamp89b_direct_clamp_indicator_and_fullstroke90",
+  "next_mechanism": "Continue SAME primaryP1_standardclamp89b90parts,72product18fixture. Preserve actualsource-dimensionalM5x25class8.8/DIN982class8stack,4.7mm nominaltipreserve, fourgroundlands and two realunderside service scallops;81otherSTEPs unchanged. Close a practical installedclamp DESIGN interval through a source-backed directload indicator or standard calibrated spring/loadwasher with finite source tolerances and an inspectable installedheight/elongation procedure, rather than assigning preload from unknownfriction/nylonrunontorque. Review A current torque-only stack, B directloadindicator, C positive mechanical retention/seat architecture; select one and implement actualstack/tool/assemblyCAD if geometrically needed. Do not claim overall6.3mmnut is metalengagement; metalhex4.4mm/endchamfer/core/head/nut/sourceconformity and realMount/fixturematerial/bearingcapacity stay explicit. Current100/1000/4000Nreferences FAILforce/nonnegative and highbranches sixwrench; nocapacity ormeshcredit. Reuse savedactual fullbodyfields to compare indicatorrange to actuallift/slip/bearing demand only after admissibility; no unchanged point-exchange retag ornewgeneralsolver. Independently advance actual fullstroke operatingpath with source-backed running current/speed/duty and a realprotectedpeak device/limit: 6/20staticposes alone and theoreticalstall5.624timeslocaltorque are insufficient. Replace Root/Motor/host signedcuts with justifiedrealjointlaws before continuous_load_path. All22gates,mesh1percent/time.1percent/globalenergy/mass/selfgravity/final3Finger remainunqualified. NoStage3."
+}

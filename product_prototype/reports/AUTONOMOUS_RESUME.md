@@ -1,3 +1,80 @@
+# P1 real sliding passage / outward guard load path — cycle91, 2026-11-29 KST
+
+Actual starting HEAD `7ff296d3e2a9f68c010289954234d64b0c8f2c1f`. Selected `goal_primary_indicator90a_coupled_stack_compliance_and_terminal_contact91`.
+ONE primary **primaryP1_slideclear91d**,102parts:84product/18fixture, separate from
+failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/definition.json` SHA256 `73942f3f0f1f2399592f5212a483a45828a25acbd9fa7ad7e0b838acad391917`.
+Actual changed CAD: F0_TERMINAL_FRONT/Back STEP+STL and full102assembly;
+100otherSTEPs identical, separateproduct/fixtureCAD/BOM regenerated. Source-backed
+standardmotor/drum/tendon/M5x30/DIN982/fourDSCstacks and cartridge/distalPETsliding/
+3Finger/jamming extension retained. No purchase/hardware/Stage3 action.
+
+Back central X<50.5,Y+-7.3,Z-101..-95 passage now actually open:4.650718801mm3
+removed, independent interiorprobe old4.650707034/new0mm3. Four outer Rail
+capturefaces remain16mm2each. Guardrails move outward2.2mm toY+-[5.7,7.7],
+with actual lower5mm connectors to originalUland,20mm3positiveoverlap each.
+X28objectfaces26mm2each/13mmheight retained; Frontvolume+135.999864mm3.
+This changes3Dloadpath/stiffness/strength; no equivalence or oldstresscredit.
+Actual102validsinglesolids/allpairintersections0; independentreversechangedpair,
+actualfourcapturefaces/guardareas and10splitTerminalinsertionposes pass locally.
+Fullhardware/tools/continuoussweeps/cutterradius/tolerances remainunqualified.
+First narrow Backcut leftdisconnectedlip and failedsingle-solid/assemblycount;
+itsCAD/assembly preserved. Firstguardsetup TypeError preserved and corrected
+with newsource/tag, no overwrites.
+
+Old26tipactivebranch failed densegap/BRep. Newactive topology releasesPETtip
+multiplier by exactunknownelimination, addsfreePETmaterialcontact onactual
+capturedRailface atsp.085982087/sr.089293685m,normal.334661460N.
+Newcandidate26localN1.216901707/T2.595246826N; independentforce
+3.21952207097e-15N,primitiveJacobianerror1.5906637986e-12m,
+denseminimumgap-4.51028103754e-17m,actualBRepintersections0.
+Correctswivelpivot followsactualcableline independentlyofTerminal. Earlier
+rigidlylocked verifierfalsehits and correctedoldgeometryrealbolt/nut/Backhits
+are preserved; newactualCAD resolves those26interferences.
+NewCAD historical10/20pose independent audit: 2/2 accepted locally;
+this is newgeometryvalidation of oldloadstates, not newdynamictrials.
+IdealRoot/rigidTerminal/typicalmaterials/mu.4/hypothetical100g3gravityshare remain.
+No complete102bodyacceptedoperatingequilibrium.
+
+Actual40contacttransition still FAILS: capturedface station exitsphysicalrange;
+flexible1contact leavesdensegap-2.256846731e-5m at.078819125m. Twofreecontact
+candidatefailsroot/force/cable/gaps; no force or performance credit. Need finite
+material-ownedactiveinterval/tipreactivation, not another unchangedanglescan.
+NewchangedTerminal40finiteRailtabcells/exactsplit8mm2interface local26rigid
+tractionallocation independently closesall6wrenches perhalf to1.054711873e-15
+N/10Nmm. Conditionalmaxcellpressure1.373268311MPa,bolt3.186906411/3.622909267N;
+notinstalledpreload/elasticcontact/strength or6DOFwrenchclosure.
+
+Realannularlowerseatfootprints replaceoldheadfootprints in fullMount/fixture
+FEM,3281/6206nodes,9561/21158tetra. Newnormalizednonlineardisc/boltseries,
+16.475mmeffectiveboltreference, explicitlyrigidaxialseats; source209N@.225mm
+normalizesa conditionalshape, NEVER actualinstalledretainedclamp. First6case
+trialtimedout420s:originaljournal/fields preserved withsave-onlyrecovery.
+Newboundedrefined2case/293ports stillFAIL originalsolver/force1e-8N/gaps/
+complementarity. Independentfinitegaps ~-2.8e-8mm andelementforceresiduals
+1.46e-8..1.76e-7N rejectthem; staticworkidentities do not override failures.
+Reference~208.73..208.87N and7.2/7.89MPa peakstresses NOTadoptedcapacity.
+Installedclampinterval remainsnull; calibration/material/process/seatbearing/
+bending/edgegeometry/locking/endthread/settling mandatory. No oldbolt-onlycredit.
+
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Mesh1percent/time.1percent/globalenergy/physicalmass/selfgravity/sourceallowables/
+RootMotorhostrealjointlaws/protectedpeak/fullrunningduty/final3Finger remainopen.
+SourceDRV8833tripwindow remainsincompatible; no protectedpeak invented.
+Actualsummary `product_prototype/stage12_integrated/validation/integrated/primary_cycle91_record/summary.json`; fullfailures `product_prototype/stage12_integrated/validation/integrated/primary_cycle91_record/failures.json`.
+Reviewimage `product_prototype/stage12_integrated/validation/integrated/primaryP1_review91d_svg/actual_CAD_review.svg` is directactualSTEP
+vector tessellation. Twoinstalledmatplotlib/NumPyABIfailures preserved;
+noenvironment/SDK change. No image used as physical evidence.
+32 bounded4GiB/420schildren,total1795.398229s;
+timeouts1,STOPevents0.
+Allownedchildrenreaped;RUNNINGtasks0;trustedsourcepinsunchanged.
+No gitadd/commit/push/historyrewrite/deletion/SDK/subagents/recursivelaunch.
+Supervisor savesexactbytes via runtime/goal_authorized_20261127_7/save_request91.json.
+
+Concrete NEXT `goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92`: Continue ONE primaryP1_slideclear91d102parts84product18fixture,100STEPsunchanged. Preserve actualBack X50.5central throughslotY+-7.3/Z-101..-95, four16mm2outerRailseats, outward twinX28guardsY+-[5.7,7.7]Z-104..-91 and lower5mmUlandconnectors20mm3overlap each; sourceM5x30/DIN982/fourDSCstacks/cartridge/distalPETsliding/3Finger/jamming retained. Correct swiveltransform follows actual cable direction aboutaxle independently of Terminal, notrigidlylocked. Local26 accepted underoriginalforce/gap/Jacobian/BRep withinactivePETtip multiplier exactlyeliminated andfreecapturedRailcontactsp=.085982087/sr=.089293685/lambda=.33466146N. Fullstroke40 fails: capturedfacecoordinate exitsrange; flexible1contact leavesdensegap-2.25684673e-5m atmaterial.078819125, twofreestation rootfailsforce/cable/gaps includingtip. Nextmechanism is finite material-owned flexiblecontact activeinterval withpairedvirtualwork andtipreactivation/eventchange using existingcontact/rodmodels, or a justifiedreal supportgeometry change; no newgeneralsolver or mereangle rescan. Recheckalloriginaldensegaps,independentforce/Jacobian/allactualrigidpairs withcorrectswivel, flexibleBRep andactualcable/rotor beforeloadadoption. Newlyshiftedguard stiffness/notch/bearing/sourceprocess andchangedStage1 mustberevalidated; finite40tabcell LP local26pressure1.373268MPa andbolt3.186906/3.622909N areconditionalrigidallocations, notcapacity. ActualMount/fixture newannularlowerseat footprints/nonlinearseries law onlynormalizedto209N@.225mm; installedretainedclamp stillnull. First6case trialtimedout420s; boundedrefined2case293portfields stillFAIL originalforce1e-8N,finitegap-2.8247077e-8mm andgap/complementarity/solver checks. Do notrepeatunchangedpoint-exchangeoradoptthese stresses; use calibratedsupportedwhole-stacklaw andactualseatbearing/bending/edge-radius/locking/endthread proof, with admissible fieldnumerics. DRV8833tripwindow remainsincompatible; source-backedtighterprotectedcurrent/mechanicalcap withblanking/inductance/energy/thermal bounds andrunningduty stillneeded. ActualRoot/Motor/hostjointlaws,physicalmass/selfgravity,mesh1percent/time.1percent/globalenergy/fullsame-revision3Finger/all22gates required;NoStage3.
+
+---
+
 # P1 actual indicator clamp stack and loaded path — cycle90, 2026-11-29 KST
 
 Starting HEAD `db3e3af43ff8be65b889194bad91470321e8064e`. Exact selected task `goal_primary_standardclamp89b_direct_clamp_indicator_and_fullstroke90`.

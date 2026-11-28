@@ -1,0 +1,41 @@
+{
+  "status": "ONE_P1_REAL_TERMINAL_LOAD_PATH_CHANGED_NOT_RELEASE",
+  "selected": "B",
+  "A": {
+    "mechanism": "Keep old tip active and old close guard spacing",
+    "decision": "REJECTED_ACTUAL_FORCE_GAP_AND_BREP",
+    "evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle91_record/failures.json",
+      "SHA256": "17298f86ef36b8da4fbab01c31822c81a988ad81ee38c4a03e498450c5defb35"
+    }
+  },
+  "B": {
+    "mechanism": "Release PET tip normal; actual captured Rail face free-material contact; real Back through-slot and outward guardrails with lower Uland connectors",
+    "decision": "IMPLEMENTED_SAME_PRIMARY_P1",
+    "candidate_reference": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/definition.json",
+      "SHA256": "73942f3f0f1f2399592f5212a483a45828a25acbd9fa7ad7e0b838acad391917"
+    },
+    "actual_new_parts": [
+      "F0_TERMINAL_FRONT",
+      "F0_TERMINAL_BACK"
+    ],
+    "unchanged_STEPs": 100,
+    "tradeoff": "Same102parts84product18fixture. Guard ycentres+-4.5 to+-6.7mm, new lowerconnector20mm3overlap each, changed3Dloadpath/stiffness/strength. X28faceheight13mm/26mm2each and four16mm2Railcaptureseats retained; no strength equivalence."
+  },
+  "C": {
+    "mechanism": "Mill away guard height around swivel fastener sweep, or freeze swivel",
+    "decision": "NOT_SELECTED",
+    "blockers": [
+      "Would remove original object-contact edge/loadpath or impose unphysical cable moment. Outward real rails preserve the original contact height instead."
+    ]
+  },
+  "ground_joint": {
+    "A": "Old bolt-onlylaw physically inapplicable",
+    "B": "Actual lowerseat footprints plus normalized nonlinear disc/boltseries solved on two full actual bodies; new fields rejected by original force/gap/complementarity checks",
+    "C": "Calibrated whole-stack curve/contact geometry/material/settling acceptance required, installedclamp remainsnull"
+  },
+  "externally_blocked": false,
+  "hardware_status": "NOT_MEASURED",
+  "strategy_change": true
+}

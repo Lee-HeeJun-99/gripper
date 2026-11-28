@@ -1,0 +1,41 @@
+{
+  "task_id": "goal_primary_indicator90a_coupled_stack_compliance_and_terminal_contact91",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_indicator90a/definition.json",
+    "SHA256": "54373930f4c273374363cc33f78ce84ec13e1efbf0aa806d1e73b52c035e3c0c"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flexfree91_40n32/producer.py",
+    "SHA256": "2d7cc93ccd27cfc832980528bb41d38062de6575cce4e5bacb765f5933958d33"
+  },
+  "seed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_capturezero91_40n32/cases.json",
+    "SHA256": "3181c8ffb4688c9748ec881272127c212584a914a872d76a2856a8a025dbdb67"
+  },
+  "seed_accepted": false,
+  "mechanism": "Free PET material station against actual flexible finite Rail arc (0..088m), face normal and stationarity dg/ds=0; historical tip contact RELEASED: inactive multiplier eliminated from unknowns and identically zero, original tip inequality still checked, nonnegative normal reaction and stationarity dg/ds=0. Existing tip/corner/object/cable retained.",
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+      "SHA256": "9926f1673474d116615788ccac84a887550b8583c15a4c0fae2c7579b3a24832"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_material_projection81b.py",
+      "SHA256": "dabd978191d75c5b89e52d6d4f5be26186d762da176bec5eba5f8083d591ae8d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_projection_cache82.py",
+      "SHA256": "7fcbcf06a803b7e6b8ed5560913c7f3aaa40df51dd88b294cbbe308d2dfe185c"
+    }
+  ],
+  "command_deg": 40.0,
+  "mesh": 32,
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_m": -1e-09,
+    "cable_m": 1e-09,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "physical_assumptions": "Same typicalmoduli/idealRoot/rigidTerminal/hypothetical100g3waygravityshare/mu.4. No full102body or globalenergy claim."
+}

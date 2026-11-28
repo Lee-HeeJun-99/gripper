@@ -1,0 +1,70 @@
+{
+  "status": "ACTUAL_CHANGED_TERMINAL_LOCAL26_INDEPENDENT_SIX_WRENCH_ALLOCATION_NOT_ELASTIC_CAPACITY",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/definition.json",
+    "SHA256": "73942f3f0f1f2399592f5212a483a45828a25acbd9fa7ad7e0b838acad391917"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_terminalload91d/summary.json",
+    "SHA256": "bffb7347bf5484f4917d0c4db7d756e1960368a3c28c708f273569b958892104"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_terminalaudit91d/verifier.py",
+    "SHA256": "e093a87928b500b5f1d0ae9a48aa134f392611e192b49e482cf823df6202ec8e"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_terminalload91d/ports.json",
+    "SHA256": "4fedb144dbc9c4a719d02c1d859f706e07debde8420ffdb70ded0fecbb36aab9"
+  },
+  "load_state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_slidephysics91_26n32/cases.json",
+    "SHA256": "b33e388740de6ae10c7953088169a1fa90d34e72dcc0d2496a45a5cbe5ba9305"
+  },
+  "checks": {
+    "actual_26state_accepted": true,
+    "external_wrench_reproduced": true,
+    "all_six_wrench_each_half": true,
+    "nonnegative_pressures_and_tension": true,
+    "negative_control_omit_PET_corner": true,
+    "negative_control_1N_imbalance": true
+  },
+  "maximum_independent_rigid_residual_N_10Nmm": 1.0547118733938987e-15,
+  "independent_front_wrench_N_10Nmm": [
+    -8.881784197001252e-16,
+    0.0,
+    1.3877787807814457e-16,
+    -2.7755575615628914e-16,
+    -1.6653345369377348e-16,
+    -1.0547118733938987e-15
+  ],
+  "independent_back_wrench_N_10Nmm": [
+    8.881784197001252e-16,
+    0.0,
+    0.0,
+    0.0,
+    1.1102230246251565e-16,
+    9.992007221626409e-16
+  ],
+  "independent_whole_wrench_N_10Nmm": [
+    0.0,
+    0.0,
+    1.3877787807814457e-16,
+    -2.7755575615628914e-16,
+    -5.551115123125783e-17,
+    -5.551115123125783e-17
+  ],
+  "maximum_cell_pressure_reference_MPa": 1.3732683110285138,
+  "conditional_bolt_axial_tension_N": [
+    3.1869064106058227,
+    3.622909266815845
+  ],
+  "installed_clamp_N": null,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Nonnegative finite actual area traction/conditionalbolt allocation, not real preload/jointconstitutivecapacity or elasticstress. Newguard3Dposition/stiffness/strength and continuousallbodyloadpath notqualified.",
+    "Object/cable/PETcorner forces fromactual26localreduction withidealRoot/rigidTerminal/typicalmaterials/mu.4 andhypothetical100g3wayshare. CapturedRailcontact transfers throughRail; it is not anextraexternalforceonFront.",
+    "No6DOFwrenchclosure/actual3Finger/release/energy/mesh/time orhardwareclaim."
+  ]
+}

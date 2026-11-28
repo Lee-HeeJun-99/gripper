@@ -1,0 +1,83 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_KKT_COUPLED_PLANAR_ROD_CONTRAST_NOT_FULL_SPATIAL_PRODUCT_EQUILIBRIUM",
+  "task_id": "goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod104a/producer.py",
+    "SHA256": "8285cf90316b8059cfae7fd32c4e2963198a3b4ff18c0971e5a65e745f352e7f"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/cases.json",
+    "SHA256": "b8b27820966f875870651e1a0a8363b58c2c0a36dd2b64e1c4fb95b3e01f73ec"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierpotential104b/state.json",
+    "SHA256": "46114a6bf51a0b02216121dd761118ef958f0b64f745e27f1cec67a889140eb3"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential104.py",
+      "SHA256": "1ef94f2671138d1e8307851d9fdcd0e3ce9ff84d3bb984c5c451582564cec7a0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod104a/cases.json",
+    "SHA256": "e3c96b92f8f99000fa71789442cb3f3f2225d56f847d366d8baa46f755bfb06c"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod104a/carrier.json",
+    "SHA256": "7150a0850415f5b37934adfc8c266a79d26699ff146a5cef4e320f7c9853711c"
+  },
+  "checks": {
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.488241037262995,
+  "tendon_N": 2.543905338459969,
+  "force_N": 2.242387735265479e-15,
+  "carrier_residual_Nmm": 7.93458686805044e-15,
+  "dense_Rail_gap_m": -3.4573279616846845e-17,
+  "cable_error_m": 0.0,
+  "common_axial_translation_mm": -4.848187656165054e-07,
+  "lateral_cable_force_N": -8.139002183908323e-11,
+  "root_message": "The solution converged.",
+  "root_nfev": 291,
+  "elapsed_s": 46.015709660016,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Full14DOFcarrier/activephysical endpointKKT/planar finite rod/contact coupled in ONE solve; all original dense Rail inequalities rechecked. Intermediate outer support rows retained in allgap verification, not removed physically.",
+    "IdealRoot/rigidTerminal/conditional densities and typical moduli. Planar rod cannot balance new out-of-plane Terminal wrench: no claim of complete3D equilibrium.",
+    "Finite cylinder/strand/axial independentstack/elasticFrame pressure/actualBRep/mesh/time/history/globalenergy/sourceprotectedpeak/Stage1/final3Finger remain."
+  ]
+}

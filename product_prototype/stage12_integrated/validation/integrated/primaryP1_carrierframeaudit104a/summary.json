@@ -1,0 +1,58 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_TO_REAL_FRONT_BACK_INDEPENDENT_SIX_WRENCH_ELASTIC_CONTACT_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierframeaudit104a/verifier.py",
+    "SHA256": "ba430a4d65087cde452dc2e88fdbecd1a61ccfb62efdaf8f1d2425db0c234902"
+  },
+  "existing_verifier": {
+    "path": "product_prototype/stage12_integrated/scripts/verify_reliefframe97.py",
+    "SHA256": "f81028ce9652f971df77a1a36db80b923cc0dc1c20d26387b0865a3f2c24a5fa"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierframeaudit104a/audits.json",
+    "SHA256": "60db94feaab2eff42922e89f87f4cbc7290ff3e3cdc8187c5bd644a7c9dcb844"
+  },
+  "checks": {
+    "independent_local_elements_contact": true,
+    "independent_fullsix_port": true,
+    "source_Front_Back_identical": true
+  },
+  "mesh_pairs": [
+    {
+      "meshes": [
+        1.0,
+        0.5
+      ],
+      "contact_sizes": [
+        0.25,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.2529855169659151,
+        "maximum_displacement_mm": 0.22860324130308288,
+        "bolt0": 0.008321342187256768,
+        "bolt1": 0.018074761213461184
+      },
+      "original_onepercent_pass": false,
+      "system_convergence_qualified": false
+    }
+  ],
+  "finite_deformed_wrench_errors_N_Nmm": [
+    0.0014136197715229034,
+    0.0019617578481230247
+  ],
+  "finite_deformed_wrench_pass": false,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual spatialcarrier/gravity sixwrench represented by positive surface pressure on sameFront bore. Minimax pressure is one forceallocation, not actualshaftcontact or strength upperbound.",
+    "Whole actualFrame floating Neumann/contact problem, all existingRailcapture/split/bolts/curvedsurface/Coulombcone rows kept. Conditional typical materials, assumedconnectors, zero retainedpreload.",
+    "Finite-deformed wrench errors are reported without residual correction. Linearreference/localwork PASS cannot replace finite/product equilibrium or globalenergy.",
+    "One-way carrier->Frame response; rod/Frameiteration, ownFramegravity, actualshaftpressure, forceclosure/history/time/globalenergy/sourceallowables/Stage1/final3Finger/all22 remain."
+  ]
+}

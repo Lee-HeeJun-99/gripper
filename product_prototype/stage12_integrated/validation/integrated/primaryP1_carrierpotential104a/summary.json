@@ -1,0 +1,69 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_POTENTIAL_AND_AXIAL_END_FLOAT_CONTRAST_NOT_COUPLED_PRODUCT_EQUILIBRIUM",
+  "task_id": "goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierpotential104a/producer.py",
+    "SHA256": "d6f72ea71e3668879d102f9f8cbd7380ba90a39d73c02dd67a6068bec840d4ba"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/cases.json",
+    "SHA256": "b8b27820966f875870651e1a0a8363b58c2c0a36dd2b64e1c4fb95b3e01f73ec"
+  },
+  "land_seed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_vectorlands103a/summary.json",
+    "SHA256": "dc119eb62be6b3263f09b34b06ea4b012fcd51b7819f8eec1c3dce9837079dc0"
+  },
+  "mass_ledger": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity103a/material_ledger.json",
+    "SHA256": "80a4f71d39b4c746ac82a790e20505ed3ec0ed2fd2b7447ffa11fb9bb30ee0ae"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierpotential104a/state.json",
+    "SHA256": "46114a6bf51a0b02216121dd761118ef958f0b64f745e27f1cec67a889140eb3"
+  },
+  "checks": {
+    "source_branch": true,
+    "optimizer": true,
+    "gaps": true,
+    "nonnegative": true,
+    "generalized_stationarity": true,
+    "complementarity": true,
+    "independent_derivative": true,
+    "drop_gravity_rejected": true,
+    "proper_rotations": true
+  },
+  "optimizer_message": "Optimization terminated successfully",
+  "iterations": 1,
+  "evaluations": 1,
+  "potential_Nmm": 254.3613348548891,
+  "stationarity_residual_Nmm": 5.350299095641952e-09,
+  "independent_gradient_difference_Nmm": 3.7649994532125147e-10,
+  "drop_gravity_residual_Nmm": 0.39257184609707285,
+  "conditional_carrier_wrench_N_Nmm": [
+    -0.8445144897400071,
+    -1.3907955303057902e-08,
+    2.281542973848714,
+    -0.007088184302352142,
+    6.0911207904780496e-09,
+    4.883688014673051e-07
+  ],
+  "lateral_cable_force_N": -1.3907955303057902e-08,
+  "common_axial_translation_mm": 0.0,
+  "outlet_angle_rad": 0.009645060462441197,
+  "shoulder_radial_envelope_mm": [
+    2.6870057685088837,
+    3.055050463304317
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual STEP masses/centroids with explicit conditional densities; massless taut cable, planar drum tangent convention. Cable bend/clamp/strand law absent.",
+    "Existing endpoint centerline bearing inequalities are small-tilt contrasts, not exact finite cylindrical contact. Endface constraints are conservative circumscribed envelopes at original planes; exact allpart BRep required.",
+    "One common axial settling DOF, free swivel angle and12relative radialtranslation/tilt DOFs solved together. Independent sleeve/spacer axial modes and unilateral edge pressure not fully resolved.",
+    "Original rod state held fixed; measured full carrier wrench has out-of-plane moments. Rod/elasticFrame/sourceallowables/fullstroke/mesh/history/time/globalenergy/all22 remain unqualified."
+  ]
+}

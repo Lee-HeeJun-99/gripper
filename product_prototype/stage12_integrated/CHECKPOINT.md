@@ -1,3 +1,68 @@
+# Actual P1 coupled spatial carrier, real Front/Back and full assembly — cycle104
+
+Started actual Git `fcda105a751b6a20e4106d714c90794edb77d5c1`; selected `goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104`.
+ONE primary **primaryP1_endfloat103a**,102parts/84product/18fixture, separate from
+failed AO. Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate,
+source-backed standard drive/fasteners, cartridge/distalPETslide/3Finger/jamming retained.
+Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json` SHA256 `879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f`.
+ACTUAL_PRODUCT_VALIDATION: manufacturing CAD changed **NONE**. New actual solved
+carrier/Terminal/wholewire/object and localoutlet STEP/STLs: 54files;
+exact paths/hashes in primary_cycle104_record/summary.json. No idealcoupon substitution.
+
+14DOFcarrier (three nested groups, each2radialtranslations+2tilts, free swivelangle,
+one common axialsettling) KKT coupled to existing nonlinear planarrod/contact.
+All denseRailinequalities retained; original third contact stays released.
+40degrees T=2.54390533846N,N=1.48824103726N;
+force=2.24239e-15N, independentarc/complexstep=1.72411e-13N;
+carrierKKT=7.93459e-15Nmm,
+axialsettling=-4.84818765617e-07mm,
+cableFy=-8.139e-11N. No imposedalignment/counterforce.
+Conditional densities/typicalmaterials/equal100g3way/mu.4/idealRoot/rigidTerminal remain.
+
+Actualnew40tiltedhardware+PET/Railenvelopes+object+wholewire/rotor **468queries,0hits**
+at unchanged1e-8mm3. Valid solids and constantwirevolume pass. This one discretepose
+is NOT continuousstroke/CCD, deliveredclamp/bend equilibrium, tolerance or elastic
+deformedassembly release. Earlier30/50branches historical, not104certification.
+
+Actualspatialcarrier/gravity6wrench now reaches actualunchangedFront bore through
+positive surfacepressure and wholeFront/BackfloatingcontactFEM, at h1/h.5,c.25.
+Independentnodalport6wrench error<=4.61853e-14Nmm; local elements/gap/cones/bolt/work pass.
+FEM bodymesh FAIL original1percent: energy25.2985517%,displacement22.8603241%,
+rightbolt1.80747612% (left.832134% alone notPASS).
+Finite-deformedwrench FAIL [0.0014136197715229034, 0.0019617578481230247]Nmm vs1e-8;
+no residual correction. Sourcepressureminimax is ONE necessary distribution,
+not actualshaftpressure or capacityupperbound. One-wayFrame response, no
+elasticFrame/rod/contactcounterbody iteration, full3Drod or Frameown/cablegravity.
+
+FreshRoot applied `[0.6437265475061539, -8.139002183908323e-11, 1.834830996182912, -0.00639076878140275, -5.985927446250391, 4.345251322648803e-09]` N/Nmm; drumtorque
+0.0286189350577Nm, archivedtypicalcurrent
+0.357498753616A/rpm256.783590919.
+NecessaryRoot/drive/Mount/fixturecuts close; M3axialmaxima unbounded with unknownpreload.
+No installedduty/protectedpeak/sourceallowable/strength qualification.
+
+Localoutlet twoindependent integrationorders2.33670464642/2.33670464733e-9mm3 agree;
+actualworld/local/idealstraightleadBRep~2.337e-9. Savedwholewire/reversedlead
+1.93488/2.02839e-9 reveal STEP/seam/Booleanprecision sensitivity.
+Original103parallel/tilted2.88e-8mm3 FAILs remain immutable, NOT reclassified.
+Positive equalradiuswedge, nominalzero radialthroatclearance and .009645rad mismatch
+still require source-owned finishedclamp/delivereddiameter/EI/hysteresis/linearmass;
+42d sheave-life recommendation is not localterminal law. No arbitrarybend/clip/borechange.
+Exec01 missednarrowquadraturesliver(exit2),exec04 finalnumpyboolprint(exit1 after saved
+metrics) preserved with source/log/result; correctednewresults separate.
+
+All13analysis children4GiB/420s reaped; cumulative 385.588282s,
+0timeout/STOP,queueRUNNING0. NoSOFA/hardware/purchase/subagents/recursivelaunch/SDK.
+Pins/criteria/gates/manager/security/save sources unchanged; no gitadd/commit/push.
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specificnew evidence/blockers: primary_cycle104_record/system_gate_updates.json
+and models/primary_system_gate_state104_carrier.json. Mesh1%/time.1%/history/globalenergy/
+sourceallowables/protectedpeak/retainedpreload/Stage1/final3Finger remain. NoStage3.
+
+Concrete NEXT `goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105`: Continue ONE102part P1 endfloat103a (84product/18fixture), unchanged manufactured solids, four103custom endfaces, unmachined standard axle/nut, Motor-to-Ground and cartridge/distalPETslide/3Finger/jamming extension. Use fresh coupled40 planarrod+14DOFcarrier KKT and actual6wrench Front/Back fields as the start, not old centered cable-only load. FIRST identify finite-deformed force/moment pullback error on actual Front/Back contact/bolt/capturedRail ports: h1/h.5 finitewrench .00141362/.00196176Nmm FAIL1e-8, and energy25.2986percent/displacement22.8603percent mesh FAIL1percent with c.25 held. Reuse existing objective geometry/contact/elasticity models to update actual deformed port positions and iterate physical counterbody/rod/Frame feedback; preserve force/work consistency, all unilateral rows, physical support distribution and failure fields. Do not repair residuals with invented loads or call linear localwork globalenergy. Then independently certify actual taperedPET/Guard contacts and finiteYshaft contact, separate shaftpressure/axialstack modes from minimax necessaryload allocation. Finished cable/nipple .5mm nominal zero-throat clearance and .009645rad misalignment still lack source-owned delivereddiameter/strainfreeclamp/EI/hysteresis/linear mass bounds; local scalar wedge below1e-8 and new40 BRep clearance do not establish admissible cablebend or reclassify103wireFAIL. Old30released/50active remain historical, not104fullstroke. RetainedRoot/Motorhost/Mountpreload/compliance, protectedpeak/duty/sourceallowables, bodymesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 remain. NoStage3.
+Supervisor exact verified-byte save PENDING; no newcommit claimed.
+
+---
+
 # Actual P1 endfloat product CAD and complete tilted assembly — cycle103
 
 Starting actual Git `292bc79692338f046c867f765d3edced80621beb`; selected `goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103`. ONE primary now

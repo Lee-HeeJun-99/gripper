@@ -1,0 +1,135 @@
+{
+  "status": "ACTUAL_P1_SEATED_SHAFT_FINITE_LAND_LOAD_PATH_AND_FRESH_DRIVE_NOT_STRENGTH_RELEASE",
+  "task_id": "goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedload98/producer.py",
+    "SHA256": "ea55e94b57e28b9b00c8d6c9eaa7af23b18a1fd8191cd34f7a20bd410803737e"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedrod98a/cases.json",
+    "SHA256": "b15975c13b728ef4a49d3897b9ed719710d6579effef01fc6c62a4f31de360c8"
+  },
+  "carrier_reference": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierprobe98/summary.json",
+    "SHA256": "bb45c04c0c269476f3cfdbf0abd589042e948546fe166daf2c1b33ba1d0bbd02"
+  },
+  "motor_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "checks": {
+    "actual_two_disjoint_bore_lands": true,
+    "actual_shaft_diameter2": true,
+    "positive_two_bearing_reactions": true,
+    "exact_conditional_six_wrench": true,
+    "contact_points_on_actual_bore": true,
+    "actual_radial_seating": true
+  },
+  "actual_bore_lands": [
+    {
+      "bounds_mm": [
+        41.9,
+        -5.5,
+        -93.1,
+        44.1,
+        -3.5,
+        -90.9
+      ],
+      "radius_mm": 1.1,
+      "Y_mm": [
+        -5.5,
+        -3.5
+      ],
+      "centroid_Y_mm": -4.5
+    },
+    {
+      "bounds_mm": [
+        41.9,
+        3.5,
+        -93.1,
+        44.1,
+        5.0,
+        -90.9
+      ],
+      "radius_mm": 1.1,
+      "Y_mm": [
+        3.5,
+        5.0
+      ],
+      "centroid_Y_mm": 4.25
+    }
+  ],
+  "actual_shaft_center_local_mm": [
+    42.90186962982002,
+    0.0,
+    -91.98075343021887
+  ],
+  "conditional_cable_force_local_N": [
+    -2.3051530350486327,
+    0.0,
+    0.4521157788754567
+  ],
+  "conditional_bearing_reaction_N": [
+    1.1409778214707977,
+    1.2080941639102563
+  ],
+  "bearing_points_local_mm": [
+    [
+      41.92056592802022,
+      -4.5,
+      -91.78828773240753
+    ],
+    [
+      41.92056592802022,
+      4.25,
+      -91.78828773240753
+    ]
+  ],
+  "six_wrench_residual_N_Nmm": [
+    0.0,
+    0.0,
+    -2.7755575615628914e-17,
+    2.220446049250313e-16,
+    -1.582067810090848e-14,
+    8.881784197001252e-16
+  ],
+  "conditional_simple_support_bounds": {
+    "shaft_diameter_mm": 2.0,
+    "span_mm": 8.75,
+    "max_bending_Nmm": 5.134400196618589,
+    "max_bending_stress_MPa": 6.537321368830782,
+    "center_deflection_mm": 0.0002083771186314812,
+    "E_ASSUMED_MPa": 200000.0,
+    "source_allowable_MPa": null,
+    "strength_qualified": false,
+    "bearing_pressure_qualified": false
+  },
+  "fresh_drive": {
+    "tendon_N": 2.349071985381054,
+    "drum_radius_m": 0.01125,
+    "drum_torque_Nm": 0.026427059835536858,
+    "archived_typical_motor_current_A": 0.33777736507913014,
+    "archived_typical_motor_rpm": 260.8593445503131,
+    "previous_zero_clearance_tendon_N": 2.3433083729855446,
+    "tendon_change_relative": 0.0024596047459883863,
+    "operating_vs_protected_peak_separate": true,
+    "installed_protected_peak_Nm": null,
+    "actual_winding_L_H": null,
+    "actual_shutdown_delay_s": null,
+    "actual_fault_energy_J": null
+  },
+  "actual_plastic_loss_J": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual2mmshaft and actual two borelandcentroids feed statics; radial bearing force at true1.1mmbore contact. Frozen rigidcoaxial shafttranslation follows solvedcableforce. No invented residualcounterforce or torque correction.",
+    "Uniform axial pressurecentroid/simple radial journal supports are explicit analytical assumptions, not solved elasticfinitecontact, source bearingratings or retainedclamp. Coulomb/axialtilt/rotor dynamics absent.",
+    "Simplebeam stress/deflection are conditional engineering bounds with assumed steelE; no source materialminimum/allowable or stressconcentration/fillet/groove/clamp qualification.",
+    "Motor relation uses archived typical values and changed actual40command load. No recirculation/powerfail/ARM/L/delay/thermal/duty protection cap or installedhardware claim.",
+    "Originalbodymesh1percent/time.1percent/fullstroke/physicalmass/selfgravity/RootMotorhost/Stage1/final3Finger/globalenergy/all22 remain unqualified."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL_P1_FINITE_BOLT_BREP_RIM_TRANSITIONS_NOT_EQUILIBRIUM",
+  "task_id": "goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecarriers98a/summary.json",
+    "SHA256": "ec8217926e1e48dbccde73e5f8d4196914d3c9de5b3a0146032ab6b418389b47"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_actualhead98b/producer.py",
+    "SHA256": "27c4e120397cde6f397232b71e3ffd48ed3a6b2b3c0f5b12f86d3853b3343e72"
+  },
+  "traces": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_actualhead98b/actual_head_traces.json",
+    "SHA256": "984ae6b7b8e1d17a087bd34f94d728f7ab4f12d5bda2cb842b5c301edfc69d18"
+  },
+  "checks": {
+    "all_outside_analytic_cone_rows_requeried": true,
+    "unique_finite_closestpoint_virtual_work": true,
+    "actual_bolt_no_penetration": false
+  },
+  "queried_rows": 32,
+  "outside_cone_rows": 16,
+  "unique_virtual_work_tests": 30,
+  "max_virtual_work_error": 5.585154838616546e-10,
+  "penetrating_rows": 3,
+  "signed_gap_range_mm": [
+    -0.0007255224916637314,
+    0.0008516505547340254
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "new_equilibrium_solved": false,
+  "whole_system_release": false,
+  "limitations": [
+    "Actualfullboltboundary includes finitecone/collar/socket/shank. Signedsolidmembership andclosestpoint queriedfresh for currentmaterial+owner motion. Outsidecone is not silently released if anotheractualsurface is nearer.",
+    "Derivative assertion only for resolvednonzero/uniquesolutionrows awayfromtopology events. Exacttie/zero-distance cases retained without gradientcertification.",
+    "Signedpenetration is diagnostic on oldunsolvedlinearfield; no penalty stiffness/traction or pressure multiplier invented. No activeequilibrium/history/strength/globalenergy or22gatePASS."
+  ]
+}

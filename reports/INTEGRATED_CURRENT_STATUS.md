@@ -1,3 +1,74 @@
+# Actual P1 shaft seating and material-owned hardware contact — cycle98, 2026-11-29 KST
+
+Starting actual HEAD `cdb1b036c62a295f4d800a7ad07a002f237429c2`; selected `goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98`.
+ONE primary **primaryP1_relief97a**,102parts:84product/18fixture, separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate retained;
+source-backed standard drive/fasteners, cartridge/PET distal sliding/3Finger/jamming retained.
+Actual nominal design CAD changed this cycle: **none**. All102STEPs/definition preserved.
+This is ACTUAL_PRODUCT_VALIDATION, not a new-solid DESIGN_CHANGE.
+Definition SHA256 `4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0`.
+New actual loaded CAD: `validation/integrated/primaryP1_seatedaudit98a/LOADED_SHAFT.step`/STL
+and `LOADED_TERMINAL.step`/STL. These represent the solved loaded pose, not changed nominal CAD.
+Fresh102validsinglepositive solids/allpair/sourcepin audit passes; product/fixture separation preserved.
+
+Actual shaft radius1mm, Front bore1.1mm. Prior owner97c1.1cylinder was a bore-coincident
+mathematical probe, NOT actual hardwarecontact. Added two local shaft translation unknowns
+and bearing-contact seating to existing nonlinearrod cableport/Jacobian/length/force equations.
+New40 shiftXZ=[-0.09813037017997996, 0.019246569781134946]mm (norm.1mm),
+N=1.41925346694N,T=2.34907198538N;
+independent complexstep force=1.17076e-13N,
+primitiveJacobianerror=1.32334e-16m.
+Independent actualloadedshaft/spacers/swivel/PET/Rail/rigid/objectBRep screen has0hits.
+This remains conditional100g/3,mu.4,typicalmaterials,idealRoot/rigidTerminal, one40command.
+No fullstroke/freeobject/coupledelasticFrame claim.
+Actualfiniteborelands Y[-5.5,-3.5]/[3.5,5]mm give conditionalradialreactions
+[1.1409778214707977, 1.2080941639102563]N with sixwrenchresidual<1.6e-14N/Nmm.
+Simplejournal stress6.53732MPa/deflection.000208377mm use assumedsteelE200GPa;
+not sourceallowable, finitepressure/tilt/retainedclamp or shaftstrength certification.
+Freshdrive torque.0264270598355Nm/archivedtypicalcurrent.337777365079A.
+Installedprotectedpeak/L/delay/faultenergy/recirculation/powerfail/ARM/duty remainunknown.
+
+Implemented differentiatedcurrentfinitehexclipping and projectedgap/area/ownerrotation pulls.
+Initial98c/d nutdomain wrongly treated sharedface1.7circle as actualnutbore; independentSTEP
+movingarea error reached11.455857percent FAIL. Allinitialresults preserved and excluded
+from acceptedmovingdomain. ActualBackmaterialhole1.7mm and actualnutbore1.5mm are now
+separate: fixedmaterialcircle clips are mapped through eachP1triangle, then movingnut clipped.
+Correctedmaterial98a virtualwork error≤2.99677e-11mm2;
+prescribedcontactrelease/re-entry checks pass. IndependentexactSTEP movingoverlap on
+0/.05/.5/2mm translations and body1/.5 meshes has maxareaerror
+0.0030979237percent, below unchanged1percent locally.
+This is not bodymesh/pressure/physicalequilibrium convergence. Fixed256materialpolygon
+has no asserted exactbracket: inheritedowner-onlybracket is explicitlyfalse; exit2 retained.
+Hardware multipliers/pressure are frozenconditionaldiagnostic loads, not solvedreactions.
+
+Actual finitecone/shaftspan/PETwidth boundary derivatives tested on428rows;
+maxerror1.4798e-10. Oldlinearfield has16outsidecone/14shaftspan rows.
+Implemented actualfullboltBRep signedclosestpoint across finitecone/collar/socket/shank;
+all16outsidecone rows re-queried;30uniquenonzerogap derivatives error≤5.58515e-10.
+Three actualboltpenetrations remain, minimumgap-0.000725522491664mm FAIL.
+No invented normaltraction, residualforce/moment compensation or oldnormalinequality deletion.
+Existing wholeFrontBack1→.5mm energy25.226percent/motion22.847percent FAIL1percent,
+finitewrench.001739593Nmm FAIL, allstick/27frozennormalfrictionbranchesFAIL remain.
+No newobjectiveFrameequilibrium/historyreturn/committedplasticloss/time/globalenergyPASS.
+Plasticloss stays null. Actualmass/selfgravity/RootMotorhost/sourceallowables/retainedclamp/
+fullstroke/changedStage1/continuousCAM/finalsame-revision3Finger remain unqualified.
+
+Summary `validation/integrated/primary_cycle98_record/summary.json` includes actualcommands,
+sourcehashes, allfailures andmetadataexclusions. Initialpath/numpybool serialization failures,
+shorttranslationsweepreleaseFAIL, wrongownerhole/finiteheadpenetration andinheritedbracketFAIL
+all preserved. No repeatedresultretagging; actualshaftfreedom/load andmaterial-owneddomains changed.
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Unchangedofficialgate remains INTEGRATED_NOT_QUALIFIED; noStage3/SOFA/hardwareclaim.
+All18bounded4GiB/420s ownedanalysischildren reaped; total308.239964s,
+0timeouts/0STOPevents; RUNNINGqueue0. Sourcepins unchanged. NoSDK/manager/security/gate
+edits, subagents/recursiveworkers, purchase/credentials/paidprovider/hardware/push/historyrewrite/
+deletion/gitadd/commit. Supervisor alone saves exactbytes via `runtime/goal_authorized_20261127_7/save_request98.json`.
+
+Concrete NEXT `goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99`:
+Continue ONE102part primaryP1_relief97a84product18fixture Motor-to-Ground, cartridge/PETslide/3Finger/jamming retained. Carry actual1mmshaft/1.1mmbore100micrometreseating into existing wholeFrontBack/rod objectivecontact equilibrium, including finiteYlands and axialtilt freedom. New40rod T2.349071985N/N1.419253467N/torque.02642705984Nm/current.337777365A; independentforce1.17e-13N/loadedactualshaft-spacer-swivelBRepclear, not fullstroke. Replace invalidzero-clearanceowner and referencefixedhardwaretraction with actualfiniteboltBRepnormal/rimtransitions plus separate Backmaterial1.7/nutowner1.5circles and differentiatedmovingfootprints. CorrectedexactSTEP movingoverlap error.003098percent on tested0/.05/.5/2mmposes, not bodymeshPASS. Oldlinearfield still3actualboltpenetrations to.000725522mm,16outsidecone/14shaftspanrows, finitewrench/body1to.5/allstick/frozenfrictionFAIL. Permit normalrelease/reactivation and contactfeaturetransition, keep alloriginalphysicalnormalinequalities; do not cancelresidualforce/moment. Use existingobjectiveBiot/split/rod models; no newgeneralsolver or finercontact-onlymasking. Independently advance actualsourceprotectedpeak/recirculation/powerfail/ARM/windingL/delay/energy andRootMotorhost/retainedclamp/materialminima/physicalmass/selfgravity/changedStage1/finalsame-revision3Finger/time.1percent/globalenergy. All22unqualified/NoStage3.
+
+---
+
 # Actual P1 constructive ear runout and current owner load paths — cycle97, 2026-11-29 KST
 
 Actual starting HEAD `a23ee273b3c1baced394aaccd54387a291ece3e6`. Selected `goal_primary_crossbar96d_constructive_toolcompatible_ear_blend_and_objective_contact_coupling97`.

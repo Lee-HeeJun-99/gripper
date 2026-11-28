@@ -1,0 +1,61 @@
+{
+  "status": "ACTUAL_P1_FINITE_CARRIER_DOMAINS_AND_CLEARANCE_NOT_EQUILIBRIUM",
+  "task_id": "goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefframe97_h1c25/summary.json",
+    "SHA256": "5ff39300a8706c136a084f9c0f4251ce94df751f9c026f8392332999c6019c4e"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedrod98a/cases.json",
+    "SHA256": "b15975c13b728ef4a49d3897b9ed719710d6579effef01fc6c62a4f31de360c8"
+  },
+  "carrier_CAD_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierprobe98/summary.json",
+    "SHA256": "bb45c04c0c269476f3cfdbf0abd589042e948546fe166daf2c1b33ba1d0bbd02"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecarriers98a/producer.py",
+    "SHA256": "27f791aea8fa8f35b72ee1f989eb46438275be90e29cee166b77ed586e0d2b7f"
+  },
+  "traces": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecarriers98a/traces.json",
+    "SHA256": "4bdaae881412360a0a1df28025d207f28d71fa2b89f0b4c7664dd38ab849f91b"
+  },
+  "checks": {
+    "finite_carrier_and_width_virtual_work": true,
+    "actual_unshifted_shaft_has_clearance": true,
+    "shifted_rigid_coaxial_shaft_touches": true,
+    "shifted_dense_circumference_no_penetration": true,
+    "actual_cone_finite_domain": false,
+    "current_PET_material_width": true
+  },
+  "rows": 428,
+  "max_virtual_work_error": 1.4798010039562826e-10,
+  "actual_centered_shaft_gap_range_mm": [
+    0.09836923762658012,
+    0.10164770044359339
+  ],
+  "legacy_zero_gap_shaft_is_actual_hardware_contact": false,
+  "shifted_circle_dense_minimum_gap_mm": 8.478559410107778e-09,
+  "shifted_exact_support_gap_mm": -2.55351295663786e-15,
+  "actual_PET_contact_station_mm": 73.07529044572463,
+  "actual_PET_halfwidth_mm": 7.195482573256522,
+  "outside_domain_rows": {
+    "cone": 16,
+    "shaft": 14,
+    "PET_width": 0
+  },
+  "whole_system_release": false,
+  "new_equilibrium_solved": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "Cone x projection bounded by actual bolt47.2..48.7mm. Shaft actual1mm radius and bearing span-5.5..5mm; other shaft sections/groove not silently extended. Outside-domain points cannot carry this interior normal law.",
+    "PET width derivative includes material station movement; local plane/strip contrast does not include full curved surface/torsion/edge pressure.",
+    "The old1.1mm owner cylinder coincided with bore rather than actual1mm shaft. Its derivative remains a mathematical probe and is excluded as actual shaft load evidence.",
+    "Rigid coaxial shaft seating under load is a conditional geometry/contact contrast. No shaft tilt/elasticpressure/friction/headnut equilibrium, no release."
+  ]
+}

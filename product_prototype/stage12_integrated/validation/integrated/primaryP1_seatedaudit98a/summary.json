@@ -1,0 +1,74 @@
+{
+  "status": "ACTUAL_P1_SEATED_SHAFT_ROD_INDEPENDENT_FORCE_AND_LOADED_BREP_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98",
+  "shaft_local_shift_XZ_mm": [
+    -0.09813037017997996,
+    0.019246569781134946
+  ],
+  "shaft_group_shifted": [
+    "F0_SWIVEL_AXLE",
+    "F0_SWIVEL_SPACER_L",
+    "F0_SWIVEL_SPACER_R",
+    "F0_SWIVEL_AXLE_NUT",
+    "F0_SWIVEL_SLEEVE",
+    "F0_SWIVEL_SPACER_OUT"
+  ],
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedaudit98a/verifier.py",
+    "SHA256": "a78f51badc436bee1149c52bf1279e904e5daf7875f74af09c1577fcf923fad0"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedrod98a/cases.json",
+    "SHA256": "b15975c13b728ef4a49d3897b9ed719710d6579effef01fc6c62a4f31de360c8"
+  },
+  "checks": {
+    "all_actual_material_Rail_gaps": true,
+    "actual_rotated_Guard_tangent": true,
+    "hashes102": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "quarter_arc": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true,
+    "BRep_construction": true,
+    "actual_loaded_BRep_clear": true
+  },
+  "independent_force_N": 1.1707625844498866e-13,
+  "primitive_Jacobian_error_m": 1.3233365141543385e-16,
+  "actual_material_Rail_gap_m": 0.0,
+  "Guard_normal_error": 1.656022010481691e-14,
+  "Guard_virtual_work_scope": "Complex derivative holds actual material contact point fixed for tangent force; full closest-position derivative would omit contact torque. Normal support location follows actual rotated cylinder. Tangent weight is prescribed, not a conservative potential or proved Coulomb stick history.",
+  "energy_error_J": 0.0,
+  "circle_gap_m": 4.217546450968612e-17,
+  "normal_error_N": 4.285720626292226e-14,
+  "material_tangent_virtual_work_N": -2.7755575615628914e-16,
+  "PET_contact_local_mm": [
+    48.98121210260955,
+    -84.36422477287054
+  ],
+  "PET_axis_XZ_mm": [
+    48.5,
+    -84.5
+  ],
+  "PET_radius_mm": 0.5,
+  "geometry": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seatedaudit98a/geometry.json",
+    "SHA256": "28105d2266e723fca586b3c9363de523b94ccfd7a802786f452c6bc4830d8a55"
+  },
+  "exact_pair_queries": 326,
+  "intersections": 0,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex-step cableport includes frozen actualshafttranslation in Terminal frame; seating direction checked separately. Fullshaft axialtilt/elasticbearingpressure not solved. Independent local arc force/work/actual nominal curvedcontact only. Variablewidthboundary derivative, transversePET/Guardcounterbody and elasticFramefeedback not qualified.",
+    "Conservative sector overlap is a retained rejection, not proof of exact tapered shape overlap. No strength/pressure/time/globalenergy/physicalmass or fullstroke certification."
+  ]
+}

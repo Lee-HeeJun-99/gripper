@@ -1,0 +1,28 @@
+{
+  "status": "ACTUAL_P1_MOVING_NUT_EXACT_STEP_OVERLAP_ORACLE_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_objective_active_contact_and_source_drive_envelope98",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nutoverlapaudit98/verifier.py",
+    "SHA256": "0b53bdd8cf0a5fa701b0ed9df624ffb216b8a0d31ed6c1dbf224187c86474ad8"
+  },
+  "comparison": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nutoverlapaudit98/exact_overlap_comparison.json",
+    "SHA256": "5a7797381e276d75cd4964b2bf3ec8679b97a752b1a33495782b2b69b0c6e8f6"
+  },
+  "checks": {
+    "reference_exact_overlap": true,
+    "all_moving_domains_under_original_1percent": false
+  },
+  "max_relative_area_error": 0.11455857141361353,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Exact nominal actualBack/nutBRep area under prescribed ownerYmotion independently checks clipped meshdomains; not deformedBRep or solvedcontacttrajectory.",
+    "256circumscribednutclearance does not automatically fix the Back materialcircle approximation. Any mismatch remainsFAIL and must be resolved with actualmaterialboundaryrepresentation, not changing1percent.",
+    "No wholeFrontBackbodymesh/time/forceequilibrium/physicalpressure/retainedclamp/globalenergy/strength qualification."
+  ]
+}

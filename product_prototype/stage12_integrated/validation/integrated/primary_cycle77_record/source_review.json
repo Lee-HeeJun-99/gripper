@@ -1,0 +1,45 @@
+{
+  "status": "PRIMARY_SOURCE_REVIEW_WITH_APPLICABILITY_LIMITS",
+  "review_date": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://www.maedler.de/product/1643/1629/2209/83/107/selbstsichernde-muttern-din-985-niedrige-form-verzinkt?result=65220808",
+      "facts": "65220308: steel class8, M3x.5,h4mm,m2mm,s6mm,.06kg/100. Actualsupplier6AF takes precedence over generic5.5AF. No per-lotcertificate or prevailingtorque minimum retrieved."
+    },
+    {
+      "url": "https://smarthost.maedler.de/datenblaetter/K43_N95_EN.pdf",
+      "facts": "Manufacturer DIN985 thin-nut catalog independently matches6AF/4mm/2mm dimensions andclass8. Supplier recommends lubrication for seizure control; this does not define installation torque/preload."
+    },
+    {
+      "url": "https://fullerfasteners.com/tech/proof-loads-for-fasteners/",
+      "facts": "Supplier technicaltable DIN934/DIN985 lists M3As5.03mm2 andclass8nut proof4000N; dimensional/class-based reference only. Not actual Maedler lot certificate or installedbolt-nut bending proof."
+    },
+    {
+      "url": "https://www.bossard.com/in-en/eshop/locking-nuts-with-polyamide-insert/prevailing-torque-type-hex-lock-nuts-thin-type-with-polyamide-insert/p/161/",
+      "facts": "BN161 class6, not class8. Not adopted; cannot silently promote genericDIN985 toclass8."
+    },
+    {
+      "url": "https://www.norelem.fr/en/Product-overview/Flexible-standard-component-system/07000/Nuts-screws-washers-securing-elements/Hexagon-nuts-with-polyamide-thread-lock-thin-type-DIN-985-enhanced/Hexagon-nut-with-clamping-element-steel-electro-zinc-plated/p/07214-203",
+      "facts": "Different maker07214-203 has6-8class designation,5.5AF,4mmheight. Maker specifies at leasttwo projectingthreads, singleuse, -50to120C. These brand-specific bounds NOT transferred toMaedler; geometrycontrast only."
+    },
+    {
+      "url": "https://committee.iso.org/standard/61175.html?browse=tc",
+      "facts": "ISO2320:2015 main scope coarseM5..M39; M3 not automatically covered by main tables. No numeric prevailingtorque minimum assigned toactualM3suppliernut. Installation/preload/reuse/temperature remaincontractrequirements."
+    },
+    {
+      "url": "https://dibolt.co.uk/products/m3-x-16mm-socket-cap-screw-high-tensile-grade-12-9-self-colour-din-912/",
+      "facts": "ExistingM3x16 fullythreaded12.9 supplierintent retained; actual incomingcertificate absent."
+    }
+  ],
+  "engineering_decision": "Implement finite6AFclass8candidateRootnut and6.1AFMountpockets on SAMEP1; use standardconnector section sizing within explicitscope; no newthreadmicrocontact, no certifiedlocking/capacity claim.",
+  "unknowns": {
+    "Maedler_actual_proof_certificate": null,
+    "Maedler_minimum_prevailing_torque_Nm": null,
+    "Maedler_installation_torque_Nm": null,
+    "Maedler_reuse_count": null,
+    "Maedler_temperature_range_C": null,
+    "installed_preload_N": null,
+    "actual_100g_equilibrium": null
+  },
+  "no_hardware_or_purchase": true
+}

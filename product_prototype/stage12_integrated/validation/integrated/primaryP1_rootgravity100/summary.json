@@ -1,0 +1,64 @@
+{
+  "status": "ACTUAL_DISTAL_STEP_SELFWEIGHT_SENSITIVITY_ROOT_M3_NECESSARY_EQUILIBRIUM_NOT_CAPACITY",
+  "task_id": "goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rootgravity100/producer.py",
+    "SHA256": "252f18593599b680f4a0cb24213f69ff394b96e08f98fa5512115596078e2cd8"
+  },
+  "actual_mass_coefficients": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100b/mass_coefficients.json",
+    "SHA256": "a44c3ed0d1dc0625d3172332f7402b9de0de4c839840f6bdb799e15ef5b9bdb2"
+  },
+  "prior_actual_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedloadchain99a/loadchain.json",
+    "SHA256": "17dce4b5bf640e2dfbfd56efcc0c83ff09ee8eb3c9b8a202499922be4babc160"
+  },
+  "distal_part_IDs": [
+    "F0_SKIN",
+    "F0_RAIL_L",
+    "F0_RAIL_R",
+    "F0_TERMINAL_FRONT",
+    "F0_TERMINAL_BACK",
+    "F0_TERMINAL_FLUSH_BOLT_-9.5",
+    "F0_TERMINAL_FLUSH_NUT_-9.5",
+    "F0_TERMINAL_FLUSH_BOLT_9.5",
+    "F0_TERMINAL_FLUSH_NUT_9.5",
+    "F0_SWIVEL_AXLE",
+    "F0_SWIVEL_SPACER_L",
+    "F0_SWIVEL_SPACER_R",
+    "F0_SWIVEL_AXLE_NUT",
+    "F0_SWIVEL_SLEEVE",
+    "F0_SWIVEL_SPACER_OUT",
+    "F0_SWIVEL_LOWER",
+    "F0_SWIVEL_UPPER",
+    "F0_TIP_FACTORY_NIPPLE",
+    "F0_SWIVEL_BOLT_39_-86.5",
+    "F0_SWIVEL_NUT_39_-86.5",
+    "F0_SWIVEL_BOLT_39_-74.5",
+    "F0_SWIVEL_NUT_39_-74.5",
+    "F0_SWIVEL_BOLT_47_-86.5",
+    "F0_SWIVEL_NUT_47_-86.5",
+    "F0_SWIVEL_BOLT_47_-74.5",
+    "F0_SWIVEL_NUT_47_-74.5"
+  ],
+  "distal_volume_mm3": 5469.026620183292,
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rootgravity100/cases.json",
+    "SHA256": "c661e7aca57e685be85e867fe9c3c51e00827262d402f9ce3a7feba46c845673"
+  },
+  "checks": {
+    "all_nine_necessary_wrenches_close": true,
+    "all_axial_maxima_still_unbounded": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Nominal material inventory sensitivity with uniform hypothetical densities, not measured mass or loaded/deformed centroid. No motor weight applied to Finger Root; motor/productMount path remains separate.",
+    "Root cable/contact is actual nonlinear40command from99; gravity not fed back to rod/contact equilibrium. This is a necessary support demand contrast only.",
+    "Unbounded connector axial maxima persist: no verified retained preload/compliance/source allowable. No strength or fullstroke/energy/mesh/time/systemPASS."
+  ]
+}

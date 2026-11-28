@@ -1,0 +1,83 @@
+{
+  "status": "ACTUAL_P1_102STEP_MASS_COEFFICIENT_AND_ROOT_GRAVITY_SENSITIVITY_ALL22_UNQUALIFIED",
+  "task_id": "goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle100_record/producer.py",
+    "SHA256": "db4b0e8995083319dceb0318de9c4adf8540153d4a263354e5cd707c3bf6f40b"
+  },
+  "prior_state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle100_record/prior_state_receipt.json",
+    "SHA256": "61f164022c145ebfd2e4dbed3369ddfaf3bcef450f41c4b01719713625295273"
+  },
+  "research_results": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100a/summary.json",
+      "SHA256": "d6dd545a61e4f7784e5e887b15bfa1c73863a1616496d1eb34453689b61270fa"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100b/summary.json",
+      "SHA256": "36c28b116b55bea358de23f7cb1dc081135252af81cd0f02100069340bbc9203"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rootgravity100/summary.json",
+      "SHA256": "9832e4c0080b890afe5c016d43267be2f3816658b98d9bc5f8f1496d296e7612"
+    }
+  ],
+  "executions": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary100_exec01/execution.json",
+      "SHA256": "2a3282f4e4ce7f691261b3ac7affb92d4c91acb8b40afacec5102855a9beea28"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary100_exec02/execution.json",
+      "SHA256": "b3c4ab4ec97d85e86d4c5fa776f6d39977bc5d8c595a6df32c8ef7b8b8042d98"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary100_exec03/execution.json",
+      "SHA256": "82ca7482925658a8b94cde35702d0ccd565c9e942711c96ad1031813ec38092a"
+    }
+  ],
+  "owned_child_seconds": 21.435128909768537,
+  "owned_children_reaped": true,
+  "running_tasks": 0,
+  "actual_CAD_changed_files": [],
+  "physical_mass_kg": null,
+  "newly_qualified_system_gate_ids": [],
+  "remaining_system_gate_ids": [
+    "bearing_ratings_reactions",
+    "cad_model_match",
+    "changed_stage1_revalidation",
+    "continuous_load_path",
+    "coupling_capacity",
+    "finger_structure",
+    "housing_shoulder_retention",
+    "idler_load_drag",
+    "motor_alignment_reactions",
+    "motor_running_torque_speed",
+    "numerical_convergence",
+    "overload_protection",
+    "physical_mass_inertia",
+    "pin_drum_strength",
+    "qualified_worst_case",
+    "root_palm_strength",
+    "shaft_strength",
+    "stage3_handoff",
+    "static_dynamic_consistency",
+    "tendon_force_stroke",
+    "tendon_stiffness_strength",
+    "terminal_retention"
+  ],
+  "whole_system_release": false,
+  "failures": [
+    "Default fixed-order BRep integration failed assembly/part property agreement. Original100a preserved; adaptive1e-10 integration100b resolves it without tolerance relaxation.",
+    "No density/source-backed motor internal mass or loaded-centroid certification. Uniformdensity contrasts are sensitivity only.",
+    "All9Root necessarywrenches close but axial maxima remainunbounded; no retainedpreload/compliance/strengthPASS.",
+    "Selected carrier/wholeFrontBack coupled equilibrium not completed; prior mesh/contact/history/time/globalenergy failures unchanged."
+  ],
+  "next_task_id": "goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101",
+  "next_mechanism": "Continue ONE102part P1 relief97a; map actual BOM materials and supplier motor mass/centroid to the new102STEP mass-coefficient ledger, retaining envelope/internal-void unknowns. Then transform distal material centroids with current nonlinear rod/terminal pose and include distributed gravity in rod/contact equilibrium, not just postprocessed Root demands. Couple actual100/10/20micrometre carrier clearances to wholeFrontBack finitehardware normalrelease/reactivation using existing objectiveBiot/split/movingBack1.7-nut1.5 model. Close Root/Motorhost retainedpreload/compliance before bounding M3axial maxima, which remain unbounded in all9gravity contrasts. Fullstroke,protectedpeak/sourceallowables,body1percent/time.1percent/globalenergy/Stage1/final3Finger and all22gates remain required. NoStage3."
+}

@@ -1,3 +1,39 @@
+# Actual P1 geometric mass and Root gravity demands — cycle100
+
+Starting actual Git `e3d5a3b90d1ee6f57f06d74260438948654f7b7c`; selected `goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100`.
+ONE primary primaryP1_relief97a,102parts/84product/18fixture remains separate from failed AO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate and
+cartridge/PET distal sliding/3Finger/jamming extension preserved. No nominal CAD changed.
+This cycle is ACTUAL_PRODUCT_VALIDATION, not DESIGN_CHANGE.
+
+Actual all102 source-hashed STEP solids integrated for volume, centroid and full inertia tensor.
+Product182316.829352390mm3; fixture1169502.228948214mm3. Product/fixture remain separate.
+Initial fixed-order integration100a FAILS part/assembly agreement and is preserved with exit2.
+Adaptive1e-10 integration100b passes the SAME checks: product relative volume1.11e-15,
+centroid3.35e-14mm, inertia2.82e-15; fixture1.65e-13/2.31e-11mm/1.59e-13.
+No physical density assigned. Motor envelope is not internal motor mass; physicalmass/inertia stay null.
+Nine uniformdensity1000/2700/7850kgm3 and threegravity orientations are explicit sensitivity cases,
+NOT actual material values or safe upperbounds. Product gravity cut loads use SI moments; archived
+Nmm contact moments explicitly converted. Wholeproduct Root-cut field is aggregate host sensitivity,
+not a FingerRoot demand. Separate actual distal-ID inventory supplies the Root-only gravity contrast.
+Its9necessary M3connector equilibria close; all9axial maxima remainunbounded. No strengthPASS.
+Nominalcentroids are not deformedcentroids; gravity was NOT fed back to nonlinearrod/contact.
+
+New summaries: validation/integrated/primaryP1_mass100a/summary.json (FAIL),
+primaryP1_mass100b/summary.json and primaryP1_rootgravity100/summary.json.
+Full cycle receipt: validation/integrated/primary_cycle100_record/summary.json.
+Three bounded4GiB/420s children reaped; total 21.435129s;
+0timeouts/STOP. QueueRUNNING0. Sourcepins unchanged, no gitadd/commit/subagents/SDK/guard edits.
+Newlyqualified gates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+No actual integrated release, Stage3 or hardware claim. Prior finitehardwarepenetration,
+contactpartition/bodymesh/history/time/globalenergy/sourceprotectedpeak failures remain.
+Selected wholeFrontBack/carrier coupling remains INCOMPLETE; this cycle independently advances
+its requested physicalmass/selfgravity/load track, not a claim that all selected mechanisms are solved.
+
+NEXT `goal_primary_relief97a_density_owned_loaded_host_and_carrier_equilibrium101`: Continue ONE102part P1 relief97a; map actual BOM materials and supplier motor mass/centroid to the new102STEP mass-coefficient ledger, retaining envelope/internal-void unknowns. Then transform distal material centroids with current nonlinear rod/terminal pose and include distributed gravity in rod/contact equilibrium, not just postprocessed Root demands. Couple actual100/10/20micrometre carrier clearances to wholeFrontBack finitehardware normalrelease/reactivation using existing objectiveBiot/split/movingBack1.7-nut1.5 model. Close Root/Motorhost retainedpreload/compliance before bounding M3axial maxima, which remain unbounded in all9gravity contrasts. Fullstroke,protectedpeak/sourceallowables,body1percent/time.1percent/globalenergy/Stage1/final3Finger and all22gates remain required. NoStage3.
+
+---
+
 # Actual P1 nested carrier seating and Motor-to-Ground load cuts — cycle99, 2026-11-29 KST
 
 Starting actual HEAD `d2e11eb03466702c82541f84961194b5210cb8eb`; selected `goal_primary_relief97a_seated_shaft_finite_hardware_re_equilibrium_and_drive99`.

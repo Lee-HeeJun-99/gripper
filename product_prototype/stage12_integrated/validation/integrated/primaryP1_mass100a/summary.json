@@ -1,0 +1,103 @@
+{
+  "status": "ACTUAL_102STEP_PRODUCT_FIXTURE_MASS_COEFFICIENT_AND_GRAVITY_LOAD_SENSITIVITY_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_nested_carrier_contact_release_and_loaded_host100",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100a/producer.py",
+    "SHA256": "5291725d9049cc345056d9650367f0a3cd82c58575e9c78246612154541f126d"
+  },
+  "mass_coefficients": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100a/mass_coefficients.json",
+    "SHA256": "53ea4243fe8aa3b0ae08acc84571e591f1c5a9110c0f3b7c42ffb41f635db086"
+  },
+  "gravity_cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass100a/gravity_cases.json",
+    "SHA256": "acb325faad5aef384286e31b13e72ad33ae5a40a6d30bc3b1f9dae60d3bd2b3f"
+  },
+  "prior_actual_contact_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedloadchain99a/loadchain.json",
+    "SHA256": "17dce4b5bf640e2dfbfd56efcc0c83ff09ee8eb3c9b8a202499922be4babc160"
+  },
+  "checks": {
+    "product_volume_partition": false,
+    "product_centroid_partition": false,
+    "product_inertia_partition": false,
+    "test_fixture_volume_partition": false,
+    "test_fixture_centroid_partition": false,
+    "test_fixture_inertia_partition": true,
+    "gravity_centroid_vs_partwise_wrench": true,
+    "product_fixture_disjoint_complete": true
+  },
+  "groups": {
+    "product": {
+      "parts": 84,
+      "volume_mm3": 182316.83969484206,
+      "uniform_density_centroid_mm": [
+        38.937002729908926,
+        -9.104708795273773,
+        11.204090410789005
+      ],
+      "unit_density_centroidal_inertia_mm5": [
+        [
+          291312696.0621612,
+          -18796995.08503852,
+          18864139.74241212
+        ],
+        [
+          -18796995.08503852,
+          380286718.2718506,
+          -2305897.684739015
+        ],
+        [
+          18864139.74241212,
+          -2305897.684739015,
+          322561563.0720402
+        ]
+      ],
+      "mass_per_density_kg_per_kg_m3": 0.00018231683969484205,
+      "physical_mass_kg": null,
+      "physical_inertia_kg_m2": null
+    },
+    "test_fixture": {
+      "parts": 18,
+      "volume_mm3": 1169502.230439073,
+      "uniform_density_centroid_mm": [
+        23.124107719072246,
+        -6.3857168802344395,
+        -121.65857442655539
+      ],
+      "unit_density_centroidal_inertia_mm5": [
+        [
+          3531152226.056179,
+          3635864.319856476,
+          -115186086.01787543
+        ],
+        [
+          3635864.319856476,
+          7613491179.664429,
+          57665099.07740556
+        ],
+        [
+          -115186086.01787543,
+          57665099.07740556,
+          9728718019.054737
+        ]
+      ],
+      "mass_per_density_kg_per_kg_m3": 0.001169502230439073,
+      "physical_mass_kg": null,
+      "physical_inertia_kg_m2": null
+    }
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "actual_CAD_changed_this_cycle": [],
+  "limitations": [
+    "Nominal STEP coefficients, not loaded-body inertia. Uniform1000/2700/7850 density contrasts are not physical material assignments or conservative bounds.",
+    "Motor/hub/standardparts may be envelope solids; motor voids/internal mass and supplier centre/inertia unknown. Tendon route/solid is nominal. No total physical mass certified.",
+    "Root cut includes whole product gravity as aggregate necessary host-transfer sensitivity, NOT a solved Root load or distribution. Actual Root-only distal-body gravity needs material ownership and loaded geometry. Fixture own gravity is separate, not added to product mass.",
+    "No preload/contact/compliance/strength/fullstroke/time/globalenergy or22gate PASS. All prior failures preserved."
+  ]
+}

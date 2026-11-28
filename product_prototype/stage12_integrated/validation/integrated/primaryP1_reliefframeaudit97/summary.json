@@ -1,0 +1,48 @@
+{
+  "status": "ACTUAL_P1_CONTINUOUS_BAR_INDEPENDENT_WHOLE_FRAME_FORCE_CURVE_WORK_AND_MESH_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_crossbar96d_constructive_toolcompatible_ear_blend_and_objective_contact_coupling97",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/definition.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefframeaudit97/verifier.py",
+    "SHA256": "f81028ce9652f971df77a1a36db80b923cc0dc1c20d26387b0865a3f2c24a5fa"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefframeaudit97/audits.json",
+    "SHA256": "aefac89eba23aa944edc5349b46d0983752819a5f3cfd8246381bef4cf06de8f"
+  },
+  "local_audits_pass": false,
+  "mesh_pairs": [
+    {
+      "from_mesh": [
+        1.0,
+        0.25
+      ],
+      "to_mesh": [
+        0.5,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.2522645165221622,
+        "maximum_displacement_mm": 0.22847190335208592,
+        "left_bolt": 0.008434646152171384,
+        "right_bolt": 0.018067817800797036,
+        "contact_point_shift_over_actual_radius": 0.003408728161853172
+      },
+      "below_original_1percent": false,
+      "eligible_local_contrast": false,
+      "system_convergence_qualified": false
+    }
+  ],
+  "all_finite_wrenches_pass": false,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Independent actual linear-element force and local work only; no globalenergy/3Dtransversecoupling/rodfeedback or physicalstress certification.",
+    "New geometry surface and body mesh variables recorded separately; no transfer of oldsharpframe mesh/time. All original1percentmesh/.1percenttime criteria retained.",
+    "Actual nodal curve supports/endwidth discretization and conditional allstick are not convergedpressure, sourcefriction or loadinghistory. Finite-deformed wrench failures retained."
+  ]
+}

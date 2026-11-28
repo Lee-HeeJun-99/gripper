@@ -1,0 +1,54 @@
+{
+  "status": "ACTUAL_COMPLIANT_PORT_CABLE_SOLID_AND_NOMINAL_ENVELOPE_SCREEN_ONLY",
+  "candidate": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_relief97a/summary.json",
+    "SHA256": "4ef27c24e14ecb598f7169d579a0364be73bb270ac18ef9b63ad3bae7e9c15d0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefwire97/producer.py",
+    "SHA256": "4ff825d2b5cee03c257f8d620fe330b47325c98f71adf18ba7d489ce01c20e9d"
+  },
+  "source_states": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefrod97_40/cases.json",
+    "SHA256": "57cb0fd043db77ccb886ae1662c262470ae235ef204153859fba3cf294cf69a3"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_reliefwire97/inputs.json",
+    "SHA256": "26fb5d4630315aaa46c3692e4d7d239f43120c7f3704fa11a3c0664391606a38"
+  },
+  "checks": {
+    "full_wire_single_valid": true,
+    "constant_actual_cable_volume": true,
+    "single_layer": true,
+    "full_wire_clear": true,
+    "rotor_clear": true
+  },
+  "rows": [
+    {
+      "command_deg": 40.0,
+      "tendon_N": 2.3433083729855446,
+      "static_state_status": false,
+      "rotor_angle_rad": -1.331677758573374,
+      "wrap_span_rad": 2.5620148961230633,
+      "wire_valid": true,
+      "wire_solids": 1,
+      "wire_volume_mm3": 24.356409474493113,
+      "expected_volume_mm3": 24.35640947449311,
+      "relative_volume_error": 2.220446049250313e-16,
+      "wire_hits": [],
+      "rotor_hits": []
+    }
+  ],
+  "exact_comparisons": 27,
+  "wire_hits": [],
+  "rotor_hits": [],
+  "split_actual_motor": "Only output-shaft solid region at y>=-8.8 rotates with rotor; housing/pilot stationary. No artificial torque capacity or bearing reaction supplied.",
+  "limitations": [
+    "Front/Back nominal rigid envelopes and conditional mean-shift axle hardware; local FEM deformation/contact trace is not represented by these BReps. Full deformed assembly remains unqualified.",
+    "1 actual saved32element finite-state hardware pose(s); failed static states remain failed, no continuous CCD or acceptance by pose clearance",
+    "Both +/-Y loaded flexible Rail and PET sector envelopes checked against actual complete wire and rotor; skin taper envelopes remain conditional; no continuous swept CCD",
+    "Factory-end pullout, pocket/cap strength, full cable threading and real supplier terminal assembly remain unqualified",
+    "No physical protection, strength, friction, global energy or release"
+  ],
+  "whole_system_release": false
+}

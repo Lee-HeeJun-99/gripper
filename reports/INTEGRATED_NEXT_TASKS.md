@@ -1,3 +1,9 @@
+# Cycle76 actual P1 standard Root/U-Mount — not released
+
+Current primary `primaryP1_standard76h`:72product/18fixture. FreshactualCAD, sideinsertion, takeupwitnesses and183necessarycones complete;45currentFAILs and22systemgatesUNQUALIFIED. NoStage3. See `product_prototype/stage12_integrated/CHECKPOINT.md` and `NEXT_TASK.json`. Next `goal_primary_standard76h_root_joint_mount_stiffness77`:source-backedRootconnector/locking andactualMount-fixturecompliance; independentdrive/protectedpeak remainREADY. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record/summary.json`. Priorrecord preserved below andexactarchivein `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record`.
+
+---
+
 # Latest same-P1 continuation — 2026-11-27
 
 Primary P1 now primaryP1_clamp10,69parts. Actual Frame/Cap8x10mm lands and0.2mm

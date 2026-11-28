@@ -1,0 +1,49 @@
+{
+  "status": "ACTUAL_P1_MOUNT_ASSEMBLY_OR_NECESSARY_STATICS_FAIL",
+  "task_id": "goal_product_standard_root_and_mount76",
+  "candidate": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_standard76f/summary.json",
+    "SHA256": "d6d83ec9d49930d61172ac1fbc8955d395d6a9c55d3b3e1f748fedf569424c96"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mountloads76f/producer.py",
+    "SHA256": "fa7ea962ee1ed0e250833c70f613d7434e099ec457a19f0a1a140f18bf4f3aad"
+  },
+  "product_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_product76f/summary.json",
+    "SHA256": "4f27c0849581796b925a76ab8ee4df47cea58dd9f710177a052723925add1e13"
+  },
+  "checks": {
+    "all183_seated_necessary_cones": false,
+    "nominal_centred_shear_rejected": true,
+    "sampled_installation_clear": true,
+    "tools_clear": true
+  },
+  "load_cases": 183,
+  "necessary_cones_feasible": 0,
+  "max_connector_axial_demand_N": 0,
+  "max_nominal_M5_tensile_stress_MPa": 0,
+  "max_key_normal_demand_N": 0,
+  "maximum_6row_residual": 0,
+  "loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mountloads76f/loads.json",
+    "SHA256": "62e5d74ec240636c94efbada1e26e48def8eb2ec84cf2f69dc0eeae7d528e070"
+  },
+  "assembly": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mountloads76f/assembly.json",
+    "SHA256": "58d222f6f1200601e3692900331016816183fea8d0de5433e3ce72f4910c41ef"
+  },
+  "accepted_physical_product_equilibria": 0,
+  "source_minimum_MPa": null,
+  "physical_mass_kg": null,
+  "required_fixture_stiffness_N_mm": null,
+  "physical_stiffness_qualified": false,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "LP axial loads are one necessary lower-demand load allocation, NOT upper bounds on actual bolt forces, prying or preload.",
+    "M5 As14.2mm2 nominal dimensional stress only; class/allowable/locking/effective engagement unknown.",
+    "No numericalconvergence,materialcapacity,globalenergy,fullstroke100g equilibrium,measurednormal,duty,protection or ultimatehost qualification.",
+    "NewCAD flatinterface requires newStage1 manufacture/tolerance checks; original1percentmesh/.1percenttime remain."
+  ]
+}

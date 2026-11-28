@@ -1,3 +1,9 @@
+# Cycle76 actual P1 standard Root/U-Mount — not released
+
+Current primary `primaryP1_standard76h`:72product/18fixture. FreshactualCAD, sideinsertion, takeupwitnesses and183necessarycones complete;45currentFAILs and22systemgatesUNQUALIFIED. NoStage3. See `product_prototype/stage12_integrated/CHECKPOINT.md` and `NEXT_TASK.json`. Next `goal_primary_standard76h_root_joint_mount_stiffness77`:source-backedRootconnector/locking andactualMount-fixturecompliance; independentdrive/protectedpeak remainREADY. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record/summary.json`. Priorrecord preserved below andexactarchivein `product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record`.
+
+---
+
 # Batch6 cycle9 — Idler-after sequence rejected; release blocked (2026-11-27)
 
 Started at1f00595abcf73b690dbdd192e520799a49339002. Selected READY

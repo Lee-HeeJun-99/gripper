@@ -1,0 +1,137 @@
+{
+  "status": "ACTUAL_FAILURES_AND_SUPERSEDED_VALUE_PRESERVED",
+  "syntax_setup_failure": {
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion10_execution/execution.json",
+      "SHA256": "869b69b7249464bb0d593a3724d3eb5c6567c7aaa5cbfe1fafac09eb4e3a7be1"
+    },
+    "exact_source": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion10_execution/failed_source.py",
+      "SHA256": "a5391d0b7f2f742867ae0bec8cad7584c1875811b40e6fa3e73c40ad931d2aa6"
+    },
+    "cause": "Invalid starred subscript in np.r_ seed construction. Corrected to np.concatenate; new unique10btrial, original log/source retained."
+  },
+  "superseded_scalar": {
+    "original": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_stackaudit90/summary.json",
+      "SHA256": "0d91b043f40baca3236499f0ecd677608895bd8128a43c426862a4deb0ec0f4e"
+    },
+    "corrected": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_stackaudit90b/summary.json",
+      "SHA256": "49f626294547ca62f49c6268b2bc9b1fbf36056387eb7530d08520a579d49e9b"
+    },
+    "cause": "Unverified tangent constant672.1978 corrected to explicit derivative of normalized DINshape,658.727309N/mm. Neither scalar is a calibrated installed joint law; original retained and never used for capacity."
+  },
+  "rejected_26degree_producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_motion90_26n32/summary.json",
+    "SHA256": "0d6a140bd93ff20c854e4c8843ee706fe744ad2e35e1e62be209d7da386349df"
+  },
+  "rejected_26degree_independent_audit": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_motionaudit90_26n32/summary.json",
+    "SHA256": "68916cd9579df1c099bef7dba0ebebcb8f393f3391877fcb7a43be8719c91747"
+  },
+  "rejected_protection": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_driveprotection90/protection.json",
+    "SHA256": "867ce23e7a55e68d14980f4b3e3086c58748ec63a2618b45981068be5058103e"
+  },
+  "release_rejection": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_release90/summary.json",
+    "SHA256": "a21e7492318718459d448975d38d5453c1f18e137e18877c1d0d91047b64ec7a"
+  },
+  "all_nonzero_executions": [
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion10_execution/execution.json",
+        "SHA256": "869b69b7249464bb0d593a3724d3eb5c6567c7aaa5cbfe1fafac09eb4e3a7be1"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+        "primaryP1_motion90_10n32",
+        "32",
+        "10"
+      ],
+      "exit_code": 1,
+      "elapsed_s": 0.2015875461511314,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion10_execution/analysis.log",
+        "SHA256": "371c3759f9a0ba4fb2254e2c4765cbe71f72ee86ef6f0b9d1ddef2e9074c93a6"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion26_execution/execution.json",
+        "SHA256": "76b370456acc189c1460a5f0b9f86404f01ea01438c5924f9d227e068397e58a"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/primary_motion90.py",
+        "primaryP1_motion90_26n32",
+        "32",
+        "26"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 40.65622692601755,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motion26_execution/analysis.log",
+        "SHA256": "e9ef64b99825b6c56b13eb81682f8776c2dde9d9bc61e1d98b01528752445628"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motionaudit26_execution/execution.json",
+        "SHA256": "e0080e5257b1586334d99fad07d2cc4b8fde8abaccbd671183c2e2d1f9c0abe0"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/verify_motion90.py",
+        "primaryP1_motionaudit90_26n32",
+        "primaryP1_motion90_26n32"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 124.16500797914341,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 3,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_motionaudit26_execution/analysis.log",
+        "SHA256": "e6795f61c696f141378d1faf9402e5ceb96428cecb061c17107651d33e2581e3"
+      }
+    },
+    {
+      "reference": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_release_execution/execution.json",
+        "SHA256": "8d42b8b79e4dff33d2556be37d6afd621b51c9d9c8b67369bbeabedc34fc849a"
+      },
+      "command": [
+        "/usr/bin/python3",
+        "product_prototype/stage12_integrated/scripts/primary_release_audit90.py",
+        "primaryP1_release90"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.4018500819802284,
+      "timeout": false,
+      "STOP": false,
+      "reaped": true,
+      "PID": 4,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary90_release_execution/analysis.log",
+        "SHA256": "330f65ddca57ce3413b17c984e527695700e94b7ccb4306a816a4a63d771becf"
+      }
+    }
+  ],
+  "historical_failures": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle89_record/failures.json",
+    "SHA256": "4e087262a100cb2d05ec6d31060a6e746173308690b0a434c304d538b852b41b"
+  },
+  "interpretation": "Equation convergence is not physical feasibility. No failed pose/candidate performance or capacity credit. Earlier positiveclamp force/nonnegative/sixwrench FAILs remain immutable and inapplicable to new nonlinear spring operators."
+}

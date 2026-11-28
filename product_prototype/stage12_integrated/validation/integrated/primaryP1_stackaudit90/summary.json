@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL_P1_INDICATOR_STACK_DIMENSION_AND_CONDITIONAL_LOAD_AUDIT",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_indicator90a/definition.json",
+    "SHA256": "54373930f4c273374363cc33f78ce84ec13e1efbf0aa806d1e73b52c035e3c0c"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_stackaudit90/verifier.py",
+    "SHA256": "7666b81250467c0596c7bc225116216c02828c27341654f930825dd2b44a30df"
+  },
+  "checks": {
+    "exact102_input_hashes": true,
+    "nominal30mm": true,
+    "projection_above_prior4_7": true,
+    "actual_disc_height": true,
+    "conical_volume": true,
+    "actual_pressure_seats": true,
+    "one_radial_feeler_probe_clear_per_stack": true
+  },
+  "rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_stackaudit90/rows.json",
+    "SHA256": "6765e6bfcf9844fba255dc07ab4f00109f5d4550ee3d974f703936b626d91d46"
+  },
+  "spring_bolt_compliance": {
+    "reference_75pct_force_N": 209,
+    "nominal_spring_tangent_N_per_mm": 672.1978021978022,
+    "bolt_E_MPa": 200000,
+    "bolt_As_mm2": 14.2,
+    "bolt_free_length_reference_mm": 16.475,
+    "bolt_axial_reference_N_per_mm": 172382.3975720789,
+    "meaning": "Nominal normalized DIN-shape sensitivity only, not identified current joint law or new FEM operator."
+  },
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "No old positivepreloadfield adopted: it failed and new nonlinear spring changes joint law. No clamp-demand adequacy certified.",
+    "Reference tolerance193.325..261.25N only at manufacturer75percent test deflection, not entireheightinterval or installed retained preload. Individual assembled stack calibration/loadcycle needed.",
+    "Radial probes are finite accessibility checks; no real feeler continuous sweep or exact calibrated height acceptance.",
+    "All22 unqualified; mesh/time/globalenergy/fullstroke/protectedpeak and physical material/source conformity open."
+  ]
+}

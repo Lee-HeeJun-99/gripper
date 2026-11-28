@@ -1,0 +1,35 @@
+{
+  "status": "SAME_PRIMARY_ACTUAL_INDICATOR_STACK_IMPLEMENTED_NOT_RELEASE",
+  "externally_blocked": false,
+  "selected": "B",
+  "A": {
+    "mechanism": "Existing torque-onlyM5x25/DIN982stack",
+    "decision": "NOT_SELECTED",
+    "blockers": [
+      "Unknown thread/seat friction and nylon runon/settling do not define installedclamp."
+    ]
+  },
+  "B": {
+    "mechanism": "StandardDSC10x5.2x0.4BR spring plus two hardenedgroundseatdesigns perport and standardM5x30",
+    "decision": "IMPLEMENTED_SAME_P1",
+    "candidate_reference": {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_indicator90a/definition.json",
+      "SHA256": "54373930f4c273374363cc33f78ce84ec13e1efbf0aa806d1e73b52c035e3c0c"
+    },
+    "tradeoff": "12net additionalproductparts; actual16changed/newsolids. Nonlinearseriescompliance replaces old bolt-onlylaw. Finite reference force193.325..261.25N is not calibrated installed interval; seatmaterial/process and realgeometry/rimcontact capacity open."
+  },
+  "C": {
+    "mechanism": "Positive mechanical shoulder/keys and separation retention with lowpreload",
+    "decision": "RETAIN_EXISTING_KEYS_BUT_NOT_SUBSTITUTE_FOR_CLAMP",
+    "blockers": [
+      "Existing2.5mmkeys and fourgroundlands remain. Positive keys alone do not bound lift, lostseat/freeplay or all6reactioncomponents; hardtie would remove real compliance."
+    ]
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "installed_clamp_qualified_interval_N": null,
+  "protection_choice": "DRV8833unmodified carrier is not installedprotection; even modifiedresistoralternative fails conditionalcurrentwindow before blanking/thermal qualification.",
+  "next_task_id": "goal_primary_indicator90a_coupled_stack_compliance_and_terminal_contact91"
+}

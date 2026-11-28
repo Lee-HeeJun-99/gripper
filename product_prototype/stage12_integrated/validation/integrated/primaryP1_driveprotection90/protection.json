@@ -1,0 +1,59 @@
+{
+  "device": "Pololu2130/TI DRV8833 with added1206sense resistor, design alternative only",
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "current_demand_A": 0.3670189743364023,
+  "source_trip_V": [
+    0.16,
+    0.24
+  ],
+  "Rs_max_for_no_early_trip_ohm": 0.4359447635896535,
+  "Rs_min_for_steady_trip_below_guidance_ohm": 0.6,
+  "any_resistor_feasible_even_zero_tolerance": false,
+  "alternatives": [
+    {
+      "R_ohm": 0.5,
+      "assumed_resistor_tolerance_fraction": 0.01,
+      "steady_trip_interval_A": [
+        0.31683168316831684,
+        0.48484848484848486
+      ],
+      "minimum_trip_above_actual_local_current": false,
+      "maximum_trip_below_general_guidance": false,
+      "nominal_sense_power_W": 0.08000000000000002,
+      "guaranteed_transient_peak_A": null
+    },
+    {
+      "R_ohm": 0.56,
+      "assumed_resistor_tolerance_fraction": 0.01,
+      "steady_trip_interval_A": [
+        0.2828854314002828,
+        0.4329004329004329
+      ],
+      "minimum_trip_above_actual_local_current": false,
+      "maximum_trip_below_general_guidance": false,
+      "nominal_sense_power_W": 0.07142857142857144,
+      "guaranteed_transient_peak_A": null
+    },
+    {
+      "R_ohm": 0.62,
+      "assumed_resistor_tolerance_fraction": 0.01,
+      "steady_trip_interval_A": [
+        0.2555094219099329,
+        0.39100684261974583
+      ],
+      "minimum_trip_above_actual_local_current": false,
+      "maximum_trip_below_general_guidance": true,
+      "nominal_sense_power_W": 0.06451612903225808,
+      "guaranteed_transient_peak_A": null
+    }
+  ],
+  "typical_sense_blanking_us": 3.75,
+  "motor_inductance_min_H": null,
+  "transient_overshoot_A": null,
+  "installed_protected_peak_Nm": null,
+  "decision": "REJECT_UNCALIBRATED_DRV8833_AS_CURRENT_GUIDANCE_PROTECTOR",
+  "scope": "Typical motor interpolation plus general0.4A recommendation, not an original system physical criterion or certified safe current. Incompatibility is a design screen. Comparator max cannot be called actual protected transient peak."
+}

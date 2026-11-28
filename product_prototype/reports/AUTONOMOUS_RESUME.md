@@ -1,3 +1,69 @@
+# P1 actual indicator clamp stack and loaded path — cycle90, 2026-11-29 KST
+
+Starting HEAD `db3e3af43ff8be65b889194bad91470321e8064e`. Exact selected task `goal_primary_standardclamp89b_direct_clamp_indicator_and_fullstroke90`.
+ONE primary is **primaryP1_indicator90a**,102parts:84product/18fixture, separate
+from failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_indicator90a/definition.json` SHA256 `54373930f4c273374363cc33f78ce84ec13e1efbf0aa806d1e73b52c035e3c0c`.
+Actual changed CAD: four M5x30 class8.8 bolts, four DSC10x5.2x0.4BR conical spring
+solids and eight hardened ground pressure-seat designs;16new/changedSTEP+STL,
+full102assembly and separateproduct/fixtureCAD/BOM.86earlierSTEPs unchanged.
+Existingnut/land/key/fixture/cartridge/distalsliding/3Finger/jamming preserved.
+Source-dimensional M5x30 raises nominaltipreserve to7.225mm installed/7.0mm free.
+Standard springCAD is an ideal nominal loaded conical envelope, not vendor original.
+Pressureseats are actual customfiniteCAD; grade/hardness/process/flatness remainopen.
+
+Actual fullallpair intersections0; all102valid singlesolids.120discrete stack
+insertionposes and8requiredtoolenvelopes clear. IndependentactualSTEPdimensions,
+volumes and bearingfootprints pass; accessible radialfeeler probes eachport.
+Fourfree-to-installed springheight samples.475/.55/.625/.7mm clear on actualparts.
+Actual13rigidcable/rotor0..60deg samples clear, constantcablevolume; flexibleloaded
+path, source/tolerances and continuouscommercialtool sweeps NOT certified.
+
+Nominaldisc75percent height.475mm/rimgap.075mm. Source reference209N with
+-7.5/+25percent gives193.325..261.25N at that manufacturer testpoint only.
+Actualinstalled/retainedclamp interval isnull. Individualmeasuredl0/t and whole-stack
+loading/unloadingcalibration/error/settling are mandatory before installationcredit.
+Referenceboltcore stress13.6144..18.3979MPa; actual seatfootprint meanpressures
+are conditionaldemand only, no bearing/seatbending/material safetyPASS.
+Correctednominal disc tangent658.727309N/mm versus172382.397572N/mm boltreference
+shows prior bolt-onlyoperators are physically inapplicable. Originalwrong scalar
+672.1978 report retained, explicitly superseded; no capacityused either value.
+Earlierpositiveclamp force/nonnegative/sixwrench FAILs preserved, notreused.
+
+Fresh n32loadedpath10/14degrees independentlyaccept localforce/Jacobian/BRep:
+force residuals1.29735217e-12/1.18204581e-12N,
+Jacobianerrors1.64671011e-12/1.17863228e-12m.
+26degree solver converges but originaldensegap -1.57384369446e-06m
+atmaterial.085338m FAILS; independentBRepintersections10,
+localacceptancefalse. This identifies an additionalinterfacecontact mechanism,
+not permissiontoignorepenetration ortransfer0..60rigidscreen tofullstrokephysics.
+Allthese states retainidealRoot/rigidTerminal/typicalmaterials/mu.4 and hypothetical
+100g/3gravityshare. Complete102bodyacceptedoperatingequilibria0.
+
+Freshdeformedporttorque/current/speed requirements recorded. Worstacceptedlocal
+conditionalcurrent0.367018974A. SourceDRV8833 trip.160..240V
+requiresRs<=0.435944764ohm toavoidprematuretrip,
+butRs>=.6ohm tokeepsteadytrip belowgeneral.4Aguidance. Noresistorworks evenwith
+zerotolerance. Rejectthisuninstalledalternative;3.75ustypicalblanking/windingL,
+transientenergy/duty/thermal/actualdriveconstants stillunbounded. No realprotectedpeak.
+Source review `product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json`; nohardware/purchase/power actions.
+
+SolvedlocalCAD/assembly/designverification only. Newlyqualifiedsystemgates0;
+all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Mesh1percent/time.1percent/globalenergy/mass/selfgravity/strength/sourceprocess,
+Root/Motor/hostrealjointlaws and finalsame-revision3Finger remainrequired. NoStage3.
+Actualsummary `product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/summary.json`; fullfailures `product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/failures.json`; nextmechanism below.
+15 bounded4GiB/420schildren,total744.816350s;
+timeouts0,STOPevents0.
+OneinitialsyntaxsetupFAIL preserved exactsource/log, correctedunique10btrial.
+Allownedchildrenreaped,RUNNINGtasks0. Trustedsourcepins unchanged; no gitadd/commit/
+push/historyrewrite/deletion/SDK/subagents/recursiveworkerlaunch. Supervisor saves
+exactbytes via runtime/goal_authorized_20261127_7/save_request90.json.
+
+Concrete NEXT `goal_primary_indicator90a_coupled_stack_compliance_and_terminal_contact91`: Continue ONE primaryP1_indicator90a102parts84product18fixture. Preserve currentM5x30/DIN982nuts,fourDSC10x5.2x0.4BR and eightseatdesigns,7.0mmfree/7.225mmnominalcompressedtipreserve,86unchangedSTEPs,existingcartridge/distalsliding/3Finger/jamming. First replace oldgroundbolt-onlyoperator with justifiedseriesbolt/nonlineardiscseatlaw on the actualMount/fixture using existingmodels and unchangedforce/nonnegative/sixwrenchchecks; source75percent193.325..261.25N is only a reference, never installedclamp. Boundrealground/hardenedseatbearing,bending,guidance/flatness/locking/effectiveendthread and define individualwhole-stack calibration/error/settling acceptance without inventinghardwaredata. Oldpositiveclampfields are rejected andnotreusable. Independently continue loadedfullstroke from newaccepted10/14 and historical6/20:26nowfailsdensegap-1.573843694e-6m atmaterial.085338m and independentBRep. Use existingmaterial-owned contact features to add the actuallyneeded interfacecontactactive mechanism or change realTerminalsupportgeometry; retainalloriginalinequalities,virtualwork and independentforce/BRepchecks. No newgeneralsolver or simplyanotheranglescan. DRV8833source.160..240Vtrip cannot simultaneously clear current.367019A and respect general.4A evenzerotolerance:Rs<=.435945 versus>=.6ohm; do notinstall/claimcap. Evaluate tightercalibrated sensing or source-backedmechanicalcap with realblanking/inductance/thermal/transientenergybounds; fullrunningcurve/duty remainsopen. ActualRoot/Motor/hostjointlaws and all22originalgates/mesh1percent/time.1percent/globalenergy/mass/selfgravity/final3Finger required;NoStage3.
+
+---
+
 # P1 real standard clamp and socket access — cycle89, 2026-11-28
 
 Actual starting HEAD `e86b32db569a396d0fb685557f15d49061d2ccb9`. Selected `goal_primary_groundlands88c_real_clamp_interval_and_load_envelope89`.

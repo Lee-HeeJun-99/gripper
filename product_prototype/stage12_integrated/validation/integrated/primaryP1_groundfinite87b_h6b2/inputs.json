@@ -1,0 +1,83 @@
+{
+  "task_id": "goal_primary_threadreserve84a_finite_seat_and_source_connector_closure87",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json",
+    "SHA256": "be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95"
+  },
+  "base": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcompliant86c_h6n2/summary.json",
+    "SHA256": "7d4651b717ae05a840ab09963d3aec7f40b3578deca453e65b95503c2ef06e45"
+  },
+  "cache": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundcache86c/finite_cells.json",
+    "SHA256": "8b756f08cada3f787065343931156cb8b53f02f29de43e8cc5fc5dd2affcf283"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundfinite87b_h6b2/producer.py",
+    "SHA256": "d73719d7761baf1dee7a6b9d0bdc058b1ba1f7e1934c9baa93629df6cd512877"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_anchor_contact38.py",
+      "SHA256": "8cce9f6c81ec176758eeedfb9182ee3c3489893696a8b0f3f37e78072c9668ef"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_ground_compliant86c.py",
+      "SHA256": "c4164bda1b3041db361c383fbebd5238de3a915755b96d31834fd79f790c4c9f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/axial_bearing86.py",
+      "SHA256": "3240bedfa61285bed260f1754b979e70e3b2c85e915f722da81ad535bfaf912d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/verify_ground86c_cache.py",
+      "SHA256": "ca8554b2d7ab97a303944bacd55d030354994ac8431b2a1f48de4503d19c0b77"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/finite_ground86d.py",
+      "SHA256": "b2cc5d47acf0e803788307368ea1346ad2d15a7f8dc5112d0801e4a978492eb5"
+    }
+  ],
+  "max_exchange": 10,
+  "max_new_points_per_exchange": 64,
+  "point_selection": {
+    "physical_bucket_mm": 2.0,
+    "rule": "Worst finiteextremum per physicalsurfacecell"
+  },
+  "predecessor": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_groundfinite86d/summary.json",
+    "SHA256": "03cc4813a0f6944de10bea8e247244b877d38715fd4ce507952e961057dccb86"
+  },
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "mesh_relative": 0.01,
+    "time_relative": 0.001
+  },
+  "cases": [
+    {
+      "command_deg": 6,
+      "Leff_mm": 14,
+      "free_shortening_force_N": 0
+    },
+    {
+      "command_deg": 6,
+      "Leff_mm": 14,
+      "free_shortening_force_N": 100
+    },
+    {
+      "command_deg": 20,
+      "Leff_mm": 14,
+      "free_shortening_force_N": 0
+    },
+    {
+      "command_deg": 20,
+      "Leff_mm": 14,
+      "free_shortening_force_N": 100
+    }
+  ],
+  "source_and_material_and_conditional_connector_unchanged": true,
+  "operator_output": "F/mesh/rigid saved; dense quotient U is transient, physical fields and all exchange fields retained",
+  "physical_fixed_DOF": 0
+}

@@ -1,3 +1,61 @@
+# P1 actual finite seat and source connector contrast — cycle87, 2026-11-28
+
+Start actual HEAD `98b3c25ae4c852f1620ce2bb6721ec577177d521`. Selected `goal_primary_threadreserve84a_finite_seat_and_source_connector_closure87`.
+ONE primary remains **primaryP1_threadreserve84a**,90parts:72product/18fixture,
+separate from failed AO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Actual definition `product_prototype/stage12_integrated/cad/exports/primaryP1_threadreserve84a/definition.json` SHA256 `be990efe40816392d93ae781071ad9f04f9a0dcaead5e203c900cdf0a0653b95`.
+Changed CAD: none; all90 actual input STEP hashes verified unchanged.
+ACTUAL_PRODUCT_VALIDATION of actual full Mount AND fixture, not coupons.
+Replaceable cartridge/distal PET sliding/3Finger/jamming preserved.
+
+Fresh bounded finitecontact exchanges test6/20degree local sourcecuts with0/100N
+free-shortening references, separate2/1mm contact buckets, pressure n2/n4 and
+bulk h6/h4. All20/64 original pressure ports retained. No fixed physicalmeshDOF.
+Independent saved-field force/elementenergy/worldwrench and exact finiteBRep
+overlay audits retained, including rejected branches. Independent h6/n4 audit accepts all4 conditionalreferences; maximumelementforce
+residual3.284e-9N. Staticbody+spring+rest-shortening workreproduces4/4.
+This is NOT globalproductenergy, realjointcapacity or22gatePASS.
+Exact gaps/acceptance:
+`[{"run":"primaryP1_groundfinite87b_h6b2","case":"d6_L14_P0","gap_mm":-2.4598399250667924e-10,"accepted":true},{"run":"primaryP1_groundfinite87b_h6b2","case":"d6_L14_P100","gap_mm":-1.7499860129718185e-08,"accepted":false},{"run":"primaryP1_groundfinite87b_h6b2","case":"d20_L14_P0","gap_mm":-2.145622218308399e-10,"accepted":true},{"run":"primaryP1_groundfinite87b_h6b2","case":"d20_L14_P100","gap_mm":-1.638723075220508e-08,"accepted":false},{"run":"primaryP1_groundfinite87_h6b1","case":"d6_L14_P0","gap_mm":-1.7735851871349129e-10,"accepted":true},{"run":"primaryP1_groundfinite87_h6b1","case":"d6_L14_P100","gap_mm":-4.263718970899319e-08,"accepted":false},{"run":"primaryP1_groundfinite87_h6b1","case":"d20_L14_P0","gap_mm":-1.1907207704640183e-09,"accepted":false},{"run":"primaryP1_groundfinite87_h6b1","case":"d20_L14_P100","gap_mm":-4.2658531104657754e-08,"accepted":false},{"run":"primaryP1_groundfinite87_h6n4b2","case":"d6_L14_P0","gap_mm":-4.1269180520858706e-10,"accepted":true},{"run":"primaryP1_groundfinite87_h6n4b2","case":"d6_L14_P100","gap_mm":-5.641268665309424e-10,"accepted":true},{"run":"primaryP1_groundfinite87_h6n4b2","case":"d20_L14_P0","gap_mm":-2.0791875903272694e-10,"accepted":true},{"run":"primaryP1_groundfinite87_h6n4b2","case":"d20_L14_P100","gap_mm":-6.140577931117858e-10,"accepted":true}]`.
+h4/n4 finerbulk attempt exhausted4GiB on151MiB43572x454 array after6saved
+exchanges; originalfailure retained, no retry/limitincrease/finalfield.
+See `product_prototype/stage12_integrated/validation/integrated/primary_cycle87_record/spatial_comparison.json`: scalar agreement is not finitecontact,
+bulk mesh1percent or time.1percent qualification. Failed branches gain no credit.
+Actual geometry/fullbody elastic references retain typical69/200GPa materials,
+Root/Motor/host Neumanncuts and conditionalM5 springs; no installedpreload bounds.
+
+Fresh actual four M5head/Mount and nut/fixture finite seat areas/centroids,
+14mm grip, nominal4.7mm smooth envelope overlap and1.3mm tail reserve measured.
+Source screw20mm fullthread/A2 and nut4.4–4.7mm/A4-70 identities rechecked.
+Envelope overlap/pitch is NOT effective load-bearing thread engagement.
+Bolt strengthclass, end incomplete threads, head/core/nut elasticity, installation
+friction/preload/locking/process uncertainty remain open. No capacity inferred.
+Initial parameterized variable shadowing bug and all physical/numerical FAILs
+are preserved with copied source and execution logs; corrected script is87b.
+Copied producer h6-only limitation wording is superseded for identification by
+hashed base/operator inputs and explicit spatial comparison; criteria unchanged.
+
+Newly qualified system gates0. All22 UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Completeactual90bodyequilibria0. Actual6/20local torque/current remain conditional;
+fullstroke/duty/protectedpeak/physicalmass/selfgravity/host/source/process,
+globalenergy and finalsame-revision3Finger unqualified. HardwareNOT_MEASURED.
+NoStage3. No prior evidence changed; sourcepins unchanged.
+
+Result `product_prototype/stage12_integrated/validation/integrated/primary_cycle87_record/summary.json`; failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle87_record/failures.json`.
+Executed14 bounded4GiB/420s children, total879.747820s;
+timeouts0, STOPevents0.
+Allownedchildrenreaped; RUNNINGtasks0. No git add/commit/push/historyrewrite,
+deletion/SDK/criteria/security/manager changes/subagents/recursive launches,
+hardware/purchase/credentials/providerselection. Original user files preserved.
+Managercheckpoint87 is sole original manifest baseline. Supervisor saves bytes.
+
+Concrete NEXT `goal_primary_threadreserve84a_ground_seat_architecture_and_real_connector88`: Continue ONE90part primaryP1_threadreserve84a,72product18fixture, cartridge/PETsliding/3Finger/jamming retained. Cycle87 independently tested zero and100N rest-shortening: h6/n4 finitecontact fourcase reference accepted; n2 failures andh4/n4 4GiB expansion failure retained. Contact bucket2/1mm andpressure n2/n4 contrasts are not bulkconvergence. Do not spend another cycle retagging bounded point-exchange FAILs or call scalar agreement convergence. Next select a manufacturable ground-seat mechanism on this same product: A retain broadseat only if an existing finite-contact model closes all exact faces and real connector uncertainty; B implement four actual finite bolt-adjacent bearing lands with relieved intervening seat while retaining two positive shear keys and all root/motor datums; C source-dimensional standard bearing washer/rigid spacer stack with actual length/engagement/tool clearance. Compare actual CAD geometry/assembly and all6load return, choose ONE evidence-led mechanism, preserve old candidate/evidence, and implement finite STEP solids if changing design. Use cycle87 actual head/nut areas and nominal1.3mm tip reserve; nominal4.7mm envelope overlap is NOT effective thread engagement. A2bolt strength class, thread/head/nut elastic law, installedpreload/locking/source minima remain open. Replace RootM3/Motor/host signedNeumanncuts with realjointlaws before continuous_load_path. Carry actual6/20degree torque/current into source-backed duty/protectedpeak independently; no stall/idealcap. Fullstroke, physicalmass/selfgravity, mesh1percent/time.1percent/globalenergy/final3Finger and all22 remain open. NoStage3.
+
+Exact save request `runtime/goal_authorized_20261127_7/save_request87.json`.
+Read-only preflight and final seal verification mandatory before handoff.
+
+---
+
 # Same P1 actual compliant product-to-ground transfer — cycle86, 2026-11-28
 
 Start actual HEAD `499e45712b50524a832dafab5ba87d5a55391762`. Selected `goal_primary_threadreserve84a_seated_product_ground_compliance86`.

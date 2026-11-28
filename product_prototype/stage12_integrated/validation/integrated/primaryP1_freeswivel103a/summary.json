@@ -1,0 +1,98 @@
+{
+  "status": "ACTUAL_P1_FREE_SWIVEL_GRAVITY_AND_NESTED_CARRIER_CONDITIONAL_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/producer.py",
+    "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel102a/cases.json",
+    "SHA256": "7963bf229e11acaba3e7f60cb537daa3c95d07f3bae4b8dd3c4940df27d43f3f"
+  },
+  "material_ledger": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity103a/material_ledger.json",
+    "SHA256": "80a4f71d39b4c746ac82a790e20505ed3ec0ed2fd2b7447ffa11fb9bb30ee0ae"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_islands92c.py",
+      "SHA256": "55e19ed256eb26ffa7b27912d8e39f2cffbe6ff8472d3d746092ce3bb7595e8a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_module_design.py",
+      "SHA256": "0762305474bea15e6b1d8cd74660138aa9a8f364d0624497f67551d5e40ce1e5"
+    }
+  ],
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/cases.json",
+    "SHA256": "b8b27820966f875870651e1a0a8363b58c2c0a36dd2b64e1c4fb95b3e01f73ec"
+  },
+  "conditional_group_mass_kg": {
+    "swivel": 0.011126455163337405,
+    "sleeve": 0.00021061818030147577,
+    "axle": 0.000704994215817176
+  },
+  "carrier_gravity_potential_J": -0.007825760228924727,
+  "normal_N": 1.4882410374666108,
+  "tendon_N": 2.5439053385774026,
+  "force_N": 3.3552664691736876e-15,
+  "cable_error_m": -2.7755575615628914e-17,
+  "axis_XZ_m": [
+    0.04568124496358808,
+    -0.0754475295844203
+  ],
+  "exit_XZ_m": [
+    0.040224315639408426,
+    -0.060406853989524036
+  ],
+  "cable_direction_XZ": [
+    -0.33197559565166807,
+    0.9432879750594303
+  ],
+  "free_swivel_angle_rad": -0.07537761832744493,
+  "cable_swivel_moment_Nm": 0.0003925718407516831,
+  "gravity_swivel_moment_Nm": -0.00039257184075167654,
+  "axis_moment_residual_Nm": 6.559423143537302e-18,
+  "wire_axis_misalignment_rad": 0.009645060330732652,
+  "dense_Rail_gap_m": -5.366800753803247e-18,
+  "root_message": "The solution converged.",
+  "root_nfev": 279,
+  "checks": {
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "nested_normal_seating": true,
+    "free_swivel_moment": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 44.54095165897161,
+  "limitations": [
+    "Conditional nominal densities; no delivered physicalmass/sourceallowables.",
+    "Massless taut flexible cable; actual finite wire cannot be declared clear without newly posed wire and bore check. No catenary/cablegravity/fullproductselfweight.",
+    "Planar rigid radial normal seating and free Y rotation. FiniteY reaction/tilt, pressure and axialfriction/preload remain unqualified.",
+    "Existing ninepart rodgravity retained; wholeFrontBack compliance/contact/history/time/globalenergy/fullstroke not qualified."
+  ]
+}

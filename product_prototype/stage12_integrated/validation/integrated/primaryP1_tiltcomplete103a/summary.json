@@ -1,0 +1,115 @@
+{
+  "status": "ACTUAL_P1_EXACT_TILTED_CARRIER_SOLID_CONTRAST_NOT_COUPLED_EQUILIBRIUM",
+  "task_id": "goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/cases.json",
+    "SHA256": "b8b27820966f875870651e1a0a8363b58c2c0a36dd2b64e1c4fb95b3e01f73ec"
+  },
+  "land_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_vectorlands103a/summary.json",
+    "SHA256": "dc119eb62be6b3263f09b34b06ea4b012fcd51b7819f8eec1c3dce9837079dc0"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/producer.py",
+    "SHA256": "acd2da6440b7e174b5e18fa49d76228a3cf57196c177b67d73a4e5c3e3b4d523"
+  },
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/OBJECT.step",
+      "SHA256": "78ba844453db5ea556c5d0c2b0789e90290dfaaaefb7beae8d33795f2da5490e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/OBJECT.stl",
+      "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_CARRIER.step",
+      "SHA256": "730fda6853e4a8cacc26c8d0d62e5eaeb44771fbfd501625f8fb6f7bd6149272"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_CARRIER.stl",
+      "SHA256": "cf1f53df7517a72090439e75ff8e756e59d0a632ed3d2920ec196d9f773406f7"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_COMPLETE_WIRE.step",
+      "SHA256": "faac8fa4c921f66c5a9f1a3a9d552d49aec058ddcfb3884b381b0dc60e7705c3"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_COMPLETE_WIRE.stl",
+      "SHA256": "56469820631f07b22b1329adc639c0d450a9cccc94ba39f1e64ef9ab41eb526b"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_TERMINAL.step",
+      "SHA256": "32f5d29156302c47d6280b53360c52bd4031a2bcb2201ba9b2f2be052213c3ca"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tiltcomplete103a/TILTED_TERMINAL.stl",
+      "SHA256": "2bf480f7d06ed1afe92a3c19a8c25d73e25eb4cbd2aee0f9c9b37a9afbf189bc"
+    }
+  ],
+  "wire_metrics": {
+    "actual_exit_mm": [
+      40.224315629106634,
+      4.876729886440231e-07,
+      -60.4068539956004
+    ],
+    "drum_contact_mm": [
+      10.611989719909912,
+      0.0,
+      23.734725449685204
+    ],
+    "lateral_cable_force_N": -1.3907955303057903e-08,
+    "exit_tangent_angle_rad": 0.009645060462452709,
+    "wire_volume_mm3": 24.356409474493113,
+    "wire_expected_volume_mm3": 24.35640947449311,
+    "conditional_cable_force_N": [
+      -0.844514489740007,
+      -1.3907955303057903e-08,
+      2.3996353156806522
+    ],
+    "drum_contact_is_frozen_planar_convention": true,
+    "spatial_force_equilibrium": false
+  },
+  "actual_tilt_slope": [
+    [
+      -6.281321238850708e-07,
+      -3.624278494373257e-06
+    ],
+    [
+      -6.881682694490344e-07,
+      -3.9686873683235815e-06
+    ],
+    [
+      -8.470214816379362e-07,
+      -4.878404316049479e-06
+    ]
+  ],
+  "exact_queries": 468,
+  "intersections": [
+    {
+      "a": "WIRE",
+      "b": "F0_TIP_FACTORY_NIPPLE",
+      "common_mm3": 2.880433300453585e-08
+    }
+  ],
+  "checks": {
+    "source_branch": true,
+    "source_land_reduction": true,
+    "proper_rotations": true,
+    "valid_exact_solids": true,
+    "actual_discrete_all_included_BRep_clear": false,
+    "complete_wire_valid": true,
+    "complete_wire_volume": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "New rigid exact tiltedposes from frozenrod endpointcenterline supportcontrast. No updatedrod/freeangle/cable/elasticFrame forceclosure at theseposes.",
+    "Actual tilted rigid, PET/Rail conservative sectors, finite object, complete finite wire/rotor checked together at frozenrod pose. Crosssections and skin taper are envelopes; continuous CCD absent.",
+    "Nominal candidate is actual endfloat103a, not parent97. Tilt/freeangle/cable forces not recoupled; measured lateral cable traction and bend law remain unresolved. Axialretention/preload/material/sourceallowables and all22 remain."
+  ]
+}

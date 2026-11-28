@@ -1,3 +1,74 @@
+# Actual P1 endfloat product CAD and complete tilted assembly — cycle103
+
+Starting actual Git `292bc79692338f046c867f765d3edced80621beb`; selected `goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103`. ONE primary now
+**primaryP1_endfloat103a**, continuation of relief97a,102parts/84product/18fixture,
+separate from failed AO. Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate,
+standarddrive/fasteners, cartridge/distalPETsliding/3Finger/jamming extension preserved.
+Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json` SHA256 `879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f`.
+
+DESIGN_CHANGE: FOUR actual custom parts changed: F0_SWIVEL_SPACER_L/R endface
+.05mm, SLEEVE twoendfaces .05mm (now6.9mm), OUT twoendfaces .05mm (now.4mm).
+Standard axle/nut relocated -.05/+.05mm, UNMACHINED.96actualSTEPs incl fullFront
+bearinglands2/1.5mm,radialdiameters,Root,Motor/Drum,Mount/Ground unchanged.
+12newpartSTEP/STL files plus full102assembly/separateproduct/fixtureSTEP/BOM rebuilt.
+Removed material1.79853037826mm3; physicalmass unknown.
+Nominalhead/nut endfloat.1mm and OUT independenttotalgap.15mm preserve positivecapture,
+NOT retainedclamp/preload/axialstrength/tolerancePASS. Sourcefastener geometry reused;
+no sourcepropertyclass,finishedthreadengagement or allowable invented.
+
+All102validsingle and nominalwholeassembly intersections0. Independentmasspartition
+volume/centroid/inertia checks pass. Conditionalproductmass0.575564929173kg,
+NOT actualmass. Partialskin/rail/Terminal and changedcarrier gravity fed into existing
+nonlinearrod/freehinge at40: T=2.54390533858N,N=1.48824103747N,
+force3.35527e-15N; independentcomplexstep force3.21783e-15N.
+FreshRoot applied `[0.64372654741092, 0.0, 1.8348309962022307, -0.006390789638224275, -5.985927443845777, 0.0]` N/Nmm;
+drive torque0.028618935059Nm, archivedtypicalcurrent
+0.357498753628A/rpm256.783590917.
+NecessaryRoot/drive/Mount/fixturecuts close; M3axialmaxima remainunbounded,
+not capacity/protectedpeak/dutyPASS.
+
+FiniteYnormalcontrast recomputed fornew6.9mmsleeve. Exacttiltednewhardware has
+**0 previous6Front-carrier intersections**. This is frozenrod geometry, NOT coupled
+3Dcarrier/contactequilibrium. Completeactualtiltedhardware+PET/Railenvelopes+object+
+wholewire/rotor checked together: only remaininghit WIRE/nipple
+2.88043330045e-08mm3 > unchanged1e-8 => FAIL, exit2 preserved.
+Parallel40wholewire alsoFAIL2.88017998211e-08mm3.
+TiltedexitY=4.87672988644e-07mm,
+cableFy=-1.39079553031e-08N is measured, NOT balanced.
+Discreteinsertion9poses clear, not continuousassembly/tools/CCD/fullstroke.
+Parent30release/50active results stay historical97, not new103certification.
+
+Preserved measurement failures: exec03/05 falsely applied .05mm nominalAXIAL
+clearance to allfeatures; actualnearest axle/Front sidegap.0235384061671mm.
+Exec15 isolates correctplanes: allactualshouldergaps >=.05mm; its exactequality
+oracleFAILS because OUT-to-y5.5 is sqrt(.1^2+.05^2)=.111803398875mm, not .05.
+These originalfalsepredicates/rawoutputs remain; no physicalgate/tolerance changed.
+Head/Frontplane y-5.5 actualgap.05mm independentlymeasured. No nominalinterference.
+
+Actual nippleboreR.25 endsatE (identity1.49e-11mm); wirenominalR.25 giveszero radialthroat
+clearance. Freehingeangle mismatch0.00964506033073rad.
+Independent exactequalradiusendpointwedge integral
+2.33670464642e-09mm3 ispositive but BELOW1e-8,
+and disagreeswith actualBRep. Exec14 above-thresholdconfirmationFAIL preserved;
+this doesNOT confirmBRep magnitude or override itsFAIL. Rigidlocalgeometry/precision
+consistency remains required. No arbitrarybend, clippedwire, enlargedbore or fittedEI.
+PrimaryPololu1101/1996 massspecs and CarlStahl42d sheaverecommendation re-opened;
+sheaverecommendation isNOT localterminalbend/strandhysteresis law. A/B/Calternatives
+and actualmissingparameters in primaryP1_outlet103a/summary.json.
+
+All15analysischildren4GiB/420s reaped; total471.450378s,
+0timeout/STOP; queueRUNNING0. NoSOFA run or actualhardware claimed.
+Sourcepins unchanged; no gitadd/commit/push/subagents/SDK/criteria/guard edits.
+Newlyqualifiedsystemgates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specificevidence/blockers: primary_cycle103_record/system_gate_updates.json;
+currentgateledger models/primary_system_gate_state103_endfloat.json.
+Bodymesh1percent/time.1percent/history/globalenergy/sourceallowables/protectedpeak/
+retainedpreload/Stage1/final3Finger remain. NoStage3.
+
+Concrete NEXT `goal_primary_endfloat103a_finite_outlet_consistency_and_spatial_carrier_feedback104`: Continue ONE102part P1 endfloat103a (84product/18fixture), preserving all four changed custom sleeve/spacer ends, unmachined relocated standard axle/nut, full Front lands, original Motor-to-Ground chain and cartridge/3Finger/jamming extension. FIRST reconcile actual finite nipple/wholewire intersection using independent rigid-local-coordinate exact geometry and endpoint integrals: current parallel/tilted BRep40 FAIL 2.88018e-8/2.88043e-8mm3 vs independent equal-radius outlet wedge2.33670e-9mm3 below unchanged1e-8 threshold. Do not convert analytical disagreement to assemblyPASS or enlarge bore/clip wire/change threshold. Actual boreR.25 ends at E; zero nominal radial throat clearance and freehinge misalignment.009645rad require source-owned finished-clamp/bend/strandhysteresis and linear mass bounds. 42d sheave-life recommendation is not EI or local-end law. Use these bounds for finite endpoint force/moment/length/energy pullback with the existing rod, not an arbitrary circularbend or imposed cablealignment. Then couple finiteY radialtranslations/twoaxialtilts and axial settling/endfloat to existing product 3D Frame/contact models: current frozenvector tilt is only geometric and yields cableFy=-1.39080e-8N with unclosed spatial equilibrium. Preserve 30released/40and50active branches and all denseRailgaps; no continuousstroke claim from discreteposes. Original Root/Motorhost/Mount retainedpreload/compliance/sourceprotectedpeak, all sourceallowables, mesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 remain. NoStage3.
+
+---
+
 # Actual P1 free-swivel gravity, contact release and finite wire outlet — cycle102
 
 Starting actual HEAD `4a0d166eabceff6022ec4df5f381ad7fe59aaf09`. Selected `goal_primary_relief97a_free_swivel_gravity_and_nested_carrier_equilibrium102`.

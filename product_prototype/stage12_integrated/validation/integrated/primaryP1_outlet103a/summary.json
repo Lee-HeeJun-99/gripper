@@ -1,0 +1,182 @@
+{
+  "status": "ACTUAL_P1_INDEPENDENT_OUTLET_ENDPOINT_WEDGE_FAILURE_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_outlet103a/producer.py",
+    "SHA256": "5fe55b0d0263137f7c46dd9b6205e080676d46288d8a23a059088781b244d17d"
+  },
+  "nipple_source": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_open9/F0_TIP_FACTORY_NIPPLE.step",
+    "SHA256": "f0cdbdb60d786e651184359f9d530de2bc30d73e9986657fa53751c040ddda27"
+  },
+  "source_state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/summary.json",
+    "SHA256": "913034949828ce2bd9bb525fc514628d66fa0067d593526c0cb40e99dc13b044"
+  },
+  "actual_cylinders": [
+    {
+      "radius_mm": 1.9,
+      "axis": [
+        -0.2692985690710687,
+        0.0,
+        0.9630567380462456
+      ],
+      "endpoints_mm": [
+        [
+          40.307014309287,
+          0.0,
+          -82.36943261953
+        ],
+        [
+          39.49911860207341,
+          0.0,
+          -79.4802624053899
+        ]
+      ],
+      "outlet_endpoint_distance_mm": 2.999999999990689
+    },
+    {
+      "radius_mm": 1.4,
+      "axis": [
+        -0.2692985690710687,
+        0.0,
+        0.9630567380462456
+      ],
+      "endpoints_mm": [
+        [
+          39.499118602073,
+          0.0,
+          -79.48026240539
+        ],
+        [
+          38.6912228948594,
+          0.0,
+          -76.59109219124987
+        ]
+      ],
+      "outlet_endpoint_distance_mm": 1.1242944000182924e-11
+    },
+    {
+      "radius_mm": 0.25,
+      "axis": [
+        -0.2692985690710687,
+        0.0,
+        0.9630567380462456
+      ],
+      "endpoints_mm": [
+        [
+          40.307014309288704,
+          0.0,
+          -82.36943261953007
+        ],
+        [
+          38.69122289486052,
+          0.0,
+          -76.59109219124628
+        ]
+      ],
+      "outlet_endpoint_distance_mm": 1.489678730200259e-11
+    }
+  ],
+  "exit_nominal_mm": [
+    38.69122289485918,
+    0.0,
+    -76.59109219126111
+  ],
+  "misalignment_rad": 0.009645060330732652,
+  "exact_straight_wire_endpoint_overlap_mm3": 2.3367046464184132e-09,
+  "quadrature_error_mm3": 1.1210708213114581e-15,
+  "angle_controls": [
+    {
+      "angle_rad": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle_rad": 0.004822530165366326,
+      "overlap_mm3": 2.920778930062212e-10
+    },
+    {
+      "angle_rad": 0.009645060330732652,
+      "overlap_mm3": 2.3367046464184132e-09
+    },
+    {
+      "angle_rad": 0.019290120661465304,
+      "overlap_mm3": 1.8696246131136804e-08
+    }
+  ],
+  "actual_BRep_wire_hits": [
+    {
+      "pose_deg": 40.0,
+      "part": "F0_TIP_FACTORY_NIPPLE",
+      "common_mm3": 2.880179982111364e-08
+    }
+  ],
+  "maximum_endpoint_inward_depth_mm": 0.002411227697321714,
+  "zero_nominal_radial_throat_clearance_mm": 0.0,
+  "source_review": {
+    "method": "Primary manufacturer pages opened this cycle via web tool. No requests/messages/purchases.",
+    "motor": {
+      "url": "https://www.pololu.com/product/1101/specs",
+      "nominal_mass_g": 9.5,
+      "nominal_no_load_rpm_6V": 310,
+      "typical_speed_tolerance_fraction": 0.2,
+      "nominal_stall_A": 1.6,
+      "stall_is_theoretical": true
+    },
+    "hub": {
+      "url": "https://www.pololu.com/product/1996/specs",
+      "single_hub_without_setscrew_nominal_mass_g": 2.8
+    },
+    "pulley": {
+      "url": "https://www.carlstahl-technocables.com/gb/en/products/pulleys/",
+      "construction": "6x7 WSC / 6x7 FC uncoated",
+      "recommended_groove_diameter_to_wire": 42,
+      "scope": "Sheave life recommendation, NOT local terminal constitutive bend law or verified minimum curvature",
+      "conditional_max_wire_mm": 0.52,
+      "conditional_centerline_radius_mm": 11.18,
+      "conditional_turn_length_mm": 0.10783177449759104,
+      "conditional_turn_offset_mm": 0.0005200179539634963
+    },
+    "cable_effective_EI_Nmm2": null,
+    "cable_mass_per_length_kg_m": null,
+    "strand_hysteresis_J": null,
+    "delivered_diameter_mm": null,
+    "terminal_clamp_boundary_law": null
+  },
+  "alternatives": [
+    {
+      "id": "A",
+      "mechanism": "Existing finished nipple; solve finite strand/bend and external contact with actual clamp transition",
+      "blocker": "Current source gives procurement diameter and sheave recommendation; no effective EI/hysteresis, finished clamp/strain-free geometry or linear mass bounds. Cannot fit solid-envelope EI, arbitrary arc, clip wire or enlarge finished bore."
+    },
+    {
+      "id": "B",
+      "mechanism": "Add source-owned finite-radius guide outside finished outlet on same P1",
+      "blocker": "Needs actual additional guide CAD, 21.84mm recommended groove diameter at .52mm, reaction/drag/sourcecapacity, fullstroke/assembly/length/mass feedback. Not adopted by a drawing or guessed contactforce."
+    },
+    {
+      "id": "C",
+      "mechanism": "Rebalance swivel physical mass so force line may align bore",
+      "blocker": "Current sourceconditional gravity moment is nonzero. Imposed alignment has unbalanced torque. Any actual counterbalance must be material/source-owned and validated over stroke, not tuned torque or bearingfriction."
+    }
+  ],
+  "checks": {
+    "actual_hole_is_nominal_wire_radius": true,
+    "actual_bore_ends_at_exit": true,
+    "positive_finite_wire_penetration": true,
+    "independent_overlap_exceeds_original_1e8": false,
+    "zero_angle_control": true,
+    "original_complete_wire_FAIL": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Integral is exact for equal-radius straight tube at a cylindrical finished throat/end halfspace; actual part bore/outlet identity separately checked. Finite clamp internals unknown.",
+    "Positive integral is rejection evidence. Sheave recommendation does not certify a chosen bent path; force, moment, cable length and storedenergy must be pulled back from an admissible constitutive/contact model.",
+    "All22 gates, original1percent/.1percent/history/globalenergy/sourceprotectedpeak and Stage1/final3Finger remain."
+  ]
+}

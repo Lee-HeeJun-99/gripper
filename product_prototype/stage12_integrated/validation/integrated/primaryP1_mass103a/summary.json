@@ -1,0 +1,117 @@
+{
+  "status": "ACTUAL_102STEP_PRODUCT_FIXTURE_MASS_COEFFICIENT_AND_GRAVITY_LOAD_SENSITIVITY_NOT_RELEASE",
+  "task_id": "goal_primary_relief97a_finite_wire_exit_and_vector_carrier_feedback103",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass103a/producer.py",
+    "SHA256": "11c12b4658b475b907ef37eb1a4067fa047e5d68af3152986a49911246b7d57a"
+  },
+  "mass_coefficients": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass103a/mass_coefficients.json",
+    "SHA256": "c4de7b669fe1cb34dcd8c80cedb040cc81b026dbb3cba52ee77ee55407ccf049"
+  },
+  "gravity_cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_mass103a/gravity_cases.json",
+    "SHA256": "42d0c14fafcd31b0823f45fdb8d2c8b66a1843eb4fc054be0db27f03dc207966"
+  },
+  "prior_actual_contact_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_nestedloadchain99a/loadchain.json",
+    "SHA256": "17dce4b5bf640e2dfbfd56efcc0c83ff09ee8eb3c9b8a202499922be4babc160"
+  },
+  "checks": {
+    "product_volume_partition": true,
+    "product_centroid_partition": true,
+    "product_inertia_partition": true,
+    "test_fixture_volume_partition": true,
+    "test_fixture_centroid_partition": true,
+    "test_fixture_inertia_partition": true,
+    "gravity_centroid_vs_partwise_wrench": true,
+    "product_fixture_disjoint_complete": true
+  },
+  "groups": {
+    "product_comparison": {
+      "assembly_volume_mm3": 182315.0308220116,
+      "part_sum_volume_mm3": 182315.03082201182,
+      "relative_volume_error": 1.1102230246251565e-15,
+      "centroid_error_mm": 3.813999881000976e-14,
+      "relative_inertia_error": 3.605111859499987e-15
+    },
+    "product": {
+      "parts": 84,
+      "volume_mm3": 182315.03082201182,
+      "uniform_density_centroid_mm": [
+        38.93696742266833,
+        -9.104838494003587,
+        11.205112332676794
+      ],
+      "unit_density_centroidal_inertia_mm5": [
+        [
+          291293251.9717247,
+          -18796910.66377964,
+          18863411.169115443
+        ],
+        [
+          -18796910.66377964,
+          380267487.7400679,
+          -2308330.655777728
+        ],
+        [
+          18863411.169115443,
+          -2308330.655777728,
+          322561179.5667473
+        ]
+      ],
+      "mass_per_density_kg_per_kg_m3": 0.00018231503082201183,
+      "physical_mass_kg": null,
+      "physical_inertia_kg_m2": null
+    },
+    "test_fixture_comparison": {
+      "assembly_volume_mm3": 1169502.228948021,
+      "part_sum_volume_mm3": 1169502.2289482139,
+      "relative_volume_error": 1.6486811915683575e-13,
+      "centroid_error_mm": 2.312492451633228e-11,
+      "relative_inertia_error": 1.5939144683262544e-13
+    },
+    "test_fixture": {
+      "parts": 18,
+      "volume_mm3": 1169502.2289482139,
+      "uniform_density_centroid_mm": [
+        23.12410681274227,
+        -6.385716835950474,
+        -121.65857449267895
+      ],
+      "unit_density_centroidal_inertia_mm5": [
+        [
+          3531152222.623869,
+          3635861.9838840766,
+          -115186075.73856516
+        ],
+        [
+          3635861.9838840766,
+          7613491167.041738,
+          57665098.36891044
+        ],
+        [
+          -115186075.73856516,
+          57665098.36891044,
+          9728718003.95381
+        ]
+      ],
+      "mass_per_density_kg_per_kg_m3": 0.001169502228948214,
+      "physical_mass_kg": null,
+      "physical_inertia_kg_m2": null
+    }
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "actual_CAD_changed_this_cycle": [],
+  "limitations": [
+    "Nominal STEP coefficients, not loaded-body inertia. Uniform1000/2700/7850 density contrasts are not physical material assignments or conservative bounds.",
+    "Motor/hub/standardparts may be envelope solids; motor voids/internal mass and supplier centre/inertia unknown. Tendon route/solid is nominal. No total physical mass certified.",
+    "Root cut includes whole product gravity as aggregate necessary host-transfer sensitivity, NOT a solved Root load or distribution. Actual Root-only distal-body gravity needs material ownership and loaded geometry. Fixture own gravity is separate, not added to product mass.",
+    "No preload/contact/compliance/strength/fullstroke/time/globalenergy or22gate PASS. All prior failures preserved."
+  ]
+}

@@ -1,3 +1,64 @@
+# Same P1 actual positive tab capture — cycle82, 2026-11-28
+
+Starting actual HEAD `54d7aa4c97dc6c543eee4b0aaa9115cd48c9eb41`. Selected `goal_primary_shoulders80d_exact_corner_and_structural_transfer82`.
+ONE primary is now **primaryP1_capture82a**, same90parts:72product/18fixture,
+separate from failedAO. Motor→Drum→Tendon→Finger→Root→Mount→fixture→externalplate.
+Source-backed drive/Root standard parts, cartridge, distal PET sliding,3Finger
+and future jamming interfaces retained. WorkingStage2design, NOT released.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/definition.json` SHA256 `6902e23b5c35b0987765ecb71f577f1407e7073e839d021360979ef5214fb326`.
+
+**Changed actual CAD: F0_TERMINAL_FRONT STEP/STL.** Added19.84mm³, removed0;
+89otherSTEPsexact and central14.6mm PETslot exact. Integral .5mm-stock upper/lower
+andouterY lips cover outboardtabedges, .2mmoverhang, upperZ-95 preserves88mm
+freeRailspan. Two7mm²outer andtwo8.96mm²horizontal actualmaterialconnections.
+Existing four16mm²Xseats retained; neweachupper/loweredge.64mm², outereach1mm².
+OldXonlynormalwrenchrank3/6of12directions becomesrank6/12of12nominaldirections.
+This is finitefaceGEOMETRY, notpressure/preload/capacity/measurednormalLP or
+3Fingerwrenchclosure. No unspecifiedfriction tie supplies missingY/Zloadpath.
+
+Fresh90bodyreimport/finalpairs/orderedassembly/RFdriver/tendonroute,16bareTerminal
+approaches,fixtureinstallation andeighttoolenvelopes pass nominalsampledscopes.
+All23Root/Mount/fixture seats remainpositive. NoCCD/threadtightening/tolerance/
+manufacturing/host/preloadcertificate. Physicalmass/inertia remainnull.
+
+WholeactualnewFrontFEM: Xguard-to-tabnormal1N and opposingactualupper/lower
+capopening1N; P1/P2 finitefacepullback, nofixedDOF, neutralrigidgauges,
+independentstress-force/energy, exactP1loadrestriction. Referencebranches only,
+NOTactualgravity/tendon/edgecontact/preload or worstcasecapacity.
+NewGuardP2h2→h1 compliance9.15845%FAIL1%; newcapcoarse→local.25
+10.95528%FAIL; fixed1mmfarfield localcontrast is NOTglobalconvergence.
+NewcaplocalP2compliance3.129560172e-5mm/N, newguardh1P2.000985709947mm/N.
+OldparentGuardP2h1→.5 5.57121%FAIL and cannotvalidatechangedFront.
+UnchangedactualwindowfixtureP2h8→6 2.19304%FAIL; exactpartunitreference only.
+TypicalE69/200GPa is NOTsourcestrengthminimum. No strength/stiffnessgatePASS.
+
+Failures preserved: int32andnumpyboolserialization (partialfields/summaries),
+firstCADproducerSyntaxError; separatecorrectedproducers completefreshoutputs.
+LocalcapP1.125 has34709nodes/175328tetra and SuperLUSystemError, no solvedfield.
+Cachedexactfeature28mmcontactbranch timedout420.087722s, SIGTERM/reaped, no
+cases/summary and no retry. First18mmcommand is an unintendeddistinctposecontrast,
+NOTsameposeconvergence: requiredmu1.94037FAILassumed.4, no performancecredit.
+Actual90bodyoperatingequilibria0. Existing45/183currentfail,Mountseatloss
+804.353066mm²,oldfixtureFEMinvalidation,duty/protectedpeak/time/globalenergy
+/source/process/preload/host/final3Finger failures remain. Officialgolden
+release audit INTEGRATED_NOT_QUALIFIED; noPASStransferred.
+
+Newsystemgatesqualified0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+HardwareNOT_MEASURED. **NoStage3.** Existingcriteria/pins unchanged.
+Execution/source/results/failures: `product_prototype/stage12_integrated/validation/integrated/primary_cycle82_record/summary.json`, `product_prototype/stage12_integrated/validation/integrated/primary_cycle82_record/receipt.json`.
+Executed32bounded4GiB/420schildren; sum1339.627121s,
+timeouts1,STOPevents0.
+All ownedchildren reaped; RUNNINGtasks0. NoGitadd/commit/push/rewrite/deletion,
+subagents/recursivelaunches/SDK/purchase/hardware/credentials/providerselection.
+Manager/security/save/guard/gatepins and childGitreadonlyboundaries retained.
+
+Concrete NEXT `goal_primary_capture82a_bearing_lips_and_admissible_load83`: Continue SAME90part primaryP1_capture82a and source-backed Motor/Drum/Tendon/Root/Mount, cartridge/3Finger/jamming interfaces. New .5mm-stock outboard tab Y/Z lips provide nominal positive seats, NOT capacity or gripper closure. Use existing full-solid P2 FEM with explicit local lip/neck and guard-root resolution, consistent finite-face tractions and independent stress-force/energy; both local and farfield/curvedgeometry refinement must be tested, not adjacent-only or order contrast. NewGuard h2->h1 compliance9.15845percent and cap coarse->local.25 compliance10.95528percent FAIL1percent; .125localP1 SuperLU failed and is preserved, do not repeat unchanged or raise4GiB/420s. Derive signed bearing/preload and Front/Back fastener reactions for actual gravity/tendon/contact before applying an operatingload; no uniformunitface field as capacity/worstcase bound. For unchanged central PET guide, replace nonsmooth scalarrectangle KKT witness exchange with existing exact finiteface/corner normalcone/Jacobian treatment and independent BRep rejection over allmaterial; cached28mm branch timedout420s, no automaticretry/failedseed/clearancefit. Verify all90 actual pose/loadcuts and force1e-8N/common1e-8mm3/Jacobian1e-9m before adopting Root/Motor loads. Retain source minima/process/toolradius/tolerance/preload/host, Mountseat804.353066mm2loss/current45of183/duty/protectedpeak/time.1percent/globalenergy/final3Finger gates. NoStage3.
+
+Exactbyte request `runtime/goal_authorized_20261127_7/save_request82.json`;
+Supervisoralone verifies/saves. Originalstate archived in `primary_cycle82_record`.
+
+---
+
 # Same P1 actual contact and full-solid load transfer — cycle81, 2026-11-28
 
 Starting actual HEAD `a84e5b27caa52335d3be03b7f9856c7cecac806a`. Selected `goal_primary_shoulders80d_full_material_contact_load81`.

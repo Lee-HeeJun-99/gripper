@@ -1,0 +1,12 @@
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+{"phase": "mesh", "h": 0.125, "nodes": 34709, "tetra": 175328}
+Can't expand MemType 1: jcol 101910
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_cap_localopening82.py", line 59, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_cap_localopening82.py", line 50, in main
+    Q=np.linalg.qr(gauge)[0];KR=float(abs(K@RB).max());aug=sparse.bmat([[K,sparse.csc_matrix(Q)],[sparse.csc_matrix(Q.T),None]],format='csc');fac=splu(aug);rows=[];fields={};xyz=p[t];D=np.concatenate([np.ones((*xyz.shape[:2],1)),xyz],axis=2);vol=abs(np.linalg.det(D))/6;grad=np.linalg.inv(D)[:,1:,:].transpose(0,2,1)
+  File "/tmp/regrip_stage2_fem/scipy/sparse/linalg/_dsolve/linsolve.py", line 428, in splu
+    return _superlu.gstrf(N, A.nnz, A.data, indices, indptr,
+SystemError: gstrf was called with invalid arguments

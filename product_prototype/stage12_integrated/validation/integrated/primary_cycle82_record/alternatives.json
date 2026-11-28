@@ -1,0 +1,43 @@
+{
+  "status": "SAME_PRODUCT_PHYSICAL_STRATEGY_REVIEW_WITH_EXECUTED_EVIDENCE",
+  "A": {
+    "mechanism": "Retain Xonly tab seats and infer tangential transfer from unspecified friction",
+    "decision": "REJECT_AS_PHYSICAL_LOADPATH",
+    "evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tabwrench82_old/summary.json",
+      "SHA256": "a7ba67856142ba363ff9e425043169353d9e213c2cc29f737820eaf044bc7ba0"
+    },
+    "blocker": "Actual finite normalwrenchspanRank3, only6of12unitdirections; no sourcepreload/friction"
+  },
+  "B": {
+    "mechanism": "Integraloutboard .5mmstock upper/lower/outerY lips on sameFront, no addedpart or centralPETrelief",
+    "decision": "ADOPT_WORKING_CAD_ONLY",
+    "evidence": [
+      {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/definition.json",
+        "SHA256": "6902e23b5c35b0987765ecb71f577f1407e7073e839d021360979ef5214fb326"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_tabwrench82_new/summary.json",
+        "SHA256": "dba4d0a703be6de5d61fea94fd0d55c09b80b2e8e3c8ee989eb73af92d45fd99"
+      },
+      {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_captureinvariants82/summary.json",
+        "SHA256": "0e9d1f665058bd07b8cb824c06666df136d4a952b6329490fe98e43c6c55dfbf"
+      }
+    ],
+    "blocker": "Actual positiveareabearing seats and rank6normalcone are geometric only; strain/pressure/material/process/preload/compliance/loadgate stillunqualified"
+  },
+  "C": {
+    "mechanism": "Quadraticfullactualsolid finitefaceNeumann references plus exactfeaturecontact solve",
+    "decision": "USE_NUMERICAL_REFERENCES_ONLY",
+    "evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_capturestructural82/summary.json",
+      "SHA256": "5f38ad8b91e285c68ecb8cd0f623cef891432e34d7e2746a1f392be307b13886"
+    },
+    "blocker": "MeshFAIL,failedfinelocaldirectsolve,420scontacttimeout,no actualoperatingequilibrium; no unitloadperformance/strength transfer"
+  },
+  "externally_blocked": false,
+  "strategy_change": true,
+  "next_mechanism": "Continue SAME90part primaryP1_capture82a and source-backed Motor/Drum/Tendon/Root/Mount, cartridge/3Finger/jamming interfaces. New .5mm-stock outboard tab Y/Z lips provide nominal positive seats, NOT capacity or gripper closure. Use existing full-solid P2 FEM with explicit local lip/neck and guard-root resolution, consistent finite-face tractions and independent stress-force/energy; both local and farfield/curvedgeometry refinement must be tested, not adjacent-only or order contrast. NewGuard h2->h1 compliance9.15845percent and cap coarse->local.25 compliance10.95528percent FAIL1percent; .125localP1 SuperLU failed and is preserved, do not repeat unchanged or raise4GiB/420s. Derive signed bearing/preload and Front/Back fastener reactions for actual gravity/tendon/contact before applying an operatingload; no uniformunitface field as capacity/worstcase bound. For unchanged central PET guide, replace nonsmooth scalarrectangle KKT witness exchange with existing exact finiteface/corner normalcone/Jacobian treatment and independent BRep rejection over allmaterial; cached28mm branch timedout420s, no automaticretry/failedseed/clearancefit. Verify all90 actual pose/loadcuts and force1e-8N/common1e-8mm3/Jacobian1e-9m before adopting Root/Motor loads. Retain source minima/process/toolradius/tolerance/preload/host, Mountseat804.353066mm2loss/current45of183/duty/protectedpeak/time.1percent/globalenergy/final3Finger gates. NoStage3."
+}

@@ -6655,7 +6655,7 @@
       "id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
       "track": "C",
       "priority": -2506,
-      "status": "READY",
+      "status": "DESIGN_IMPLEMENTED_UNQUALIFIED",
       "execution_class": "PRODUCT_IMPLEMENTATION",
       "selection_policy": "goal_product_continuation",
       "hypothesis": "Continue SAME90part primaryP1_shoulders80d, source-backed drive/Root/cartridge and3Finger/jamming extension unchanged. Finish material-relative finite-arc Rail projection with exact finite Terminal face/corner extrema over ALL PET and re-exchange after every nonlinear polish; independently reject actual BRep overlap above1e-8mm3, force above1e-8N and Jacobian above1e-9m before adopting Root/Motor loads. No clearance/material fit or failed continuation seed. New full Terminal guard-to-tab1N and full windowfixture +/-1Nmm tractions transmit via real faces with no fixedDOF, but 1percentmesh FAIL: guard h1->.5 compliance30.2689percent, fixture h4->3 compliance29.7827/30.1455percent. Use existing FEM with physical local feature resolution and consistent finite-face tractions to resolve those actual support branches; do not substitute unitface loads for operating edgecontact, certify actualhost or use oldfixtureFEM. Tab/preload/bridge/Mountseat804.353066mm2loss and source minima remain. Preserve all22,100g actualcoupled load,45/183 currentfail,duty/protectedpeak,time.1percent/globalenergy/final3Finger gates. NoStage3.",
@@ -6715,6 +6715,81 @@
         "Mountseatloss804.353066mm2/current45of183/duty/protectedpeak/time/globalenergy/final3Finger open"
       ],
       "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
+      "last_run_utc": "2026-11-28",
+      "consecutive_runs": 1,
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle82_record/summary.json",
+        "SHA256": "1df3efe46d54aae52ac4dfd4e5640cd1fd611412b64084e1250ca91027ed3123"
+      },
+      "reason": "ActualsingleFrontpositiveY/Ztabcaptureandfresh90assembly/newfullsolidFEM; meshFAIL,cachedcontacttimeout,physicalequilibria0,all22UNQUALIFIED. No failedstate earnsperformancecredit.",
+      "next": "goal_primary_capture82a_bearing_lips_and_admissible_load83",
+      "user_priority_reset": "2026-11-28 product engineering, not microscopic thread/keeper solver development"
+    },
+    {
+      "id": "goal_primary_capture82a_bearing_lips_and_admissible_load83",
+      "track": "C",
+      "priority": -2507,
+      "status": "READY",
+      "execution_class": "PRODUCT_IMPLEMENTATION",
+      "selection_policy": "goal_product_continuation",
+      "hypothesis": "Continue SAME90part primaryP1_capture82a and source-backed Motor/Drum/Tendon/Root/Mount, cartridge/3Finger/jamming interfaces. New .5mm-stock outboard tab Y/Z lips provide nominal positive seats, NOT capacity or gripper closure. Use existing full-solid P2 FEM with explicit local lip/neck and guard-root resolution, consistent finite-face tractions and independent stress-force/energy; both local and farfield/curvedgeometry refinement must be tested, not adjacent-only or order contrast. NewGuard h2->h1 compliance9.15845percent and cap coarse->local.25 compliance10.95528percent FAIL1percent; .125localP1 SuperLU failed and is preserved, do not repeat unchanged or raise4GiB/420s. Derive signed bearing/preload and Front/Back fastener reactions for actual gravity/tendon/contact before applying an operatingload; no uniformunitface field as capacity/worstcase bound. For unchanged central PET guide, replace nonsmooth scalarrectangle KKT witness exchange with existing exact finiteface/corner normalcone/Jacobian treatment and independent BRep rejection over allmaterial; cached28mm branch timedout420s, no automaticretry/failedseed/clearancefit. Verify all90 actual pose/loadcuts and force1e-8N/common1e-8mm3/Jacobian1e-9m before adopting Root/Motor loads. Retain source minima/process/toolradius/tolerance/preload/host, Mountseat804.353066mm2loss/current45of183/duty/protectedpeak/time.1percent/globalenergy/final3Finger gates. NoStage3.",
+      "criteria": "Alloriginal22systemphysicalcriteria unchanged;actual90partCAD/BOM/load/BC,source-backedstrength/support,mesh1percent/time.1percent;noimplicitfixation orcriterionrelaxation.",
+      "system_gate_ids": [
+        "bearing_ratings_reactions",
+        "cad_model_match",
+        "changed_stage1_revalidation",
+        "continuous_load_path",
+        "coupling_capacity",
+        "finger_structure",
+        "housing_shoulder_retention",
+        "idler_load_drag",
+        "motor_alignment_reactions",
+        "motor_running_torque_speed",
+        "numerical_convergence",
+        "overload_protection",
+        "physical_mass_inertia",
+        "pin_drum_strength",
+        "qualified_worst_case",
+        "root_palm_strength",
+        "shaft_strength",
+        "stage3_handoff",
+        "static_dynamic_consistency",
+        "tendon_force_stroke",
+        "tendon_stiffness_strength",
+        "terminal_retention"
+      ],
+      "prerequisites": [],
+      "parent_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/definition.json",
+        "SHA256": "6902e23b5c35b0987765ecb71f577f1407e7073e839d021360979ef5214fb326"
+      },
+      "target_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/definition.json",
+        "SHA256": "6902e23b5c35b0987765ecb71f577f1407e7073e839d021360979ef5214fb326"
+      },
+      "target_revision": "primaryP1_capture82a",
+      "target_parts": 90,
+      "product_brief": {
+        "path": "product_prototype/stage12_integrated/reports/GOAL_ENGINEERING_BRIEF.md",
+        "SHA256": "19aa173f74198e39971d21c81e34cd301c22d1f535e36cbb6a26a05f2794c327"
+      },
+      "primary_state": {
+        "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
+        "SHA256": "089ee6165458a5316631c9d2872497119eab2db05c9b2a702bddcc28cf285119"
+      },
+      "parent_result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle82_record/summary.json",
+        "SHA256": "1df3efe46d54aae52ac4dfd4e5640cd1fd611412b64084e1250ca91027ed3123"
+      },
+      "concrete_first_step": "Continue SAME90part primaryP1_capture82a and source-backed Motor/Drum/Tendon/Root/Mount, cartridge/3Finger/jamming interfaces. New .5mm-stock outboard tab Y/Z lips provide nominal positive seats, NOT capacity or gripper closure. Use existing full-solid P2 FEM with explicit local lip/neck and guard-root resolution, consistent finite-face tractions and independent stress-force/energy; both local and farfield/curvedgeometry refinement must be tested, not adjacent-only or order contrast. NewGuard h2->h1 compliance9.15845percent and cap coarse->local.25 compliance10.95528percent FAIL1percent; .125localP1 SuperLU failed and is preserved, do not repeat unchanged or raise4GiB/420s. Derive signed bearing/preload and Front/Back fastener reactions for actual gravity/tendon/contact before applying an operatingload; no uniformunitface field as capacity/worstcase bound. For unchanged central PET guide, replace nonsmooth scalarrectangle KKT witness exchange with existing exact finiteface/corner normalcone/Jacobian treatment and independent BRep rejection over allmaterial; cached28mm branch timedout420s, no automaticretry/failedseed/clearancefit. Verify all90 actual pose/loadcuts and force1e-8N/common1e-8mm3/Jacobian1e-9m before adopting Root/Motor loads. Retain source minima/process/toolradius/tolerance/preload/host, Mountseat804.353066mm2loss/current45of183/duty/protectedpeak/time.1percent/globalenergy/final3Finger gates. NoStage3.",
+      "known_blockers": [
+        "All22UNQUALIFIED; actual90bodyoperatingequilibria0",
+        "Newtabpositivebearing geometry only; pressure/strain/preload/process/source/capacitymissing",
+        "NewFrontP2guardandlocalcapmesh1percentFAIL; local.125P1solverfailed",
+        "28mmexactfeaturecachedbranch420stimeout; no automaticretry or adoptedload",
+        "Mountseatloss804.353066mm2/current45of183/duty/protectedpeak/time/globalenergy/final3Finger open"
+      ],
+      "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
       "last_run_utc": null,
       "consecutive_runs": 0,
       "result": null,
@@ -6771,5 +6846,9 @@
   "latest_cycle81_summary": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle81_record/summary.json",
     "SHA256": "8231c48fab88589c6809b6f0074ef2533a544ca66e7c36eadcb279de49e2aa6a"
+  },
+  "latest_cycle82_summary": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle82_record/summary.json",
+    "SHA256": "1df3efe46d54aae52ac4dfd4e5640cd1fd611412b64084e1250ca91027ed3123"
   }
 }

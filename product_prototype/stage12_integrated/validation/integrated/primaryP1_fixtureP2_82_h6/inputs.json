@@ -1,0 +1,43 @@
+{
+  "task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_window79e/BENCH_SUPPORT.step",
+    "SHA256": "801da27999c8268543501a1cc6aadff1a8793e594654760f43f0950feb691310"
+  },
+  "mesh_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81_h6/summary.json",
+    "SHA256": "d01ecae2646b848b24f8e0e50091b643d855f66b7aada8bb52290b83ee31fd00"
+  },
+  "mesh_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_windowcompliance81_h6/field.npz",
+    "SHA256": "1e9ffc18c8d5b48145b14942648742bc21191c9384de14e0380c25d1bf0d4577"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_quotient57.py",
+      "SHA256": "e0a1e9bb2bd5fdeac0383757691559f70e5d985e64c3d77dc1acc4ae61b48068"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+      "SHA256": "73e2bf4dfaabb153db78e8d2c8c747f57a531b997bf5dac7877f437a390ddf2e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    }
+  ],
+  "E_ASSUMED_MPa": 200000,
+  "nu_ASSUMED": 0.3,
+  "physical_fixed_DOF": 0,
+  "criteria": {
+    "force_N": 1e-08,
+    "energy_absolute_Nmm": 1e-10,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "load": "Same +1Nmm Mount to externalplate finite tractions, exact polynomial clipped-face integration; not operating edgecontact"
+}

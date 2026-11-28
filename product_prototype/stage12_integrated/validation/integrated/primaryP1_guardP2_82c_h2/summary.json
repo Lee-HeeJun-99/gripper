@@ -1,0 +1,70 @@
+{
+  "status": "ACTUAL_FULL_TERMINAL_P2_REFERENCE_LOCAL_CHECKS_PASS",
+  "task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/F0_TERMINAL_FRONT.step",
+    "SHA256": "9b5e8f63460a84fc0a1374ef1a399f547eebfb40a39c4efb6b152173d53d12e6"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardP2_82c_h2/inputs.json",
+    "SHA256": "89336150cc6cf7d8a4a68d43a6377b6eeaf8778768823d147d67fe02fa350739"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardP2_82c_h2/producer.py",
+    "SHA256": "7e5a8166d03ab32c3cd7b40609fb0c95edf1d135b58a2c40c599c613f9c07a3c"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardP2_82c_h2/ports.json",
+    "SHA256": "0489e1a71e4e96064fdd35058cfd7e1f5d44472497f423ef78bd9c07aba82ecb"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardP2_82c_h2/field.npz",
+    "SHA256": "27a0204b87f7071d7f661edba600e5d851eaa2dd2aae6dfcc05dbb6512da611f"
+  },
+  "h_mm": 2.0,
+  "nodes": 5673,
+  "tetra": 2650,
+  "order": 2,
+  "physical_fixed_DOF": 0,
+  "volume_integral_gauge": true,
+  "checks": {
+    "P1_load_restriction": true,
+    "free_body_six_wrench": true,
+    "original_force": true,
+    "independent_force": true,
+    "independent_energy": true,
+    "positive_energy": true,
+    "finite": true,
+    "areas": true
+  },
+  "P1_load_restriction_error_N": 1.3877787807814457e-17,
+  "max_original_force_residual_N": 1.2644796555698207e-11,
+  "max_independent_force_residual_N": 1.2719880087641664e-11,
+  "six_wrench_residual_N_Nmm": [
+    2.7755575615628914e-17,
+    0.0,
+    0.0,
+    0.0,
+    2.8449465006019636e-16,
+    -2.914335439641036e-16
+  ],
+  "independent_energy_Nmm": 0.0004477429152447869,
+  "static_energy_Nmm": 0.0004477429152461426,
+  "normal_work_compliance_mm_N": 0.0008954858304922852,
+  "maximum_displacement_mm": 0.0015133056055227454,
+  "max_element_vonMises_MPa": 4.281300066657029,
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "actual_90part_operating_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 9.4565289481543,
+  "limitations": [
+    "Same whole actual Terminal and same finite-face unit tractions; quadratic displacement on inherited affine mesh, not new geometry or operating load.",
+    "Typical E only. Sharp edge peak, preload, real contact/host, mesh/time convergence, strength/global energy and all22 gates unqualified."
+  ]
+}

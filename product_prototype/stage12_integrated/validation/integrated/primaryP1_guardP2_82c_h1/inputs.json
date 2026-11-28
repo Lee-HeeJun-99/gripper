@@ -1,0 +1,43 @@
+{
+  "task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/definition.json",
+    "SHA256": "289eb41262471a71ba4a15af1596220f007452a1c9456d686e0e33484237d1a9"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_shoulders80d/F0_TERMINAL_FRONT.step",
+    "SHA256": "9b5e8f63460a84fc0a1374ef1a399f547eebfb40a39c4efb6b152173d53d12e6"
+  },
+  "mesh_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/summary.json",
+    "SHA256": "1ae240acd8159bf14b2c4f323d515c909879e80f364f7f2cca497193626d5ce0"
+  },
+  "mesh_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guardtransfer81b_h1/field.npz",
+    "SHA256": "c472af2a5e010d3b011edda604c9c08e32afd960d3d807b3102a5de5536608f5"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_quotient57.py",
+      "SHA256": "e0a1e9bb2bd5fdeac0383757691559f70e5d985e64c3d77dc1acc4ae61b48068"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_guard_transfer81b.py",
+      "SHA256": "73e2bf4dfaabb153db78e8d2c8c747f57a531b997bf5dac7877f437a390ddf2e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "physical_fixed_DOF": 0,
+  "criteria": {
+    "force_N": 1e-08,
+    "energy_absolute_Nmm": 1e-10,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "load": "Same 1N guard to two Rail tab faces, exact polynomial clipped-face integration; not operating edgecontact"
+}

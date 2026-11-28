@@ -1,0 +1,89 @@
+{
+  "status": "ACTUAL_FULL_TERMINAL_AXIAL_CAP_OPENING_REFERENCE",
+  "task_id": "goal_primary_shoulders80d_exact_corner_and_structural_transfer82",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/definition.json",
+    "SHA256": "6902e23b5c35b0987765ecb71f577f1407e7073e839d021360979ef5214fb326"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_capture82a/F0_TERMINAL_FRONT.step",
+    "SHA256": "d03e6138d76c3e9950069cc3a2ff960419e6bc0bdd43d03e7739e58689d6279a"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_caplocal82_025/inputs.json",
+    "SHA256": "83ceeaa26d8cd1396dd9af7e27cc45efb45605444eaae08a3e4433d67a079821"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_caplocal82_025/producer.py",
+    "SHA256": "10e29b666de9f1f3547fb511bf863a4cdc06a1fa14e9c18a2c5f9b9f05a9c603"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_caplocal82_025/ports.json",
+    "SHA256": "fabaa037224caf50be26a770ef7504ba62cef37582a8688e46bcaac99e83df2d"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_caplocal82_025/field.npz",
+    "SHA256": "5ea29ce5fc1828c41f5fd025217aa43a0a1af92ae9b5ed51ebb3af2c1f05e02e"
+  },
+  "h_mm": 0.25,
+  "nodes": 8070,
+  "tetra": 32076,
+  "source_CAD_volume_mm3": 1393.6378962400402,
+  "mesh_volume_mm3": 1397.162136935547,
+  "K_rigid_null_error": 1.0606527212075889e-08,
+  "physical_fixed_DOF": 0,
+  "volume_integral_gauge": true,
+  "gauge_origin_mm": [
+    50.4,
+    0.0,
+    -97.5
+  ],
+  "rows": [
+    {
+      "axial_cap_opening_N": 1,
+      "checks": {
+        "free_body_six_wrench": true,
+        "zero_gauge_reaction": true,
+        "original_force": true,
+        "independent_force": true,
+        "independent_energy": true,
+        "normal_tractions_nonnegative": true,
+        "positive_strain_energy": true
+      },
+      "port_tractions_N": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "static_energy_Nmm": 1.2621209838743734e-05,
+      "independent_energy_Nmm": 1.2621209838743771e-05,
+      "axial_opening_compliance_mm_N": 2.5242419677487468e-05,
+      "maximum_displacement_mm": 1.825401331819575e-05,
+      "max_element_vonMises_MPa": 0.9576486091087797,
+      "max_original_force_residual_N": 1.0182826803983858e-15,
+      "max_independent_force_residual_N": 3.82506526452886e-15,
+      "gauge_reaction_N": 3.4928766696048674e-17,
+      "six_wrench_residual_N_Nmm": [
+        0.0,
+        0.0,
+        9.020562075079397e-17,
+        0.0,
+        -2.8189256484623115e-18,
+        0.0
+      ]
+    }
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "actual_fixture_stiffness_N_mm": null,
+  "actual_100g_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 3.497470875037834,
+  "limitations": [
+    "Whole actual changed Terminal Front with new top/bottom lips, opposing1N total opening tractions on real.64mm2 each tab edge seats; no physical fixedDOF.",
+    "Selfbalanced cap spreading reference, NOT gravity/tendon/contact/preload operating distribution. Existing guard-to-tab X branch is separate.",
+    "Typical aluminum E only; lip pressure, bending,strain,source minima,manufacturing radii,mesh1percent,time.1percent and all22 remain unqualified."
+  ]
+}

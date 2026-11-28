@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_terminal_pair93.py", line 73, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_terminal_pair93.py", line 64, in main
+    k=200000*np.pi*2.386**2/4/6.8;boltenergy=float(np.sum(f['bolt_tension_N']**2/(2*k)));work=float(np.sum(F*uu)/2);energyerror=abs(energy+boltenergy-work);forceerror=float(abs(internal-physical).max());savedforceerror=float(abs(physical-f['total_force_N']).max());gaperror=float(abs(np.array(gaps)-f['contact_gap_mm']).max());werr=float(abs(wrenches).max());finiteerr=float(abs(finitewrenches).max());externalerror=float(abs(F-f['external_force_N']).max());gaps=np.array(gaps)
+TypeError: bad operand type for abs(): 'list'

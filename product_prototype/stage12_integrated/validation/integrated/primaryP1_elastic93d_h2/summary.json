@@ -1,0 +1,78 @@
+{
+  "status": "ACTUAL_FULL_FRONT_LOCAL40_PHYSICAL_PORT_ELASTIC_REFERENCE",
+  "task_id": "goal_primary_gusset92a_compliant_terminal_contact_and_joint93",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/F0_TERMINAL_FRONT.step",
+    "SHA256": "5a2b775a260497b7073da78531e1e289c97938f4532bc2c09b781f75abaf6ddf"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/producer.py",
+    "SHA256": "dffd82e36f1e4676fadad82e45e7933f45150c13e311417231a8f6227aa09a02"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/inputs.json",
+    "SHA256": "a4f5bd5c297183e05039686c9ff11e20171cc24f4027b01b2c8c4d09e50bbe55"
+  },
+  "ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/ports.json",
+    "SHA256": "42a17c22e3d536f65b3babe6dcc089ea632c6a2e4d3ab2876489fad5c0575fcb"
+  },
+  "loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/loads.npz",
+    "SHA256": "5cd1f39cfe921ed5644b02750c9176d7baa9d86907c792d251d302a08f5cc45f"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/field.npz",
+    "SHA256": "e3db912f74d33d9c01c1651459238e7e8c22a3980aa48930c21353a5c02233e9"
+  },
+  "h_mm": 2.0,
+  "nodes": 1350,
+  "tetra": 3724,
+  "physical_fixed_DOF": 0,
+  "checks": {
+    "physical_six_wrench": true,
+    "zero_gauge_reaction": true,
+    "original_force": true,
+    "independent_force": true,
+    "independent_energy": true,
+    "positive_energy": true,
+    "finite": true
+  },
+  "max_original_force_residual_N": 1.5579759704564822e-12,
+  "max_independent_force_residual_N": 1.7970353937551975e-12,
+  "gauge_reaction_N": 1.9300336796417413e-14,
+  "static_energy_Nmm": 0.0014416557513897545,
+  "independent_energy_Nmm": 0.00144165575138968,
+  "maximum_displacement_mm": 0.0009462333853466256,
+  "max_element_vonMises_MPa": 4.7205144092924,
+  "load_component_work_Nmm": {
+    "Rail_tabs": 8.034588659549014e-05,
+    "Back_compression": 0.0036864981555394796,
+    "bolt_head_-9.5": -0.0009720887152205974,
+    "bolt_head_9.5": -0.0005628566380650117,
+    "axle_cable": 0.0002776115412545791,
+    "object_guard": 0.00019978397503748145,
+    "PET_corner": 0.00017401729763808768
+  },
+  "volume_gauge_origin_mm": [
+    50.4,
+    0.0,
+    -97.5
+  ],
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 0.44385884795337915,
+  "limitations": [
+    "Entire actual ribbed Front, fresh local40 conditional physical-port loads, not an ideal coupon or 1N test. Mesh inherited by exact same STEP hash.",
+    "Actual guard/PET edge line loads are singular ideal edges; no converged peak stress/strength. Bore/conicalseat nonnegative finitefacet minimax pressures are a conditional feasible allocation, not actual bearing pressure/contact law or capacity.",
+    "Rigid LP tab/interface/bolt allocation prescribed. Elastic compatibility, actual preload, coupled deformed contact/rod/Back and real Root/Motor/fixture laws NOT solved. No physical fixed nodes; volume integral gauges carry zero external load.",
+    "Typical E only; source minima/mass/selfgravity, spatial1percent/time.1percent/globalenergy/fullstroke/final3Finger/all22 remain unqualified. Component work entries depend on declared gauge; total strain energy does not."
+  ]
+}

@@ -1,3 +1,81 @@
+# Actual P1 full split-Terminal contact and work-conjugate ports — cycle93, 2026-11-29 KST
+
+Starting actual HEAD `c0dcc082b597af1f9c4d0670655e7268d1468efa`. Selected `goal_primary_gusset92a_compliant_terminal_contact_and_joint93`.
+ONE primary **primaryP1_gusset92a**,102parts:84product/18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate.
+Source-backed standard drive/fasteners/fourdiscstacks/cartridge/distalPETsliding/
+3Finger/jamming preserved. Actual CAD changed this cycle: **none**; all102STEPs,
+assembly and product/fixture CAD/BOM identities verified. This is actual product
+validation, not a new-solid design claim. Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json` SHA256`15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a`.
+
+Implemented real load transfer through the **entire actual Front and Back**:
+actual guard/PET edge loads; positive normal pressure on both actual axle bores
+and conical bolt-head seats; actual hexnut/Back shared footprint clipped exactly
+on the mesh; all10 Rail contact faces and full8mm2 Front/Back planar overlay.
+The actual PET contact station.0730039103m giveshalfwidth
+7.199765381mm and twoedgeoverlap
+2.999530761mm, not full13mm support.
+Earlier13mm subpatch contrast and its failedfullwidth assumption are preserved.
+No nearest-node fixation, arbitrary correction force or physical fixed DOF.
+
+Existing floating elasticity/contact QP gives conditional **zero-preload**
+references with12 freebodyDOF,9reactionrank/3neutralBackmodes. Fineh.5 has
+[18706, 9675]nodes/[75018, 41866]tetra, 906contactrows.
+Bolt demands[3.4405124269480236, 3.4633452350455736]N. Independent elementforce
+8.0771500599e-13N, completeplanargap
+-1.36202317604e-16mm, localelastic+boltenergyerror
+1.33005585712e-14Nmm. Independentfine complete
+planaroverlay/tabvertex/force/energy/negativecontrols pass locally.
+These are assumed69GPa/.3, boltE200GPa/core2.386mm/leff6.8mm,
+fixedpositivepressureportshapes and idealcapturedRailcut. **Installed retained
+clamp remainsnull**. No real head/thread law, locking, materialminimum,
+bearing/bolt capacity or full102body equilibrium is certified.
+
+Three actual planar ports (Guard,axle,PET),sixscalarforcecomponents, now have
+work-conjugate elastic/contact/rigid transfer matrices. Independent reconstruction
+errors: field6.67868538251e-17mm,
+gap1.23897203261e-16mm,
+all12rigidforcemaps3.5527136788e-15N.
+This is not6DOFwrenchclosure or a solved rodfeedback iteration.
+Actual operator `product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93d_ports_h1/three_planar_port_condensation.npz`.
+
+**Failures remain blocking.** Same-load1→.5mm: elasticenergy26.0777166%,
+maximumdisplacement24.0222659%, rightbolt1.5609389% FAIL original1%.
+Base2→.5 also FAIL, not hidden behind adjacent tests or stable leftbolt.
+Sharp edge stresses remain unconverged. Fine elastic response shifts the old
+rigidrod activeobjectgap4.122696µm, cablelength1.582881µm,
+PETcorner1.007739/.598434µm, exceeding original constraints. Finite-deformed
+moment residual0.00164816340927Nmm remainsunclosed.
+Thus old40 localrod loads are NOT a complete compliant product equilibrium.
+1mm strict overlayset auditor hasmissing0/extra1, originalpredicateFALSE;
+all required gap/force/energy checks alone do not override it. Coarse/fine
+strictset audits pass. No tolerance or criterion was relaxed.
+
+New actual summary `product_prototype/stage12_integrated/validation/integrated/primary_cycle93_record/summary.json`; failures `product_prototype/stage12_integrated/validation/integrated/primary_cycle93_record/failures.json`.
+Setup/serialization/inscribednutport failure and one4GiB MemoryError preserved.
+Streamed hash/zip extraction and private copy-on-write cache complete guarded
+fine analysis65.899s without raising limits. Own606795046byte rawoperator was
+relocated byte-identically into existing ignored build/raw, with explicit
+relocation journal; no original user evidence or data was deleted/modified.
+No identicaltimeoutretry: this cycle timeouts0,STOPevents0.
+
+Newly qualified system gates0; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Original fullstroke/contactmesh FAILs, changedStage1, sourceallowables,
+physicalmass/selfgravity, Root/Motor/host and actual jointlaws, retainedclamp,
+protectedpeak/runningduty, time.1%, globalenergy and finalsame-revision3Finger
+remain open. Official unchangedgolden gate again NOT_QUALIFIED, no credit
+transferred toP1. NewSOFAruns0; no C++/SDK/env/manager/security/gate changes.
+
+26 bounded4GiB/420s children, cumulativeactualchildtime
+211.964583s. All ownedchildrenreaped;
+RUNNINGtasks0. Trustedsourcepins unchanged. No gitadd/commit/push/historyrewrite,
+purchase/hardware/credentials/paidprovider selection/subagents/recursivelaunches.
+Supervisor saves exactbytes via runtime/goal_authorized_20261127_7/save_request93.json.
+
+Concrete NEXT `goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94`: Keep ONEprimaryP1_gusset92a102parts84product18fixture, actualCAD/standardparts/cartridge/distalPETsliding/3Finger/jamming unchanged. Use primaryP1_pair93d_ports_h1/three_planar_port_condensation.npz plus condensed/contact_features/bolt_ports/rawoperator guarded references to implement specialized EXISTING rod/contact KKT feedback on actual40, with work-conjugate rotating guard,axle,PETports and material-owned flexible/captured contact intervals/tipreactivation. Sixscalarforcecomponents on3planarports are not6DOFwrenchclosure. Actual PET corner station.0730039103m giveshalfwidth7.19976538mm andreal twoedgeoverlap2.99953076mm, not fullPETwidth13mm; first13mm subpatch results remaincontrast. FullFrontBack zero-preload reference uses rigid capturedRailcut,assumed69GPa/.3/boltcore2.386mm/E200GPa/leff6.8mm, fixedpositive conicalhead and exactsharedhexnutpressure shapes; it is not calibratedclamp/thread/bearing capacity. Actual3port operator independently reproduces field6.68e-17mm/contacts1.24e-16mm/12rigidforce3.55e-15N, but rodfeedbackunsolved. Atfine.5 originalrigidstate objectgap4.12270um/cable1.58288um/PETcorner1.00774,.598434um FAIL; finite-deformedmoment.00164816Nmm remainsunclosed. Couple geometry and alloriginalphysicalwrenches, do not only correctconstraintvalues with stale loads. All10tabface/8mm2splitinterface overlaygaps present;1mm strictsetextra1/missing0 remainsFAIL, nocriterionrelaxation. Mesh1to.5 elasticenergy26.0777percent/motion24.0223percent/rightbolt1.56094percent FAIL1percent; base-to-quarteralsoFAIL. BeforeblindfinerP1 retries resolve finite physical edge/seat loadgeometry and higherorder/contacttrace convergence via existingFEM/source-backedprocess, implementing actualCAD ifradius/land changes are needed. Calibratedretainedclamp/materialminima/sourceallowables/RootMotorhostlaws/physicalmass/selfgravity/protectedpeak/duty/fullstroke/time.1percent/globalenergy/finalsame-revision3Finger/all22 remainrequired;NoStage3.
+
+---
+
 # Actual P1 ribs and two physical contact islands — cycle92, 2026-11-29 KST
 
 Starting actual HEAD `7d7685adce02cf8721da19edfe29c40f99eb7af3`. Selected `goal_primary_slideclear91d_fullstroke_contact_and_calibrated_joint92`.

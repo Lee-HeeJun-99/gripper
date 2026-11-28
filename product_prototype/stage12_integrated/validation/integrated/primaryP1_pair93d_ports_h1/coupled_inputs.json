@@ -1,0 +1,63 @@
+{
+  "task_id": "goal_primary_gusset92a_compliant_terminal_contact_and_joint93",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "Front_STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/F0_TERMINAL_FRONT.step",
+    "SHA256": "5a2b775a260497b7073da78531e1e289c97938f4532bc2c09b781f75abaf6ddf"
+  },
+  "Back_STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/F0_TERMINAL_BACK.step",
+    "SHA256": "d12194fff3ac20bd9ff58199b533a2e49e362fb4a350049bf44a7fb3d3aac41b"
+  },
+  "Front_physical_port_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93d_ports_h1/actual_load_source.json",
+    "SHA256": "b96bf6862d9291fc00a843091d9ec3ba403ccbf84cbfc2fcf4b3453a15de2ef6"
+  },
+  "Front_load_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93e_h1/loads.npz",
+    "SHA256": "37a833ce37afd8a6e05275364257fbb2765c78da4701f4cdc5214832e35d5c1f"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_keeper_finite72.py",
+      "SHA256": "1da3b31ed038600fc075760c1243eb59a11ab373a53d82cf6593f7deac03c1df"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_terminal_elastic93e.py",
+      "SHA256": "36a72213e8f706c4131b599319f2fd4474475d62406b193d31d80fe59579cd9f"
+    }
+  ],
+  "h_mm": 1.0,
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "physical_fixed_DOF": 0,
+  "connector": {
+    "model": "Unilateral linear tensile axial connector through fixed nonnegative actual conical head and finite Back seat pressure port shapes",
+    "E_ASSUMED_MPa": 200000,
+    "core_diameter_ASSUMED_mm": 2.386,
+    "effective_length_ASSUMED_mm": 6.8,
+    "installed_preload_N": 0,
+    "calibrated_installed_clamp_N": null
+  },
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "energy_Nmm": 1e-10,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "reference": "Rigid actual Rail capture cut, typical material, local40 external loads; NOT full rod/contact/joint/wholeproduct equilibrium",
+  "reused_Front_geometry_and_head_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93e_h1/summary.json",
+    "SHA256": "7f49ae7bed7079d5f5d11f785a7d8872638b514f21b2ad9c532640db7e6d2628"
+  },
+  "new_physical_mechanism": "Three actual planar mechanical ports with six work-conjugate force components. Axle two positive unit pressure distributions superposed with positive coefficients, not the old combined minimax distribution. Coupled rod not solved."
+}

@@ -1,0 +1,107 @@
+{
+  "status": "ACTUAL_SPLIT_TERMINAL_ELASTIC_CONTACT_ZERO_PRELOAD_REFERENCE",
+  "task_id": "goal_primary_gusset92a_compliant_terminal_contact_and_joint93",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/producer.py",
+    "SHA256": "412056e57bc375cd7c76845b86482b07b0232b1e950e394b7f2aa0fe35219c97"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/inputs.json",
+    "SHA256": "830ffcfccd9a4f72f72e84ac76d10b11fade521af1441eefd2afa94190c0546b"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/field.npz",
+    "SHA256": "b6c7b4a618ee93b953036b923ff51394305e9173b01a6ccc94c87546f05d98f3"
+  },
+  "condensed": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/condensed.npz",
+    "SHA256": "492e5a4f709a5ab3e16855b16f70fddef17fa2b8f1e57cb26dbe4ce23920ccfa"
+  },
+  "contact_features": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/contact_features.json",
+    "SHA256": "f59583acf8fca8b7550b6c1a5dea38d0b64746849465a4cc926e6e64dde51f7c"
+  },
+  "bolt_ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/bolt_ports.json",
+    "SHA256": "f721e4c0827c4c28ac964cb3d2399de3655f87d0c023db73cdff613a4f4720ab"
+  },
+  "qp": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/qp.json",
+    "SHA256": "a96fcdee2f1e32990689b52d15764cca8a0ec51f231ca8994eed7df2f88b4467"
+  },
+  "operator_provenance": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93b_h2/operator_provenance.json",
+    "SHA256": "9688d9b06ae1a0d8356436d9f6d8af88e5636670adf7baf918e2c251ab2775ff"
+  },
+  "checks": {
+    "original_force": true,
+    "independent_element_force": true,
+    "all12_rigid_wrenches": true,
+    "all_clipped_planar_gaps": true,
+    "nonnegative": true,
+    "complementarity": true,
+    "bolt_tensile_law": true,
+    "independent_elastic_plus_bolt_work": true,
+    "compliance_reciprocity": true,
+    "finite": true
+  },
+  "h_mm": 2.0,
+  "nodes": [
+    1350,
+    530
+  ],
+  "tetra": [
+    3724,
+    1451
+  ],
+  "physical_fixed_DOF": 0,
+  "free_body_DOF": 12,
+  "rigid_reaction_rank": 9,
+  "neutral_rigid_modes": 3,
+  "contact_rows": 138,
+  "active_rows": 30,
+  "bolt_tension_N": [
+    3.393515281150588,
+    3.3982143569115393
+  ],
+  "bolt_extension_mm": [
+    2.5804649600134204e-05,
+    2.584038186995704e-05
+  ],
+  "installed_preload_N": 0,
+  "actual_installed_retained_clamp_N": null,
+  "bolt_reference_stiffness_N_mm": 131507.90007732413,
+  "max_original_force_residual_N": 1.4972467710094861e-12,
+  "max_independent_force_residual_N": 1.8182157168755708e-12,
+  "max12_rigid_wrench_scaled_N": 3.7192471324942744e-15,
+  "minimum_clipped_gap_mm": -8.376139408808325e-17,
+  "complementarity_Nmm": 6.131313612822556e-17,
+  "bolt_law_error_mm": 4.393051677639703e-17,
+  "static_elastic_energy_Nmm": 0.0015671948893174947,
+  "bolt_energy_Nmm": 8.76898147007183e-05,
+  "external_halfwork_Nmm": 0.0016548847040181488,
+  "energy_error_Nmm": 6.418476861114186e-17,
+  "max_displacement_mm": 0.004448489624846692,
+  "max_element_vonMises_MPa": [
+    4.046977270201018,
+    1.1737088208116488
+  ],
+  "compliance_asymmetry_mm_N": 6.432300438813376e-16,
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 1.1998237730003893,
+  "limitations": [
+    "Entire actual Front and Back, finite rigid Rail contact seats and complete planar P1 overlay gaps. Typical69GPa/.3; ideal rigid Rail captured cut. Rod deformation feedback not solved. No actual whole102body equilibrium.",
+    "Zero installed preload contrast; assumed bolt core/E/effective length and unilateral axial stiffness. Finite conical head/actual hex nut-Back finite clipped seat port shapes carry exact forces and moments but fixed pressure shapes are not solved elastic head/nut/thread contact, tightening/locking or source capacity.",
+    "Three Back in-plane neutral modes retain zero load, not stability/fixation proof. Contact is linearized nominal planar reference, no finite deformation/curved free-surface CCD certificate.",
+    "Guard/PET actual edge loads singular; no converged peak/strength. Conditional100g3share/mu.4 and idealRoot remain; fullstroke/mesh1percent/time.1percent/globalenergy/materialminima/calibratedclamp/3Finger/all22 unqualified.",
+    "Static elastic+bolt work identity is local linear reference only, not global stored-energy closure or released load capacity."
+  ]
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py", line 88, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py", line 70, in main
+    obj=np.array(case['object_force_local_N']);loads['object_guard']=sum((edge('guard'+str(y),28.,-104.,(y,y+2),obj/2) for y in [-7.7,5.7]),np.zeros_like(p));loads['PET_corner']=edge('PET_corner',49.,-84.,(-6.5,6.5),np.array(case['PET_on_Front_force_local_N']))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py", line 42, in edge
+    assert abs(length-(yrange[1]-yrange[0]))<1e-6,(name,length);f/=length;inventory.append(dict(name=name,kind='actual_edge_line_uniform',length_mm=length,target_force_N=target.tolist(),six_wrench_N_Nmm=wrench(f).tolist()));return f
+AssertionError: ('PET_corner', np.float64(1.5999999999999996))

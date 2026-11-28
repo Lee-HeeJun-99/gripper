@@ -1,0 +1,44 @@
+{
+  "status": "ACTUAL_P1_THREE_PLANAR_PORT_AND_SPLIT_BODY_STRATEGY_REVIEW",
+  "task_id": "goal_primary_gusset92a_compliant_terminal_contact_and_joint93",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "A": {
+    "mechanism": "Keep prior rigid Terminal and reuse accepted local40 rod loads as complete operating equilibrium",
+    "decision": "REJECTED",
+    "new_evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pairaudit93b_h05/summary.json",
+      "SHA256": "da9160542e92cb998f63e70b28c04f8b280a727006081d0e2720c07ceffd0574"
+    },
+    "blockers": [
+      "Actual fine elastic reference shifts active object gap4.1227um/cable1.5829um/PETcorner~1um. Original active constraints fail.",
+      "Finite-deformed force moments not closed, installedclamp/mass/source minima absent."
+    ]
+  },
+  "B": {
+    "mechanism": "Actual full Front/Back with all finite Rail contact faces, exact shared interface overlay, source-CAD conical head/hex nut pressure ports and unilateral assumed axial bolt law; condense3physical planar ports",
+    "decision": "IMPLEMENTED_ON_SAME_PRIMARY",
+    "actual_result": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_pair93d_ports_h1/summary.json",
+      "SHA256": "a56193c648f14a3f9aade42e963a3c56a06786e6bf997214f5f8b82fbcc5f086"
+    },
+    "independent_port_result": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_portaudit93/summary.json",
+      "SHA256": "4578cee012b72c674b27d53a943ef4b9463f5bab6101ec144035fc0f759c2aae"
+    },
+    "scope": "Conditional zero-preload and typical-material reference only. Three ports/six force components are not6DOFwrenchclosure. Coupled rod iteration and finite contact geometry remain unsolved."
+  },
+  "C": {
+    "mechanism": "Continue blind mesh refinement, arbitrary fixed nodes/preload, or substitute an ideal coupon",
+    "decision": "NOT_SELECTED",
+    "blockers": [
+      "Mesh1to.5 still fails energy26.0777percent/displacement24.0223percent/rightbolt1.56094percent; edge contact and physical ports require attention.",
+      "Unsupported clamp/fixity or relaxed force/gap/mesh criteria would manufacture acceptance rather than solve product loads."
+    ]
+  },
+  "externally_blocked": false,
+  "strategy_change": true,
+  "next_mechanism": "Use verified actual3port operator in specialized existing rod/contact KKT with work-conjugate rotating ports, material-owned event/tip transitions and finite-deformed moment audit; source-supported finite edge/seat geometry and joint law before capacity adoption."
+}

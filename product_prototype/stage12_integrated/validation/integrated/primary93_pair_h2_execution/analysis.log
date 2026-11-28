@@ -1,0 +1,10 @@
+{"phase": "mesh", "nodes": [1350, 530], "tetra": [3724, 1451]}
+Transforming over 1000 vertices to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+Transforming over 1000 elements to C_CONTIGUOUS.
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93.py", line 103, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93.py", line 86, in main
+    oldcase=json.loads((ROOT/'validation/integrated/primaryP1_terminalload92_40n64/summary.json').read_text())['cases'][0];oldt=oldcase['bolt_axial_tension_N'][0 if y<0 else 1];bf=fd['bolt_head_'+str(y)]/oldt;pp=ps[1];tt=tris[1];radius=np.sqrt((pp[:,1]-y)**2+(pp[:,2]+88)**2);ids=tt[np.all(abs(pp[tt,0]-54)<1e-7,axis=1)&np.all(radius[tt]<=2.7+1e-7,axis=1)];assert len(ids)>0,('nut seat',y);pts=pp[ids].mean(1);area=np.linalg.norm(np.cross(pp[ids[:,1]]-pp[ids[:,0]],pp[ids[:,2]]-pp[ids[:,0]]),axis=1)/2;cols=np.zeros((6,len(ids)));cols[0]=-area;cols[4]=-(pts[:,2]+88)*area;cols[5]=(pts[:,1]-y)*area;sel=[0,4,5];eq=np.c_[cols[sel],np.zeros(3)];ub=np.c_[np.eye(len(ids)),-np.ones(len(ids))];fit=linprog(np.r_[np.zeros(len(ids)),1.],A_ub=ub,b_ub=np.zeros(len(ids)),A_eq=eq,b_eq=[-1,0,0],bounds=(0,None),method='highs');assert fit.success;bn=np.zeros_like(pp)
+AssertionError

@@ -1,0 +1,159 @@
+{
+  "status": "ALL93_SETUP_PHYSICAL_AND_RESOURCE_FAILURES_PRESERVED",
+  "failed_executions": [
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elastic_h2_execution/execution.json",
+        "SHA256": "47753fd977cee292c54175c97b32616d35d764caa94fa794f28481931476e493"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elastic_h2_execution/analysis.log",
+        "SHA256": "86718d13b969438d12489ad40c14d8e57ab69e55a5207ebcc90c29daedfa28a1"
+      },
+      "tail": "  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93.py\", line 72\n    dump(out/'inputs.json',dict(task_id=TASK,candidate_reference=ref(cp),STEP=ref(step),mesh_summary=ref(ms),mesh_field=ref(mf),conditional_traction_source=ref(rs),conditional_traction_ports=ref(portfile),dependencies=[ref(ROOT/'scripts'/n) for n in ['primary_shoulder_elastic73b.py','primary_keeper_finite72.py']],E_ASSUMED_MPa=69000,nu_ASSUMED=.3,physical_fixed_DOF=0,criteria=dict(force_N=1e-8,energy_absolute_Nmm=1e-10,mesh=.01,time=.001),contact_law='Historical rigid LP tractions prescribed, bore/cone nonnegative pressure minimax allocations NOT actual elastic contact or preload')))\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ^\nSyntaxError: unmatched ')'\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elasticb_h2_execution/execution.json",
+        "SHA256": "2c1cf80ebbd92709c6b62b9f9e3e792620b18dcbfa02ec3f34ffc8ce48a3de9a"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elasticb_h2_execution/analysis.log",
+        "SHA256": "5379180306ac03e21d6bd8ec7187c397ed89aa68ef87da179d22cf7ef2f142cf"
+      },
+      "tail": "  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93b.py\", line 72\n    dump(out/'inputs.json',dict(task_id=TASK,candidate_reference=ref(cp),STEP=ref(step),mesh_summary=ref(ms),mesh_field=ref(mf),conditional_traction_source=ref(rs),conditional_traction_ports=ref(portfile),dependencies=[ref(ROOT/'scripts'/n) for n in ['primary_shoulder_elastic73b.py','primary_keeper_finite72.py']],E_ASSUMED_MPa=69000,nu_ASSUMED=.3,physical_fixed_DOF=0,criteria=dict(force_N=1e-8,energy_absolute_Nmm=1e-10,mesh=.01,time=.001),contact_law='Historical rigid LP tractions prescribed, bore/cone nonnegative pressure minimax allocations NOT actual elastic contact or preload')))\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ^\nSyntaxError: unmatched ')'\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elasticc_h2_execution/execution.json",
+        "SHA256": "4228ee1010ff2b763172d7e76783aca6e98e03387697bfe4ae98a75d57a84bee"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_elasticc_h2_execution/analysis.log",
+        "SHA256": "a2d09b80abb54f74a36b805549f9d3dfc7603a897958eea7999a88648392876f"
+      },
+      "tail": "Traceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py\", line 88, in <module>\n    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py\", line 70, in main\n    obj=np.array(case['object_force_local_N']);loads['object_guard']=sum((edge('guard'+str(y),28.,-104.,(y,y+2),obj/2) for y in [-7.7,5.7]),np.zeros_like(p));loads['PET_corner']=edge('PET_corner',49.,-84.,(-6.5,6.5),np.array(case['PET_on_Front_force_local_N']))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_elastic93c.py\", line 42, in edge\n    assert abs(length-(yrange[1]-yrange[0]))<1e-6,(name,length);f/=length;inventory.append(dict(name=name,kind='actual_edge_line_uniform',length_mm=length,target_force_N=target.tolist(),six_wrench_N_Nmm=wrench(f).tolist()));return f\nAssertionError: ('PET_corner', np.float64(1.5999999999999996))\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_inspect_execution/execution.json",
+        "SHA256": "4f9e25c19508588a4a58bbef625833a920dd1ec62f71d1f53e7d933765869ec9"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_inspect_execution/analysis.log",
+        "SHA256": "532524fe7a7757043fb0bcae5dd9a96e9d6f915778da3c7450413a0d3f890a0b"
+      },
+      "tail": "Traceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/inspect_terminal93.py\", line 11, in <module>\n    for f in faces(read(REPO/d['part_references'][name]['path'])):\nTypeError: faces() missing 2 required positional arguments: 'axis' and 'value'\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pair_h2_execution/execution.json",
+        "SHA256": "0da82abed27363f6831179efa5d6f40341ff3522bb32128e11397af715c45ad2"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pair_h2_execution/analysis.log",
+        "SHA256": "3b29d8fc588c7bfdf81525b3b227e2664dcd124ebc67d7549652cc6c422e6fd2"
+      },
+      "tail": "{\"phase\": \"mesh\", \"nodes\": [1350, 530], \"tetra\": [3724, 1451]}\nTransforming over 1000 vertices to C_CONTIGUOUS.\nTransforming over 1000 elements to C_CONTIGUOUS.\nTransforming over 1000 elements to C_CONTIGUOUS.\nTraceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93.py\", line 103, in <module>\n    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93.py\", line 86, in main\n    oldcase=json.loads((ROOT/'validation/integrated/primaryP1_terminalload92_40n64/summary.json').read_text())['cases'][0];oldt=oldcase['bolt_axial_tension_N'][0 if y<0 else 1];bf=fd['bolt_head_'+str(y)]/oldt;pp=ps[1];tt=tris[1];radius=np.sqrt((pp[:,1]-y)**2+(pp[:,2]+88)**2);ids=tt[np.all(abs(pp[tt,0]-54)<1e-7,axis=1)&np.all(radius[tt]<=2.7+1e-7,axis=1)];assert len(ids)>0,('nut seat',y);pts=pp[ids].mean(1);area=np.linalg.norm(np.cross(pp[ids[:,1]]-pp[ids[:,0]],pp[ids[:,2]]-pp[ids[:,0]]),axis=1)/2;cols=np.zeros((6,len(ids)));cols[0]=-area;cols[4]=-(pts[:,2]+88)*area;cols[5]=(pts[:,1]-y)*area;sel=[0,4,5];eq=np.c_[cols[sel],np.zeros(3)];ub=np.c_[np.eye(len(ids)),-np.ones(len(ids))];fit=linprog(np.r_[np.zeros(len(ids)),1.],A_ub=ub,b_ub=np.zeros(len(ids)),A_eq=eq,b_eq=[-1,0,0],bounds=(0,None),method='highs');assert fit.success;bn=np.zeros_like(pp)\nAssertionError\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairaudit_h1_execution/execution.json",
+        "SHA256": "d3f07569bd457ccda865c591db649c0a9124ce11a71bc52652e2bf5b12b65261"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairaudit_h1_execution/analysis.log",
+        "SHA256": "ac6b78e0495c98cac745f7a2d1d033af03ac83e87ec82abde3fa664528287f34"
+      },
+      "tail": "Traceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_terminal_pair93.py\", line 73, in <module>\n    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_terminal_pair93.py\", line 64, in main\n    k=200000*np.pi*2.386**2/4/6.8;boltenergy=float(np.sum(f['bolt_tension_N']**2/(2*k)));work=float(np.sum(F*uu)/2);energyerror=abs(energy+boltenergy-work);forceerror=float(abs(internal-physical).max());savedforceerror=float(abs(physical-f['total_force_N']).max());gaperror=float(abs(np.array(gaps)-f['contact_gap_mm']).max());werr=float(abs(wrenches).max());finiteerr=float(abs(finitewrenches).max());externalerror=float(abs(F-f['external_force_N']).max());gaps=np.array(gaps)\nTypeError: bad operand type for abs(): 'list'\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairauditb_h1_execution/execution.json",
+        "SHA256": "60b7711b661744bb4a152bfee9f554124f7d3b71bddc4440785c53264ff71ec8"
+      },
+      "exit_code": 2,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairauditb_h1_execution/analysis.log",
+        "SHA256": "fa7a5e6d4df748147b31eac9f7d360b82aad9a49f82b18082f9aabcae54411be"
+      },
+      "tail": "{\"linear_checks\": [{\"independent_element_force\": true, \"independent_total_load\": true, \"independent_external_load\": true, \"independent_stress\": true, \"independent_elastic_bolt_energy\": true, \"all12_reference_wrenches\": true, \"all_original_linearized_gaps\": true, \"nonnegative\": true, \"complementarity\": true, \"all_overlay_and_tab_vertices_present\": false, \"overlay_exact_8mm2\": true, \"feature_pullback\": true, \"independent_gap_values\": true, \"positive_deformed_tetrahedra\": true, \"negative_control_omit_PET_force\": true, \"negative_control_omit_bolts\": true}], \"feedback\": [{\"object_active_gap_m\": 3.1312307397234762e-06, \"cable_length_change_m\": -1.1598041332112872e-06, \"PET_corner_shift_local_XZ_m\": [7.428219342647234e-07, 4.51255805822892e-07], \"guard_mean_local_displacement_mm\": [-0.0035139036738615296, -6.679758138128504e-06, 0.00566256371436462], \"PET_contact_mean_local_displacement_mm\": [0.0007428219342647234, -6.243262819107993e-07, 0.000451255805822892], \"original_object_and_cable_1e9m\": false, \"original_corner_1e12m\": false, \"rod_and_load_updated\": false}], \"finite_moments\": [0.0011904657084039285]}\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairauditb_ports_execution/execution.json",
+        "SHA256": "343cc107ec13fc73f72a4e1a22d95468ccbb91b909630761174312bfefbb494a"
+      },
+      "exit_code": 2,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairauditb_ports_execution/analysis.log",
+        "SHA256": "56332362bf35b3dc49227c905f3aed90e69222b16cfb7936d4736455407413a5"
+      },
+      "tail": "{\"linear_checks\": [{\"independent_element_force\": true, \"independent_total_load\": true, \"independent_external_load\": true, \"independent_stress\": true, \"independent_elastic_bolt_energy\": true, \"all12_reference_wrenches\": true, \"all_original_linearized_gaps\": true, \"nonnegative\": true, \"complementarity\": true, \"all_overlay_and_tab_vertices_present\": false, \"overlay_exact_8mm2\": true, \"feature_pullback\": true, \"independent_gap_values\": true, \"positive_deformed_tetrahedra\": true, \"negative_control_omit_PET_force\": true, \"negative_control_omit_bolts\": true}], \"feedback\": [{\"object_active_gap_m\": 3.1322760005770533e-06, \"cable_length_change_m\": -1.1609628795355517e-06, \"PET_corner_shift_local_XZ_m\": [7.437692450225921e-07, 4.512642101163016e-07], \"guard_mean_local_displacement_mm\": [-0.0035150788655884486, -8.665782750851826e-06, 0.0056644552504130025], \"PET_contact_mean_local_displacement_mm\": [0.0007437692450225921, -1.0010799926187854e-06, 0.0004512642101163016], \"original_object_and_cable_1e9m\": false, \"original_corner_1e12m\": false, \"rod_and_load_updated\": false}], \"finite_moments\": [0.0011902954023661988]}\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairb_h05_execution/execution.json",
+        "SHA256": "f3b84d7d171e04e8a6c255584d18abed59caa48aac55ffab77f31b058729a955"
+      },
+      "exit_code": 1,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_pairb_h05_execution/analysis.log",
+        "SHA256": "9e482606ec0e75ee82f4d64178bbe108a80667a1e140e4b907ce3170e0534bef"
+      },
+      "tail": "{\"phase\": \"mesh\", \"nodes\": [18706, 9675], \"tetra\": [75018, 41866]}\nTransforming over 1000 vertices to C_CONTIGUOUS.\nTransforming over 1000 elements to C_CONTIGUOUS.\nTransforming over 1000 vertices to C_CONTIGUOUS.\nTransforming over 1000 elements to C_CONTIGUOUS.\n{\"phase\": \"compliance\", \"contact_rows\": 906, \"DOF\": 85143, \"bolt_reference_k_N_mm\": 131507.90007732413}\nTraceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93b.py\", line 147, in <module>\n    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_terminal_pair93b.py\", line 126, in main\n    relocation=ROOT/'validation/integrated/primary93_raw_relocation/summary.json';rr=json.loads(relocation.read_text());assert rr['original_path']==str(operator.relative_to(REPO));operator=REPO/rr['preserved_path'];assert sha(operator)==rr['SHA256']\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py\", line 9, in sha\n    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()\n  File \"/usr/lib/python3.10/pathlib.py\", line 1127, in read_bytes\n    return f.read()\nMemoryError\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_release_execution/execution.json",
+        "SHA256": "42d583e925a1bbf82a4e7b11bf78cd3d84ddf491c64e5e70d08fa7b4cb6aed0a"
+      },
+      "exit_code": 2,
+      "timeout": false,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary93_release_execution/analysis.log",
+        "SHA256": "330f65ddca57ce3413b17c984e527695700e94b7ccb4306a816a4a63d771becf"
+      },
+      "tail": "{\"status\": \"INTEGRATED_NOT_QUALIFIED\", \"error_count\": 24}\n",
+      "preserved": true
+    }
+  ],
+  "old_failures_immutable": true,
+  "corrective_changes": [
+    "Inspect helper imported wrong faces signature; corrected only in a new b source/tag.",
+    "Two unmatched-parenthesis source versions and their logs preserved; new c source used.",
+    "Initial13mm PET line assumption failed actual edge coverage. 13mm subpatch contrast preserved; final physical overlap derives tapered width at actual saved material station, not an acceptance tolerance relaxation.",
+    "Coarse inscribed circular nut trace could not support required centric unit load. New actual shared hex footprint is BRep-derived and exactly clipped on the finite Back surface. Original failed trial preserved.",
+    "Fine cached raw operator whole-file hashing exceeded unchanged4GiB address limit. New c source streams hashes/zip extraction and uses a private copy-on-write array. Exact meshes/contact features/rigid pullbacks plus3random quotient equations guard reuse.65.899s completion, no resource increase.",
+    "Independent audit initially used abs(list); failed source and log preserved, new b source only.",
+    "Strict1mm overlay-set audit finds extra1 even though missing0 and all gap/force/energy checks pass. Original predicate remains false; no retagged PASS. Fine/coarse strict set audits pass.",
+    "Finite-deformed moment and original rigid-rod port compatibility FAILs remain separate from local linear identities.",
+    "Official unchanged golden release audit NOT_QUALIFIED; no PASS transferred."
+  ],
+  "timeouts": 0,
+  "automatic_retries": false
+}

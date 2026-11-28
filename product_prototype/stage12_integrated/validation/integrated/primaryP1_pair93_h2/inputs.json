@@ -1,0 +1,58 @@
+{
+  "task_id": "goal_primary_gusset92a_compliant_terminal_contact_and_joint93",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "Front_STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/F0_TERMINAL_FRONT.step",
+    "SHA256": "5a2b775a260497b7073da78531e1e289c97938f4532bc2c09b781f75abaf6ddf"
+  },
+  "Back_STEP": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_slideclear91d/F0_TERMINAL_BACK.step",
+    "SHA256": "d12194fff3ac20bd9ff58199b533a2e49e362fb4a350049bf44a7fb3d3aac41b"
+  },
+  "Front_physical_port_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/summary.json",
+    "SHA256": "9667fc8ea39343122629868cef71c6e1d1b2ccfd8d84ebc9f3ad276d07da334a"
+  },
+  "Front_load_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_elastic93d_h2/loads.npz",
+    "SHA256": "5cd1f39cfe921ed5644b02750c9176d7baa9d86907c792d251d302a08f5cc45f"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_keeper_finite72.py",
+      "SHA256": "1da3b31ed038600fc075760c1243eb59a11ab373a53d82cf6593f7deac03c1df"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_shoulder_elastic73b.py",
+      "SHA256": "5d602e42103334d81a0dc54445a4ce60b6b8ff9337c647808f4af0cf92071704"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_terminal_elastic93d.py",
+      "SHA256": "dffd82e36f1e4676fadad82e45e7933f45150c13e311417231a8f6227aa09a02"
+    }
+  ],
+  "h_mm": 2.0,
+  "E_ASSUMED_MPa": 69000,
+  "nu_ASSUMED": 0.3,
+  "physical_fixed_DOF": 0,
+  "connector": {
+    "model": "Unilateral linear tensile axial connector through fixed nonnegative actual conical head and finite Back seat pressure port shapes",
+    "E_ASSUMED_MPa": 200000,
+    "core_diameter_ASSUMED_mm": 2.386,
+    "effective_length_ASSUMED_mm": 6.8,
+    "installed_preload_N": 0,
+    "calibrated_installed_clamp_N": null
+  },
+  "criteria": {
+    "force_N": 1e-08,
+    "gap_mm": -1e-09,
+    "complementarity_Nmm": 1e-08,
+    "energy_Nmm": 1e-10,
+    "mesh": 0.01,
+    "time": 0.001
+  },
+  "reference": "Rigid actual Rail capture cut, typical material, local40 external loads; NOT full rod/contact/joint/wholeproduct equilibrium"
+}

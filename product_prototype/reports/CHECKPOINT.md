@@ -1,3 +1,76 @@
+# Actual P1 material-owned finite edge/rod feedback — cycle95, 2026-11-29 KST
+
+Actual starting HEAD `c1915a9a80d32ac386a7e27dc595a84dc4d5b54e`. Selected `goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95`.
+ONE primary **primaryP1_gusset92a**,102parts:84product/18fixture, separatefromfailedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→externalplate.
+Provenstandarddrive/fasteners/discstacks/cartridge/distalPETsliding/3Finger/jamming retained.
+Actual changed design CAD: **none**; all102STEPs preserved. This cycle is actual product
+validation, NOT a new-solid design claim. Actual new loaded cable STEP/STL:
+`product_prototype/stage12_integrated/validation/integrated/primaryP1_drive95/WIRE_40.0.step`; valid single, volume24.3564094745mm3.
+Nominal102validsingle assembly/270exactpair comparisons clear; fresh cable/rotor
+27exactcomparisons clear. Front/Back loaded FEM deformation is NOT represented by rigid BReps.
+Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json`, SHA256 `15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a`.
+
+Implemented **18 actual finite edge normal/signed tangent trace modes** in existing
+wholeFrontBack/10Railcapturefaces/full8mm2splitoverlay/bore/conicalhead/hexnut loadpath.
+Material-owned PET halfwidth now 7.19958083538mm; total actualedge
+2.99916167076mm. Guard actual transformed normal is separated from gravity/tangent.
+Prescribeduniformgravity first FAILED two local Coulomb cones (minimum
+-0.00463288113248N). Signedtangent reactions solved with conditional
+rigidcounterface/zeroinitialoffset all-stick compatibility give minimum localcone
+margin 0.0128732594137N at assumedmu.4. This is NOT loadinghistory,
+implementedslipreturn, sourcefriction rating or certified physicalno-slip.
+PET contact releases4of6endpoints; twoinnerpoints carry about.31133355N each,
+outergap 49.4817139nm. Nonnegative normal reactions/projected P1endpoint/interiorgaps
+and reciprocalload/displacement contact coupling checked. Sharpzero-widthline loads
+remain singular: NO convergedcontinuouspressure/stress/strength certification.
+
+Existing nonlinearrod now receives actualfiniteedge/axle displacements and returns
+freshall6rotatingforcecomponents/materialstation; footprint and pressure modes rebuilt
+at EVERY Terminal iteration. 3rounds converge to 6.66117636446e-15m;
+N=1.42986239014N,T=2.34322472383N. Independent signedfieldpullback,
+freshrodforce 2.70681974976e-15N, primitiveJacobianerror
+1.09413250758e-11m, materialstation/cable/corner checks pass locally.
+Independent actualwholeFrontBack originalelementforce 8.32759571343e-13N;
+localelastic+boltworkerror 6.71771666072e-16Nmm.
+Conditionalbolt loads [3.4211163950519223, 3.4203495074289676]N. Freshrodenergy 0.0263071756164J
+recomputed, NOT inheritedseedenergy and NOT globalenergy closure.
+
+**Physical blockers remain.** Finite-deformedwrench 0.00119251837953Nmm FAIL.
+PlanarpressureweightedPET position does not certify actual3D acrosswidth/objectcontact;
+nonzero counterface transverse rolls and moving taperedboundaryshape derivative remain
+unclosed. CapturedRail/headnutjoint directions still nominal smallstrain; no arbitrary
+moment correction. Original Terminalmesh1percent energy/motion/rightbolt FAIL and
+1mmstrictsetextra1 preserved. No new mesh/time/globalenergy/fullstroke or SOFA claim.
+Typical69GPa/.3/boltE/core/length/zero retainedpreload/idealRoot/rigidcapturedRail
+remain assumptions. Materialminima/sourceallowables/retainedclamp/mass/selfgravity/
+RootMotorhost/protectedpeak/duty/changedStage1/finalsame-revision3Finger remain required.
+Fresh40 conditionaldrumtorque 0.0263612781431Nm,
+current 0.337185494565A. Archived160..240mV thresholds vs
+.4Aguidance still imply incompatibleRs bounds, not an installedprotectedpeak.
+
+All failures preserved: combinednormal/gravityray contrast; uniformshearconeFAIL;
+first coupled95a reverseaxlesign (independent signedfield error
+1.85994276976e-06m) REJECTED despite rootconvergence/exit0;
+first independentverifier finalconsole boolserialization failure; initialparent
+PYTHONPATH launchfailure before analysischild creation. Corrected95b feedback and
+verifier use freshuniqueoutputs; no historicalresult edited/deleted. See
+`product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/failures.json` and `product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/metadata_scope.json`.
+
+New summary `product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/summary.json`. Newlyqualifiedsystemgates0; all22UNQUALIFIED:
+bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Officialunchangedgoldenaudit INTEGRATED_NOT_QUALIFIED; no transfer of localPASS.
+NoStage3/hardware/purchase/provider/credentials/SDK/C++/manager/security/gate changes.
+14bounded4GiB/420s analysischildren; actualcumulativechildtime 198.902755s;
+timeouts0,STOPevents0. Internal direct Terminal solves are included in parenttime,
+not recursive launches. Allownedchildrenreaped, RUNNINGtasks0; sourcepinsunchanged.
+No gitadd/commit/push/historyrewrite/deletion/subagents. Supervisor alone saves exact
+bytes using runtime/goal_authorized_20261127_7/save_request95.json.
+
+Concrete NEXT `goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96`: Continue ONE primaryP1_gusset92a102part84product18fixture Motor-to-Ground specimen, preserving source-backed standarddrive/cartridge/distalPETsliding/3Finger/jamming and failedAO. Do not repeat averaged/frozen-pressure feedback or blind pointrefinement. Current primaryP1_edgefeedback95b plus actual edge2 field and independent primaryP1_finalfield95/primaryP1_edgefeedbackaudit95 are the new conditional seed: material-owned18endpointnormal/tangent modes are now re-solved with updated PET width and all6rotatingforcecoefficients;3roundfeedback6.66118e-15m. PET onlytwoinnerendpoints active, eachabout.31133355N, outergap49.4817nm; Guardlocalcone margin.01287326N with mu.4/zerooffsetallstickassumption. These sharpzero-width line reactions cannot establishconvergedpressure/stress. Next implement a source-backed finite-radius/finite-land contact on actual splitFront/PETsupport and Guard where physically warranted, using existing standardroundstock/shaft/machining sources and the actual102body clearances; create unique actualproductSTEP/STL/assembly/BOM revision before calling itdesignprogress. Preserve all10Railcapturefaces/full8mm2split/positivebore/conicalhead/hexnut paths andPETsliding; update realnormal/torque/virtualwork pulls and finite contact trace into existingrod/contact model, not an idealcoupon or newgeneral solver. Include transversePET/objectcounterface/finite-frame compatibility: currentfinite-deformedwrench.00119251838NmmFAIL and nonzero transverse rolls/absent tapered-boundaryshape derivative are not removed by planarweightedpointclosure. Do not arbitrarily compensate moments. Re-evaluate actual fullstroke/assembly and original1percentmesh/.1percenttime/globalenergy gates for changedCAD. Before further expensive finercontactwork, advance the existing operatingdrive/protectedpeak tracks using fresh40demand.0263612781Nm/.337185495A:160..240mV thresholds vs.4Aguidance giveincompatiblezero-toleranceRs bounds, so a source-backed real protection architecture is required; no nominalcutoff orhardwarepurchase. Materialminima/sourceallowables/retainedclamp/physicalmass/selfgravity/RootMotorhost/changedStage1/final3Finger/all22 remain required. NoStage3.
+
+---
+
 # Actual P1 nonlinear rod/Terminal feedback — cycle94, 2026-11-29 KST
 
 Starting actual HEAD `b50aad705a042916c8c5639f7d9b323b857ac978`. Selected `goal_primary_gusset92a_work_conjugate_terminal_rod_feedback_and_finite_contact94`.

@@ -1,0 +1,103 @@
+{
+  "status": "ACTUAL_P1_FINITE_EDGE_INDEPENDENT_LOCAL_FORCE_WORK_CONE_PASS_FINITE_WRENCH_FAIL",
+  "task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b_edge2/summary.json",
+    "SHA256": "43d9dafce37db12c18b305b7306fcdf7d14795ffb4fc8a9fa718ee962176cfd7"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finalfield95/verifier.py",
+    "SHA256": "c8fb2e5ad0bff40419e1ecef68e347ee6e70ed5505c2bd6565164bb95a5ac8a5"
+  },
+  "checks": {
+    "independent_original_element_force": true,
+    "independent_original_element_work": true,
+    "independent_edge_force_reconstruction": true,
+    "independent_edge_basis": true,
+    "independent_endpoint_gaps": true,
+    "all_normal_endpoints_and_affine_interiors": true,
+    "guard_tangent_compatibility": true,
+    "all_local_guard_Coulomb_cones": true,
+    "normal_tangent_orthogonal": true,
+    "nonnegative_normals": true,
+    "normal_complementarity": true,
+    "positive_deformed_elements": true,
+    "all_reference_body_wrenches": true,
+    "negative_control_omitted_edge": true,
+    "negative_control_frozen_PET_width": true
+  },
+  "independent_force_N": 8.327595713431956e-13,
+  "independent_energy_error_Nmm": 6.717716660720185e-16,
+  "independent_edge_load_error_N": 0.0,
+  "independent_edge_gap_error_mm": 1.2706849461530112e-16,
+  "independent_elastic_energy_Nmm": 0.0022681449035213946,
+  "conditional_bolt_energy_Nmm": 8.897879187372859e-05,
+  "external_plus_counterface_halfwork_Nmm": 0.002357123695395795,
+  "actual_PET_half_width_mm": 7.199580835381395,
+  "actual_PET_total_edge_length_mm": 2.99916167076279,
+  "boundary_shift_from_frozen94_mm": -0.00018454518767097028,
+  "minimum_guard_Coulomb_margin_N": 0.012873259413662914,
+  "PET_active_endpoints": 2,
+  "PET_contact_nodes": 6,
+  "PET_normal_gap_max_mm": 4.9481713855613384e-05,
+  "minimum_det_ratios": [
+    0.9999184467039561,
+    0.999986966539593
+  ],
+  "reference_wrenches_N_Nmm": [
+    [
+      -5.835609773185979e-15,
+      5.152616383453045e-17,
+      2.0122792321330962e-16,
+      4.440892098500626e-16,
+      9.43689570931383e-15,
+      5.330458296981533e-14
+    ],
+    [
+      3.232640700590051e-15,
+      0.0,
+      0.0,
+      0.0,
+      -4.4003290887351643e-14,
+      1.5350737126459763e-14
+    ]
+  ],
+  "finite_deformed_wrenches_N_Nmm": [
+    [
+      -5.835609773185979e-15,
+      5.152616383453045e-17,
+      2.0122792321330962e-16,
+      -8.925003371851314e-06,
+      0.0008026425132061643,
+      -3.0399935023614488e-05
+    ],
+    [
+      3.232640700590051e-15,
+      0.0,
+      0.0,
+      0.0,
+      0.0011925183795268542,
+      1.6095881070784676e-06
+    ]
+  ],
+  "max_finite_deformed_wrench_N_Nmm": 0.0011925183795268542,
+  "physical_checks": {
+    "finite_deformed_wrench": false,
+    "rod_finite_edge_feedback": false,
+    "finite_rotation_contact": false,
+    "continuous_pressure_mesh1percent": false,
+    "whole102body_equilibrium": false
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 0.07138188788667321,
+  "limitations": [
+    "Independent actual original tetra stresses and forces, force/gap basis and local Coulomb feasibility. Conditional all-stick tangent plane assumes zero initial offset; no loading history, slip law, true no-slip certification or friction coefficient rating.",
+    "Finite material boundary/endpoint trace updated; projected straight P1 trace inequalities are local. PET bending acrosswidth and3Dobject/capturedRail response not coupled.",
+    "Finite-deformedmoments,oldmesh1percent/strict1mmset/time/globalenergy/sourceallowables/retainedclamp/protectedpeak/fullstroke/3Finger/all22 remain blocking. No completeequilibrium accepted."
+  ]
+}

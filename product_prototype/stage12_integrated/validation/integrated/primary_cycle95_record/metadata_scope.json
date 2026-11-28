@@ -1,0 +1,19 @@
+{
+  "status": "CYCLE95_ACTUAL_OUTPUT_SCOPE_AND_LABEL_CORRECTIONS",
+  "root_state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b/coupled_state.npz",
+    "SHA256": "f919e345f8b228e1d42138efd594919908bfce6396f5496e246653b62a7d7e78"
+  },
+  "full_finite_edge_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b_edge2/summary.json",
+    "SHA256": "43d9dafce37db12c18b305b7306fcdf7d14795ffb4fc8a9fa718ee962176cfd7"
+  },
+  "root_contact_gap_scope": "Root coupled_state contact_gap_mm stores original Rail/split/bolt rows only. Full18endpoint/contact gaps and signed tangent reactions live in last_actual_finite_edge_result.field; never treat root array as all finite edges.",
+  "root_displacement_scope": "QP_port_displacements_mm in finite edge feedback is a custom signed Guard/axle/PET transfer vector, not old uniform3port basis work. Independent verifier reconstructs actual signed Guard plane, axle work and pressureweightedPET from actual field.",
+  "counterface_scope": "Guard andPET counterface normal slopes and Guard tangent slope are free transverse planar-roll contrasts with zero transverse resultant moments; planar rod does not certify their full3Dcompatibility.",
+  "gravity_vector_label": "guard_friction_audit gravity_tangent_ray_XZ stores the physical gravity force vector in N, not a unit ray. edge_modes unit_force_XZ stores the actual unit tangent.",
+  "contact_scope": "Normal gap checks cover actual clipped straight P1 edge trace endpoints/interiors. Signed Guard tangent displacement equality is conditional static all-stick zeroinitialoffset. No implemented incremental Coulomb slip/history or exact physicalno-slip certificate.",
+  "energy_scope": "Fresh rod energy independently recomputed. Terminal elastic+bolt work locally closed. Their sum is NOT globalenergy closure; tapered boundary shape derivative and finite3D frame remain absent.",
+  "assembly_scope": "Fresh nominal102body exact BRep audit and new cable/rotor/loadedrail screen are actual, but nominal Front/Back rigid envelopes do not represent local FEM deformation. No loaded102body/continuousCCD release.",
+  "drive_scope": "New cable producer states actual64elements; historical9432element metadata error preserved. Source values are archived typical values and current/duty/protection remain conditional."
+}

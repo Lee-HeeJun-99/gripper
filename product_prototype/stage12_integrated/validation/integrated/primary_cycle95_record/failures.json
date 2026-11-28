@@ -1,0 +1,94 @@
+{
+  "status": "CYCLE95_ALL_PHYSICAL_MODEL_MAPPING_AND_EXECUTION_FAILURES_PRESERVED",
+  "failed_executions": [
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_audit_execution/execution.json",
+        "SHA256": "d7cd1d27d87b8240f792ef910bbd4639e6d80a0a25e58100b530f1f0ea847df2"
+      },
+      "exit_code": 1,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_audit_execution/analysis.log",
+        "SHA256": "3bad4a5c1cbeab05cc0ba2096c1398302a6dc2b5d1d72e4f67cfe9ec894339c1"
+      },
+      "tail": "Traceback (most recent call last):\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_finite_edges95.py\", line 42, in <module>\n    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))\n  File \"/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_finite_edges95.py\", line 41, in main\n    print(json.dumps(dict(checks=checks,force_N=forceerr,work_Nmm=workerr,cone_margin_N=float(cone.min()),PET_active=int(np.sum(edge[groups==1]>1e-9)),finite_wrench=float(np.max(np.abs(finite))))),flush=True);return 0 if all(checks.values()) else 2\n  File \"/usr/lib/python3.10/json/__init__.py\", line 231, in dumps\n    return _default_encoder.encode(obj)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 199, in encode\n    chunks = self.iterencode(o, _one_shot=True)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 257, in iterencode\n    return _iterencode(o, 0)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 179, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type bool is not JSON serializable\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_feedbackreject_execution/execution.json",
+        "SHA256": "e4298f27bcbcd2d14cc6e6955236a045cc70a5b493414291b9de6f5c6c3efdf8"
+      },
+      "exit_code": 2,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_feedbackreject_execution/analysis.log",
+        "SHA256": "30091a1b39cc833c854b4695ac3c402eb4f6f9be90bb2019e91011c548da1ec6"
+      },
+      "tail": "{\"status\": \"ACTUAL_P1_FINITE_EDGE_ROD_FEEDBACK_INDEPENDENT_REJECTED\", \"checks\": {\"actual_signed_guard_shift\": true, \"actual_signed_axle_shift\": false, \"actual_pressure_weighted_PET_shift\": true, \"fresh_rod_force\": true, \"fresh_cable_error\": true, \"fresh_object_gap\": true, \"fresh_corner\": true, \"fresh_material_stationarity\": true, \"fresh_rotating_primitive_Jacobian\": true, \"fresh_external_force_coefficients\": true, \"actual_material_footprint\": true, \"last_actual_Terminal_local_checks\": true, \"last_all_Guard_local_Coulomb_cones\": true}, \"shift_errors_m\": [3.4327450143490854e-16, 1.8599427697648024e-06, 1.4014700095826274e-16], \"force_N\": 3.418574654799813e-15}\n",
+      "preserved": true
+    },
+    {
+      "execution": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_gate_execution/execution.json",
+        "SHA256": "725de9a2d394215778acb5bafda11e4040fda3ee1a902d9398af2f99721d0efb"
+      },
+      "exit_code": 2,
+      "log": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary95_gate_execution/analysis.log",
+        "SHA256": "330f65ddca57ce3413b17c984e527695700e94b7ccb4306a816a4a63d771becf"
+      },
+      "tail": "{\"status\": \"INTEGRATED_NOT_QUALIFIED\", \"error_count\": 24}\n",
+      "preserved": true
+    }
+  ],
+  "initial_launch_failure": {
+    "command": "python3 product_prototype/stage12_integrated/validation/integrated/primary94_ledger_execution/runner.py primary95_edges_execution product_prototype/stage12_integrated/scripts/primary_finite_edges95.py primaryP1_edges95a",
+    "error": "ModuleNotFoundError: No module named 'baseline_registry' before any analysis child/output existed",
+    "correction": "Parent-only PYTHONPATH points to existing scripts; child retains unchanged runner environment and4GiB/420s limit."
+  },
+  "physical_model_failures": [
+    {
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edges95a/summary.json",
+        "SHA256": "0eecc36a55d0ae8656a4d1a801d845b5360fdbbea442e66fce7eb7c4167ea145"
+      },
+      "reason": "Combined Guard normal+gravity ray is not the actual contact normal. Preserved as rejected contrast; no physicalcontact credit."
+    },
+    {
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edges95b/summary.json",
+        "SHA256": "c57c2657f173f8822859735d2b9510bf8fe17398de159504435aeb04c49ab717"
+      },
+      "reason": "Correct actual Guard normal plus prescribed uniform gravity shear exceeds two local Coulomb cones.",
+      "minimum_cone_margin_N": -0.0046328811324833075
+    },
+    {
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedbackreject95/summary.json",
+        "SHA256": "b15262c92a7806053a98d653bc02e2064e8ecb9b9c10b25dcf1db532c62ceb6c"
+      },
+      "reason": "First converged rod feedback maps axle X displacement with reversed sign. Independent signed field pullback rejects it; no engineering equilibrium credit.",
+      "axle_shift_error_m": 1.8599427697648024e-06
+    },
+    {
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgeaudit95/summary.json",
+        "SHA256": "01edd73e37afb9fadfb53618aa01ba402a4c1c5c4c0d952daf88687b812ab9bf"
+      },
+      "reason": "Independent numerical summary written but final console bool serialization failed; source, summary and log retained. New verifier95b converts console boolean types only; physical criteria unchanged."
+    },
+    {
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finalfield95/summary.json",
+        "SHA256": "f1ebf3046311749cda6a02af1ba8680ffa529fe4b52a0009477857ec1fc63493"
+      },
+      "reason": "Finite-deformed moments,3D compatibility and original wholemesh/time/globalenergy still fail/unqualified.",
+      "finite_wrench_N_Nmm": 0.0011925183795268542
+    }
+  ],
+  "original_terminal_mesh_and_strictset": "Original Terminal energy/motion/rightbolt1percent FAIL and1mm strict overlayextra1 remain unchanged; no new mesh/time claim.",
+  "source_and_capacity": "Retainedclamp/materialminima/physicalmass/selfgravity/RootMotorhost/fullstroke/protectedpeak/duty/final3Finger/all22 remain unqualified.",
+  "timeouts": 0,
+  "STOP_events": 0,
+  "old_evidence_immutable": true
+}

@@ -1,0 +1,273 @@
+{
+  "status": "ACTUAL_P1_MATERIAL_OWNED_FINITE_EDGE_CONTACT_CONDITIONAL_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/producer.py",
+    "SHA256": "4e267e17de586d3a524c7eb18e31654bb5439ed7d629d9998385eded4fb7d3e4"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/inputs.json",
+    "SHA256": "f28379dc1540f25f030b323936f383d3bc93100b1470de17a74eb9b00e851ccb"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/field.npz",
+    "SHA256": "6a149abaaf476cbbaa514590800a8679cae069d02b0f6053c8053613f1d65873"
+  },
+  "condensation": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/finite_edge_condensation.npz",
+    "SHA256": "b19dde7303b3d19dc0b26c00644967b79e8fcb7686c8fc1cf45f45f6e823b536"
+  },
+  "trace_modes": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/edge_modes.json",
+    "SHA256": "d464f6795de805ce4ca47f170e09577411c42f63a5c9d7c5393760d80237809b"
+  },
+  "qp": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/qp.json",
+    "SHA256": "db7448c4a54d5a15a4d5275f6801d441adb21fb631aadf543c7f942d2a33a26b"
+  },
+  "checks": {
+    "all102_CAD_hashes": true,
+    "original_element_matrix_force": true,
+    "all12_rigid_force_and_moment": true,
+    "finite_edge_trace_nonpenetration": true,
+    "finite_edge_trace_complementarity": true,
+    "all_nominal_Tab_and_split_overlay_gaps": true,
+    "nonnegative_contact_reactions": true,
+    "tangent_rigid_counterface_compatibility": true,
+    "all_contact_complementarity": true,
+    "elastic_and_bolt_work": true,
+    "reciprocity": true,
+    "material_footprint_reintegrated": true
+  },
+  "force_residual_N": 1.7483792191796965e-12,
+  "rigid_and_resultant_error_N_Nmm": 8.43769498715119e-15,
+  "elastic_energy_Nmm": 0.0022688532563800894,
+  "bolt_energy_Nmm": 8.899958125020408e-05,
+  "external_plus_counterface_halfwork_Nmm": 0.002357852837641142,
+  "energy_error_Nmm": 1.0848526937889957e-14,
+  "reference_wrenches_N_Nmm": [
+    [
+      -6.439293542825908e-15,
+      3.5402355465210285e-19,
+      -3.400058012914542e-16,
+      -1.3433698597964394e-14,
+      1.2212453270876722e-15,
+      3.813616089587413e-14
+    ],
+    [
+      4.305574307514602e-15,
+      0.0,
+      0.0,
+      0.0,
+      -3.2602607399112145e-14,
+      1.3477321656145579e-14
+    ]
+  ],
+  "finite_deformed_wrenches_N_Nmm": [
+    [
+      -6.439293542825908e-15,
+      3.5402355465210285e-19,
+      -3.400058012914542e-16,
+      -8.926187126112595e-06,
+      0.0008025477029497408,
+      -3.0407634974638498e-05
+    ],
+    [
+      4.305574307514602e-15,
+      0.0,
+      0.0,
+      0.0,
+      0.0011929156263974954,
+      1.6101528456192071e-06
+    ]
+  ],
+  "max_finite_deformed_wrench_N_Nmm": 0.0011929156263974954,
+  "finite_deformed_wrench_pass": false,
+  "bolt_N": [
+    3.4215171258745682,
+    3.4207479640128544
+  ],
+  "actual_PET_half_width_mm": 7.1995860232868845,
+  "edge_contact_traces": [
+    {
+      "name": "guard",
+      "endpoint_count": 6,
+      "active_endpoint_count": 6,
+      "counterface_normal_translation_mm": 0.003100345269596946,
+      "counterface_normal_slope": -1.616908133327936e-07,
+      "minimum_gap_mm": -8.500145032286355e-17,
+      "maximum_gap_mm": 6.461844948013606e-17,
+      "complementarity_Nmm": 2.7018459258377845e-17,
+      "reaction_N": [
+        0.23850475566070176,
+        0.38580740385307266,
+        0.09094855806627998,
+        0.0916486056358124,
+        0.37988003293082656,
+        0.24314412111949577
+      ],
+      "normal_gap_mm": [
+        5.551115123125783e-17,
+        5.074066167232161e-17,
+        6.461844948013606e-17,
+        -8.500145032286355e-17,
+        -7.112366251504909e-17,
+        -7.37257477290143e-17
+      ],
+      "displacement_XZ_mm": [
+        [
+          -0.0034768560806098464,
+          0.005606275128691461
+        ],
+        [
+          -0.003477206803676997,
+          0.005606291852548537
+        ],
+        [
+          -0.003477557526744207,
+          0.0056063085764056705
+        ],
+        [
+          -0.003481555769710138,
+          0.005606499228376474
+        ],
+        [
+          -0.003481906492777335,
+          0.0056065159522336
+        ],
+        [
+          -0.0034822572158445062,
+          0.005606532676090691
+        ]
+      ]
+    },
+    {
+      "name": "PET",
+      "endpoint_count": 6,
+      "active_endpoint_count": 2,
+      "counterface_normal_translation_mm": -0.000835016513663525,
+      "counterface_normal_slope": -3.327003683143054e-07,
+      "minimum_gap_mm": -8.023096076392733e-17,
+      "maximum_gap_mm": 4.949028711112417e-05,
+      "complementarity_Nmm": 2.4982329279711696e-17,
+      "reaction_N": [
+        -4.497735103291207e-17,
+        -2.2462344724456447e-17,
+        0.31138015850539347,
+        0.31138015850539336,
+        -2.310768170211419e-17,
+        -4.6312544091997234e-17
+      ],
+      "normal_gap_mm": [
+        4.758430819581201e-05,
+        1.705021962631031e-05,
+        -8.023096076392733e-17,
+        5.334274688628682e-17,
+        1.8039280524015117e-05,
+        4.949028711112417e-05
+      ],
+      "displacement_XZ_mm": [
+        [
+          0.0006914913172659126,
+          0.00044458847891111453
+        ],
+        [
+          0.000722697085291863,
+          0.0004471825330137671
+        ],
+        [
+          0.0007400661580553154,
+          0.0004493446259685746
+        ],
+        [
+          0.0007445985590771227,
+          0.0004471879595635689
+        ],
+        [
+          0.0007267036979262551,
+          0.0004452132592099042
+        ],
+        [
+          0.0006949881223541223,
+          0.00044276883489535274
+        ]
+      ]
+    },
+    {
+      "name": "guard_tangent",
+      "endpoint_count": 6,
+      "active_endpoint_count": 6,
+      "counterface_normal_translation_mm": -0.005824683544558952,
+      "counterface_normal_slope": -3.116768168178298e-07,
+      "minimum_gap_mm": -9.367506770274758e-17,
+      "maximum_gap_mm": 1.1362438767648086e-16,
+      "complementarity_Nmm": 7.815114349327767e-18,
+      "reaction_N": [
+        0.05227699710040849,
+        0.08858770882248629,
+        0.02348770547948988,
+        0.015737008454204744,
+        0.09010213394301529,
+        0.05669677953373067
+      ],
+      "normal_gap_mm": [
+        -9.367506770274758e-17,
+        -4.163336342344337e-17,
+        -6.852157730108388e-17,
+        9.974659986866641e-17,
+        8.673617379884035e-17,
+        1.1362438767648086e-16
+      ],
+      "displacement_XZ_mm": [
+        [
+          -0.0034768560806098464,
+          0.005606275128691461
+        ],
+        [
+          -0.003477206803676997,
+          0.005606291852548537
+        ],
+        [
+          -0.003477557526744207,
+          0.0056063085764056705
+        ],
+        [
+          -0.003481555769710138,
+          0.005606499228376474
+        ],
+        [
+          -0.003481906492777335,
+          0.0056065159522336
+        ],
+        [
+          -0.0034822572158445062,
+          0.005606532676090691
+        ]
+      ]
+    }
+  ],
+  "guard_friction_audit": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge2/guard_friction_audit.json",
+    "SHA256": "f896c681071fcdf15077b6eb08ace09e843df58efd688104d3a8a4c32a7a2201"
+  },
+  "minimum_guard_Coulomb_margin_N": 0.012891717747022111,
+  "guard_normal_separate_from_gravity": true,
+  "edge_mode_count": 18,
+  "original_contact_row_count": 298,
+  "physical_fixed_DOF": 0,
+  "actual_CAD_changed": [],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "elapsed_s": 2.704513292061165,
+  "limitations": [
+    "Actual entire Front/Back/10Railfaces/8mm2splitoverlay/bore/conicalhead/hexnut paths retained. New exact material-owned PET endpoints and guard endpoints carry solved nonnegative reactions, replacing uniform prescribed edge pressure.",
+    "Actual transformed Guard normal and signed tangent reactions solved separately with rigid counterface tangential compatibility; PET normal fixed to fresh rod contact branch. Conditional all-stick reference at zero initial tangential offset; each local Coulomb cone independently checked, no incremental slip/history or certified no-slip claim. Fixed normal force rays and planar rigid counterfaces with zero transverse resultant moment are conditional branch reductions. Full tangential Coulomb contact, flexible counterbody, finite rotation, rod re-feedback and capturedRail deformation not solved. Nodal line contact is singular; this does not certify converged continuous pressure or stress.",
+    "Typical69GPa/.3, assumed bolt core/E/length, zero retained preload, rigid capturedRail and idealRoot retained; full102body/mass/sourcecapacity/fullstroke/mesh1percent/time.1percent/globalenergy/3Finger/all22 remain unqualified.",
+    "Nominal contact inequalities at all P1 edge endpoints bound projected gap over these straight interpolated traces only. They are not curved PET surface CCD or finite-deformation contact certification."
+  ]
+}

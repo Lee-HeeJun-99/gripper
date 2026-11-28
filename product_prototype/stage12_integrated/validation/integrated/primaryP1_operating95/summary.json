@@ -1,0 +1,61 @@
+{
+  "status": "ACTUAL_P1_COUPLED40_DRIVE_LOAD_SCREEN_PROTECTED_PEAK_AND_DUTY_UNQUALIFIED",
+  "task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_operating95/producer.py",
+    "SHA256": "f3d3cd88802cf994d72b18dafd3079dad546871d5d3a82d4c37f4b41e28ade9a"
+  },
+  "actual_coupled_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b/summary.json",
+    "SHA256": "a681c822a518f04cc969eb1314fb173e58c2bf6fc38efb36522fca4c8347f56b"
+  },
+  "archived_manufacturer_source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "unchanged_source_interpolation_model": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_driveprotection90.py",
+    "SHA256": "351f99001123673d0ec051c8b8f8da49873e5893f225ae7b3faf6e2a7cdbbd17"
+  },
+  "command_deg": 40,
+  "conditional_tendon_N": 2.3432247238333384,
+  "conditional_object_normal_N": 1.429862390144523,
+  "drum_effective_radius_m": 0.01125,
+  "conditional_drum_torque_Nm": 0.026361278143125055,
+  "source_typical_stall_Nm": 0.16671305,
+  "source_typical_no_load_rpm": 310,
+  "source_typical_no_load_A": 0.1,
+  "source_typical_stall_A": 1.6,
+  "conditional_linear_current_A": 0.33718549456498803,
+  "conditional_linear_available_rpm": 260.98166445656915,
+  "actual_route_stroke_mm": 14.981374783950471,
+  "assumed_one_second_mean_rpm": 12.716585872949297,
+  "conditional_static_power_torque_speed_W": 0.7204520443350794,
+  "source_trip_voltage_range_V": [
+    0.16,
+    0.24
+  ],
+  "general_current_guidance_A": 0.4,
+  "resistor_max_to_avoid_earlytrip_ohm": 0.47451626057170776,
+  "resistor_min_to_trip_below_general_guidance_ohm": 0.6,
+  "any_resistor_feasible_even_zero_tolerance": false,
+  "installed_limiter": false,
+  "installed_protected_peak_Nm": null,
+  "thermal_continuous_duty": null,
+  "fullstroke_peak_load_N": null,
+  "physical_self_gravity": null,
+  "source_guaranteed_running_curve": null,
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "newly_qualified_system_gate_ids": [],
+  "limitations": [
+    "Same actualP1 current coupled40 reference only;100g/3gravityshare and mu.4/typicalrodmaterials remain assumptions.100g weight is not tendon tension.",
+    "Archived manufacturer source values preserved; interpolation and1second stroke are conditional calculations, not guaranteed running torque/current/duty, calibrated motor constant or hardware result.",
+    "Comparator160..240mV and general0.4A guidance produce incompatible resistor bounds for this fresh load; no nominal resistor or PWM setting qualifies a physical cap. Inductance/blanking/dynamicovershoot not bounded.",
+    "No motor/driver selection,purchase,hardware action. Actual duty/protectedpeak/sourceallowables/RootMotorhost/mass/globalenergy/fullstroke/22system gates remain."
+  ]
+}

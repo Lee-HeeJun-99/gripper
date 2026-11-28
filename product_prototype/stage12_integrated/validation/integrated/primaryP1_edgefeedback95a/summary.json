@@ -1,0 +1,87 @@
+{
+  "status": "ACTUAL_P1_MATERIAL_OWNED_EDGE_ROD_FEEDBACK_CONDITIONAL_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/producer.py",
+    "SHA256": "38f67b2a20207b69befae7bd3249354783173804c210d75d7d5a13c50b677efb"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/inputs.json",
+    "SHA256": "9f57b909ad7fe1a568c4f2f252e9575c8865d121c40cae2d6ea998f51fa7b198"
+  },
+  "iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/iterations.json",
+    "SHA256": "99e22d6f94ed8398b9caad2554d8603cc89fbfe6a5186213e694dab74fd472b7"
+  },
+  "finite_edge_iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/finite_edge_iterations.json",
+    "SHA256": "38a1043fd76da5e0bf8bf1f6b6b8feda681e19c467e86e834868a3031e8db3a8"
+  },
+  "last_actual_finite_edge_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a_edge3/summary.json",
+    "SHA256": "13e34f2ec16bd7e0b13e2fb52ce44b3e3226e43e85152eec01f12a05e0e8c5e4"
+  },
+  "state": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/coupled_state.npz",
+    "SHA256": "b3f055ed794373ddc3b76818c990aefc21405fd9650823b844e55677e5e6cd5b"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95a/cases.json",
+    "SHA256": "d7eb28880a29573ea165cc79d1b34913682a0d05e36565aec651a0e418675a4a"
+  },
+  "checks": {
+    "rod_solver": true,
+    "rod_force": true,
+    "updated_object_gap": true,
+    "updated_cable": true,
+    "updated_corner": true,
+    "feedback": true,
+    "rotating_primitive_jacobian": true,
+    "QP_rigid_force": true,
+    "QP_gap": true,
+    "QP_nonnegative": true,
+    "QP_complementarity": true,
+    "nonnegative_rod": true,
+    "material_contact_stationarity": true,
+    "contact_domains": true,
+    "original_dense_gaps": true,
+    "tip_inactive_gap": true
+  },
+  "conditional_feedback_checks_pass": true,
+  "force_N": 3.418574654799813e-15,
+  "normal_N": 1.429933477268956,
+  "tendon_N": 2.3431577630858587,
+  "updated_object_gap_m": -3.8163916471489756e-17,
+  "updated_cable_error_m": -4.163336342344337e-17,
+  "updated_corner_error_m": 4.465631813307556e-17,
+  "feedback_error_m": 3.4327450143490854e-16,
+  "primitive_jacobian_error_m": 1.1698004191837072e-11,
+  "original_dense_gap_m": -5.373780897478111e-17,
+  "worst_dense_witness": [
+    "interface",
+    0.08008369265468676
+  ],
+  "tip_inactive_gap_m": 8.885267407791365e-08,
+  "finite_shifted_external_port_moment_Nmm": -0.005767100032759344,
+  "finite_shifted_external_moment_below1e8": false,
+  "conditional_reference_bolt_N": [
+    3.421517125902573,
+    3.4207479640339677
+  ],
+  "physical_fixed_DOF": 0,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "actual_CAD_changed": [],
+  "elapsed_s": 58.27530457591638,
+  "limitations": [
+    "Same actual102partP1 verified. Material-owned endpoint contact with conditional rigid counterfaces/zero-offset all-stick Guard tangent law; nominal planar smallstrain contact, typicalmaterial,zero preload/assumedbolt law and idealRoot/rigidcapturedRail. Not full finite contact, capacity or102body equilibrium.",
+    "All physical external portforces and rotation pullbacks updated every feedback step; finite shifted moment separately reported, never cancelled by correction force. Finite edge contact and force rays updated, but capturedRail/head/nut reactions remain nominal material traces.",
+    "PET material footprint rebuilt every iteration; actual flexible capturedRail surface, finite rotation and full3D counterface compatibility remain unclosed; original dense inequalities alone are not a deformed-surface audit. Strict1mmoverlay extra1 and originalmesh1percentFAIL retained.",
+    "Conditional100g3way/mu.4; no physicalmass/selfgravity,retainedclamp/sourceallowables/protectedpeak/duty/fullstroke/time/globalenergy/final3Finger/all22 qualification."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "status": "ACTUAL_P1_FINITE_EDGE_ROD_FEEDBACK_INDEPENDENT_LOCAL_PASS_NOT_RELEASE",
+  "task_id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+    "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b/summary.json",
+    "SHA256": "a681c822a518f04cc969eb1314fb173e58c2bf6fc38efb36522fca4c8347f56b"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedbackaudit95/verifier.py",
+    "SHA256": "a03c8fabe5595b58b84d4ea25f955a608f10f3985921870a88a5f6517f6c4476"
+  },
+  "last_actual_finite_edge_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_edgefeedback95b_edge2/summary.json",
+    "SHA256": "43d9dafce37db12c18b305b7306fcdf7d14795ffb4fc8a9fa718ee962176cfd7"
+  },
+  "checks": {
+    "actual_signed_guard_shift": true,
+    "actual_signed_axle_shift": true,
+    "actual_pressure_weighted_PET_shift": true,
+    "fresh_rod_force": true,
+    "fresh_cable_error": true,
+    "fresh_object_gap": true,
+    "fresh_corner": true,
+    "fresh_material_stationarity": true,
+    "fresh_rotating_primitive_Jacobian": true,
+    "fresh_external_force_coefficients": true,
+    "actual_material_footprint": true,
+    "last_actual_Terminal_local_checks": true,
+    "last_all_Guard_local_Coulomb_cones": true
+  },
+  "signed_field_shift_error_m": [
+    6.661176364458014e-15,
+    1.9983713746556542e-15,
+    2.4420677729764277e-15
+  ],
+  "fresh_force_N": 2.7068197497615026e-15,
+  "fresh_cable_error_m": -1.3877787807814457e-17,
+  "fresh_object_gap_m": -3.469446951953614e-18,
+  "fresh_corner_error_m": 8.268629751978073e-18,
+  "fresh_rotating_Jacobian_error_m": 1.0941325075770544e-11,
+  "fresh_force_coefficients_N": [
+    1.0009289109632709,
+    1.0721491278815336,
+    2.3036067528176045,
+    0.42906646892638656,
+    0.6001007017797202,
+    0.16611280197852016
+  ],
+  "fresh_rod_stored_energy_J": 0.026307175616445216,
+  "actual_PET_half_width_mm": 7.199580835381395,
+  "normal_N": 1.429862390144523,
+  "tendon_N": 2.3432247238333384,
+  "finite_deformed_wrench_N_Nmm": 0.0011925183795268542,
+  "transverse_guard_roll": -1.6168175315678448e-07,
+  "transverse_PET_roll": -3.32671943527523e-07,
+  "negative_control_reversed_axle_shift_error_m": 1.8597094494393124e-06,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "elapsed_s": 1.5023596319369972,
+  "limitations": [
+    "Independent signed physical field/rotating primitive/fresh force audit of existing planar rod at pressure-weighted finite edge coupling. Finite edge reaction/footprint updated each step.",
+    "Planar pressure-weighted shift does not enforce complete3D PET acrosswidth/guard/object/rigidcapturedRail compatibility. Counterface roll, fixed force rays per Terminal iteration and finite-deformed wrench remain physical blockers.",
+    "No shape derivative of moving tapered boundary integrated in full3D variational rod model. Local rod/terminal energies separately recomputed; their sum is not global storedenergy closure. No time/mesh/sourcecapacity/retainedclamp/protectedpeak/fullstroke/3Finger/all22 PASS."
+  ]
+}

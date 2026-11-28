@@ -7621,7 +7621,7 @@
       "id": "goal_primary_gusset92a_finite_edge_pressure_and_material_owned_load_footprint95",
       "track": "C",
       "priority": -2600,
-      "status": "READY",
+      "status": "ACTUAL_PRODUCT_VALIDATION_COMPLETED_UNQUALIFIED",
       "execution_class": "PRODUCT_IMPLEMENTATION",
       "selection_policy": "goal_product_continuation",
       "hypothesis": "Continue ONE primaryP1_gusset92a102parts84product18fixture with source-backed drive/standardparts/cartridge/distalPETsliding/3Finger/jamming preserved. Use fresh primaryP1_ledger94/fresh_cases.json and primaryP1_feedbackaudit94/field.npz, not inherited seed energy/checks. At40 degrees rod/three-mean-port feedback now converges with ALL external force coefficients and rotation Jacobians updated; do not repeat rigidrod or averagedport correction as a new mechanism. Replace frozen PET/guard edge pressure footprints with material-owned finite edge contact modes from actual Front mesh/STEP and current tapered PET station/width. Reintegrate physical nodal loads, add reciprocal surface displacement/contact trace coupling to existing rod/contact KKT including finite rotating moment terms, and check each active local inequality/contact transition instead of only a mean. At n64 PET trace departs mean42.0300nm/guard8.16203nm; updatedPET halfwidth7.199579958mm differs old7.199765381mm. Nominal FEM force7.42413e-13N/localwork passes but finite-deformed moment.00118889445Nmm FAIL; no arbitrary correctionforce. Keep all10 Railcontactfaces/full8mm2splitoverlay/positiveactualbore/conicalhead/hexnutload paths and actual102body hashes guarded. Nominal1mmstrictsetextra1 and Terminalmeshenergy/motion/rightboltFAIL1percent remain; before blind finerP1 use source-backed finite edge/seat lands/radii and existing higherorder/contacttrace FEM where actual design warrants, with new actualCAD/assembly validation if geometry changes. Rod32/64/128 scalarloads/energy comparisons alone are not wholemesh1percent/time.1percent/globalenergy certification. Fresh40conditional drumtorque.02636124Nm/current.337185A, comparatorresistor boundsR>=.6 andR<=.474517ohm incompatible evenzero tolerance; protectedpeak/duty/fullstroke still unqualified. Retainedclamp/materialminima/sourceallowables/physicalmass/selfgravity/RootMotorhostlaws/changedStage1/final3Finger/all22 remain required. No Stage3.",
@@ -7681,6 +7681,80 @@
         "Fresh40current.337185A sourcecomparatorsenselimits incompatiblewith.4Aguidancescreen;protectedtransientpeak/duty/fullstroke/time/globalenergy/final3Finger/all22remain."
       ],
       "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
+      "last_run_utc": "2026-11-28T16:52:50.664842+00:00",
+      "consecutive_runs": 1,
+      "result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/summary.json",
+        "SHA256": "1a1d1d969c15e1a39a29cc8ee6cade3a54c8b8f626316c2c5fadf20a28a633d4"
+      },
+      "reason": "Material-ownedfiniteedge/Guardnormal+tangent andupdatedrodfeedback implemented andverifiedconditionally. Actualfinite3Dframe/taperboundary/zero-widthpressure/fullstroke/source/protection andoriginalmeshFAIL remain; all22UNQUALIFIED.",
+      "next": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+      "user_priority_reset": "2026-11-28 product engineering, not microscopic thread/keeper solver development"
+    },
+    {
+      "id": "goal_primary_gusset92a_finite_contact_land_CAD_and_objective_load_path96",
+      "track": "C",
+      "priority": -2700,
+      "status": "READY",
+      "execution_class": "PRODUCT_IMPLEMENTATION",
+      "selection_policy": "goal_product_continuation",
+      "hypothesis": "Continue ONE primaryP1_gusset92a102part84product18fixture Motor-to-Ground specimen, preserving source-backed standarddrive/cartridge/distalPETsliding/3Finger/jamming and failedAO. Do not repeat averaged/frozen-pressure feedback or blind pointrefinement. Current primaryP1_edgefeedback95b plus actual edge2 field and independent primaryP1_finalfield95/primaryP1_edgefeedbackaudit95 are the new conditional seed: material-owned18endpointnormal/tangent modes are now re-solved with updated PET width and all6rotatingforcecoefficients;3roundfeedback6.66118e-15m. PET onlytwoinnerendpoints active, eachabout.31133355N, outergap49.4817nm; Guardlocalcone margin.01287326N with mu.4/zerooffsetallstickassumption. These sharpzero-width line reactions cannot establishconvergedpressure/stress. Next implement a source-backed finite-radius/finite-land contact on actual splitFront/PETsupport and Guard where physically warranted, using existing standardroundstock/shaft/machining sources and the actual102body clearances; create unique actualproductSTEP/STL/assembly/BOM revision before calling itdesignprogress. Preserve all10Railcapturefaces/full8mm2split/positivebore/conicalhead/hexnut paths andPETsliding; update realnormal/torque/virtualwork pulls and finite contact trace into existingrod/contact model, not an idealcoupon or newgeneral solver. Include transversePET/objectcounterface/finite-frame compatibility: currentfinite-deformedwrench.00119251838NmmFAIL and nonzero transverse rolls/absent tapered-boundaryshape derivative are not removed by planarweightedpointclosure. Do not arbitrarily compensate moments. Re-evaluate actual fullstroke/assembly and original1percentmesh/.1percenttime/globalenergy gates for changedCAD. Before further expensive finercontactwork, advance the existing operatingdrive/protectedpeak tracks using fresh40demand.0263612781Nm/.337185495A:160..240mV thresholds vs.4Aguidance giveincompatiblezero-toleranceRs bounds, so a source-backed real protection architecture is required; no nominalcutoff orhardwarepurchase. Materialminima/sourceallowables/retainedclamp/physicalmass/selfgravity/RootMotorhost/changedStage1/final3Finger/all22 remain required. NoStage3.",
+      "criteria": "All original22systemphysicalcriteria unchanged; actual102partCAD/BOM/load/BC/source/strength. Originalmesh1percent/time.1percent/force/gap/globalenergy checks unchanged.",
+      "system_gate_ids": [
+        "bearing_ratings_reactions",
+        "cad_model_match",
+        "changed_stage1_revalidation",
+        "continuous_load_path",
+        "coupling_capacity",
+        "finger_structure",
+        "housing_shoulder_retention",
+        "idler_load_drag",
+        "motor_alignment_reactions",
+        "motor_running_torque_speed",
+        "numerical_convergence",
+        "overload_protection",
+        "physical_mass_inertia",
+        "pin_drum_strength",
+        "qualified_worst_case",
+        "root_palm_strength",
+        "shaft_strength",
+        "stage3_handoff",
+        "static_dynamic_consistency",
+        "tendon_force_stroke",
+        "tendon_stiffness_strength",
+        "terminal_retention"
+      ],
+      "prerequisites": [],
+      "parent_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+        "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+      },
+      "target_candidate": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_gusset92a/definition.json",
+        "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
+      },
+      "target_revision": "primaryP1_gusset92a",
+      "target_parts": 102,
+      "product_brief": {
+        "path": "product_prototype/stage12_integrated/reports/GOAL_ENGINEERING_BRIEF.md",
+        "SHA256": "19aa173f74198e39971d21c81e34cd301c22d1f535e36cbb6a26a05f2794c327"
+      },
+      "primary_state": {
+        "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
+        "SHA256": "8f28d37256cb13d2ce1499c2697b97ab75453afb1b4946df035be9783eb9d4f4"
+      },
+      "parent_result": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/summary.json",
+        "SHA256": "1a1d1d969c15e1a39a29cc8ee6cade3a54c8b8f626316c2c5fadf20a28a633d4"
+      },
+      "concrete_first_step": "Continue ONE primaryP1_gusset92a102part84product18fixture Motor-to-Ground specimen, preserving source-backed standarddrive/cartridge/distalPETsliding/3Finger/jamming and failedAO. Do not repeat averaged/frozen-pressure feedback or blind pointrefinement. Current primaryP1_edgefeedback95b plus actual edge2 field and independent primaryP1_finalfield95/primaryP1_edgefeedbackaudit95 are the new conditional seed: material-owned18endpointnormal/tangent modes are now re-solved with updated PET width and all6rotatingforcecoefficients;3roundfeedback6.66118e-15m. PET onlytwoinnerendpoints active, eachabout.31133355N, outergap49.4817nm; Guardlocalcone margin.01287326N with mu.4/zerooffsetallstickassumption. These sharpzero-width line reactions cannot establishconvergedpressure/stress. Next implement a source-backed finite-radius/finite-land contact on actual splitFront/PETsupport and Guard where physically warranted, using existing standardroundstock/shaft/machining sources and the actual102body clearances; create unique actualproductSTEP/STL/assembly/BOM revision before calling itdesignprogress. Preserve all10Railcapturefaces/full8mm2split/positivebore/conicalhead/hexnut paths andPETsliding; update realnormal/torque/virtualwork pulls and finite contact trace into existingrod/contact model, not an idealcoupon or newgeneral solver. Include transversePET/objectcounterface/finite-frame compatibility: currentfinite-deformedwrench.00119251838NmmFAIL and nonzero transverse rolls/absent tapered-boundaryshape derivative are not removed by planarweightedpointclosure. Do not arbitrarily compensate moments. Re-evaluate actual fullstroke/assembly and original1percentmesh/.1percenttime/globalenergy gates for changedCAD. Before further expensive finercontactwork, advance the existing operatingdrive/protectedpeak tracks using fresh40demand.0263612781Nm/.337185495A:160..240mV thresholds vs.4Aguidance giveincompatiblezero-toleranceRs bounds, so a source-backed real protection architecture is required; no nominalcutoff orhardwarepurchase. Materialminima/sourceallowables/retainedclamp/physicalmass/selfgravity/RootMotorhost/changedStage1/final3Finger/all22 remain required. NoStage3.",
+      "known_blockers": [
+        "Finite-deformedwrench.00119251838NmmFAIL;3Dcounterface/taperboundaryvariationalcouplingnotqualified.",
+        "PETpointreactiontwoinneredges;need actualfinitecontactland/radius before pressure/stressconvergencecredit.",
+        "OriginalTerminalmesh1percentFAIL/strict1mmextra1remain;no newmesh/time/globalenergycredit.",
+        "Actualretainedclamp/materialminima/sourceallowables/physicalmass/selfgravity/RootMotorhost/protectedpeak/duty/fullstroke/changedStage1/final3Finger/all22remain."
+      ],
+      "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
       "last_run_utc": null,
       "consecutive_runs": 0,
       "result": null,
@@ -7709,8 +7783,8 @@
     "SHA256": "15dff17e378fe3c13aa663e503f4f4212b971ecfe1e6414b76ee71dacf4d2c2a"
   },
   "latest_cycle": {
-    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle94_record/summary.json",
-    "SHA256": "cd815b18d6104356e24418f2487ce684711b1e615bbd23f6bc06d2d50a02da2e"
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/summary.json",
+    "SHA256": "1a1d1d969c15e1a39a29cc8ee6cade3a54c8b8f626316c2c5fadf20a28a633d4"
   },
   "active_primary_policy": "ONE83shape primaryP1_clocked62a; actual validation continues; all22UNQUALIFIED",
   "latest_cycle76_summary": {
@@ -7789,5 +7863,9 @@
   "latest_cycle94_summary": {
     "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle94_record/summary.json",
     "SHA256": "cd815b18d6104356e24418f2487ce684711b1e615bbd23f6bc06d2d50a02da2e"
+  },
+  "latest_cycle95_summary": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle95_record/summary.json",
+    "SHA256": "1a1d1d969c15e1a39a29cc8ee6cade3a54c8b8f626316c2c5fadf20a28a633d4"
   }
 }

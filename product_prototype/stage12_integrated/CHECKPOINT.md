@@ -1,3 +1,75 @@
+# Same P1 actual contact guard and fixture window — cycle79, 2026-11-28
+
+Actual starting HEAD `1ffc83ec08047475fe9ad0c43cf0f4e4a13d4e2f`. Selected `goal_primary_standard77a_finitepad_object_contact79`.
+ONE primary is now **primaryP1_window79e**, same90parts: **72 product /18 fixture**,
+separate from failed AO. Definition `product_prototype/stage12_integrated/cad/exports/primaryP1_window79e/definition.json`. Stage2 working design; NOT released.
+Original77a, failedguard79a/b and splitwindow79d are preserved. Official RevAA unchanged.
+Cartridge, distal PET sliding,3-Finger and future jamming extension remain.
+
+**Changed actual CAD:** Terminal Front gains integral twin2mm contact rails at
+x28mm,z-104..-91mm,26mm² contact face each; actual connection section6mm² each.
+New Terminal volume +631.91999996mm³. Fixture gets a finite
+triangular access window and a physical outer U bridge reconnecting its left Mount
+seat. Net fixture volume change -60503.60277053mm³. Physical mass/inertia
+remain null. Source-backed standard Motor/hub/Root nuts/bolts and88otherSTEP references
+remain exact. Product and fixture assemblies/BOMs remain disjoint.
+
+Fresh actual90body finalpairs, sampled side-insertion/order/RF tools/Tendon route,
+whole product installation and 8 unchanged tool envelopes pass their
+finite nominal scopes. No CCD, thread tightening, process or tolerance certificate.
+Independent actualBRepbounds prove rigidTerminal/swivel shielding for ALL positive
+0..90degree rotations, at least3mm conservative inward support separation. Actual
+fixture/object common falls 50916.56230426->0mm³ in the controlled geometry contrast.
+No states are fitted to cancel residuals or rigidly realigned.
+
+**Failure retained:** firsttwo guard shapes hit Swivel fasteners; the first window
+split into2valid solids. The new outer U restores ONE fixture solid and preserves
+all8fastener seats plus externalplate seat area. Mount/fixture seat remains positive,
+but falls 6370.486822229->5566.133755843mm², loss804.353066386mm².
+The unchanged area-preservation check is FAIL. This is not a strength or stiffness
+PASS; old fixtureFEM is historical and cannot validate the new bridge/window.
+All23nominal finite seatpairs remain positive; pressure/preload/prying unknown.
+
+Finite fixed object normal/gap and100g/3vertical gravity traction replace the old
+world-X-as-rotating-normal assumption. Rotated flat pads contact at actual material
+edges. Both normal endpoint inequalities and gravity virtual work are retained.
+Original guard continuation produced huge/negative tensions and wrong bend branches;
+all are rejected and preserved. One bounded independent positive-parent seed contrast
+produces numerical local branches 1/4 n8 and
+1/4 n16, but canonical actual
+BRep/seam/force/mesh audit accepts **0/8**. PET/Terminal and PET/Rail overlaps remain.
+One10degree mesh pair is below1% numerically but is ineligible; other3pairs fail.
+The window audit holds these local states fixed as a geometry contrast; it is NOT
+new90body equilibrium or a transfer of old fixture stiffness. Symmetric3-contact
+100g balance is hypothetical; actual3-Finger physical operating equilibria0.
+Old45/183current failures retained; drive duty/current/protectedpeak remain unknown.
+
+All execution/source failures are retained, including initial syntax/import/helper
+errors, invalid sector BRep construction, KKT, friction/negativebend and unchanged
+golden release rejection. Canonical audit records invalid BRep as rejection, not
+zero geometry. Archived input prose saying guard topz-90 is stale: actual definition
+and numerical offset/half-length use z-91, confirmed by26mm² actual faces. Final
+source text corrected; archived producers/results remain exact.
+
+**New system gates qualified0; all22 UNQUALIFIED:** bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+No source-minimum/guard-root/window-bridge/host/contact/preload strength,1%mesh,
+.1%time,global stored-energy,physical mass/inertia,protectedpeak or final3Finger
+release. Hardware NOT_MEASURED. **No Stage3.**
+
+Executed31 bounded4GiB/420s analysis children; sum904.889024s.
+Timeouts0;STOP events0.
+All children reaped; RUNNING tasks0. Exactcommands/exits/logs/results: `product_prototype/stage12_integrated/validation/integrated/primary_cycle79_record/summary.json`.
+Source pins match; manager/security/save/guard/gate/criteria/SDK unchanged. No Git
+add/commit/push/history rewrite/deletion, subagents/recursive workers, hardware,
+purchase,credentials or provider selection. Workspace/childGit boundaries retained.
+
+Concrete NEXT `goal_primary_window79e_distal_slide_guide80`: Continue SAME90part primaryP1_window79e, integralTerminalcontactguard and actualouterUwindowfixture. Replace the distal curvedfunnel/seam with a manufacturable open sliding-guide/retention geometry using proven planar/contact models, while preserving distalPET axialsliding, swivel/tendon retention, cartridge and3Finger/jamming extension. Derive the material-relative PET travel and admissible normal/cable load from fixed finiteobjectpose/gravity and positivebend; do not fitclearance to failedstates, propagate failedcontinuation seeds, hide negativebend or treat huge/negativeT asdesignloads. Independently check actualdeformedPET/Rail/Terminal nonoverlap and normalvirtualwork before adopting Root/Motor sixwrenches. Then verify actual6mm2guardlands and windowUbridge/Mount/host compliance under justifiedloads; Mountseat804.353066mm2loss remainsFAIL, oldfixtureFEM invalidated. Retain45/183 currentFAILs, protectedpeak/duty/materialminimum/physicalfriction/process/tolerance/1percentmesh/.1percenttime/globalenergy/final3Finger gates. NoStage3.
+
+Exact-byte request `runtime/goal_authorized_20261127_7/save_request79.json` is for
+Supervisor verification/save only. Original states archived in `product_prototype/stage12_integrated/validation/integrated/primary_cycle79_record`.
+
+---
+
 # Same P1: actual finite Terminal pads and contact-drive validation — cycle78, 2026-11-28
 
 Starting Git HEAD `f6c0fd2da3005366a358463fbe57cada65f600e0` matches the authorization. Selected task `goal_primary_standard77a_fullstroke_contact_drive78`.

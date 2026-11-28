@@ -1,0 +1,10 @@
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_object_prism79b.py:63: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  lam=np.zeros(len(g));lam[active]=fit.x[:-1];T=float(fit.x[-1]);res=float(np.linalg.norm((grad(v)-J.T@lam+cg(v)*T)*weights));N=float(sum(lam[-2:]));B,JB=ports(v,n,side);z=t.terminal(v,n);P=z[5];direction=z[9];F=T*direction;Npoints=[ports(v,n,s)[0] for s in [-HALF,HALF]];RF=-(F+[N,-w]);RM=-float(np.cross(P-[.0504,-.007],F)+sum(np.cross(p-[.0504,-.007],[force,0]) for p,force in zip(Npoints,lam[-2:]))+np.cross(B-[.0504,-.007],[0,-w]));Q=P+direction*np.sqrt(np.linalg.norm(P-[0,.020])**2-.01125**2);MF=F;MM=float(np.cross(Q-[0,.020],F));loop=float(np.cross([.0504,-.007],RF)+RM+np.cross([0,.020],MF)+MM+sum(np.cross(p,[force,0]) for p,force in zip(Npoints,lam[-2:]))+np.cross(B,[0,-w]));dense=gaps(v,24)
+{"command_angle_deg": 10, "tension_N": 2.657909452716089, "normal_N": 0.954606396845026, "minimum_mu": 0.34243258207120675, "KKT_force_N": 0.00014445615674658332, "conditional_static_branch_accepted": false}
+{"command_angle_deg": 20, "tension_N": 152913.10013227313, "normal_N": 156221.07589494775, "minimum_mu": 2.092472679890851e-06, "KKT_force_N": 287238.93289461307, "conditional_static_branch_accepted": false}
+/tmp/regrip_stage2_fem/scipy/optimize/_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  fx = wrapped_fun(x)
+/tmp/regrip_stage2_fem/scipy/optimize/_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+  g = append(wrapped_grad(x), 0.0)
+{"command_angle_deg": 40, "tension_N": 3.467973918207757, "normal_N": 0.6186536930728243, "minimum_mu": 0.5283866191919006, "KKT_force_N": 2.1374646187532527e-12, "conditional_static_branch_accepted": false}
+{"command_angle_deg": 60, "tension_N": 3.630769905305205, "normal_N": 0.5956267683842508, "minimum_mu": 0.548814040410036, "KKT_force_N": 1.6579077899103903e-13, "conditional_static_branch_accepted": false}

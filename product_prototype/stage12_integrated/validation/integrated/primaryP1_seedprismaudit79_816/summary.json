@@ -1,0 +1,91 @@
+{
+  "status": "ACTUAL_FINITE_OBJECT_STATIC_BRANCH_AUDIT_NOT_RELEASE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guard79c/definition.json",
+    "SHA256": "f0910558ca69a7df676e5e164b995583c9c582aa4802e8e37a8aac60fdebf6fe"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seedprismaudit79_816/inputs.json",
+    "SHA256": "810eb65b21caee36f985124395a4dc96bd85c56851123db36df648e52ffaa091"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seedprismaudit79_816/audits.json",
+    "SHA256": "c4b1994e7d179e730407e940d0f766955b6a4c672a9d42056f679512d64420d4"
+  },
+  "object_STEP": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_seedprismaudit79_816/OBJECT.step",
+    "SHA256": "af115a43ce1bb49284a9d091dc365fd3ff427ac8e473d2c39deb19f6526e4a56"
+  },
+  "rows": 8,
+  "accepted_local_branches": 0,
+  "mesh_pairs": [
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 10,
+      "relative": {
+        "tension_N": 0.0024001078154888803,
+        "normal_N": 0.0038155410980513812,
+        "stored_energy_J": 0.007298803391189191,
+        "raw_contact_displacement": 0.0020330674545237072
+      },
+      "all_below_1percent": true,
+      "eligible_both_local_branches": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 20,
+      "relative": {
+        "tension_N": 0.15243523830665429,
+        "normal_N": 0.18116724600108394,
+        "stored_energy_J": 0.12927834602788002,
+        "raw_contact_displacement": 0.007907541497502077
+      },
+      "all_below_1percent": false,
+      "eligible_both_local_branches": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 40,
+      "relative": {
+        "tension_N": 0.23499403357049836,
+        "normal_N": 1.5480351632197416,
+        "stored_energy_J": 0.4569368940242906,
+        "raw_contact_displacement": 2.24378756768374
+      },
+      "all_below_1percent": false,
+      "eligible_both_local_branches": false
+    },
+    {
+      "meshes": [
+        8,
+        16
+      ],
+      "command_deg": 60,
+      "relative": {
+        "tension_N": 0.055599171681149265,
+        "normal_N": 0.16160167225367097,
+        "stored_energy_J": 0.1543495192582905,
+        "raw_contact_displacement": 0.00737446655912851
+      },
+      "all_below_1percent": false,
+      "eligible_both_local_branches": false
+    }
+  ],
+  "accepted_physical_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Finite object exact BRep added to actual posed Terminal/swivel/fixed parts and Rail/PET sectors; cable/skin dynamic geometry omitted, not full90bodyCCD.",
+    "Object3Finger force balance conditional on hypothetical identical120degree modules; actualP1 only. No physicalfrictionminimum,edgecontactstress,stickinghistory or globalenergy proof.",
+    "IdealRoot/rigidMotor cuts do not certify compliantMount/preload/prying/host or capacity."
+  ]
+}

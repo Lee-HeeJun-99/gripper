@@ -1,3 +1,9 @@
+# Cycle79 same P1 contact guard/window — all22 unqualified
+
+Primary `primaryP1_window79e`,90actualparts(72product/18fixture). TerminalFront andfixtureCADchanged;88original77aSTEP exact. Freshnominalassembly/installation/tools pass,fixture/objectintersection removed. Mountseat6370.486822->5566.133756mm2loss remainsFAIL;newfixturestiffness/6mm2guardlands unqualified. All8actualcontactstates rejected by PET/Terminal/seam/KKT/mesh;physicalequilibria0. HardwareNOT_MEASURED;NoStage3. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle79_record/summary.json`. Next `goal_primary_window79e_distal_slide_guide80`:sameproductdistalPETopen-sliding-guide/retention geometry,thenvalidphysicalcuts/guard/fixturecompliance;criteriaunchanged. See `product_prototype/stage12_integrated/CHECKPOINT.md` and`NEXT_TASK.json`.
+
+---
+
 # Cycle78 same P1 finite-pad drive validation — all22 unqualified
 
 Actual90partprimaryP1_standard77a retained;noCADchange. Newactualtwo10mm2TerminalpadloadmappingandfullstrokefiniteFingerdrivecontrast;mu.4contactcone/BRep/seam/KKT/meshFAILspreserved. Noactualphysicalproductequilibrium;NoStage3. Canonical `product_prototype/stage12_integrated/validation/integrated/primary_cycle78_record/summary.json`. Next `goal_primary_standard77a_finitepad_object_contact79`:explicitfiniteobjectcontactnormal/gap/friction/gravityontheactualpads,thenvalidRoot/Motorcutsandcompliantstandardjoint/drive/protection. See `product_prototype/stage12_integrated/CHECKPOINT.md` and`NEXT_TASK.json`.

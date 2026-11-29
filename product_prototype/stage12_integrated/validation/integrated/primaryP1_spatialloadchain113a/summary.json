@@ -1,0 +1,37 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_WHOLECABLE_FULL_CONDITIONAL_MASS_ROOT_DRIVE_GROUND_WRENCH_CUTS_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialloadchain113a/producer.py",
+    "SHA256": "7abb087cdc1fa97715eaedb936ee7622241f7325f19dcc979f3407fcb8fd3ee7"
+  },
+  "checks": {
+    "all102_source_identities": true,
+    "all102_material_owners": true,
+    "conditional_mass_partition": true,
+    "wholewire_all6_wrench": true,
+    "wholeproduct_all6_cuts": true,
+    "drop_endmoment_negative_control": true
+  },
+  "loadchain": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialloadchain113a/loadchain.json",
+    "SHA256": "fb0e41220fe08fa30c805a5d1303a3e2840e81f2a49f5e1d6246cf8cb73a7b7e"
+  },
+  "mass_rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialloadchain113a/mass_load_rows.json",
+    "SHA256": "d91adb0d238fd8df24af1c7353c76d2921d06ab6ad6a6de88e9372946cd40dc5"
+  },
+  "conditional_cable_only_motor_torque_Nm": 0.02557792346381141,
+  "maximum_cut_error_N_Nmm": 4.803268893738277e-12,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Necessary Newton/Euler resultant cuts from actualXYZ wholecable force/all3endmoments/normalpressure and conditional102part mass transforms. No actual pressure/support allocation,3DelasticRoot/Mount/fixture strength or arbitrary balancingforce added.",
+    "100g/3friction share remains conditional; material densities, motor/hub/locknut centroid proxies, ropeEI/EA/mass remain unqualified. Motor casing nominal whole-centroid proxy does not certify rotating shaft inertia.",
+    "Full spatial cable does not certify full3Drod/Frame elasticity or globalenergy. No current/speed/duty/protectedpeak/physicalmass/Stage1/final3Finger/systemgate promoted."
+  ]
+}

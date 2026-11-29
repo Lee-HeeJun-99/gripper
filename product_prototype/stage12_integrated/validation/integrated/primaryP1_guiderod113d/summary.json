@@ -1,0 +1,95 @@
+{
+  "status": "ACTUAL_P1_GUIDE_IDEAL_STRING_CARRIER_PLANAR_ROD_CONTRAST_NOT_FULL_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113d/producer.py",
+    "SHA256": "868239e19a6a6b242ca99279861c41b216f9d563d9ad4e0fbe718bb8ed15f281"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113c/cases.json",
+    "SHA256": "f942abb29ee906cf721467027ab0d4f94ac26b99db24f5a3dc9a93bf4a23d114"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113c/carrier.json",
+    "SHA256": "0a2df20be966601bc6ce1755fd9af40b8d4891d9480ab235b1c274675ce44968"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential110.py",
+      "SHA256": "ef53c4c26d74ac4fe409bd6d5df4095494c788e0195ec72097148055d513e454"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "command_deg": 50.0,
+  "secondary_contact_mode": "ACTIVE",
+  "secondary_gap_m": 9.691964691324407e-05,
+  "secondary_material_station_m": 0.08082455079108551,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/quadratures.json",
+    "SHA256": "9878347426b50a45bfa9d6fe1a85808763fae0bff7b5abf70966fe85319ab56b"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113d/cases.json",
+    "SHA256": "946751db9db49526783577353f868df8529894446c1af1f9c2f8a8853955365c"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113d/carrier.json",
+    "SHA256": "407c432d21ef63704d32679f979d7df081c052586ab8b73cd23bd19bfc84d2bf"
+  },
+  "checks": {
+    "actual_spatial_cable_equilibrium": false,
+    "massless_string_endmoment_assumption_explicit": true,
+    "solver": false,
+    "force": false,
+    "object": false,
+    "cable": false,
+    "actual_cylinder_contact": false,
+    "actual_quarter_arc": true,
+    "nonnegative": false,
+    "material_stationarity": false,
+    "contact_island_gaps": false,
+    "all_dense_Rail_interface": false,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": false,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": false
+  },
+  "normal_N": 1.2750480506591229,
+  "tendon_N": 2.4059419787751155,
+  "force_N": 5.978663682581636,
+  "carrier_residual_Nmm": 0.0004816651436426948,
+  "dense_Rail_gap_m": -1.117210185868885e-05,
+  "cable_error_m": 4.132130910633469e-07,
+  "common_axial_translation_mm": -2.657122794431569e-07,
+  "lateral_cable_force_N": 4.726693453371204e-09,
+  "root_message": "The number of calls to function has reached maxfev = 900.",
+  "root_nfev": 1161,
+  "elapsed_s": 78.27662991499528,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Additional historical contact released with exactzero multiplier/fixed unused probe. Two active freeRail materialstations, including measured .07747225m worstgap seed; all dense actual unilateral gaps retained. No force compensation or tolerance change.",
+    "Ideal frictionless massless two-circle route in actual107part guide candidate. New nominal126.930688850mm finished cable and original payout are explicit; old124.046mm/finitebending results not transferred.",
+    "Actual additional closest point entered flexibleRail domain: existing freeRail interface/Jacobian reused instead of rigidTerminal extrapolation. All original domain/gap/force/positive multiplier checks remain.",
+    "Zero endmoments are idealstring constitutive assumptions, not measured rope moments or capacity. SourceEA/EI/swage/drag/race/fit/full3DFrame/Root/Mount/fixture/globalenergy remain unknown.",
+    "No physical/system PASS from idealroute equations; all22system gates remain."
+  ]
+}

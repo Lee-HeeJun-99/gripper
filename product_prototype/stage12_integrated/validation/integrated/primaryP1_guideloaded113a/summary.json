@@ -1,0 +1,82 @@
+{
+  "status": "ACTUAL107PART_GUIDE_PRODUCT89_FIXTURE18_LOADED_GEOMETRY_AND_CONDITIONAL_LOAD_CHECK_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/producer.py",
+    "SHA256": "e282ff269868f1a339258feb794cfe7e0843c075db680c1359313e31d96ef897"
+  },
+  "checks": {
+    "all107_source_identity": true,
+    "all_shapes_valid": true,
+    "new_nominal_to_loaded_exit_matches": true,
+    "actual_loaded_pairs_clear": false,
+    "wire_single_valid": true,
+    "wire_fixed_length_volume": true,
+    "source_complete_product_equilibrium": false
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113a/summary.json",
+    "SHA256": "9441da48f148164bd2f0088214f8411b5f37a7540182f09c0a2c2f384c42cfc6"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/loaded_definition.json",
+    "SHA256": "53e78c0bd0a2a72c4c9bfe7d4cc857149bce3604344aace838b777031bb3fb80"
+  },
+  "guide_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/guide_loads.json",
+    "SHA256": "6d2956b1608c2e14b702ee173124be1fc2fedd307635ef8be9ee3a071d83cf48"
+  },
+  "exact_queries": 256,
+  "intersections": [
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_L",
+      "common_mm3": 1.0219395612318025
+    },
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_R",
+      "common_mm3": 1.0219395612318016
+    }
+  ],
+  "wire_volume_mm3": 24.92278247543971,
+  "wire_length_mm": 126.93068885024937,
+  "exit_error_mm": 7.105427357601002e-15,
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/ACTUAL_PRODUCT.step",
+      "SHA256": "569d5ea004b3c428fca4e1041de7646e9c9c5564327bdb538d9adc67a13a06bc"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/TEST_FIXTURE.step",
+      "SHA256": "6b360af3433ea0055438c2f0ffcb3dc53fd47a656ee85ff735bea745e8171017"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/ACTUAL_GUIDED_WIRE.step",
+      "SHA256": "59106902bdb2f697a2b7e50ed22fc96f41994a2d59671f439ba7a9b452eaead5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/ACTUAL_GUIDED_WIRE.stl",
+      "SHA256": "b3a94e9a7a57517815797702a0fe84daac3d736fe14232073a8d79a7eb52ef10"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/TEST_OBJECT.step",
+      "SHA256": "6c7bc9acd10c014767bfc246964139ea500c855f5dd1021fda44db74d668e139"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113a/TEST_OBJECT.stl",
+      "SHA256": "a8f9650c226dbbb007c1cef46ec934cc134ee7e0266ad0254ae1442c5bde1552"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual entire107part candidate derived from new source identities;89product18fixture separated. Conservative PET/Rail sectors, rigid hardware and masslessgeometric cable are explicit.",
+    "Idealguide load is conditional on localrod branch; source failed domain/contact checks prohibit use as actual operating demand until corrected. No finitebending/sourceEA/EI/physicalbearing/drag/stroke/current/protection/energy/strength/Stage1 or all22PASS.",
+    "All required actual moving/guide/rotor/flex/object/wholewire pairs queried with original1e-8mm3. Parent static-static nominal evidence remains separate. No continuousCCD or real service torque/device qualification."
+  ]
+}

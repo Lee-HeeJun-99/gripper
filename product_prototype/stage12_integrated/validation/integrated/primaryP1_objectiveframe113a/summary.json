@@ -1,0 +1,121 @@
+{
+  "status": "ACTUAL_P1_OBJECTIVE_ELASTICITY_SPLIT_TRACE_COUPLED_WITH_REMAINING_AFFINE_PORTS_NOT_RELEASE",
+  "objective_split_trace": true,
+  "objective_split_rows": 152,
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveframe113a/producer.py",
+    "SHA256": "893e935efe63bbc561b351f4627bf8a3bc042787bae38e7a8185d71fee39da30"
+  },
+  "source_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialframe113b/summary.json",
+    "SHA256": "002eff827c1f40c32c562e76db5493c6acb2e9298eb8b96d8c1dcedc12e78864"
+  },
+  "source_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialframe113b/field.npz",
+    "SHA256": "09b5b806f3de6abedf9d37a093a57dcd7dc704d8725b97e9ec6cb6fa13216e73"
+  },
+  "source_operator": {
+    "path": "product_prototype/stage12_integrated/build/raw/primaryP1_spatialframe113b/operator.npz",
+    "SHA256": "b4d16b0f7ec4198ab00beec48ea0863b2b74b1f0aae22f2417e2187b9a0dd332"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveframe113a/field.npz",
+    "SHA256": "278144f7bdf88b7ad19e11a66a648c5dd7791a91927678d2adc3cb1d0e794460"
+  },
+  "iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveframe113a/iterations.json",
+    "SHA256": "4c9021989a1c28797a23e45051daeaf9135270eda3875b73a6a2360a4765c4d5"
+  },
+  "finite_ports": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objectiveframe113a/finite_ports.json",
+    "SHA256": "8d0700ccf90edc23887ca2276cbe1ac8308f9216874248f6d9a867cd7b11a982"
+  },
+  "objective": {
+    "energy_relative_error": 1.617690518978468e-12,
+    "force_covariance_relative_error": 2.611815486564692e-08,
+    "analytic_tangent_relative_error": 1.8555164830569216e-10,
+    "energy_force_directional_relative_error": 5.353089222434748e-12,
+    "stiffness_symmetry_relative_error": 1.4856373614613917e-16
+  },
+  "checks": {
+    "objective_energy": true,
+    "objective_force": false,
+    "analytic_tangent": true,
+    "energy_force": true,
+    "all_rows_retained": true,
+    "nonlinear_affine_equilibrium": false,
+    "normal_gaps": false,
+    "nonnegative": true,
+    "conditional_cones": false,
+    "finite_body_wrenches": true,
+    "internal_pair_torques": false
+  },
+  "nonlinear_affine_equilibrium": false,
+  "failure": "Bounded40iteration active-set/Newton limit without physical convergence",
+  "body_wrenches": [
+    {
+      "body": 0,
+      "external_finite_wrench": [
+        -2.4003727879060716e-15,
+        1.3110232724440002e-14,
+        -3.0508974795291632e-15,
+        -6.66066960158633e-13,
+        1.5539549898593852e-13,
+        -8.709059948902587e-14
+      ],
+      "objective_internal_finite_wrench": [
+        -1.7800634555774353e-15,
+        3.3204051521371156e-16,
+        2.4544981932356214e-16,
+        -4.546825427016038e-15,
+        -8.257717426518596e-14,
+        4.843700310633303e-15
+      ],
+      "force_residual_N": 2.2869435507761107e-11
+    },
+    {
+      "body": 1,
+      "external_finite_wrench": [
+        5.955827465323887e-16,
+        -1.3380920273127324e-14,
+        5.6975213799268995e-15,
+        6.437576844211049e-13,
+        -2.7409749003923928e-14,
+        -5.594971101002821e-15
+      ],
+      "objective_internal_finite_wrench": [
+        -3.5370740624623975e-15,
+        4.58536203798432e-16,
+        9.92316038367358e-16,
+        -6.21830603501905e-16,
+        3.869240065607245e-14,
+        8.73200166687238e-15
+      ],
+      "force_residual_N": 1.8626521122212542e-11
+    }
+  ],
+  "internal_pair_maximum_torque_Nmm": 0.2250172274172184,
+  "energy_Nmm": 0.00400082106095237,
+  "maximum_displacement_mm": 0.05262455693865265,
+  "original_energy_Nmm": 0.003963936421639681,
+  "original_finite_wrench_error_Nmm": 0.0033416975280183754,
+  "all_contact_rows": 554,
+  "active_rows": 80,
+  "h_mm": 1.0,
+  "contact_size_mm": 0.7,
+  "newly_qualified_system_gate_ids": [],
+  "accepted_complete_product_equilibria": 0,
+  "whole_system_release": false,
+  "elapsed_s": 31.206564335851,
+  "limitations": [
+    "Same actual102part candidate; actual Front/Back tetra and load/contact rows. No manufacturing CAD changed. Same conditional E69GPa/nu.3; StVK is objective geometric extension, not delivered material qualification.",
+    "All capture/bolt/PET/Guard rows retained; optional objective split trace includes full normal derivative and contact Hessian, using fixed material pairs not closest sliding. Updated nodal positions measured. Affine row directions and dead carrier bore force are not yet finite objective contact pullbacks; external rail counterpart not deformed.",
+    "Active-set static allstick precursor only; cone violation is FAIL, not removed. No rod/Frame feedback, finite shaft pressure/axialstack, fullstroke or physical assembly release.",
+    "Original103wire and104mesh/finitetotalwrench failures preserved. No globalenergy/history/time.1percent/sourceallowables/preload/Stage1/final3Finger/all22 certification."
+  ]
+}

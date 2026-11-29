@@ -1,0 +1,87 @@
+{
+  "status": "ACTUAL107PART_GUIDE_PRODUCT89_FIXTURE18_LOADED_GEOMETRY_AND_CONDITIONAL_LOAD_CHECK_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/producer.py",
+    "SHA256": "e282ff269868f1a339258feb794cfe7e0843c075db680c1359313e31d96ef897"
+  },
+  "checks": {
+    "all107_source_identity": true,
+    "all_shapes_valid": true,
+    "new_nominal_to_loaded_exit_matches": true,
+    "actual_loaded_pairs_clear": false,
+    "wire_single_valid": true,
+    "wire_fixed_length_volume": true,
+    "source_complete_product_equilibrium": false
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113c/summary.json",
+    "SHA256": "12112010025ec0286dbcdcc890ba6862dc2f8c949a146e526fb1b8e10ff9f940"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/loaded_definition.json",
+    "SHA256": "18b840c19adc197a0e05694f521d97d8ad2eeba48c48c3fd1cfd028f4ad302f7"
+  },
+  "guide_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/guide_loads.json",
+    "SHA256": "025fb1fb71532a039428c8ae8c53cf4362ea641d7008322e071b19298b4dd2b6"
+  },
+  "exact_queries": 256,
+  "intersections": [
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_L",
+      "common_mm3": 0.6218710715357333
+    },
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_R",
+      "common_mm3": 0.6218710715357342
+    },
+    {
+      "a": "F0_TIP_FACTORY_NIPPLE",
+      "b": "F0_TENDON_WIRE",
+      "common_mm3": 3.227701675436939e-08
+    }
+  ],
+  "wire_volume_mm3": 24.92278247543959,
+  "wire_length_mm": 126.93068885024937,
+  "exit_error_mm": 6.8027333576361e-21,
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/ACTUAL_PRODUCT.step",
+      "SHA256": "f9172be2ee9e59b9a13a02eac3d79f9b95bc19fa7b276633e70b879d549400e8"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/TEST_FIXTURE.step",
+      "SHA256": "8419e6e6b80d1f1f18e06368ee9ab784e3b9066c1fe6b2aec3d99505b72b3fa5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/ACTUAL_GUIDED_WIRE.step",
+      "SHA256": "cd1be7824ff47b02124276f07a915cbaec63ef0f330d538c5e620c64ca7d1c4b"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/ACTUAL_GUIDED_WIRE.stl",
+      "SHA256": "0fd3aebca0671f7ef1656d37149fd2c1e43e7b449aa580b844af36a427786a89"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/TEST_OBJECT.step",
+      "SHA256": "2cf0bf59c76f0d979156715ced85b749f91c8a770b6c13f8e36ca39d6b82bb47"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded113c/TEST_OBJECT.stl",
+      "SHA256": "a8f9650c226dbbb007c1cef46ec934cc134ee7e0266ad0254ae1442c5bde1552"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual entire107part candidate derived from new source identities;89product18fixture separated. Conservative PET/Rail sectors, rigid hardware and masslessgeometric cable are explicit.",
+    "Idealguide load is conditional on localrod branch; source failed domain/contact checks prohibit use as actual operating demand until corrected. No finitebending/sourceEA/EI/physicalbearing/drag/stroke/current/protection/energy/strength/Stage1 or all22PASS.",
+    "All required actual moving/guide/rotor/flex/object/wholewire pairs queried with original1e-8mm3. Parent static-static nominal evidence remains separate. No continuousCCD or real service torque/device qualification."
+  ]
+}

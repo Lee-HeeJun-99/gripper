@@ -1,0 +1,96 @@
+{
+  "status": "ACTUAL_P1_CURRENT_WHOLE_SPATIAL_CABLE_CARRIER_PLANAR_ROD_COMMAND_COUPLED_NOT_FULL_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113a/producer.py",
+    "SHA256": "35ccece4c961942ce19ac40e5d2179d51829d285f2315cabd4a3511aba1b5057"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/cases.json",
+    "SHA256": "a6e4ec567c29d67c0e1b79756a0883a66ed941354759901d2c3e980b37a0bb5b"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/carrier.json",
+    "SHA256": "eadead79ab2519163c3e1fed748d623966077b824f5e875f13cb6907d6658224"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential110.py",
+      "SHA256": "ef53c4c26d74ac4fe409bd6d5df4095494c788e0195ec72097148055d513e454"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "command_deg": 50.0,
+  "secondary_contact_mode": "RELEASE",
+  "secondary_gap_m": -6.047209598564475e-05,
+  "secondary_material_station_m": 0.07662831035828019,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/quadratures.json",
+    "SHA256": "9878347426b50a45bfa9d6fe1a85808763fae0bff7b5abf70966fe85319ab56b"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113a/cases.json",
+    "SHA256": "9bdbcae614ba7dabe4cd84ecf1354efc0923c4ea622ae260ccacf5fe72505d46"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod113a/carrier.json",
+    "SHA256": "fc7951197bee951773f989e1698cbe33ec9db5c5ed23515296de88d32605aa3f"
+  },
+  "checks": {
+    "actual_spatial_cable_equilibrium": false,
+    "massless_string_endmoment_assumption_explicit": true,
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": false,
+    "all_dense_Rail_interface": false,
+    "domains": false,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.2763320655945936,
+  "tendon_N": 2.401886041181333,
+  "force_N": 1.377585212592206e-10,
+  "carrier_residual_Nmm": 1.1706948073878801e-10,
+  "dense_Rail_gap_m": -6.555041419876106e-05,
+  "cable_error_m": 7.41073868937292e-15,
+  "common_axial_translation_mm": -1.970724959480198e-07,
+  "lateral_cable_force_N": -3.097918606220078e-11,
+  "root_message": "The solution converged.",
+  "root_nfev": 308,
+  "elapsed_s": 45.40438400302082,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "GUIDE113: ideal frictionless massless two-circle routing in existing rod/carrier variational model; no finitebending/EI/EA/bearing drag, full3Drod/Frame, installedcapacity or wholephysicalproduct equilibrium. All subsequent historical spatialcable wording is inapplicable to this idealroute contrast.",
+    "CurrentR11floor wholefinishedcable finitefree-tail/contact/freelead ports and actualrotorcommand coupled into full14DOFcarrier/planar64elementrod. Smoothcurvaturematched unilateralcontact has no unprovideddeparturecouple. Cablefree/contact/free spatialBVP uses actualtransverseendpoint/tangent and returns allforce/moment. ConditionalinextensibleEI/sourceEA and planarrod/rigidFrame remain; not physicalfull3Dproductequilibrium.",
+    "No new standard part or physical forcecancelling support added. Actualnippleendpoint tangentBCs remain conditionalterminationretention; not sourcecapacity or release/deviceclaim.",
+    "Full14DOFcarrier/activephysical endpointKKT/planar finite rod/contact coupled in ONE solve; all original dense Rail inequalities rechecked. Intermediate outer support rows retained in allgap verification, not removed physically.",
+    "IdealRoot/rigidTerminal/conditional densities and typical moduli. Planar rod cannot balance new out-of-plane Terminal wrench: no claim of complete3D equilibrium.",
+    "Finite cylinder/strand/axial independentstack/elasticFrame pressure/actualBRep/mesh/time/history/globalenergy/sourceprotectedpeak/Stage1/final3Finger remain."
+  ]
+}

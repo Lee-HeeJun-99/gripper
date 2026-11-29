@@ -1,0 +1,94 @@
+{
+  "status": "ACTUAL_FRESH40_WIRE_NIPPLE_INTERSECTION_REIMPORT_AND_ADAPTIVE_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_wirenippleaudit109a/producer.py",
+    "SHA256": "6f9ee71704568cc84da3e4efbbdde5f303593fc9a44ac07861b561e3c0fd03dd"
+  },
+  "source_pose": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_40/carrier.json",
+    "SHA256": "a86d1cf9298d108c9844b7fc77a102b450a3b5547f4ef62f8b418174401b5871"
+  },
+  "source_wire": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40c/TILTED_COMPLETE_WIRE.step",
+    "SHA256": "c3ac1a7e8a58db3f9884aa0706ac19613b7a7d0b0f4de857866afd5551464568"
+  },
+  "source_nipple": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_open9/F0_TIP_FACTORY_NIPPLE.step",
+    "SHA256": "f0cdbdb60d786e651184359f9d530de2bc30d73e9986657fa53751c040ddda27"
+  },
+  "original_failure": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40c/summary.json",
+    "SHA256": "ef9f29efc6113f7f81bfbb8807b995ef94cf0f3803cba4db65f11f96145b7eef"
+  },
+  "original_common_mm3": 2.878571181273996e-08,
+  "reimported_intersection": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_wirenippleaudit109a/INTERSECTION.step",
+    "SHA256": "77f1de86580765413c34abc02a72156dd0b4cbb0edf341d0fae0d918ff34d630"
+  },
+  "posed_nipple": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_wirenippleaudit109a/POSED_NIPPLE.step",
+    "SHA256": "afa6719b5aa5f8b32888242d257eee1a5c12ad80db2a9c020d16bb409d25dcd8"
+  },
+  "integration_results": [
+    {
+      "integration_eps": null,
+      "common_mm3": 2.038448073664621e-09,
+      "criterion_mm3": 1e-08,
+      "below_original_threshold": true
+    },
+    {
+      "integration_eps": 1e-07,
+      "common_mm3": 2.0384383611638725e-09,
+      "criterion_mm3": 1e-08,
+      "below_original_threshold": true
+    },
+    {
+      "integration_eps": 1e-10,
+      "common_mm3": 2.0384480607719326e-09,
+      "criterion_mm3": 1e-08,
+      "below_original_threshold": true
+    },
+    {
+      "integration_eps": 1e-12,
+      "common_mm3": 2.0384480727523666e-09,
+      "criterion_mm3": 1e-08,
+      "below_original_threshold": true
+    }
+  ],
+  "intersection_valid": true,
+  "intersection_solid_count": 1,
+  "intersection_bounds_mm": [
+    40.21951727120154,
+    -0.2501749228381445,
+    -60.40865592145454,
+    40.45529513292594,
+    0.25017492484210596,
+    -60.32305926314704
+  ],
+  "outlet_axis": [
+    -0.3409861792169365,
+    3.03370459175028e-08,
+    0.9400683089983587
+  ],
+  "lead_axis": [
+    -0.3319237716880993,
+    -3.1846864256154866e-11,
+    0.9433062121010052
+  ],
+  "exit_misalignment_rad": 0.009623510870170804,
+  "criteria_unchanged": true,
+  "original_assembly_failure_preserved": true,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Reimported STEP and independent pose reconstruction may differ in roundoff from producer in-memory shapes. No reinterpretation of original1e-8 failure as PASS.",
+    "Positive common of separately modelled nominal cable/nipple may be interface geometry, angular interference or Boolean tolerance artifact; no physical finished-cable/retention certification.",
+    "No pair omission/threshold increase/fictitious cablegap or nominal zero-load replacement. Actual source-backed termination geometry and bend/strength remain next product work."
+  ]
+}

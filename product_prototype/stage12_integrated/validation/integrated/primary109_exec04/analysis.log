@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_carrier_cad109.py", line 89, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_carrier_cad109.py", line 24, in main
+    stop();out=ROOT/'validation/integrated'/tag;out.mkdir();shutil.copyfile(__file__,out/'producer.py');cp=ROOT/'cad/exports/primaryP1_keyseat109a/definition.json';D=json.loads(cp.read_text());assert all(ref(REPO/r['path'])==r for r in D['part_references'].values());src=ROOT/'validation/integrated'/rodtag/'cases.json';r=json.loads(src.read_text())[0];ls=ROOT/'validation/integrated'/landtag/'carrier.json';land=json.loads(ls.read_text());r['swivel_angle_rad']=land['absolute_swivel_angle_rad'];eta_axial=land['common_axial_translation_mm'];dd,P,_=independent(np.array(r['state']),r['mesh']);R=Ry(dd[0][1][-1]);end=np.array([dd[0][0][-1,0]*1000,0,dd[0][0][-1,1]*1000]);d=end-R@np.array([50.4,0,-95]);nom=route(0)['P'];P0=np.array([P[0]*1000,0,P[1]*1000]);sh=np.array(land['cumulative_shift_XZ_mm']);sl=np.array(land['cumulative_centerline_slope']);swprefix=('F0_SWIVEL_LOWER','F0_SWIVEL_UPPER','F0_SWIVEL_BOLT','F0_SWIVEL_NUT','F0_TIP_FACTORY_NIPPLE');posed={};moving=[];groups={}
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/validation/integrated/primaryP1_vectorlands104_40/carrier.json'

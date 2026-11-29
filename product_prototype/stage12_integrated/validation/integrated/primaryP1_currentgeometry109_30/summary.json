@@ -1,0 +1,45 @@
+{
+  "status": "ACTUAL_P1_SAVED_EQUILIBRIUM_GEOMETRY_RECONSTRUCTED_NOT_NEW_EQUILIBRIUM_OR_RELEASE",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_30/producer.py",
+    "SHA256": "aeffbe5fd103f5084894fa030e79dca3549931d1acef082d601d85a3d2ad3262"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod109_30/summary.json",
+    "SHA256": "959713bbf655d8cb5a5e52a3be1eee74ea81d47271c898816b1329e5e4f0b057"
+  },
+  "source_cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod109_30/cases.json",
+    "SHA256": "7e4e70f3e1f6d6fd284d30c39511b30c93c9327133fff9bbf934632c91cbb221"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_30/cases.json",
+    "SHA256": "577d9d8b0075b10c840eefecd2c072b875c6c38570abac15d2dae4d9b6c60106"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_30/carrier.json",
+    "SHA256": "73a344af4dd81a9bbd272a0fcb85f9b71ca498916e1419fbe93ce829625bb109"
+  },
+  "metadata_differences": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_30/metadata_differences.json",
+    "SHA256": "5df517eb749cca8c26dac0c7040fbfcf1a618186d79d695b7b02ac826d06e50d"
+  },
+  "command_deg": 30.0,
+  "checks": {
+    "source_local_solver_checks": true,
+    "geometry_finite": true
+  },
+  "new_equilibrium_solves": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Inherited cached corner/rail station fields are demonstrably stale after changed mass. Original108rod and failed independent audit remain immutable.",
+    "Independent sin/cos/sinc geometry plus bounded scalar distance minimization over every actual rod arc reconstructs current material stations. Reconstructed state still needs independent force/Jacobian audit.",
+    "This result corrects derived metadata only, does not constitute another physical equilibrium or manufacturing change. Old Frame results used stale corner position and remain conditional failed provenance; recompute only affected downstream results."
+  ]
+}

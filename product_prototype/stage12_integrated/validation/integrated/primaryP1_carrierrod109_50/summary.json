@@ -1,0 +1,91 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_KKT_COUPLED_PLANAR_ROD_CONTRAST_NOT_FULL_SPATIAL_PRODUCT_EQUILIBRIUM",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod109_50/producer.py",
+    "SHA256": "cd539ca17c0d6b5e055aaf7d4c7b6843266861b4be6e3a687c5553d15c78916a"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry108_50/cases.json",
+    "SHA256": "876b5b6b5413d3e8fce77471876649aea6a5efc8c1ce462c8b45bf02c0c74fcf"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierpotential104b/state.json",
+    "SHA256": "46114a6bf51a0b02216121dd761118ef958f0b64f745e27f1cec67a889140eb3"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential108.py",
+      "SHA256": "edd9615ae74a14d6c763c9f4092d41c8b4dabde976c36b2ca01a7008d63dacc5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "command_deg": 50.0,
+  "secondary_contact_mode": "ACTIVE",
+  "secondary_gap_m": -1.2737915750345007e-17,
+  "secondary_material_station_m": 0.07665251514948027,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity109a/quadratures.json",
+    "SHA256": "08bf34ee6f330a65a7152d0cf6a1f5f53feb7ba8a83f738c7b57152ed54d5495"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod109_50/cases.json",
+    "SHA256": "005d05d541c0d00c787b5c3d92c31cc2b59eb0182176ad84c20b98a256e2b67f"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod109_50/carrier.json",
+    "SHA256": "9f35019512ab941d97939e91ca6fd00f1cedf4c882d39310cc4f22a59f49bd0a"
+  },
+  "checks": {
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.6034844119194382,
+  "tendon_N": 2.249084873834736,
+  "force_N": 3.3943259207057146e-15,
+  "carrier_residual_Nmm": 3.963544770169136e-11,
+  "dense_Rail_gap_m": -2.5099280293039428e-17,
+  "cable_error_m": -6.938893903907228e-17,
+  "common_axial_translation_mm": -6.030442695531882e-07,
+  "lateral_cable_force_N": -8.859128695691916e-11,
+  "root_message": "The solution converged.",
+  "root_nfev": 298,
+  "elapsed_s": 47.044165612896904,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Full14DOFcarrier/activephysical endpointKKT/planar finite rod/contact coupled in ONE solve; all original dense Rail inequalities rechecked. Intermediate outer support rows retained in allgap verification, not removed physically.",
+    "IdealRoot/rigidTerminal/conditional densities and typical moduli. Planar rod cannot balance new out-of-plane Terminal wrench: no claim of complete3D equilibrium.",
+    "Finite cylinder/strand/axial independentstack/elasticFrame pressure/actualBRep/mesh/time/history/globalenergy/sourceprotectedpeak/Stage1/final3Finger remain."
+  ]
+}

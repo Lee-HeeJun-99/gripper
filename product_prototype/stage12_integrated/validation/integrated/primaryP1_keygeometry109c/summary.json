@@ -1,0 +1,95 @@
+{
+  "status": "ACTUAL_P1_KEY_BEARING_GEOMETRY_CLEARANCE_WORK_AND_BACK_SELFWEIGHT_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_keygeometry109c/verifier.py",
+    "SHA256": "58fbabde8172ac9ba574adeecd7afe4de75f53ffd3288c9d1cf676b8ec5b1491"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_keyframe109b_h1c25/summary.json",
+    "SHA256": "f8f6168237aea5d37315bd009f49387bfec6a483527ff051dc8c3467ea04ab95"
+  },
+  "checks": {
+    "actual_candidate_hashes": true,
+    "all_key_points_on_actual_solids": true,
+    "physical_initial_gaps": true,
+    "independent_force_rows": true,
+    "independent_virtual_work": true,
+    "action_reaction_wrenches": true,
+    "real_Back_gravity_Z_carried_by_keys": true,
+    "whole_Back_reference_force": true,
+    "actual_rigid_takeup_allpart_clear": true,
+    "positive_two_takeup_shared_faces": true
+  },
+  "key_records": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_keygeometry109c/key_records.json",
+    "SHA256": "38debed1ef6d0faf4fb6b0a150a58012dc42aa1e80506c0581ad76a084b75fda"
+  },
+  "rows": 80,
+  "positive_rows": 2,
+  "key_force_on_Back_N": [
+    0.0,
+    -1.9202161277343794e-17,
+    0.014334096608949081
+  ],
+  "key_moment_on_Back_Nmm": [
+    -2.962993425815221e-07,
+    -0.0014334096609444392,
+    -2.362310622897133e-15
+  ],
+  "Back_mesh_gravity_N": [
+    0.024732594044018435,
+    0.0,
+    -0.014334096608948734
+  ],
+  "Back_exact_CAD_conditional_gravity_N": [
+    0.02467280645097837,
+    0.0,
+    -0.01429944593166325
+  ],
+  "Back_mesh_vs_CAD_gravity_relative_error": 0.0024232181758019073,
+  "row_error": 0.0,
+  "virtual_work_error": 4.440892098500626e-16,
+  "offsolid_points": [],
+  "rigid_takeup": {
+    "translation_mm": [
+      0,
+      0,
+      -0.05
+    ],
+    "actual_CAD": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_keygeometry109c/BACK_RIGID_TAKEUP.step",
+      "SHA256": "291ba35413f92731a334409aa7655039b81ae4dee5ffd07d82fda564493596f3"
+    },
+    "queries": 8,
+    "intersections": [],
+    "contact_areas": [
+      {
+        "center_Y_mm": -12.5,
+        "actual_takeup_upper_planar_shared_area_mm2": 0.3999999999999985,
+        "nominal_planar_area_mm2": 0.4
+      },
+      {
+        "center_Y_mm": 12.5,
+        "actual_takeup_upper_planar_shared_area_mm2": 0.3999999999999985,
+        "nominal_planar_area_mm2": 0.4
+      }
+    ],
+    "scope": "ONE exact rigid Back clearance-takeup pose; not computed elastic Frame assembly or continuous path"
+  },
+  "negative_control_omit_keys_Back_Z_residual_N": 0.014334096608948734,
+  "finite_deformed_wrench_error_N_Nmm": 0.0029001173047762028,
+  "finite_deformed_wrench_pass": false,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Real .05mm initial clearance; no zero-gap shear tie/preload/friction assumption. Planar face rows only; rounded corner/end/finite-sliding contact unresolved.",
+    "Support is edge-concentrated at X50.5 in current linear contact solution. Nonconverged stress and nominal .35mm pad ligaments are NOT allowable/machining/tolerance certification.",
+    "Finite Frame reference force closes but deformed moments fail; inherited108rod-carrier load is one-way until fresh mass recoupling. No full physical equilibrium/globalenergy/system PASS."
+  ]
+}

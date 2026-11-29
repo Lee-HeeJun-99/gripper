@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_P1_COUPLED_CARRIER_ROD_INDEPENDENT_ARC_VIRTUAL_WORK_NOT_RELEASE",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rodaudit109_40/verifier.py",
+    "SHA256": "f05f9aaefabc6554c9c3a0f872a1ccc907c79cf170aa8908688bd1e72fe67d19"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_40/cases.json",
+    "SHA256": "ec9757cac6d62dc22c4914a3043bd801602b728a9f6a760374de377f2ac873ff"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry109_40/carrier.json",
+    "SHA256": "a86d1cf9298d108c9844b7fc77a102b450a3b5547f4ef62f8b418174401b5871"
+  },
+  "checks": {
+    "all_source_checks": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true
+  },
+  "independent_force_N": 1.6432871557770816e-12,
+  "primitive_Jacobian_error_m": 6.524429163167617e-14,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 1.929879867024198e-17,
+  "normal_error_N": 5.638031278284429e-14,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex arc reconstruction and fullenergy/force pullback for planar rod. Carrier potential implementation shared, checked separately by real derivatives and direct6wrench.",
+    "Planar rod, idealRoot, rigidTerminal, masslesscable, conditional densities. No fullspatialFrame feedback, globalenergy/history/time/mesh/sourceallowables or systemPASS."
+  ]
+}

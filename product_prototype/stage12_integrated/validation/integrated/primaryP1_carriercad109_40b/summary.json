@@ -1,0 +1,109 @@
+{
+  "status": "ACTUAL_P1_COUPLED_PLANAR_ROD_SPATIAL_CARRIER_ACTUAL_SOLID_ASSEMBLY_CHECK_NOT_RELEASE",
+  "task_id": "goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json",
+    "SHA256": "3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry108_40/cases.json",
+    "SHA256": "604f985f770c265901d98eb4b8c875491325e26e7e8a677c2effdd21d11506d0"
+  },
+  "land_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry108_40/carrier.json",
+    "SHA256": "a98194745941a892e91e63a4619a7cd68abe309b5e9d2a3294318a4b3173b9eb"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/producer.py",
+    "SHA256": "f78b33cae73ae183c34ac5156836904eed7186570ceac80a466c86c21e7b06a2"
+  },
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/OBJECT.step",
+      "SHA256": "f272d0c4b2575a1ae8fa2a39a673a4ad7fa28da04d3fc00b5349d9e25ce56cc5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/OBJECT.stl",
+      "SHA256": "51f6dbd1471b79ef81004e672bd0f48c3f09fec5fa5afd9b698fdee22b65679e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_CARRIER.step",
+      "SHA256": "40a9636612d1a33fe6095484e2165a0ec16329ac73210e2c8f4bd929b3e881e0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_CARRIER.stl",
+      "SHA256": "a54b5388c228f864bf0439103825a76ce6a3384a546b1920edfe259ee4865137"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_COMPLETE_WIRE.step",
+      "SHA256": "089c9a8b4429a3e92c690dc39cb84e0c33096dc1600a13d787ec0a0f763e102c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_COMPLETE_WIRE.stl",
+      "SHA256": "ea53235f83bc3972adfbf63e26e7a8250de484c2a3897cb67fe5a2d743af1417"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_TERMINAL.step",
+      "SHA256": "95e681bc3224d5a33a6cfa871d1bfac695951972dd65d44be1adbf8586e42c8f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carriercad109_40b/TILTED_TERMINAL.stl",
+      "SHA256": "a6a37363d8c4d6073ce0cfc4ddeeeeb37027e593e5e28a2459d01b2549fd6139"
+    }
+  ],
+  "wire_metrics": {
+    "actual_exit_mm": [
+      40.21967707881344,
+      2.840716206550249e-09,
+      -60.4084863154045
+    ],
+    "drum_contact_mm": [
+      10.61219559011646,
+      0.0,
+      23.734140430823775
+    ],
+    "lateral_cable_force_N": -8.11794075357019e-11,
+    "exit_tangent_angle_rad": 0.009623487406116512,
+    "wire_volume_mm3": 24.356409474493123,
+    "wire_expected_volume_mm3": 24.35640947449311,
+    "conditional_cable_force_N": [
+      -0.8460957135860824,
+      -8.11794075357019e-11,
+      2.4045515606261914
+    ],
+    "drum_contact_is_frozen_planar_convention": true,
+    "spatial_force_equilibrium": false
+  },
+  "actual_tilt_slope": [
+    [
+      -6.238786414682914e-07,
+      -3.616181539663328e-06
+    ],
+    [
+      -6.835218763143712e-07,
+      -3.959895684720908e-06
+    ],
+    [
+      -8.412936937687622e-07,
+      -4.8675341407457085e-06
+    ]
+  ],
+  "exact_queries": 469,
+  "intersections": [],
+  "checks": {
+    "source_branch": true,
+    "source_land_reduction": true,
+    "proper_rotations": true,
+    "valid_exact_solids": true,
+    "actual_discrete_all_included_BRep_clear": true,
+    "complete_wire_valid": true,
+    "complete_wire_volume": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "New rigid exact tiltedposes from coupled planarrod/14DOFcarrier/KKT. No full3Drod/elasticFrame pressure equilibrium at these poses.",
+    "Actual tilted rigid, PET/Rail conservative sectors, finite object, complete finite wire/rotor checked together at frozenrod pose. Crosssections and skin taper are envelopes; continuous CCD absent.",
+    "Nominal candidate actual endfloat103a. Spatialcarrier/freeangle/axialsettling and planarrod recoupled; full3DFrame/rod and finitecable bend law remain unresolved. Axialretention/preload/material/sourceallowables and all22 remain."
+  ]
+}

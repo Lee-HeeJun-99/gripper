@@ -1,3 +1,79 @@
+# Actual P1 positive-key CAD and Back selfweight transfer — cycle109
+
+Actual Git `9b53214b7f24fa36417de9ade6517cce78c4843b`; selected exact `goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109`.
+ONE primary `primaryP1_keyseat109a`,102parts/84product18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→Ground; cartridge/distalPETslide,
+3Finger and future jamming extension preserved. Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_keyseat109a/definition.json`
+SHA256 `3f5a34e42b180308f5516e349f827bb16603e3ec0c0d7eccf593abe2ba3c232f`. Actual102sourceSTEP identities checked; originalCAD/results preserved.
+
+DESIGN_CHANGE:2newsolids/4STEPSTL Front integral rounded keys and Back blind pockets
+on actual two2x2mm top splitpads Y+/-12.5,Z-85,X50.5. Key1x1.2mm,R.25,
+engagement.8mm; pocket1.1x1.3mm,R.30,axialdepth.9mm,toolD.6nominal.
+Explicit lateralclearance.05mm/side,endclearance.1mm,minpadligament.35mm,
+Backrearwall2.6mm. Newbillet CNC intent, not retrofit filling or tolerance/process release.
+Source-dimensional ISO4762M3x12 caps and ALL100otherSTEPs unchanged; no shear tie,
+retainedpreload/friction/locking claim. Actual changedCAD/hashes in cycle109summary.
+
+All102valid singlesolids, 274nominalpairqueries0hits;8keyedBackwithdrawal
+poses,16bareTerminal approaches,28fastenerwithdrawals and4requiredtoolenvelopes clear.
+Fresh conditional changedmass30/40/50rod-carrier branches independently verified;
+T=[2.7501367860298216, 2.549062982796082, 2.249084873834736]N,normal=[1.3415019455104564, 1.4906217397304717, 1.6034844119194382]N.
+Independentforceerrors=[4.322062262856736e-15, 1.6432871557770816e-12, 3.1669167491468556e-15]N.
+Fresh109loadedwholehardware/PET/Rail/object/completewire exactqueries
+[464, 469, 467],counts=[0, 1, 0]: fresh40 WIRE/nipple2.87857e-8mm3 FAIL
+original1e-8;30/50clear. Original108load bposes clear only their own scope.
+Independent STEP reimport/adaptive intersection=2.03845e-9mm3 below SAME1e-8;
+representation/Boolean sensitivity is unresolved, not a certified physicalcollision or PASS.
+Actual outlet misalignment.00962351rad and finishedcable/EI remain unqualified.
+These are DISCRETE rigid loaded
+poses, not full continuousstroke/elasticFrame/tolerance/final3Finger release.
+Root/drive/productMount/fixtureGround necessary6wrench cuts computed; conditional
+operatingtorque/current/rpm are in actual poses, NOT guaranteedprotectedpeak/dutyratings.
+Conditionalproduct/fixturemass=0.576414739214/5.75800194761kg;
+physicaldeliveredmass/COM/inertia/materialminima remain null, not0.
+
+Actual wholeFrontBack fresh tetra includes conditional2700kg/m3 consistent bodygravity.
+Finite keyplanar rows carry BackZgravity (h1 keyforce [0.0, -1.9202161277343794e-17, 0.014334096608949081]N).
+Full18referenceequations/independentelementforce/gap/nonnegative/cone pass
+at h1and.5,c.25 using ORIGINAL1e-8force/1e-9gap criteria. h1stick/work pass;
+fresh109fine h.5stick/work FAIL (stick3.53964e-6mm); original108load fine localchecks
+pass only their own scope. OSQP status solved is NOT sufficient for contact success. Missing108Backforce path
+is physically supplied, not balanced with counterloads or dropped equations.
+Independent actualsolid points/paired .05gap/virtualwork verified. Exact rigidBack
+translationZ-.05mm contacts twoactual.4mm2upperkey faces and clears ALLotherparts.
+This rigidclearancetakeupCAD is separate from computed deformedFrame assembly.
+Positive keyforces concentrate at X50.5 entranceedges; roundedcorner/endcontact,
+finite sliding, elasticcounterbodies/rod feedback, sourcecapacity and convergedstress absent.
+
+Mesh original1percent FAIL: [{'h_mm': [1.0, 0.5], 'contact_size_mm': [0.25, 0.25], 'relative': {'energy_Nmm': 0.24272859447801826, 'maximum_displacement_mm': 0.0003583668229279968, 'bolt_energy_Nmm': 0.024915145552738615, 'bolt0': 0.00994832486471196, 'bolt1': 0.015081970775494767}, 'original_onepercent_pass': False, 'system_convergence_qualified': False}].
+Finite-deformedwrench errors [0.0029001173047762028, 0.004698696396014294]N/Nmm
+FAIL1e-8. Totalmotion nearly.05mm is dominated by clearance takeup; its smallmeshchange
+does NOT certify elastic convergence. Nonzero-clearance localhalfwork correctly includes
+-lambda*g0/2, derived from contactvirtualwork; it is NOT globalstoredenergy closure.
+Reference/localchecks do NOT constitute accepted physical finiteequilibrium.
+
+All failures retained: erroneous initialCADlandpath exec04 exited1; copiedsource/log/plan
+preserved, newbtagscorrectedinput and newctagsfresh109massposes. Original firstkeyFrame
+uses108onewayload; authoritative new109bFrame usesfresh109changedmasscanonicalstate.
+Copiedrodproducer descriptive dependencyarrays retainhistorical108names; actual109imports
+are fingerprinted in source_receipt.json staticgraph (not compiled/transitive-nativeproof).
+Historical103-108failures immutable. 34analysischildren,4GiB/420s each,
+1692.931909s cumulativechildwall;exits[0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0],
+timeouts0,STOP0;allreaped,ownedchildren0,queueRUNNING0.
+NoSOFA/hardware/purchase/credentials/paidprovider/SDK/subagents/recursive/gitadd/commit/push.
+Pinnedmanager/security/save/guard/gates/criteria unchanged. Supervisor exactbytesave PENDING.
+
+0newlyqualified; ALL22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specific actualprogress/blockers: `primary_cycle109_record/system_gate_updates.json`.
+Unchanged independent officialreleaseaudit remains NOTQUALIFIED. NoStage3.
+
+Concrete NEXT `goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110`:
+Continue ONE primaryP1_keyseat109a. First implement an actual source-backed finished cable/nipple mating interface and lead at fresh10940pose: current WIRE/F0_TIP_FACTORY_NIPPLE common2.87857e-8mm3 FAILS original1e-8. Independent STEP reimport gives2.03845e-9mm3 below SAME1e-8 threshold, so Boolean/representation sensitivity is unresolved, not a certified physical collision or PASS. Reconstruct true cable/endface/nipple geometry and cable ownership; source barrel/crimp/finishedcable radius, outlet clearance and minimum bend radius must support the tension path. Do not shorten cable into a fictitious gap, omit the pair, relax1e-8 or reuse108pose PASS. Preserve current terminalkeys,100sourceparts and all109failures, create actual changed cable/nipple solids only when supported, then revalidate all102parts and fresh changedmass30/40/50 plus continuousstroke. Implement source-dimensional standard DIN985M3 terminal locknuts using archived Root standard-part source review and M3x12 flatcaps only IF full nylon engagement/tip projection and true tool/insertion/loaded-wire clearance permit; otherwise choose justified source length and update actual solids/BOM/mass. Preserve real rounded keys/pockets and finite .05/.1mm clearances, cartridge/distalPETslide/3Finger/jamming. Plain terminal nuts are still not retained. Carry measured .05mm Back settling into finite flat-head/nut bearing and key/Frame contact using existing objectiveFrame/counterbody models and actual ring/hex surfaces; do not reuse old conical seats, nominal axial shear ties, fitted countercouples or a generic solver campaign. Independently verify all18rows, finite-deformed wrench1e-8, gap1e-9, sourcebolt/core/bending/engagement and loaded actual hardware. Current key load concentrates at split entrance: retain full rounded corner/end contacts and check positive wall/ligament/tool bounds before stress/capacity claims. Then source-rated protectedpeak/current/speed/duty and continuousstroke/retention on this SAME specimen; no operating-current-as-cap claim. Preserve mesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22 blockers and every failed result. NoStage3.
+
+---
+
+Historical checkpoint below is preserved; cycle109 above takes precedence.
+
 # Actual P1 flat-seat product CAD, three poses and ownweight load-path failure — cycle108
 
 Actual starting Git `46fc3a3dbb172cce3b882b5fa7347ed97460d03a`; exact selected `goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108`.

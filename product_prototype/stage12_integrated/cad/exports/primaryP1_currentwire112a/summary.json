@@ -1,0 +1,100 @@
+{
+  "status": "ACTUAL_P1_SMOOTH_FLOOR_CONTACT_WHOLE_WIRE_CAD_SPATIAL_EQUILIBRIUM_UNQUALIFIED",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/producer.py",
+    "SHA256": "b9e2b2f90955ee155d43bc0c7297119776d17652ea71e6a281c4bc39f2909150"
+  },
+  "source_smooth_contact": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentdrive112a/summary.json",
+    "SHA256": "11c587579d087578ae72b71c81a1aba09247af3511d122007c02a430f4c792a9"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/carrier.json",
+    "SHA256": "594af4d403c589a897f9eedd36d99b90ba7c854f2dc9c5719b54be1298066ad4"
+  },
+  "complete_wire": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/COMPLETE_WIRE.step",
+    "SHA256": "79e6f2ce49b5bf71ec0c177892464165acedc8ceb90ff621bc212f658199b52e"
+  },
+  "finite_field": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/finite_cable_field.json",
+    "SHA256": "f17e38d1a19f47d626ce43d9b28c8d83596120d57916e30ef79a86464223e24b"
+  },
+  "rotor_angle_rad": -1.7255909389108517,
+  "rotor_R": [
+    [
+      -0.15417717043865325,
+      0.0,
+      -0.9880432177367194
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880432177367194,
+      0.0,
+      -0.15417717043865325
+    ]
+  ],
+  "actual_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/COMPLETE_WIRE.step",
+      "SHA256": "79e6f2ce49b5bf71ec0c177892464165acedc8ceb90ff621bc212f658199b52e"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/COMPLETE_WIRE.stl",
+      "SHA256": "668d0dcead56e42f911e80d492670ad962fd435caf963d2d507db3d8840c8df0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/EXACT_FLOOR_CONTACT_ARC.step",
+      "SHA256": "4a1850e96fa93dc6a0e30f2667640cb933b6927e8c74947817717d2a9c2c4e68"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/EXACT_FLOOR_CONTACT_ARC.stl",
+      "SHA256": "d600f577eba2326ba6677f8353f99ecf8b354f2ef8dac33993f8911ec7aa7581"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/FREE_LEAD.step",
+      "SHA256": "6ad447e639cb7463a7886dde041b9d58152ed967b05e6278673993bc993e8bf6"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/FREE_LEAD.stl",
+      "SHA256": "e68ef393786d678325ecbd8a3cf8ff0b03e6212ca474e50bf770db06f7543c27"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/FREE_TAIL.step",
+      "SHA256": "23a87102fd16ab27f94b0a3f66bb53a3233603cbeb47b56115a64e19cc40972f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_currentwire112a/FREE_TAIL.stl",
+      "SHA256": "79321393be10d1f00b35d600193d6b4e9f1d6a7996ca89ade1c460003b17a697"
+    }
+  ],
+  "volume_mm3": 24.356437059543925,
+  "expected_volume_mm3": 24.35640947449311,
+  "solid_count": 1,
+  "material_length_mm": 124.04617484274725,
+  "spline_arc_length_mm": 124.04617485989995,
+  "length_error_mm": 1.715270059321483e-08,
+  "checks": {
+    "valid": true,
+    "one_continuous_solid": true,
+    "wholevolume": false,
+    "interpolated_length": false,
+    "actual_spatial_force_equilibrium": false
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual finite smoothtail+exact11.25mmcircularcontact+smoothfreelead at both realnipple ends. Geometry ylift matchesactualsmalltransverseposition/tangent, not3Dmechanicalsolution.",
+    "Full finishedmateriallength retained in smooth BVP; any interpolatedlength/volumeerror is measured at unchanged1e-9/1e-6, no lengthfitting or floorclearancechange.",
+    "Sameheldrod/carrier source not equilibrated under new floorcontactloads. SourcefinishedEI/metalfill/retention/strength/mesh/time/history/globalenergy/all22 remain unqualified."
+  ]
+}

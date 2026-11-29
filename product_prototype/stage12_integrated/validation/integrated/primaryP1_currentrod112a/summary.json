@@ -1,0 +1,95 @@
+{
+  "status": "ACTUAL_P1_CURRENT_FLOOR_WHOLE_CONTACT_CARRIER_PLANAR_ROD_COMMAND_COUPLED_NOT_SPATIAL_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/producer.py",
+    "SHA256": "962119631fe6257f99a51168e4d0b9b44f31431fe613a65b7c3688e90e6dd7cd"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/cases.json",
+    "SHA256": "4bfa2df3919544a868a260a883b2d16bdb76a443e6b25ffe4d932ecab8184e0b"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/carrier.json",
+    "SHA256": "594af4d403c589a897f9eedd36d99b90ba7c854f2dc9c5719b54be1298066ad4"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential110.py",
+      "SHA256": "ef53c4c26d74ac4fe409bd6d5df4095494c788e0195ec72097148055d513e454"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "command_deg": 50.0,
+  "secondary_contact_mode": "ACTIVE",
+  "secondary_gap_m": -4.0962771437525375e-17,
+  "secondary_material_station_m": 0.07662831275373753,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/quadratures.json",
+    "SHA256": "9878347426b50a45bfa9d6fe1a85808763fae0bff7b5abf70966fe85319ab56b"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/cases.json",
+    "SHA256": "317000f01d56cd863d05c02778325c09292e71fdfdc1fb92456d01e753edae99"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/carrier.json",
+    "SHA256": "827519f9809f30441ce9f0645ca00760c74389e18d7d282f2aefb5c59b795ce7"
+  },
+  "checks": {
+    "actual_spatial_cable_equilibrium": false,
+    "no_unprovided_departure_couple": true,
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": false,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.6047565090709413,
+  "tendon_N": 2.2550731860763844,
+  "force_N": 4.3337113933612934e-15,
+  "carrier_residual_Nmm": 1.8318679906315083e-15,
+  "dense_Rail_gap_m": -6.619054263024005e-17,
+  "cable_error_m": -9.71445146547012e-17,
+  "common_axial_translation_mm": -0.24689007858053597,
+  "lateral_cable_force_N": -0.0,
+  "root_message": "The solution converged.",
+  "root_nfev": 592,
+  "elapsed_s": 127.44961268291809,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "CurrentR11floor wholefinishedcable finitefree-tail/contact/freelead ports and actualrotorcommand coupled into full14DOFcarrier/planar64elementrod. Smoothcurvaturematched unilateralcontact has no unprovideddeparturecouple. CablePLANARprojection omits actualtransverseendpoint/tangent mechanics and sourceEA; not physicalfull3Dproductequilibrium.",
+    "No new standard part or physical forcecancelling support added. Actualnippleendpoint tangentBCs remain conditionalterminationretention; not sourcecapacity or release/deviceclaim.",
+    "Full14DOFcarrier/activephysical endpointKKT/planar finite rod/contact coupled in ONE solve; all original dense Rail inequalities rechecked. Intermediate outer support rows retained in allgap verification, not removed physically.",
+    "IdealRoot/rigidTerminal/conditional densities and typical moduli. Planar rod cannot balance new out-of-plane Terminal wrench: no claim of complete3D equilibrium.",
+    "Finite cylinder/strand/axial independentstack/elasticFrame pressure/actualBRep/mesh/time/history/globalenergy/sourceprotectedpeak/Stage1/final3Finger remain."
+  ]
+}

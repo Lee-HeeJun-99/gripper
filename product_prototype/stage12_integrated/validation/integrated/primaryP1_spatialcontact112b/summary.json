@@ -1,0 +1,69 @@
+{
+  "status": "ACTUAL_P1_CURRENT_WHOLE_SPATIAL_CABLE_SURFACE_CONTACT_CONTRAST_NOT_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcontact112b/verifier.py",
+    "SHA256": "04a0e06f2e4e8ce9012ff8d2d5a9bb4144cc909cb4d564cd1a546e9e261993f6"
+  },
+  "model": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_spatial_contact112b.py",
+    "SHA256": "7f32151de410c5f4ea33ec19665871f40cdfb0925f79f7492ab043a8be817b3e"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/carrier.json",
+    "SHA256": "594af4d403c589a897f9eedd36d99b90ba7c854f2dc9c5719b54be1298066ad4"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcontact112b/cable_field.json",
+    "SHA256": "50e2fe378cbdc1e2c09587ffd0ca1ec159a6ec2b22954ff6f57ad5fec9438d38"
+  },
+  "curve": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcontact112b/curve.npz",
+    "SHA256": "4116f27539ebd0c9ebd653624736e33dd720e56ce96ee6ea81890533b7bc091f"
+  },
+  "checks": {
+    "BVP_residual": true,
+    "boundary": true,
+    "wholelength": true,
+    "force": true,
+    "moment": true,
+    "positive_pressure": true,
+    "positive_edge_normal": true,
+    "no_tangent_edge_force": true,
+    "floor_nonpenetration": true,
+    "flat_floor_axial_center": true
+  },
+  "force_on_terminal_N": [
+    -0.7279644638572698,
+    -5.929262943357285e-11,
+    2.135246413018853
+  ],
+  "moment_on_terminal_Nmm": [
+    1.272625633144336e-07,
+    0.03414663807117148,
+    4.338783744030004e-08
+  ],
+  "force_balance_error_N": [
+    -1.7319479184152442e-14,
+    0.0,
+    7.977776425582839e-14
+  ],
+  "moment_balance_error_Nmm": [
+    9.329582720878068e-21,
+    -1.4675760606763788e-15,
+    1.0313908262770564e-21
+  ],
+  "rotor_angle_rad": -1.7255909389108512,
+  "contact_axial_center_max_mm": 9.805138414438625e-10,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Fullspatialfree/contact/free wholecable BVP with realendpointposition/tangent. Finite isotropicbending/inextensible/zero-twist assumption and conditionalEI/mass, not sourcefinishedrope/EA.",
+    "Singleconnected frictionless cylindricalcontact arc on actualR11floor; actualfinitegroove/corners/BRep/retention and allproduct equilibrium still require audit.",
+    "Existing scipyBVP, product-specific equations. Surfacepitch/normalmoment and pressure derived explicitly; no imposed departurecouple, no geometric-only tipylift in mechanics. Localwrenchclosure is not globalenergy/systemPASS."
+  ]
+}

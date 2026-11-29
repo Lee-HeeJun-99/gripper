@@ -1,0 +1,91 @@
+{
+  "status": "ACTUAL_P1_COUPLED_CURRENT_CARRIER_FINITE_HARDWARE_INTERFERENCE_REJECTED_NOT_FULL_ASSEMBLY",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledcarrierCAD112a/producer.py",
+    "SHA256": "55b9557d2f9524e4607510f64f1a1a4bfb402f705a468fde9d15d3b2677c7e97"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/cases.json",
+    "SHA256": "317000f01d56cd863d05c02778325c09292e71fdfdc1fb92456d01e753edae99"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/carrier.json",
+    "SHA256": "827519f9809f30441ce9f0645ca00760c74389e18d7d282f2aefb5c59b795ce7"
+  },
+  "current_wire_source": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_coupledwire112a/summary.json",
+    "SHA256": "aac6b8e49b12d48bb667312374ebf8403030faf445aca01335998f39190f6534"
+  },
+  "exact_queries": 82,
+  "intersections": [
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SPACER_L",
+      "common_mm3": 0.9881311023580567
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_AXLE_NUT",
+      "common_mm3": 0.12141179739233554
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SLEEVE",
+      "common_mm3": 0.6399227889922737
+    },
+    {
+      "a": "F0_TERMINAL_FRONT",
+      "b": "F0_SWIVEL_SPACER_OUT",
+      "common_mm3": 1.7112646107272804
+    }
+  ],
+  "checks": {
+    "all102_source_identities": true,
+    "actual_rigid_carrier_to_all_rigid_hardware_clear": false,
+    "all_carrier_gaps": false,
+    "complete_product_assembly_verified": false
+  },
+  "common_axial_translation_mm": -0.24689007858053597,
+  "normalized_land_gaps": [
+    -2.220446049250313e-16,
+    2.8237683080689635e-08,
+    2.242404240071494e-08,
+    -2.220446049250313e-16,
+    1.1102230246251565e-16,
+    1.1102230246251565e-16,
+    1.1102230246251565e-16,
+    -2.220446049250313e-16,
+    5.937582548223301,
+    -3.938050594954752
+  ],
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledcarrierCAD112a/ACTUAL_REJECTED_CARRIER.step",
+      "SHA256": "3bfeb918e155bc4359cf7e9706c5ba72080e23afb02b083d635e166f9dc0fbe7"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledcarrierCAD112a/ACTUAL_REJECTED_CARRIER.stl",
+      "SHA256": "429c89bbec1ee21e833ad126b1e9877f8dde0ed6fc959e4e646ac5b26e8faa0c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledcarrierCAD112a/ACTUAL_REJECTED_TERMINAL.step",
+      "SHA256": "75c1df2719feb223ee5468ccaf134004b42080636348fd1ad05785464e198531"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledcarrierCAD112a/ACTUAL_REJECTED_TERMINAL.stl",
+      "SHA256": "7643d3208644dd716a174276b67b6323d1e47154cec96c49c05d9bcc7e9bdc9e"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Necessary exact rigidcarrier/terminal against allactualrigidhardware pairs where either moved, actualrotorpose used. Physicalpositiveinterference rejects branch; not wholeassemblyPASS.",
+    "Wholewire/PET/Rail/object/tools are NOT covered by thisnecessarysubset. Originalfullcurrentassembly420sTIMEOUT remains unqualified and unchanged. No Boolean-kernel timeout hidden or physicalcriterion relaxed.",
+    "Newcoupledrod/carrier planarport has zero lateralcableforce and violates actualaxialfacegap; no projection/tie/endstop inserted to make branch PASS. Actualspatialcontact/EA/sourceallowables/Frame/mesh/time/history/globalenergy/all22 remain unqualified."
+  ]
+}

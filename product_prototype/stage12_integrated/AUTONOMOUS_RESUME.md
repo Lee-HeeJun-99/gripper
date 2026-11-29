@@ -1,3 +1,98 @@
+# Current P1 whole spatial cable/contact and commanded rod/carrier — cycle112
+
+Actual starting Git `98954570ff08cb1c9361aaca4610111f57fcac1f`. Exact selected queue task `goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112`.
+ONE primary `primaryP1_locknut110a`,102parts/84product18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→Ground remains primary.
+Replaceablecartridge/distalPETslide/3Finger/futurejamming preserved. All102sourceSTEP
+identities verified. Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json` SHA256 `2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5`.
+NominalpartSTEPs unchanged; 114 actualnewloaded cable/component/assembly STEP/STL
+files (including failedcontrasts) are exactlyhashed in `primary_cycle112_record/summary.json`.
+Latestreviewable whole84product/18fixture STEP/BOMderivations: `primaryP1_spatialspecimen112a`.
+
+SOURCE CORRECTION: inherited111checkpoint/queue claimed currentfloor10.93mm and
+wirecenter11.18mm. Currentcandidate actually references `primaryP1_seated22/F0_SPOOL.step`
+SHA256 `0ca23476c40b81d7980ebe1b08e999ea8f8d6c86ffc1fcb49aa4e335d622626d`.
+Its originalproducer/BOM explicitly restore floorR11.00 and nominalwireR11.25.
+ActualBRep cylindricalface and radialIN/ON/OUT checks independently confirm.
+AlloldCAD/checkpoints/manifests/results remain. First112R10.93/R11.18 runs are
+source-INAPPLICABLE contrasts; their .261/.520mm3 intersections do NOT prove
+currentgroove deficiency or justify trimming. Old72→14413.16%forceFAIL and288420s
+TIMEOUT preserved, not currentmesh certification. No CAD/criterion changed to
+correct sourceidentity. Source receipt and independent report: `primaryP1_flooridentity112a`.
+
+ACTUAL PRODUCT MODEL CHANGE: full124.04617484274725mm massive inextensible
+finitebending wire, free-tail + actualcylindricalsurfacecontact + freelead, with
+actualXYZendpoints/tangents, normalpressure and normaledgeforces, fixedfinished
+length and realrotorangle. No unprovideddeparturecouple/tangentclamp. Realnipple
+BCs return fullforce/moment; actualterminationcapacity remains unknown.
+Product-specific20state/10parameter scipyBVP extends existingmodel, with spatial
+pitch/normalmoment/force derivation in `models/current_spatial_contact112.md`.
+Conditional193GPa/49equal(.5/9)mm wires EI4.422147938Nmm2 and priorconditionalmass;
+NOT source7x7EI/fill/EA/finishedrope. Zero-twist/inextensible/isotropic assumptions.
+WholeXYZforce/moment, positivepressure/edgenormal, zerotangentialedgeforce, actual
+floor and actualendpoint checks pass both nearplanar and nontrivial offsetcase.
+At rejected-.24689mm endpointoffset spatialport gives .00456485N lateralforce,
+not the planarzero that left the carrier unconstrained physically.
+
+CURRENT COMMAND COUPLING: existing64elementrod +14DOFcarrier/contact solved
+with wholeSPATIALwire port under original50degree command. Tendon
+2.25507288189N, normal 1.60475751111N. Rodforce residual
+4.10319260837e-15N; carrier residual 3.08642000846e-14Nmm.
+Allmodeled radial/endface gaps, positive duals/complementarity, denseRail/object
+contact/materialstationarity pass. Actualaxialsettling -7.31617593174e-07mm.
+No axialDOFfix/gauge/endstop or fictitiousreaction was added. Independent rod
+force 4.62722522326e-15N. Independent REALfivepoint all18rows
+(14carrier+4rodpose) residual 1.21060559992e-10Nmm and
+moment-drop negativecontrol pass original1e-8. Wholecable force/moment and
+necessaryrodaxis/drum6wrenches retained, including allthreeendmoments. Conditional
+cable-only motor torque magnitude 0.0255779234638Nm;
+not motorcurrent/speed/duty/actualstroke/protectedpeak/device rating.
+This is conditionalwholecable + PLANARrod/rigidcarrier, not full3DFrame/Root/Mount/
+fixture elastic equilibrium, sourceEA/EI/strength or globalenergy closure.
+
+Failure mechanism preserved: precedingplanarzero-lateral coupled solve converged
+mathematically but shifted axial -0.246890078581mm and gap9
+-3.93805059495. ExactCAD found4terminal/carrierintersections
+(.988131,.121412,.639923,1.711265mm3). It is REJECTED, not a physicalproductPASS.
+True spatialport restores feasible settling without hiding the actual DOF.
+Fixedoldpose currentR11 inextensiblePLANARcontrast gives
+57.3122021531N; restoring prior2.25593N there
+needs payout+0.000239974004573rad. These are sensitivitycontrasts,
+NOT actualrope loads or motor calibration; finiteEA/sourcevalidity is missing.
+
+ACTUAL NEW CAD: latestspatialfree/contact/freewire is valid/onecontinuoussolid,
+actualXYZmechanicalcurve (no geometric-only tipylift), but length+
+1.22151959658e-08mm FAILS original1e-9 and defaultvolumeFAIL1e-6.
+No fitting/shortening/clearance/threshold/adaptivevolumeoverride. Whole84product
+and18fixture separateSTEP with102logicalpartderivations are reviewable above.
+Necessarynewrigidcarrier-to-hardware: 82 exactqueries,
+intersections []; all actualradial/endface gaps clear.
+This necessarysubset is NOT a fullassemblyPASS. Fresh wholehardware/PET/Rail/
+object/wholewire/rotor/tools audit: INCOMPLETE; originalpartial/source/plan/log preserved, no complete summary (exit -15, timeout True, STOP False)..
+Fullqueries None; intersections
+None. Priorcurrentheldrod wholeaudit
+exec33 TIMEOUT420s also preserved; no subset or exit0 substitutes for it.
+
+Allfailures intact: JSONbool serialization; firstwrongreaction-sign postprocessor;
+wrongradiusmesh/divergence/timeout; angularbranch/maxnodes/directdemand/first
+continuation; sweepassertion/invalidfuse; currentstraightsegment failure;
+planaraxialFAIL/CADcollisions; allwirelength/volume and fullassembly failures.
+49 boundedanalysischildren,4GiB/420s each; cumulativechildwall
+2651.219413s. Exitcodes [1, 2, 0, 2, 2, 0, 2, -15, 0, 2, 2, 0, 0, 2, 2, 0, 1, 2, 0, 2, 2, 2, 0, 0, 2, 0, 2, 0, 0, 2, 0, 0, -15, 0, 2, 2, 2, 0, 2, 1, 0, 0, 0, 2, 0, -15, 0, 2, 0]; timeouts
+3, STOP 0. Allreaped, ownedchildren0,RUNNINGtasks0.
+Unchanged officialrelease NOTQUALIFIED. Pinned manager/security/save/guard/gate
+sources and criteria unchanged. No purchase/hardware/credentials/SDK/paidprovider/
+subagents/recursive sessions/Gitwrites. Supervisor savePENDING; no gitadd/commit.
+
+Newlyqualified0; ALL22 UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specificupdates: `primary_cycle112_record/system_gate_updates.json`.
+NoStage3. Concrete next queue task `goal_primary_locknut110a_spatial_cable_assembly_source_EA_and_full_Frame_wrench113`:
+Continue ONE102part primaryP1_locknut110a,84product18fixture, keyedRoot/cartridge/distalPETslide/3Finger/futurejamming intact. Carry latest112spatialrod/wholecable actualXYZ port and spatialwire/spatialspecimen sourcehashes, NOT111artificialdepartureclamp, planarzero-lateral branch or wrongR10.93contrasts. Currentseated22 floor11.00mm/nominal.5wirecenter11.25 verified in actualSTEP; no blindgroovetrim from wrongradius intersections. Spatial50degree commandedmodel now settles axial~-.0000007316mm with allradial/endfacegaps and independentlychecked14carrier/4rodposerows. Keep planarrejected-.24689mm/gap9=-3.93805 and CADcollisions immutable. First complete exactsamepose wholewire/finitegroove/nipplereceiver/hardware/PET/Rail/object/rotor/tools audit using independently owned query blocks if needed under unchanged4GiB/420s; preserve both priorfullassemblytimeouts, never treat rigidcarrier82pairclear as fullassemblyPASS. Resolve currentwire interpolatedlength1e-9/defaultvolume1e-6 failures without shortening/fitting wire, enlarging groove/criteria or replacing missingenergy with0. Then source-backed ropeEA/EI/metalfill/after-swage/bore/minbend/pullout/fatigue: present193GPa/49equalwire EI and inextensible finishedlength are explicitcontrasts, not actual7x7 bounds. Integrate justified finite axialcompliance before treating sub-.003mm payout sensitivity/oldfixedpose57N contrast as realoperatingload. Use current actualfullcable forces/endmoments/normalpressure/6wrenches to verify full3Drod/Frame/Root/productMount/fixture reaction and strength, including actualDIN985nut/boltgravity connector; no arbitraryreactioncancellation or hiddenfreeDOFs. Retain existing1percent Beam/contact/history mesh/.1percenttime/globalenergy/Stage1/final3Finger/all22 gates. Actualmotorcontinuousstroke/current/speed/duty/protectedpeak/cutoffdelay/jamenergy remain unqualified. NoStage3.
+
+---
+
+Historical checkpoint preserved below; cycle112 actualcurrent-source evidence takes precedence.
+
 # P1 actual finite cable CAD and load recoupling — cycle111
 
 Starting Git `5b004b4b24769846f4d24745b80b781c67807c76`. Exact selected task `goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111`.

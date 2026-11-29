@@ -1,0 +1,25 @@
+ITER 50 U 0.5259740897313419 eq 0.00018017770358523137 gap -9.941063541423855e-06
+ITER 100 U 0.5158324789867333 eq 8.60532768583632e-06 gap -5.077107678818577e-08
+ITER 150 U 0.5125398597970718 eq 1.1895798224208519e-14 gap -1.2710961283722723e-15
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_drum_contact112.py", line 60, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_drum_contact112.py", line 58, in main
+    dump(out/'summary.json',dict(status='ACTUAL_P1_WHOLE_FINISHED_CABLE_UNILATERAL_DRUM_CONTACT_HELD_PRODUCT_NOT_RELEASE',task_id=TASK,candidate_reference=ref(CP),producer=ref(out/'producer.py'),source_rod_carrier=ref(m.src/'carrier.json'),source_rotor=ref(ROOT/'validation/integrated/primaryP1_bendrodwire111_50slip/summary.json'),source_mass=ref(ROOT/'validation/integrated/primaryP1_materialgravity110a/material_ledger.json'),solution=ref(out/'solution.npz'),mesh_edges=m.n,case=label,EI_Nmm2=m.EI,EI_conditional_not_certified=True,floor_radius_mm=10.93,cable_radius_mm=.25,actual_obstacle_centerline_radius_mm=m.radius,archived_centerline_radius_mm=11.25,finished_material_length_mm=m.L,rotor_angle_rad=m.eta,rotor_R=m.R.tolist(),optimizer_message=str(sol.message),iterations=int(sol.nit),elapsed_s=time.monotonic()-started,checks=checks,stationarity_N=float(max(abs(station))),max_length_error_mm=float(max(abs(eq))),minimum_gap_mm=float(min(g)),force_balance_error_N=ferr.tolist(),moment_balance_error_Nmm=merr.tolist(),energy_Nmm=U,contact_edges=active.tolist(),contact_dual_N=dual.tolist(),ports=ports,contact_force_on_cable_N=contact.sum(axis=0).tolist(),contact_moment_on_cable_Nmm=np.cross(p-m.C,contact).sum(axis=0).tolist(),newly_qualified_system_gate_ids=[],whole_system_release=False,limitations=['Same actual102part P1 rotor/terminal pose held; full material cable includes sixmm tail, wrap and free span. No prescribed departure location/tangent/point couple. Actual nipple endpoint tangent constraints require source retention/moment capacity, not qualified.','Discrete inextensible quadratic tangent bending with exact segment-cylinder contact. Polyline is not smooth rope; finite element contact and bending convergence mandatory. Assumed isotropic EI and original conditional mass, not source finished7x7 stiffness or metalfill.','Infinite floor cylinder only; real axial groove, nipple pockets and allproduct interference require exact CAD check. Fixed pose does not recouple14DOFcarrier/64elementrod, Frame or fixture.','Mesh1percent,time.1percent/history/globalenergy/Stage1/sourceallowables/motor protection/final3Finger and all22 unchanged.']))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

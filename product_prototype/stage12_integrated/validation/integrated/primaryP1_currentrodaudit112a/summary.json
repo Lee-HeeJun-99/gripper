@@ -1,0 +1,43 @@
+{
+  "status": "ACTUAL_P1_CURRENT_WHOLE_CONTACT_COUPLED_ROD_INDEPENDENT_VIRTUAL_WORK_NOT_SPATIAL_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrodaudit112a/verifier.py",
+    "SHA256": "280243f3969e7508cb22c76cadf0b209403920083b9baba80490249404e9cf3e"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/cases.json",
+    "SHA256": "317000f01d56cd863d05c02778325c09292e71fdfdc1fb92456d01e753edae99"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentrod112a/carrier.json",
+    "SHA256": "827519f9809f30441ce9f0645ca00760c74389e18d7d282f2aefb5c59b795ce7"
+  },
+  "checks": {
+    "all_source_checks": false,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true
+  },
+  "independent_force_N": 4.055647636480338e-15,
+  "primitive_Jacobian_error_m": 2.2924099684490384e-16,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 3.361026734705064e-17,
+  "normal_error_N": 7.809533195710194e-15,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Cablework is a local virtual-workfunctional using actual solved finitecable force/moment and rigid rotation differential. NOT total storedenergy.",
+    "No unprovideddeparturecouple in currentwholecontactBVP. Actualcableplanarprojection and sourceEA/retention remain unqualified, so allsourcechecks is FALSE; not fullphysicalproductequilibrium.",
+    "Independent complex arc reconstruction and fullenergy/force pullback for planar rod. Carrier potential implementation shared, checked separately by real derivatives and direct6wrench.",
+    "Planar rod, idealRoot, rigidTerminal, massivewholecable under explicitplanarprojection, conditional densities/EI. No fullspatialFrame feedback, globalenergy/history/time/mesh/sourceallowables or systemPASS."
+  ]
+}

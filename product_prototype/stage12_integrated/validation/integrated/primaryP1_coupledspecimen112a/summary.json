@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL102PART_P1_LOADED_PRODUCT84_AND_FIXTURE18_CAD_PACK_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledspecimen112a/producer.py",
+    "SHA256": "dc7f38c728dd9f6da67a2bd048cc6d668448ffa79e4dbc14b96604d15f87443e"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledspecimen112a/loaded_definition.json",
+    "SHA256": "54fcde72d3ae26df96efe1cd89d03366b90356c39f0fb243f39c6e0673ebdaf7"
+  },
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledspecimen112a/ACTUAL_PRODUCT.step",
+      "SHA256": "a263c562a75a290276b70844b8b9e24416ef6d2e7f402771114ec34554489dd9"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_coupledspecimen112a/TEST_FIXTURE.step",
+      "SHA256": "f7be0cd4ec32d5bc378485da50db70dfe50e274bdf13a88f17c42e41c6dcbb7e"
+    }
+  ],
+  "logical_product_parts": 84,
+  "logical_fixture_parts": 18,
+  "checks": {
+    "all102_source_identities": true,
+    "logical_product84": true,
+    "logical_fixture18": true,
+    "all_derived_shapes_valid": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Reviewable whole sameP1 product and fixture are separate CAD/BOM groups; no testfixture tripled into product. Export only, no new equilibrium or nominalpart redesign.",
+    "Uses currentR11floor/R11.25centerline wholecontactcable, sourceidentityverifiedseated22; new112commandcoupledplanarrod/14DOFcarrier; actualcabletransversemechanics absent. New contactloads do not preserve those equilibriumposes; interpolatedwire length/volume FAIL. No full3Delastic/continuousstroke qualification.",
+    "Logical84product parts include compoundPET/Railsectors and separated motor shaft/casing representations; not84newmanufacturable singlesolids.",
+    "WholeproductSTEP is actualloaded CAD for review, NOT release; original102sourceparts/BOM and all failures preserved."
+  ]
+}

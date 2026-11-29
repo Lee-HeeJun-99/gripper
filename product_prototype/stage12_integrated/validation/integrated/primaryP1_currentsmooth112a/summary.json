@@ -1,0 +1,115 @@
+{
+  "status": "ACTUAL_P1_SMOOTH_PLANAR_WHOLE_CABLE_FREE_DRUM_DEPARTURE_CONTRAST_NOT_SPATIAL_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "source_discrete": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_drumcontact112c_144slip/summary.json",
+    "SHA256": "cfa665f1d2c8c7dd82e88239ab20ac455bf5bdb4e887777b050a9409c2a38fa5"
+  },
+  "mesh_BVP_nodes": 6559,
+  "BVP_message": "The algorithm converged to the desired accuracy.",
+  "BVP_relative_residual": 9.965639092049003e-09,
+  "boundary_residual": 1.4210854715202004e-14,
+  "checks": {
+    "BVP": true,
+    "BVP_residual": true,
+    "boundary": true,
+    "positive_free_lengths": true,
+    "positive_contact_arc": true,
+    "nonnegative_distributed_contact": true,
+    "nonnegative_edge_point_contact": true,
+    "whole_floor_nonpenetration": true,
+    "material_length": true,
+    "actual_spatial_endpoint": false
+  },
+  "parameters": [
+    -8.883943980285617,
+    56.62052649908929,
+    18.550802039435126,
+    -54.228188245229966,
+    6.271047754419542,
+    84.94498344344417,
+    -3.010650040387222,
+    -5.928885031043536
+  ],
+  "free_tail_length_mm": 6.271047754419542,
+  "free_lead_length_mm": 84.94498344344417,
+  "contact_arc_length_mm": 32.83014364488353,
+  "material_length_mm": 124.04617484274725,
+  "whole_length_error_mm": -1.4210854715202004e-14,
+  "minimum_gap_mm": -3.552713678800501e-15,
+  "minimum_contact_pressure_N_per_mm": 5.092964483740589,
+  "contact_edge_point_normal_N": [
+    1.415007333624654,
+    1.4150103641777267
+  ],
+  "ports": [
+    {
+      "name": "drum_nipple",
+      "force_on_cable_N": [
+        8.883943980285617,
+        0.0,
+        -56.62052649908929
+      ],
+      "moment_on_cable_Nmm": [
+        0.0,
+        0.009548063741450492,
+        0.0
+      ]
+    },
+    {
+      "name": "terminal",
+      "force_on_cable_N": [
+        18.550802039435126,
+        0.0,
+        -54.226896087907704
+      ],
+      "moment_on_cable_Nmm": [
+        0.0,
+        -0.15540562909109984,
+        0.0
+      ]
+    }
+  ],
+  "EI_Nmm2": 4.422147938129708,
+  "rotor_angle_rad": -1.725830912915425,
+  "rotor_R": [
+    [
+      -0.1544142706846887,
+      0.0,
+      -0.9880061907745901
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880061907745901,
+      0.0,
+      -0.1544142706846887
+    ]
+  ],
+  "omitted_endpoint_y_mm": -5.635799729345795e-08,
+  "omitted_endpoint_tangent_y": -4.254256062141559e-08,
+  "free_contact_curvature_per_mm": -0.08888888888888889,
+  "unprovided_departure_point_couple_Nmm": 0.0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Planar contrast of actualP1 geometry/finitecable, not actual3Dendpoint/tangent equilibrium. Tiny lateral offsets explicitly omitted here; spatialdiscrete solution above retains them.",
+    "Bending moment/curvature match contact on both free arcs. Contact endpoint pointforces are measured and checked unilateral, not silently added tangentialsupport or pointcouple.",
+    "Conditional isotropicEI/mass, circular groovefloor only; sourcefinishedrope/receiver/elasticcarrier/rod/Frame/fixture/protection/history/time/globalenergy/all22 remain unqualified."
+  ],
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentsmooth112a/producer.py",
+    "SHA256": "186be291398b5d22bc7229d66dd373a9e3ca113c1be86ab9385d9e5ae11b64ee"
+  },
+  "curve": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentsmooth112a/curve.npz",
+    "SHA256": "96de479622259d9861d09382c68b363c109c848350907a4563e1a35c01af82dc"
+  }
+}

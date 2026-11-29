@@ -1,0 +1,30 @@
+"""Actual same-P1 wholewire CAD from the solved spatial free/contact/free field.
+No geometric-only tip lift or shortened material cable; original checks retained.
+"""
+import sys,json,shutil
+import numpy as np
+from baseline_registry import ROOT,REPO,S1,ref,dump
+sys.path.insert(0,str(S1/'scripts'))
+from primary_current_floor112 import CP,TASK
+from primary_module_design import Ry
+from primary_islands92c import stop
+from incremental_stage1 import export,volume,solid_count
+from build_stage1 import fuse
+from OCP.TColgp import TColgp_HArray1OfPnt
+from OCP.TColStd import TColStd_HArray1OfReal
+from OCP.GeomAPI import GeomAPI_Interpolate
+from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeWire,BRepBuilderAPI_MakeEdge
+from OCP.BRepOffsetAPI import BRepOffsetAPI_MakePipeShell
+from OCP.gp import gp_Pnt,gp_Dir,gp_Vec,gp_Ax2,gp_Circ
+from OCP.BRepCheck import BRepCheck_Analyzer
+from OCP.GCPnts import GCPnts_AbscissaPoint
+from OCP.GeomAdaptor import GeomAdaptor_Curve
+stop();tag,source=sys.argv[1:];out=ROOT/'cad/exports'/tag;out.mkdir();shutil.copyfile(__file__,out/'producer.py');src=ROOT/'validation/integrated'/source;field=json.loads((src/'finite_cable_field.json').read_text());y=np.array(field['spatial_fields']);u=np.array(field['u']);p=np.array(field['parameters']);la,lb,Lc,eta=p[3],p[7],p[8],p[9];R=11.25;th,yy,b=y[14],y[15],y[16];arc=np.c_[R*np.cos(th),yy,20+R*np.sin(th)];rr=Ry(eta);shapes=[];lengths=[]
+def tangent(a,b):return np.array([np.cos(b)*np.cos(a),np.sin(b),np.cos(b)*np.sin(a)])
+contactt=np.c_[np.cos(b)*np.sin(th),np.sin(b),-np.cos(b)*np.cos(th)]
+for label,xyz,L,ti,tf in [('FREE_TAIL',y[:3].T,la,tangent(y[3,0],y[4,0]),tangent(y[3,-1],y[4,-1])),('CONTACT_ARC',arc,Lc,contactt[0],contactt[-1]),('FREE_LEAD',y[7:10].T,lb,tangent(y[10,0],y[11,0]),tangent(y[10,-1],y[11,-1]))]:
+ indices=np.unique(np.r_[np.arange(0,len(u)//4+1,2),np.arange(len(u)//4,len(u),20),len(u)-1]) if label=='FREE_LEAD' else np.unique(np.r_[np.arange(0,len(u),10),len(u)-1]);coords=xyz[indices];arr=TColgp_HArray1OfPnt(1,len(coords));params=TColStd_HArray1OfReal(1,len(coords))
+ for i,q in enumerate(coords,1):arr.SetValue(i,gp_Pnt(*q));params.SetValue(i,float(u[indices[i-1]]*L))
+ ip=GeomAPI_Interpolate(arr,params,False,1e-9);ip.Load(gp_Vec(*ti),gp_Vec(*tf),False);ip.Perform();assert ip.IsDone();curve=ip.Curve();lengths.append(float(GCPnts_AbscissaPoint.Length_s(GeomAdaptor_Curve(curve),1e-10)));spine=BRepBuilderAPI_MakeWire(BRepBuilderAPI_MakeEdge(curve).Edge()).Wire();circ=BRepBuilderAPI_MakeWire(BRepBuilderAPI_MakeEdge(gp_Circ(gp_Ax2(gp_Pnt(*xyz[0]),gp_Dir(*ti)),.25)).Edge()).Wire();pipe=BRepOffsetAPI_MakePipeShell(spine);pipe.SetMode(gp_Dir(0,1,0));pipe.SetTolerance(1e-9,1e-9,1e-9);pipe.Add(circ,False,False);pipe.Build();assert pipe.IsDone() and pipe.MakeSolid();shape=pipe.Shape();export(shape,out/label);shapes.append(shape)
+wire=fuse(fuse(shapes[0],shapes[1]),shapes[2]);export(wire,out/'COMPLETE_WIRE');v=volume(wire);Ltotal=field['finished_material_length_mm'];length=sum(lengths);checks=dict(valid=BRepCheck_Analyzer(wire).IsValid(),one_continuous_solid=solid_count(wire)==1,wholevolume=abs(v/(np.pi*.25**2*Ltotal)-1)<1e-6,interpolated_length=abs(length-Ltotal)<1e-9,source_spatial_cable_equilibrium=field['actual_spatial_cable_equilibrium']);dump(out/'finite_cable_field.json',dict(source_actual_spatial_contact=ref(src/'finite_cable_field.json'),source_current_coupled_case=ref(src/'summary.json'),whole_material_length_mm=Ltotal,spline_arc_length_mm=length,whole_route_length_error_mm=length-Ltotal,component_lengths_mm=lengths,actual_floor_radius_mm=11.,centerline_radius_mm=R,spatial_equilibrium_solved_not_geometric_ylift=True,whole_product_release=False))
+dump(out/'summary.json',dict(status='ACTUAL_P1_WHOLE_SPATIAL_CONTACT_SOLVED_WIRE_CAD_NOT_FULL_PRODUCT_RELEASE',task_id=TASK,candidate_reference=ref(CP),producer=ref(out/'producer.py'),source_carrier=ref(src/'carrier.json'),source_spatial_field=ref(src/'finite_cable_field.json'),complete_wire=ref(out/'COMPLETE_WIRE.step'),finite_field=ref(out/'finite_cable_field.json'),rotor_angle_rad=float(eta),rotor_R=rr.tolist(),actual_CAD=[ref(p) for p in sorted(out.iterdir()) if p.suffix in ['.step','.stl']],volume_mm3=v,expected_volume_mm3=float(np.pi*.25**2*Ltotal),solid_count=solid_count(wire),material_length_mm=Ltotal,spline_arc_length_mm=length,length_error_mm=length-Ltotal,checks={k:bool(v) for k,v in checks.items()},newly_qualified_system_gate_ids=[],whole_system_release=False,limitations=['Fullactual3Dfree/contact/freeBVP field at actualnipple/terminal locations/tangents. No quintic geometric-only tipylift; samefinishedmateriallength in mechanics. InterpolatedCAD originallength/volume tests measured independently, no fitting or override.','ConditionalisotropicEI/inextensible/zerotwist rope, finitegroove/nippleretention/mesh/time/globalenergy/sourceallowables/full3DFrame/Stage1/final3Finger unqualified.','CADonly, finitehardware/contactassembly and all22systemrelease are separate; a validonecontinuoussolid or sourceBVP convergence is not systemPASS.']));print(json.dumps(dict(checks={k:bool(v) for k,v in checks.items()},length_error_mm=length-Ltotal,volume_mm3=v)),flush=True);sys.exit(0 if all(checks.values()) else 2)

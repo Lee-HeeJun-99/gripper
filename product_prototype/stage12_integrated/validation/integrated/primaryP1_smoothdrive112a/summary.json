@@ -1,0 +1,114 @@
+{
+  "status": "ACTUAL_P1_SMOOTH_PLANAR_DRUM_TAKEUP_DEMAND_CONTRAST_NOT_COUPLED_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_smoothdrive112a/producer.py",
+    "SHA256": "7d8c11a066a0b00c2d1d6b5667753b386ff2a717ee87588be4d8af6cb684353e"
+  },
+  "source_contact": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_smoothdrum112b/summary.json",
+    "SHA256": "7e3a0cb1b392f41f192102eda8a26d9dda15bee1a966b20d79ef1dac8a3f0656"
+  },
+  "source_demand": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/cases.json",
+    "SHA256": "4bfa2df3919544a868a260a883b2d16bdb76a443e6b25ffe4d932ecab8184e0b"
+  },
+  "curve": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_smoothdrive112a/curve.npz",
+    "SHA256": "515497883747aa65881c7e91d4acf6603dbe2155a61974b73c382377dbd9c091"
+  },
+  "checks": {
+    "BVP": false,
+    "BVP_residual": false,
+    "boundary": false,
+    "nonnegative_pressure": true,
+    "nonnegative_edge_point_contact": false,
+    "material_length": false,
+    "floor_nonpenetration": true,
+    "traction_demand": false,
+    "actual_spatial_equilibrium": false
+  },
+  "BVP_message": "The maximum number of mesh nodes is exceeded.",
+  "BVP_relative_residual": 658.8290670531575,
+  "boundary_residual": 160.38283605033536,
+  "parameters": [
+    18.386767232781835,
+    190.88845725642992,
+    0.5868753728211155,
+    -1.9663811662046646,
+    7.279823731054927,
+    81.32022375999478,
+    -2.676962899458213,
+    -5.847457365808141,
+    -1.9606046063514992
+  ],
+  "rotor_angle_rad": -1.9606046063514992,
+  "rotor_offset_rad": -0.23477369343607424,
+  "rotor_R": [
+    [
+      -0.3800110841619485,
+      0.0,
+      -0.924981932750073
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.924981932750073,
+      0.0,
+      -0.3800110841619485
+    ]
+  ],
+  "source_rotor_angle_rad": -1.725830912915425,
+  "material_length_mm": 124.04617484274725,
+  "ports": [
+    {
+      "name": "drum_nipple",
+      "force_on_cable_N": [
+        -18.386767232781835,
+        0.0,
+        -190.88845725642992
+      ],
+      "moment_on_cable_Nmm": [
+        0.0,
+        -110.85445349595145,
+        0.0
+      ]
+    },
+    {
+      "name": "terminal",
+      "force_on_cable_N": [
+        0.5868753728211155,
+        0.0,
+        -1.9651441476272287
+      ],
+      "moment_on_cable_Nmm": [
+        0.0,
+        -0.1372320677440393,
+        0.0
+      ]
+    }
+  ],
+  "target_terminal_traction_N": 2.255927637347634,
+  "new_terminal_traction_N": 2.05090570826098,
+  "minimum_pressure_N_per_mm": 14.527098666593112,
+  "edge_contact_normal_N": [
+    -101.97314973260812,
+    0.297911837777761
+  ],
+  "minimum_gap_mm": -3.552713678800501e-15,
+  "whole_length_error_mm": 7.820946592573819e-07,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Existing50degree samepose traction magnitude is a conditional target; actual forcevector/endmoment changes,14DOFcarrier/rod NOT reequilibrated. Rotorcorrection is realcommandchange not a shortenedwire or freeendpointcouple.",
+    "Smoothplanarfreeboundary matches curvature at true11.18mmfloor and retains entiretail/wrap/freewire. Actual transverseoffset/tangent remains omitted, not spatialforcecertificate.",
+    "SourceEI/metalfill/retention/physicalallowables/motorcontinuousstroke/current/protectedpeak/globalenergy/all22 remain unqualified."
+  ]
+}

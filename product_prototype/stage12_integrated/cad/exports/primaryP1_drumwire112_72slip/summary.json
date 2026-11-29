@@ -1,0 +1,77 @@
+{
+  "status": "ACTUAL_P1_WHOLE_UNILATERAL_DRUM_CABLE_CAD_INTERPOLATION_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/producer.py",
+    "SHA256": "ec802b4e71f12372d2ea40598e5efb5e20092f218a1edaeed2439c87e06a4e3d"
+  },
+  "source_contact": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_drumcontact112c_72slip/summary.json",
+    "SHA256": "69a70698bee06d5b11410ce1b72d50be9c6c2bbcf2d2e04b9f8da20f4a63489a"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/carrier.json",
+    "SHA256": "594af4d403c589a897f9eedd36d99b90ba7c854f2dc9c5719b54be1298066ad4"
+  },
+  "complete_wire": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/COMPLETE_WIRE.step",
+    "SHA256": "70ee4fc6cc9e279d82ae0ee503b2e34d4710b7c331e132758ca9b849a1a63e41"
+  },
+  "finite_field": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/finite_cable_field.json",
+    "SHA256": "8356c3d328cd3007caacedcb7150b887cc496922fb6f733a1a98a5e892e11c14"
+  },
+  "rotor_angle_rad": -1.725830912915425,
+  "rotor_R": [
+    [
+      -0.1544142706846887,
+      0.0,
+      -0.9880061907745901
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880061907745901,
+      0.0,
+      -0.1544142706846887
+    ]
+  ],
+  "actual_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/COMPLETE_WIRE.step",
+      "SHA256": "70ee4fc6cc9e279d82ae0ee503b2e34d4710b7c331e132758ca9b849a1a63e41"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/COMPLETE_WIRE.stl",
+      "SHA256": "a56be6f97a95fc605ce482190909445b9fab857be5ff041575f9d94e66c5a6b1"
+    }
+  ],
+  "volume_mm3": 24.35721331250952,
+  "expected_volume_mm3": 24.35640947449311,
+  "solid_count": 1,
+  "spline_arc_length_mm": 124.06533588923458,
+  "material_length_mm": 124.04617484274725,
+  "length_error_mm": 0.019161046487326416,
+  "minimum_sampled_floor_gap_mm": 0.0188136552045588,
+  "checks": {
+    "valid": true,
+    "one_continuous_solid": true,
+    "wholevolume": false,
+    "interpolated_length": false,
+    "spline_floor_nonpenetration": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "One continuous actual.5mm wire at both actual nipple/terminal endpoints, full old finished material length in discrete mechanics. Spline interpolation can violate both length and floor, all original thresholds unchanged and failures reported.",
+    "No wire shortened, floor enlarged or rod/contact state claimed recoupled. Rigid102part product/fixture remain sameP1.",
+    "Fixed binormal circular sweep is a visualization BRep of discrete contact solution, not a source backed7x7 finishedwire or tolerance/continuous stroke certificate."
+  ]
+}

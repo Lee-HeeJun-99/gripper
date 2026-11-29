@@ -1,0 +1,100 @@
+{
+  "status": "ACTUAL_P1_WHOLE_SPATIAL_CONTACT_SOLVED_WIRE_CAD_NOT_FULL_PRODUCT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/producer.py",
+    "SHA256": "38d4f236e6d82569298c864596dbcf406c7f28c562398073c6889d667abdcca1"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/carrier.json",
+    "SHA256": "eadead79ab2519163c3e1fed748d623966077b824f5e875f13cb6907d6658224"
+  },
+  "source_spatial_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/finite_cable_field.json",
+    "SHA256": "0488275702fffa0338366c316d72beb119a332c702747b00fafbf66913158a42"
+  },
+  "complete_wire": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/COMPLETE_WIRE.step",
+    "SHA256": "238b3e9e645b169598e797fa11768da24ee97d2de7a484ac3aba8db5e220f8d8"
+  },
+  "finite_field": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/finite_cable_field.json",
+    "SHA256": "5b0a4f4647e050d6612cd4267771a0e842846adfbc506b8a893c99f449be492d"
+  },
+  "rotor_angle_rad": -1.7258309129154252,
+  "rotor_R": [
+    [
+      -0.1544142706846889,
+      0.0,
+      -0.9880061907745901
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880061907745901,
+      0.0,
+      -0.1544142706846889
+    ]
+  ],
+  "actual_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/COMPLETE_WIRE.step",
+      "SHA256": "238b3e9e645b169598e797fa11768da24ee97d2de7a484ac3aba8db5e220f8d8"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/COMPLETE_WIRE.stl",
+      "SHA256": "39b23986141547946684bef91150bcb8b783e6f5d5479867e99cb9fb768d1c20"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/CONTACT_ARC.step",
+      "SHA256": "920317f887975abcf784043ddf4f131d88820a124891becc8251b123fe4ea0d4"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/CONTACT_ARC.stl",
+      "SHA256": "64da92a0e59940ebe5b013b5a7f3662ac276b704b790ddce4f8470f74c647642"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/FREE_LEAD.step",
+      "SHA256": "94f96697bd097da3ff42c6cdc9592877a3aef281bf24b709bf12f7b206b3f4f3"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/FREE_LEAD.stl",
+      "SHA256": "2a584283afc63ec20bc891a50b71b0588ebb3c7c45b9256cf7953a4c9a78827c"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/FREE_TAIL.step",
+      "SHA256": "a2b76bab25072653c67a79c1867f00a7dfc04c3f7bb7e1d4f3a191c421825e6f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/FREE_TAIL.stl",
+      "SHA256": "f9c2fce1a8be8ea82f14770fbe23d50d594bf85b28166e17ef594c9afd3e4c85"
+    }
+  ],
+  "volume_mm3": 24.356435494477566,
+  "expected_volume_mm3": 24.35640947449311,
+  "solid_count": 1,
+  "material_length_mm": 124.04617484274725,
+  "spline_arc_length_mm": 124.04617485496244,
+  "length_error_mm": 1.2215195965836756e-08,
+  "checks": {
+    "valid": true,
+    "one_continuous_solid": true,
+    "wholevolume": false,
+    "interpolated_length": false,
+    "source_spatial_cable_equilibrium": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Fullactual3Dfree/contact/freeBVP field at actualnipple/terminal locations/tangents. No quintic geometric-only tipylift; samefinishedmateriallength in mechanics. InterpolatedCAD originallength/volume tests measured independently, no fitting or override.",
+    "ConditionalisotropicEI/inextensible/zerotwist rope, finitegroove/nippleretention/mesh/time/globalenergy/sourceallowables/full3DFrame/Stage1/final3Finger unqualified.",
+    "CADonly, finitehardware/contactassembly and all22systemrelease are separate; a validonecontinuoussolid or sourceBVP convergence is not systemPASS."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "status": "ACTUAL_P1_FINITE_SPOOL_WHOLE_WIRE_OBSTACLE_CHECK_NOT_CYLINDER_ONLY_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spoolobstacle112a/producer.py",
+    "SHA256": "de8df183e70c34f11a5f77f4133b2f57b8a47b81fd0457a01e1ab7dbbf056c5a"
+  },
+  "rows": [
+    {
+      "wire": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_drumwire112_72slip/summary.json",
+        "SHA256": "f8c0adfb46f5e3b39e9ed029e4ea41cc9290bf53af0d52186ea2da686adcf471"
+      },
+      "source_actual_spool": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_seated22/F0_SPOOL.step",
+        "SHA256": "0ca23476c40b81d7980ebe1b08e999ea8f8d6c86ffc1fcb49aa4e335d622626d"
+      },
+      "rotor_R": [
+        [
+          -0.1544142706846887,
+          0.0,
+          -0.9880061907745901
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.9880061907745901,
+          0.0,
+          -0.1544142706846887
+        ]
+      ],
+      "common_mm3": 0.2611714063733665,
+      "unchanged_intersection_limit_mm3": 1e-08,
+      "clear": false,
+      "intersection_CAD": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spoolobstacle112a/primaryP1_drumwire112_72slip_INTERSECTION.step",
+        "SHA256": "d6b84a635546f804e9170379f29dca29079c2d1981fc7b65e347040e59a34f77"
+      },
+      "world_bounds_mm": [
+        -11.00946517364895,
+        -0.16066258890945817,
+        19.790906208718283,
+        8.886754392324434,
+        0.16099431554339416,
+        31.009459462169193
+      ],
+      "spool_local_bounds_mm": [
+        1.488629608570322,
+        -0.1515690265175194,
+        10.226163135354602,
+        11.000000102028592,
+        0.15156904448227382,
+        30.87892420090555
+      ],
+      "infinite_cylinder_is_not_complete_actual_spool_contact": true
+    },
+    {
+      "wire": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_smoothwire112c/summary.json",
+        "SHA256": "8e83de5df7267cd34514d255fb97237e2b54904f8b9ee06843c7121f50337010"
+      },
+      "source_actual_spool": {
+        "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_seated22/F0_SPOOL.step",
+        "SHA256": "0ca23476c40b81d7980ebe1b08e999ea8f8d6c86ffc1fcb49aa4e335d622626d"
+      },
+      "rotor_R": [
+        [
+          -0.1724442929126009,
+          0.0,
+          -0.9850192718124215
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.9850192718124215,
+          0.0,
+          -0.1724442929126009
+        ]
+      ],
+      "common_mm3": 0.5206610197561716,
+      "unchanged_intersection_limit_mm3": 1e-08,
+      "clear": false,
+      "intersection_CAD": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spoolobstacle112a/primaryP1_smoothwire112c_INTERSECTION.step",
+        "SHA256": "b680aa7de3413d73e57f2010fac9904714f3def6d1ac284c5ae95b54333f16b9"
+      },
+      "world_bounds_mm": [
+        -11.06454214907626,
+        -0.243493636584467,
+        19.3678769833605,
+        10.619422851235967,
+        0.24349362432119204,
+        31.068896753791233
+      ],
+      "spool_local_bounds_mm": [
+        1.0224039730011125,
+        -0.17349362935804302,
+        9.047617058284201,
+        11.0000001,
+        0.17349361830753354,
+        30.889583694955903
+      ],
+      "infinite_cylinder_is_not_complete_actual_spool_contact": true
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Exact completewire/spool common on actualrotorpose. No sourceCADtrim or floorchange performed, failedintersectionremains.",
+    "The infinitefloorcylinder used by mechanics does not include realfinitegroove/pocketwalls. BRep interpolation/conditionalwiregeometry also unqualified, so intersection alone is not proof of a uniquephysicalcause.",
+    "Need sameP1 finite groove/contact ownership and source-backed termination/strength, not a fictitiousclamp/couple or removal of actualfloor."
+  ]
+}

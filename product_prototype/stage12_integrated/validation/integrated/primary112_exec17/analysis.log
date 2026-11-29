@@ -1,0 +1,13 @@
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 2                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : /media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/cad/exports/primaryP1_smoothwire112a/FREE_TAIL.step(7204 ents)  Write  Done[0m
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_smooth_wire112.py", line 29, in <module>
+    ip=GeomAPI_Interpolate(arr,False,1e-9);ip.Load(gp_Vec(*ti),gp_Vec(*tf),True);ip.Perform();assert ip.IsDone();curve=ip.Curve();length=GCPnts_AbscissaPoint.Length_s(GeomAdaptor_Curve(curve),1e-10);lengths.append(float(length));curves.append(xyz);spine=BRepBuilderAPI_MakeWire(BRepBuilderAPI_MakeEdge(curve).Edge()).Wire();circ=BRepBuilderAPI_MakeWire(BRepBuilderAPI_MakeEdge(gp_Circ(gp_Ax2(gp_Pnt(*first),gp_Dir(*ti)),.25)).Edge()).Wire();pipe=BRepOffsetAPI_MakePipeShell(spine);pipe.SetMode(gp_Dir(0,1,0));pipe.SetTolerance(1e-9,1e-9,1e-9);pipe.Add(circ,False,False);pipe.Build();assert pipe.IsDone() and pipe.MakeSolid();shape=pipe.Shape();export(shape,out/label);shapes.append(shape)
+AssertionError

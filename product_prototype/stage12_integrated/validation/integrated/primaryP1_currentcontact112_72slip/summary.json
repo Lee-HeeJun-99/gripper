@@ -1,0 +1,200 @@
+{
+  "status": "ACTUAL_P1_WHOLE_FINISHED_CABLE_UNILATERAL_DRUM_CONTACT_HELD_PRODUCT_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentcontact112_72slip/producer.py",
+    "SHA256": "33e4626fd4688c589a087fca6ee29ad677e0e972c4f125690b76425ccba3186e"
+  },
+  "source_rod_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrod111_50slip/carrier.json",
+    "SHA256": "594af4d403c589a897f9eedd36d99b90ba7c854f2dc9c5719b54be1298066ad4"
+  },
+  "source_rotor": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendrodwire111_50slip/summary.json",
+    "SHA256": "36f7fc619f6c935e3ea1c787ccfe5eea08339301bacbbaaa0e9cb83c181530c4"
+  },
+  "source_mass": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/material_ledger.json",
+    "SHA256": "9a3200af2eef7c76861779aa80eb76172ea8158d980c22d917bd04c2c660f297"
+  },
+  "solution": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentcontact112_72slip/solution.npz",
+    "SHA256": "ae641b99d38fd0a5024d2e67e99f81a556c0cc75d91d1d151d21dabe0066a700"
+  },
+  "mesh_edges": 72,
+  "case": "slip",
+  "EI_Nmm2": 4.422147938129708,
+  "EI_conditional_not_certified": true,
+  "floor_radius_mm": 11.0,
+  "cable_radius_mm": 0.25,
+  "actual_obstacle_centerline_radius_mm": 11.25,
+  "archived_centerline_radius_mm": 11.25,
+  "finished_material_length_mm": 124.04617484274725,
+  "rotor_angle_rad": -1.725830912915425,
+  "rotor_R": [
+    [
+      -0.1544142706846887,
+      0.0,
+      -0.9880061907745901
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880061907745901,
+      0.0,
+      -0.1544142706846887
+    ]
+  ],
+  "optimizer_message": "Iteration limit reached",
+  "iterations": 900,
+  "active_KKT_polish": {
+    "success": false,
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations.",
+    "nfev": 615,
+    "residual": 0.23240440872153262,
+    "accepted": false
+  },
+  "rotor_offset_rad": 0.0,
+  "elapsed_s": 9.594796465011314,
+  "checks": {
+    "optimizer": false,
+    "material_lengths": false,
+    "whole_finished_length": true,
+    "actual_floor_nonpenetration": false,
+    "positive_contact_duals": true,
+    "stationarity": false,
+    "complementarity": false,
+    "whole_force": false,
+    "whole_moment": false,
+    "full_product_equilibrium": false
+  },
+  "stationarity_N": 0.23240440872153262,
+  "max_length_error_mm": 0.0011385340414008713,
+  "minimum_gap_mm": -0.008200766541524572,
+  "force_balance_error_N": [
+    -0.23566583938970992,
+    -0.010731337220568194,
+    -0.040894421086362015
+  ],
+  "moment_balance_error_Nmm": [
+    -0.8277363631587643,
+    1.3158793040152041,
+    -0.47443584408596634
+  ],
+  "energy_Nmm": 0.5642732818640848,
+  "contact_edges": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "contact_dual_N": [
+    131.5193987112388,
+    110.76826442238796,
+    132.65241386547729,
+    112.76764376722429,
+    130.63404590737258,
+    114.65179075462096,
+    128.74643775578596,
+    116.53731505355286,
+    126.92418910985424,
+    118.35671767990313,
+    124.97950590398558,
+    120.33630641153732,
+    123.08461091506408,
+    122.18635202703604,
+    121.15823523182034,
+    124.19785609211235,
+    119.1831239317701,
+    126.09585496428758,
+    117.25704292370196,
+    128.14760042650892,
+    107.24662125454529,
+    152.22314636292498,
+    90.73074717560257,
+    136.68082789949727
+  ],
+  "ports": [
+    {
+      "name": "drum_nipple",
+      "origin_mm": [
+        -10.188584022106006,
+        0.0,
+        12.334802310149712
+      ],
+      "force_on_cable_N": [
+        155.5197834788415,
+        0.0014338573186411256,
+        -976.3234303293145
+      ],
+      "moment_on_cable_Nmm": [
+        -0.0014227612483177605,
+        2.9091447464177804,
+        -0.00022236160316483887
+      ]
+    },
+    {
+      "name": "terminal",
+      "origin_mm": [
+        38.054977442206486,
+        -5.635799729345795e-08,
+        -56.466059886354174
+      ],
+      "force_on_cable_N": [
+        319.6059548304343,
+        -0.01216519453920932,
+        -935.4112856320445
+      ],
+      "moment_on_cable_Nmm": [
+        0.023070219883568256,
+        -20.226831633777124,
+        0.008145553687227339
+      ]
+    }
+  ],
+  "contact_force_on_cable_N": [
+    -475.36140414866543,
+    0.0,
+    1911.695708493056
+  ],
+  "contact_moment_on_cable_Nmm": [
+    0.0697972562292614,
+    3.268496584496461e-13,
+    -0.004821868985215224
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Same actual102part P1 rotor/terminal pose held; full material cable includes sixmm tail, wrap and free span. No prescribed departure location/tangent/point couple. Actual nipple endpoint tangent constraints require source retention/moment capacity, not qualified.",
+    "Discrete inextensible quadratic tangent bending with exact segment-cylinder contact. Polyline is not smooth rope; finite element contact and bending convergence mandatory. Assumed isotropic EI and original conditional mass, not source finished7x7 stiffness or metalfill.",
+    "Infinite floor cylinder only; real axial groove, nipple pockets and allproduct interference require exact CAD check. Fixed pose does not recouple14DOFcarrier/64elementrod, Frame or fixture.",
+    "Mesh1percent,time.1percent/history/globalenergy/Stage1/sourceallowables/motor protection/final3Finger and all22 unchanged."
+  ]
+}

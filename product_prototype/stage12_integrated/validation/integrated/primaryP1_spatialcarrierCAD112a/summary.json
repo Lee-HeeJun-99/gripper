@@ -1,0 +1,70 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_COUPLED_CARRIER_NECESSARY_RIGID_HARDWARE_CLEAR_NOT_FULL_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcarrierCAD112a/producer.py",
+    "SHA256": "8d2f35091fd0edf85f0980043601c6b83f025aea9a92acc4124544e2b44392d9"
+  },
+  "rod_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/cases.json",
+    "SHA256": "a6e4ec567c29d67c0e1b79756a0883a66ed941354759901d2c3e980b37a0bb5b"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialrod112a/carrier.json",
+    "SHA256": "eadead79ab2519163c3e1fed748d623966077b824f5e875f13cb6907d6658224"
+  },
+  "current_wire_source": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_spatialwire112a/summary.json",
+    "SHA256": "2d25b647257a4cf83169f2ba464459d541aff5e94ebfc41f58f9b5153c882942"
+  },
+  "exact_queries": 82,
+  "intersections": [],
+  "checks": {
+    "all102_source_identities": true,
+    "actual_rigid_carrier_to_all_rigid_hardware_clear": true,
+    "all_carrier_gaps": true,
+    "complete_product_assembly_verified": false
+  },
+  "common_axial_translation_mm": -7.316175931740411e-07,
+  "normalized_land_gaps": [
+    2.220446049250313e-16,
+    2.8363021487010087e-08,
+    2.2523575893274028e-08,
+    1.1102230246251565e-16,
+    2.220446049250313e-16,
+    3.3306690738754696e-16,
+    2.220446049250313e-16,
+    0.0,
+    0.9997951234125338,
+    0.9997357922457097
+  ],
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcarrierCAD112a/ACTUAL_REJECTED_CARRIER.step",
+      "SHA256": "17aabf7ae939c895c7ac09ed68c61e43b0ce7828394e3968169b6dc314ce45e7"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcarrierCAD112a/ACTUAL_REJECTED_CARRIER.stl",
+      "SHA256": "bcce0ae2a724f3c08acd79c964683210ce5744ea6e72cb885ad5b75d1a1eca77"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcarrierCAD112a/ACTUAL_REJECTED_TERMINAL.step",
+      "SHA256": "493ff4ed27455a8df8659ed3163dc26fe0d8fb6facf1bc35f9f4897a2ba2b456"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_spatialcarrierCAD112a/ACTUAL_REJECTED_TERMINAL.stl",
+      "SHA256": "a724bc7ac3e02e645fd09d0ed8dd89d910d394ca9df789c84db7dcca2f20cff5"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Necessary exact rigidcarrier/terminal against allactualrigidhardware pairs where either moved, actualrotorpose used. Physicalpositiveinterference rejects branch; not wholeassemblyPASS.",
+    "Wholewire/PET/Rail/object/tools are NOT covered by thisnecessarysubset. Originalfullcurrentassembly420sTIMEOUT remains unqualified and unchanged. No Boolean-kernel timeout hidden or physicalcriterion relaxed.",
+    "Currentwholecable spatialport retains actualXYZendpoint/tangent and returns actual lateralforce/moments; realradial/endfacegaps rechecked with no axialtie or inventedstop. ConditionalEI/inextensibleEA/sourceallowables/full3DFrame/mesh/time/history/globalenergy/all22 remain unqualified."
+  ]
+}

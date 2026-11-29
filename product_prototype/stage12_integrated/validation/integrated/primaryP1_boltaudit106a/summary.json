@@ -1,0 +1,49 @@
+{
+  "status": "ACTUAL_P1_INDEPENDENT_SEVEN_DOF_BOLT_CONTACT_AND_NONSYMMETRIC_SPATIAL_JACOBIAN_VERIFICATION_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_boltaudit106a/verifier.py",
+    "SHA256": "a5100f9227c0d4e2bf1fbc544fa78eb06748c97a06c37252c703cb19796aa562"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_boltaudit106a/audits.json",
+    "SHA256": "b3313497aff35aade3d1c3c569c2bca225bd3b04aa3ce6eda43ad7e79149c71d"
+  },
+  "checks": {
+    "all_independent_local_verifications": true
+  },
+  "mesh_contrasts": [
+    {
+      "y_mm": -9.5,
+      "relative": {
+        "axial_force_N": 0.32396368474655135,
+        "axial_extension_mm": 0.3239636847465514,
+        "spring_energy_Nmm": 0.5429749004585399
+      },
+      "original1percent_pass": false,
+      "whole_system_convergence": false
+    },
+    {
+      "y_mm": 9.5,
+      "relative": {
+        "axial_force_N": 0.32528103308452333,
+        "axial_extension_mm": 0.32528103308452333,
+        "spring_energy_Nmm": 0.5447543156845119
+      },
+      "original1percent_pass": false,
+      "whole_system_convergence": false
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Independent complete local gap/complementarity/7DOF stationarity; no Scipyexit-only acceptance.",
+    "Spatial force Jacobian is nonsymmetric away from equilibrium; verified by independent complex rigid exponential and used with general LU.",
+    "Frozen deformed FrontBack contrast is not fullproduct, mesh1percent/time.1percent/history/globalenergy/sourcecapacity/Stage1/final3Finger certification."
+  ]
+}

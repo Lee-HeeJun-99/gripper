@@ -1,0 +1,963 @@
+{
+  "mode": "GOAL_BASED",
+  "source_pins": {
+    "product_prototype/stage12_integrated/scripts/session_manager.py": "f9df7eef738ff189543d21a03605b3f3e5894b11a3353f98b264c02ea68b1398",
+    "product_prototype/stage12_integrated/scripts/goal_session_manager.py": "1448432c5557579b44b4e53d78a71135b7737d76c4c9cc351604d2ede956a088",
+    "product_prototype/stage12_integrated/scripts/goal_manager_policy.py": "2d908179c635a23b422a581a434e5a08b74ea5f75b04bff53c9a38ff6f7e695e",
+    "product_prototype/stage12_integrated/scripts/goal_manager_controls.py": "ee9261294671ac3e9ca922121ac9260485caeed590d29199a568c7cdf5d6bcfa",
+    "product_prototype/stage12_integrated/scripts/supervised_save.py": "12a4d14a6825d7b771754979a8c6bfb994979b983cc61caf012e57cc333608f8",
+    "product_prototype/stage12_integrated/scripts/baseline_registry.py": "3c84dbe32bf45a7c8a87af394f976c2983aee7020e98a197f369c1b0986833c8",
+    "product_prototype/stage12_integrated/scripts/integrated_release_gate.py": "73603df9cc40dcea4d8a8c273e8ab125b8f6a2fd7ef47250fa6db0078654f413",
+    "product_prototype/stage2_load_transfer/scripts/commit_guard.py": "e8412c0f605fb6c36e8517d5d99b493d42b1a03e16e8d38357faef41a5515216",
+    "product_prototype/stage2_load_transfer/scripts/stage2_release_gate.py": "814cd89e6056124ed270c467c390d64b7afe9d4cd58f2a036582e113f80e4bfb",
+    "product_prototype/stage2_load_transfer/models/analytical/criteria.json": "f7d850c52e0ec9082f01fb3f81bee979ece9ade4f4b5ce2c274e9c0aa4ed3baa"
+  },
+  "started_unix": 1795741463.9561763,
+  "sessions_started": 107,
+  "completed_cycles": 105,
+  "recovery_workers": 0,
+  "recorded_child_seconds": 96882.92340911459,
+  "historical_usage": [
+    {
+      "tag": "authorized_20261126_1",
+      "completed_sessions": 1,
+      "manager_wall_seconds": 166.29027104377747,
+      "child_seconds": null
+    },
+    {
+      "tag": "authorized_20261126_2",
+      "completed_sessions": 1,
+      "manager_wall_seconds": 179.47869110107422,
+      "child_seconds": null
+    },
+    {
+      "tag": "authorized_20261126_3",
+      "completed_sessions": 4,
+      "manager_wall_seconds": 619.013703584671,
+      "child_seconds": null
+    },
+    {
+      "tag": "authorized_20261126_4",
+      "completed_sessions": 10,
+      "manager_wall_seconds": 2693.4106209278107,
+      "child_seconds": null
+    },
+    {
+      "tag": "authorized_20261126_5",
+      "completed_sessions": 10,
+      "manager_wall_seconds": 2283.0825304985046,
+      "child_seconds": null
+    },
+    {
+      "tag": "authorized_20261127_6",
+      "completed_sessions": 10,
+      "manager_wall_seconds": 2838.1690242290497,
+      "child_seconds": null
+    }
+  ],
+  "seen_engineering_signatures": [
+    "2829504dd64b9aed4322dd386b1b07f8e67a55e3c7b799ad86e9e5ad057e5fec",
+    "42ffe9a8b6d133a8d98ca499a3473dacb7b9509efdfee3f1c17baad9593c997f",
+    "7cbd20e8c2de928277c431a087ef4b0297b24440f4e7a6ddc2c3b71de659e9c6",
+    "78f46e1c15383fdb5bc93305f58650fb00c347b472d7df65d0d142509a9f7a77",
+    "db418a8f00d674037416e6938e7175e7d2cbe5ad70c974c895c8a64b8ecb7449",
+    "c2f98f62e8d5e2b18295533ab30e8e5ed2a4a0fe733ee20d104c93aa1ea410e9",
+    "6b8f579564e05205a87798e86d303a6111164329cfdbc2ccd70ce30d84fcf6af",
+    "88b0d13cea4f28ca6cbee1081a28534ffbe3538f1632e5c1c282f32bd801b1d9",
+    "9d602492c4c3a9afe073fe1fb402bc197ca3b46045dfafc845b1977b8fff0a0e",
+    "e609de18eccea19b2f685d4f414afb28ec6bd1daf32a105f3c86573b1664b9f0",
+    "73950f354a93d1c17d0b7806a57cfefbee2ae3e38cb595c3581b481dde79fcf5",
+    "bd56eb789d11618be58f26adefdf6c2e1e410e23893456b2c61429adecd35a4e",
+    "fb4ca3c8214532242e52fa1006cc2d4ff292a05b1fba3e8f38ee6c3bd081d3d0",
+    "ed7c544aec7b2811dcdc13d6dbbd996b41ff8abd3b208752f60623f6daa2d813",
+    "87aebaefcaf9f11738550f7015208bd190a9ef53863540e69af71df0119f9f53",
+    "a36a2afad72582f7396bdb042b7d10a0e50ddd3d86ad56f494c5a1320b416327",
+    "2dac21224b3729d39da56b59e8d5e9b7b72a567e785227d5e724acbd197b200b",
+    "9eb1a32914fec715caa5b6b15baf24770640de64e0f3ca838e352e9fa7bf877e",
+    "84cba7eca0c53ab1481d790c681d20da0bf7a5b94de9ac388d58f1613b811cf8",
+    "bdd50fcbb77cc1d629a26d8b4d3bcc4fc421e5bcd4920c510ca19491ae110fad",
+    "7d087c8adbddf88d6a5c4f170def1764308c4e5af5b6101265bc0a2634818c4d",
+    "16f2e514ab9a6b50bde63d9006d37d6485080f7e945d890d3e94781c4ae380d6",
+    "8eda97ba6755c9af058dc5b53e6c36ce8c7349f167334d843064e9052f7f8ddc",
+    "9e13a8b0b8779ed5fdb17d078f4e3274acd950370b4b66c616747ac778c2ffb5",
+    "ccdd29649820b3c1ff7705c55aa5c6aaef1ac351ff87694ff3a676a617687227",
+    "c695c31544f3e319c5866e0233399080cae26b79c2245db7ccbc5f337f2d21c9",
+    "cbca4d925e9466cbf2c48ab3c7507acc1feb422e2e19150cb04f72d4176b702d",
+    "b13e0bdb0bf44ea2502af91b41cf852f184aee4dcee2a86483766b095a59bfa2",
+    "423a759074e023e3c8eee54fac38e25018fdc26d167b17c9369a921cf0ef0b3a",
+    "fe027f294d6f378fa9fa2865a3a26444bf53bd12cb2134b6c82f2980258ea888",
+    "69e43be8fa22a15f043dcf2423f62047ff8f07f39140dbed91a2b564f5bf07ef",
+    "513992dfb27065eeb5d71591d80563da61a164989f964575055730e3cb28a2b3",
+    "659e5e2a747dcc77e92187bcaa5a38884d5d11474652139acdf238029c8455ae",
+    "f89ad6eab38701a830cbd4bee8f460f96ef1601af3612aa43f66a32650a9c28f",
+    "6bd0e54c8ace1aa6393787ea60cbb617781e52a799e0b45e82c86503e1292e80",
+    "2637d57eb35305816eef360212d8cd4c2e48e8aac66578ac1beae2fa1f72673c",
+    "82c94180f96d12bda507204041d3e0efb19b5a13a3e8b1fecd21b1ed1e27fd5f",
+    "3fbdb333237bff8ded105df09b7ef1c4d0dc69b940c88bb5020fca2db8997cad",
+    "6b2719c5d8129084ab546ec039066d37d6d7f6382c9ca669281cd48967eecbc7",
+    "cc3093d690ebcd4ba2374d4ccbf092ba7a4f6d6d9da84a06b1bbbf41856616f6",
+    "33578cbb54fe7ae6cae7ae7d7ecadae83a79ac78554582b0a37110cfd7ba520d",
+    "1d18e063fa2a0b9e2a546e2481816c1bd72ed9ad39deb8a493524d02b4bb3796",
+    "3d48ce972e0793b0d721a0f6a42052f025f74e510b80506bd050c2d1e0c44886",
+    "312b94ba627ab4fb24ef497872285c65a8e5f4c87cc3ed2998392b1f378afad0",
+    "be45708a2ca297bdf26ebae808277421625eb96c3847e7c047dc39ebb3001ddc",
+    "c261efb9729f3b8819ba8804cbdfd1d6700e60ebae90ae0716c7aea8e39d6fcf",
+    "8a6768ec2b3ff9f9324548db2308f0f65dd5e4fa2dcbfb11e0d20f8552882d29",
+    "b76f376405b226781865f93c904ced50d4563e9474b647fae572e72a24a98545",
+    "d4b73fad86a5513fd61e1b9502cc59df7659472cbe208f29d5031c550a076913",
+    "51b15d6c6a6f6cc1ed94a4046dff5acedac691de0c72614d96857ab13ac25c6e",
+    "772f908b78b0492a128f1daf4997842bfea1272a945615653bfdf2bf0bf1b56b",
+    "38294518dba07907579e71a055ef9c280454d6781cd7e6e3d532b3529e925bb4",
+    "1470e18806bfa85702f2726b94e27569761cf411a9d05952e060d2f5157525f1",
+    "ac1f410a5a5fe2eb33b8c46af72e9c3eb5f59e70b03ca5cf5a78cf3bf078b59c",
+    "7f081079674e6ba44e062361ad550b92ce0749e48ea27e3dd952269cbf43bc65",
+    "50648411ed515a148f2a8d8d6c420b3367d86aae297cde60c09afaee2af2a092",
+    "d14cbb89f778ecc4ea0bc7b63c26d5b6c824891dd2747288085731a152c9b9b1",
+    "0d8bf4644faee258116a205418271c67333b74596ccbca4a7d1ebfd974d0367f",
+    "03708f43882cc5563d42812a456a8827b8f846fa6e5230f20340d78306232030",
+    "9fa5b05fd715e9e470cd0b3a75926db5425483599487b69dbdfa3c3f4632b8d4",
+    "99a3d266eb831ed22a3057d33bf8461781e3d3105dce317e77e335db40fd7a99",
+    "ee2f15f1750fa451ebe210026954697c9b48c5a6c153e9ea0a91ef2dae4f3eca",
+    "277a6b544fd76032764b445f58bd9529d26779674f11720911057d2d54e30b30",
+    "4e751bab65eb750a20bd51e57dde60db1cbe71615f00a2369aab63354c8f33d3",
+    "4bcf2c92a46e8af39f1132f4ed4816cbffd94bc5affadc8019812ec11450fd6f",
+    "aa2643ba3ad8dae14d246dc1e55683a29c817ca4f4d98f675cbc6a91dc1b1ec2",
+    "dc0bfb5dc0d381e8073fddb8de3ddf7e9a7c662a23291ab33e35eb89eaea4041",
+    "b0da930ff4e2576a873501dc42f3491bc6ea6e6b1bff1773f302ca3350426b69",
+    "2354e84824ab0d1c671ef43f355d4bf4e9bdd8e2237fa67792405b7b2bcc0b0b",
+    "3cc14d8c701755e3c4ee7d6ef0d4047ba7bf0fd509ee9478f490ff7fd5412810",
+    "f5a403d06c64aed7a9fcdf5b52c3ba9a4f15d0e9990d417e9f16918cf0091583",
+    "ff8aa9d4497394f841a996fc9200c930174de52e8db07ae18a8f78829212a6f5",
+    "79b24765e024a94728ed7d301e4ad501a8384db1ceda6fffb1e76eaaae957f42",
+    "31dd60458a4cda2a968668c791ce149dcb2130b4b6af8fdf1abb943a136ac3c7",
+    "47e33f24e0771175fa29c098ec7dfae0872b4b03e40f0ae072c0ea65a421e03c",
+    "eab0f252eefba045044fe3fd6f85ee85853f2710fcb29cf3d247d0d1c03c7c6a",
+    "6837ca8975f24ccf5edd169bfa79bdf197a77a9a3a8b5a7b74ad3962baecb0aa",
+    "f0751a7e06272c3fe95b072660f8490fff2e15126088834d2ff5e3a6ab73ff44",
+    "e6ba9e97b896da737cb7159bcedfe83354d0b507cb7e398c713da93b151269c5",
+    "b695edb8bbf42d2c8e83ab473c8713cd894167d0b07327cc6a5820632258c338",
+    "0e1fb2d33a0590f4b7890a63d50b6fd339381443043d83ba3e6c9038cc6de81d",
+    "470e642d77a024f568e08cc2f677ea45dd3cf2e8fdfe82bd20321b88210d1191",
+    "9b371caee22e5a5a39c8618c97b98bfdd140f9a47f5938ac7f977202f62f3df2",
+    "789d7e5f8b41bd7e728d1ccc5ecdd55b60cd7e91a2a4b00269f88ee47a146b06",
+    "bffe69b0ab62016d59dea5b84191c0ad76257366315c0c35889f59e4702f0f29",
+    "d428b5cb151d023701049ff9c0d264d6113825fd4e3452f86792b7f5661eb6c1",
+    "5f4f83f956f16f56524694b19f42d64416949c23fa8c2193757865cbc4ba44ed",
+    "31ebf784d248a9d9bfb3a3555acd076f48c784056cf72758c91bb7ce0589a730",
+    "52c11640c106a7486ca4026d6a86f3b1ecda98feffb1834fba17f3c9a2bace19",
+    "2756bf2f04d89da6500421cc307788d8e1f65a1481ab50332f8c7337d67323e9",
+    "acd7760b327fc6689eb876f54578f485b9aef4bbf471bbd1a4ef410e66a03ac1",
+    "e1447c8e4a52703ae8fa67a1a3401780ae3ee0ea1945e947f912527e34ca99be",
+    "a6aabc3cb2327fb852a36ec97899445e636f130b803a68a6b7ac4e371f8daee1",
+    "4e87d5a79d8ffae4c1831e04c5cbffb59a755f7c989e814deb49aa401adfb257",
+    "4adfc66a444874d3515e8eb2e1ebb9aa3fb4310c0306dc0893c7f5f51d220318",
+    "53a823e6c75aaad502ffd5b98c9afae5f7591d0d1e8c96d8d4711d73072c04ce",
+    "222285899541f8300f406684dacdc1e09f9e1cc9dbaf4fc6fe16ce28bff69d3f",
+    "1a08d4c5b0a796709bb077c36f7a723fab4aa16eda004dca7c360bbff66919c2",
+    "94d796386bf538a555f5e32f0da15b737b1bc5e64bad0af7be0117efe0d6bec4",
+    "7c95ca4181217c9073a4eec90091ca00cafd606f95a20b6003b1ed7b55c83ae0",
+    "4d0effb21acae45f3dfdcbb63a580ff3358d180587274342f46e06e032a2ca08",
+    "d9f7bee273cc850a472d708b142868e73b17ba7590356a1cbe0137e31b8acd44",
+    "53e649ec699485630abbeb587ceec3339991175b6b01a515c71dbbffbc1d487d",
+    "f90251395603cc35ff1c2eb8b61c646208f8e1a3a9d3a5f9020e0169a0c47991",
+    "05deefb5ff2d6c435c681afa4b250e2852839cbe0557bb147ee8963aceba8018"
+  ],
+  "no_progress": 0,
+  "strategy_reviews": 0,
+  "account_usage": [
+    {
+      "input_tokens": 8219180,
+      "cached_input_tokens": 7956352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60563,
+      "reasoning_output_tokens": 27572
+    },
+    {
+      "input_tokens": 11473338,
+      "cached_input_tokens": 11344256,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 62472,
+      "reasoning_output_tokens": 27151
+    },
+    {
+      "input_tokens": 5262467,
+      "cached_input_tokens": 5156352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 35373,
+      "reasoning_output_tokens": 9839
+    },
+    {
+      "input_tokens": 2928410,
+      "cached_input_tokens": 2841856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 29423,
+      "reasoning_output_tokens": 8033
+    },
+    {
+      "input_tokens": 5624820,
+      "cached_input_tokens": 5516928,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44354,
+      "reasoning_output_tokens": 12719
+    },
+    {
+      "input_tokens": 5556012,
+      "cached_input_tokens": 5424000,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 41432,
+      "reasoning_output_tokens": 10622
+    },
+    {
+      "input_tokens": 9122011,
+      "cached_input_tokens": 8985728,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 62894,
+      "reasoning_output_tokens": 18582
+    },
+    {
+      "input_tokens": 4751367,
+      "cached_input_tokens": 4636800,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28993,
+      "reasoning_output_tokens": 6443
+    },
+    {
+      "input_tokens": 12009648,
+      "cached_input_tokens": 11862784,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61559,
+      "reasoning_output_tokens": 22552
+    },
+    {
+      "input_tokens": 5618881,
+      "cached_input_tokens": 5471232,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 46498,
+      "reasoning_output_tokens": 14095
+    },
+    {
+      "input_tokens": 12274649,
+      "cached_input_tokens": 11928192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78808,
+      "reasoning_output_tokens": 36737
+    },
+    {
+      "input_tokens": 5199636,
+      "cached_input_tokens": 5084800,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26026,
+      "reasoning_output_tokens": 7182
+    },
+    {
+      "input_tokens": 2991014,
+      "cached_input_tokens": 2903936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23305,
+      "reasoning_output_tokens": 5601
+    },
+    {
+      "input_tokens": 7890649,
+      "cached_input_tokens": 7767168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56964,
+      "reasoning_output_tokens": 21014
+    },
+    {
+      "input_tokens": 7953877,
+      "cached_input_tokens": 7831168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56801,
+      "reasoning_output_tokens": 22142
+    },
+    {
+      "input_tokens": 4541557,
+      "cached_input_tokens": 4432896,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 29530,
+      "reasoning_output_tokens": 7349
+    },
+    {
+      "input_tokens": 3479786,
+      "cached_input_tokens": 3390720,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28092,
+      "reasoning_output_tokens": 7627
+    },
+    {
+      "input_tokens": 5709912,
+      "cached_input_tokens": 5578624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48895,
+      "reasoning_output_tokens": 19781
+    },
+    {
+      "input_tokens": 4732201,
+      "cached_input_tokens": 4644096,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37699,
+      "reasoning_output_tokens": 12492
+    },
+    {
+      "input_tokens": 2640804,
+      "cached_input_tokens": 2563968,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26147,
+      "reasoning_output_tokens": 5757
+    },
+    {
+      "input_tokens": 2137827,
+      "cached_input_tokens": 2055936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16658,
+      "reasoning_output_tokens": 2032
+    },
+    {
+      "input_tokens": 1549641,
+      "cached_input_tokens": 1481856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16913,
+      "reasoning_output_tokens": 2287
+    },
+    {
+      "input_tokens": 1212385,
+      "cached_input_tokens": 1148544,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10858,
+      "reasoning_output_tokens": 375
+    },
+    {
+      "input_tokens": 3474578,
+      "cached_input_tokens": 3380352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22894,
+      "reasoning_output_tokens": 3855
+    },
+    {
+      "input_tokens": 5661047,
+      "cached_input_tokens": 5535616,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42791,
+      "reasoning_output_tokens": 16332
+    },
+    {
+      "input_tokens": 2603012,
+      "cached_input_tokens": 2527744,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21195,
+      "reasoning_output_tokens": 4473
+    },
+    {
+      "input_tokens": 7375674,
+      "cached_input_tokens": 7261184,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 52810,
+      "reasoning_output_tokens": 13983
+    },
+    {
+      "input_tokens": 2524453,
+      "cached_input_tokens": 2431104,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26129,
+      "reasoning_output_tokens": 4997
+    },
+    {
+      "input_tokens": 3477321,
+      "cached_input_tokens": 3377664,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 30476,
+      "reasoning_output_tokens": 8869
+    },
+    {
+      "input_tokens": 1964916,
+      "cached_input_tokens": 1873920,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 19127,
+      "reasoning_output_tokens": 3298
+    },
+    {
+      "input_tokens": 2740014,
+      "cached_input_tokens": 2644608,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23265,
+      "reasoning_output_tokens": 7859
+    },
+    {
+      "input_tokens": 1244833,
+      "cached_input_tokens": 1184256,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13148,
+      "reasoning_output_tokens": 2440
+    },
+    {
+      "input_tokens": 1923722,
+      "cached_input_tokens": 1837952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21045,
+      "reasoning_output_tokens": 6860
+    },
+    {
+      "input_tokens": 3556231,
+      "cached_input_tokens": 3452672,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 40544,
+      "reasoning_output_tokens": 15384
+    },
+    {
+      "input_tokens": 6464717,
+      "cached_input_tokens": 6355456,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 36616,
+      "reasoning_output_tokens": 14114
+    },
+    {
+      "input_tokens": 4315137,
+      "cached_input_tokens": 4212480,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 36890,
+      "reasoning_output_tokens": 12446
+    },
+    {
+      "input_tokens": 5834747,
+      "cached_input_tokens": 5723392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43570,
+      "reasoning_output_tokens": 14618
+    },
+    {
+      "input_tokens": 7680757,
+      "cached_input_tokens": 7563264,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44441,
+      "reasoning_output_tokens": 15586
+    },
+    {
+      "input_tokens": 10730458,
+      "cached_input_tokens": 10610816,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 52194,
+      "reasoning_output_tokens": 24217
+    },
+    {
+      "input_tokens": 6426683,
+      "cached_input_tokens": 6321408,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25779,
+      "reasoning_output_tokens": 8333
+    },
+    {
+      "input_tokens": 10415111,
+      "cached_input_tokens": 10298496,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39383,
+      "reasoning_output_tokens": 16344
+    },
+    {
+      "input_tokens": 992358,
+      "cached_input_tokens": 922112,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10937,
+      "reasoning_output_tokens": 2258
+    },
+    {
+      "input_tokens": 1347942,
+      "cached_input_tokens": 1260288,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15727,
+      "reasoning_output_tokens": 3723
+    },
+    {
+      "input_tokens": 4076530,
+      "cached_input_tokens": 3989760,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25662,
+      "reasoning_output_tokens": 6209
+    },
+    {
+      "input_tokens": 1814011,
+      "cached_input_tokens": 1713152,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 19427,
+      "reasoning_output_tokens": 4561
+    },
+    {
+      "input_tokens": 3402833,
+      "cached_input_tokens": 3290752,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 27567,
+      "reasoning_output_tokens": 8748
+    },
+    {
+      "input_tokens": 2714900,
+      "cached_input_tokens": 2633216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26829,
+      "reasoning_output_tokens": 7457
+    },
+    {
+      "input_tokens": 3336537,
+      "cached_input_tokens": 3248768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26079,
+      "reasoning_output_tokens": 8591
+    },
+    {
+      "input_tokens": 12116685,
+      "cached_input_tokens": 11975936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58839,
+      "reasoning_output_tokens": 26348
+    },
+    {
+      "input_tokens": 3107961,
+      "cached_input_tokens": 3012736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23246,
+      "reasoning_output_tokens": 5971
+    },
+    {
+      "input_tokens": 4401533,
+      "cached_input_tokens": 4296832,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 29525,
+      "reasoning_output_tokens": 10026
+    },
+    {
+      "input_tokens": 2598221,
+      "cached_input_tokens": 2512000,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25856,
+      "reasoning_output_tokens": 6780
+    },
+    {
+      "input_tokens": 5857826,
+      "cached_input_tokens": 5742720,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43669,
+      "reasoning_output_tokens": 15031
+    },
+    {
+      "input_tokens": 5098354,
+      "cached_input_tokens": 5009792,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37138,
+      "reasoning_output_tokens": 11355
+    },
+    {
+      "input_tokens": 11255630,
+      "cached_input_tokens": 11079168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 78140,
+      "reasoning_output_tokens": 37411
+    },
+    {
+      "input_tokens": 15934783,
+      "cached_input_tokens": 15710848,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 75823,
+      "reasoning_output_tokens": 31455
+    },
+    {
+      "input_tokens": 5852375,
+      "cached_input_tokens": 5759872,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 26866,
+      "reasoning_output_tokens": 9635
+    },
+    {
+      "input_tokens": 6534666,
+      "cached_input_tokens": 6388736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42997,
+      "reasoning_output_tokens": 14703
+    },
+    {
+      "input_tokens": 8470915,
+      "cached_input_tokens": 8312704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48184,
+      "reasoning_output_tokens": 17941
+    },
+    {
+      "input_tokens": 5778220,
+      "cached_input_tokens": 5654144,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 35225,
+      "reasoning_output_tokens": 12611
+    },
+    {
+      "input_tokens": 4490468,
+      "cached_input_tokens": 4390912,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 31853,
+      "reasoning_output_tokens": 9954
+    },
+    {
+      "input_tokens": 2637221,
+      "cached_input_tokens": 2538368,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21205,
+      "reasoning_output_tokens": 3035
+    },
+    {
+      "input_tokens": 3324836,
+      "cached_input_tokens": 3235072,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17394,
+      "reasoning_output_tokens": 3837
+    },
+    {
+      "input_tokens": 4060453,
+      "cached_input_tokens": 3956608,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 19790,
+      "reasoning_output_tokens": 2633
+    },
+    {
+      "input_tokens": 7464551,
+      "cached_input_tokens": 7334400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 62158,
+      "reasoning_output_tokens": 24384
+    },
+    {
+      "input_tokens": 6245521,
+      "cached_input_tokens": 6142976,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37483,
+      "reasoning_output_tokens": 15504
+    },
+    {
+      "input_tokens": 7555402,
+      "cached_input_tokens": 7438720,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 36510,
+      "reasoning_output_tokens": 14124
+    },
+    {
+      "input_tokens": 10757805,
+      "cached_input_tokens": 10635392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56170,
+      "reasoning_output_tokens": 22221
+    },
+    {
+      "input_tokens": 8776967,
+      "cached_input_tokens": 8660096,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37545,
+      "reasoning_output_tokens": 12337
+    },
+    {
+      "input_tokens": 4571166,
+      "cached_input_tokens": 4452352,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21266,
+      "reasoning_output_tokens": 6186
+    },
+    {
+      "input_tokens": 7535205,
+      "cached_input_tokens": 7391872,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56756,
+      "reasoning_output_tokens": 22676
+    },
+    {
+      "input_tokens": 4466239,
+      "cached_input_tokens": 4349312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 31676,
+      "reasoning_output_tokens": 9657
+    },
+    {
+      "input_tokens": 5650868,
+      "cached_input_tokens": 5534464,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50453,
+      "reasoning_output_tokens": 20578
+    },
+    {
+      "input_tokens": 4347653,
+      "cached_input_tokens": 4222208,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 35028,
+      "reasoning_output_tokens": 8973
+    },
+    {
+      "input_tokens": 10604616,
+      "cached_input_tokens": 10469632,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49083,
+      "reasoning_output_tokens": 18182
+    },
+    {
+      "input_tokens": 6164731,
+      "cached_input_tokens": 6015744,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39488,
+      "reasoning_output_tokens": 11169
+    },
+    {
+      "input_tokens": 5236691,
+      "cached_input_tokens": 5134848,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 30349,
+      "reasoning_output_tokens": 7387
+    },
+    {
+      "input_tokens": 11107688,
+      "cached_input_tokens": 10972288,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 52198,
+      "reasoning_output_tokens": 18775
+    },
+    {
+      "input_tokens": 7702394,
+      "cached_input_tokens": 7572992,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 46624,
+      "reasoning_output_tokens": 16820
+    },
+    {
+      "input_tokens": 6323548,
+      "cached_input_tokens": 6209536,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28500,
+      "reasoning_output_tokens": 9062
+    },
+    {
+      "input_tokens": 7402623,
+      "cached_input_tokens": 7278336,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 40639,
+      "reasoning_output_tokens": 13125
+    },
+    {
+      "input_tokens": 7216127,
+      "cached_input_tokens": 7087360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39771,
+      "reasoning_output_tokens": 12258
+    },
+    {
+      "input_tokens": 9602303,
+      "cached_input_tokens": 9433472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50816,
+      "reasoning_output_tokens": 17675
+    },
+    {
+      "input_tokens": 5639034,
+      "cached_input_tokens": 5502976,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 40117,
+      "reasoning_output_tokens": 11520
+    },
+    {
+      "input_tokens": 8481384,
+      "cached_input_tokens": 8327296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 46831,
+      "reasoning_output_tokens": 13796
+    },
+    {
+      "input_tokens": 2911206,
+      "cached_input_tokens": 2828032,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17955,
+      "reasoning_output_tokens": 3154
+    },
+    {
+      "input_tokens": 4678612,
+      "cached_input_tokens": 4571264,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23236,
+      "reasoning_output_tokens": 6127
+    },
+    {
+      "input_tokens": 3884791,
+      "cached_input_tokens": 3745408,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25956,
+      "reasoning_output_tokens": 6441
+    },
+    {
+      "input_tokens": 4809080,
+      "cached_input_tokens": 4669568,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 27468,
+      "reasoning_output_tokens": 6285
+    },
+    {
+      "input_tokens": 12348445,
+      "cached_input_tokens": 12185344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 65051,
+      "reasoning_output_tokens": 28437
+    },
+    {
+      "input_tokens": 11689025,
+      "cached_input_tokens": 11520768,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61861,
+      "reasoning_output_tokens": 28220
+    },
+    {
+      "input_tokens": 7425834,
+      "cached_input_tokens": 7274624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 64535,
+      "reasoning_output_tokens": 29054
+    },
+    {
+      "input_tokens": 4288817,
+      "cached_input_tokens": 4181888,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 29135,
+      "reasoning_output_tokens": 7228
+    },
+    {
+      "input_tokens": 4119439,
+      "cached_input_tokens": 4007168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37967,
+      "reasoning_output_tokens": 11416
+    },
+    {
+      "input_tokens": 19242268,
+      "cached_input_tokens": 19050240,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 110699,
+      "reasoning_output_tokens": 49508
+    },
+    {
+      "input_tokens": 4927651,
+      "cached_input_tokens": 4806912,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28590,
+      "reasoning_output_tokens": 7381
+    },
+    {
+      "input_tokens": 5902930,
+      "cached_input_tokens": 5782656,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39863,
+      "reasoning_output_tokens": 12271
+    },
+    {
+      "input_tokens": 5859587,
+      "cached_input_tokens": 5730176,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 35426,
+      "reasoning_output_tokens": 11800
+    },
+    {
+      "input_tokens": 1207459,
+      "cached_input_tokens": 1144960,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9176,
+      "reasoning_output_tokens": 478
+    },
+    {
+      "input_tokens": 4793840,
+      "cached_input_tokens": 4676608,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23477,
+      "reasoning_output_tokens": 5256
+    },
+    {
+      "input_tokens": 3449895,
+      "cached_input_tokens": 3352832,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 28699,
+      "reasoning_output_tokens": 8316
+    },
+    {
+      "input_tokens": 5981486,
+      "cached_input_tokens": 5844224,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 33964,
+      "reasoning_output_tokens": 10197
+    },
+    {
+      "input_tokens": 5897728,
+      "cached_input_tokens": 5775616,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 38943,
+      "reasoning_output_tokens": 13508
+    },
+    {
+      "input_tokens": 3491976,
+      "cached_input_tokens": 3399296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25558,
+      "reasoning_output_tokens": 6678
+    }
+  ],
+  "last_engineering": {
+    "task_id": "goal_primary_endfloat103a_objective_frame_contact_feedback_and_finished_terminal_bounds105",
+    "category": "ACTUAL_PRODUCT_VALIDATION",
+    "mechanism": "Same102partP1 endfloat103a actualFrontBack: totalLagrangian objective elastic/KKT continuation at h1/h.5 with all767/1370 rows. Eachbody finitewrench closes; independent force/energy/directconstitutiverotation verified. Actual84splittrace gap/fullnormalderivative implemented and complexstep checked, pairtorque3.11e-15. Both finite split recouplingsFAIL, bolt pairtorques and1percentmeshFAIL preserved. No manufacturingCAD change, no complete product equilibrium or gatePASS.",
+    "system_gate_ids": [
+      "bearing_ratings_reactions",
+      "cad_model_match",
+      "changed_stage1_revalidation",
+      "continuous_load_path",
+      "coupling_capacity",
+      "finger_structure",
+      "housing_shoulder_retention",
+      "idler_load_drag",
+      "motor_alignment_reactions",
+      "motor_running_torque_speed",
+      "numerical_convergence",
+      "overload_protection",
+      "physical_mass_inertia",
+      "pin_drum_strength",
+      "qualified_worst_case",
+      "root_palm_strength",
+      "shaft_strength",
+      "stage3_handoff",
+      "static_dynamic_consistency",
+      "tendon_force_stroke",
+      "tendon_stiffness_strength",
+      "terminal_retention"
+    ],
+    "signature": "05deefb5ff2d6c435c681afa4b250e2852839cbe0557bb147ee8963aceba8018",
+    "summary_statuses": [
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_WITH_ALL_AFFINE_PORTS_PRECURSOR_NOT_FINITE_CONTACT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_FRAME_INDEPENDENT_FORCE_ENERGY_AND_FINITE_PORT_VERIFICATION_NOT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_FRAME_INDEPENDENT_FORCE_ENERGY_AND_FINITE_PORT_VERIFICATION_NOT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_SPLIT_TRACE_COUPLED_WITH_REMAINING_AFFINE_PORTS_NOT_RELEASE",
+      "ACTUAL_P1_OBJECTIVE_ELASTICITY_SPLIT_TRACE_COUPLED_WITH_REMAINING_AFFINE_PORTS_NOT_RELEASE",
+      "ACTUAL_P1_DEFORMED_FRONT_BACK_SPLIT_TRACE_OBJECTIVE_CONTACT_PULLBACK_IMPLEMENTED_NOT_RECOUPLED",
+      "ACTUAL_P1_OBJECTIVE_FRONTBACK_ELASTICITY_AND_FINITE_SPLIT_CONTACT_IMPLEMENTED_WITH_COUPLED_FAILURES_NOT_RELEASE"
+    ],
+    "next_task_id": "goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106",
+    "strategy_change": true
+  },
+  "last_state": "PAUSED",
+  "last_reason": "WORKER_FAILURE_WITH_UNSAVED_STATE",
+  "last_HEAD": "d7ecc916676348bb937a5a6c15533e7dd16dd4cc",
+  "manager_elapsed_seconds": 97632.6214440749,
+  "operator_recovery59": {
+    "before_HEAD": "5d64db8bd9b37e1034aa599575b7b622b02090c6",
+    "after_HEAD": "46f2405411798c19a00b9b2ed40b3ee1e7f10327",
+    "audit": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/save59_operator_recovery2/summary.json",
+      "SHA256": "9dbad6743a94700b0282575bea7ae05de47fe5fa243162cbc315687845fe839f"
+    },
+    "no_session_or_time_reset": true
+  },
+  "capacity_recovery75": {
+    "audit": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/capacity_recovery76b/summary.json",
+      "SHA256": "6df69517bab73d952756c5d000ac5de0d5041bc20bae32c5da8fe773cc07be30"
+    },
+    "session_count_not_reset": true,
+    "recorded_child_seconds_not_reset": 67623.15376184112
+  }
+}

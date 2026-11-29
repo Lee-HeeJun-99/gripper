@@ -1,0 +1,170 @@
+{
+  "status": "ACTUAL_P1_TWO_CYLINDER_SPATIAL_FINITE_BENDING_HELD_TENSION_FREE_COMMAND_CONTRAST_NOT_RELEASE",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinite114b/producer.py",
+    "SHA256": "fca7d6856580b90922da27f9069177bcab725d7c6f1ffec417ea13315d248310"
+  },
+  "inputs": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinite114b/inputs.json",
+    "SHA256": "1cb34448890e0ccd11227b9e80db7ec64192a258fdf719a64f6d20141d2244e5"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinite114b/field.json",
+    "SHA256": "d8629a1b05e513fb0f0646c6ff11aaadd6db0e0e702c3fb4a781d4dd4b361f49"
+  },
+  "solution": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinite114b/solution.npz",
+    "SHA256": "0741820b0b66290d22eafac71b2b6c85d6ff4b32eff7e359d03ed5d6858a015d"
+  },
+  "checks": {
+    "solver": true,
+    "boundary": true,
+    "positive_lengths": true,
+    "original_fixed_command": false,
+    "finished_length": true,
+    "contact_pressure": true,
+    "edge_nonnegative": true,
+    "edge_tangent": true,
+    "both_cylinder_gaps": true,
+    "whole_force": true,
+    "whole_moment": true,
+    "actual_source_EA_EI": false,
+    "source_rod_contact": false,
+    "recoupled_guide_support": false
+  },
+  "message": "The algorithm converged to the desired accuracy.",
+  "iterations": 5,
+  "nodes": 1418,
+  "maximum_relative_ODE_residual": 9.965672317254122e-09,
+  "boundary_error": 3.552713678800501e-15,
+  "finished_length_error_mm": 0.0,
+  "rotor_command_error_rad": 0.00041845102421067537,
+  "force_error_N": [
+    -2.986499936241671e-14,
+    0.0,
+    5.1616453082201086e-14
+  ],
+  "moment_error_Nmm": [
+    -9.408016245054287e-22,
+    1.1656582817043404e-14,
+    3.10358165829896e-21
+  ],
+  "finite_tension_N": 2.4083452636562237,
+  "ideal_tension_N": 2.4083452636562237,
+  "terminal_force_N": [
+    -0.4868638265568507,
+    -3.7301435385655226e-10,
+    2.3586204703948845
+  ],
+  "terminal_moment_Nmm": [
+    4.2185263179752863e-08,
+    0.025811382815939993,
+    8.711841246622609e-09
+  ],
+  "nipple_outlet_moment_on_cable_Nmm": [
+    5.04824902512733e-10,
+    -0.3931219837717127,
+    7.868207199505699e-11
+  ],
+  "contacts": [
+    {
+      "name": "drum",
+      "length_mm": 28.67974601002995,
+      "minimum_pressure_N_mm": 0.21262113653432654,
+      "edges": [
+        {
+          "normal_N": 0.2896471862385295,
+          "tangent_residual_N": 3.3306690738754696e-16,
+          "force_N": [
+            0.2125430376912576,
+            0.0,
+            0.19677639498900779
+          ],
+          "position_mm": [
+            8.25524737553475,
+            4.320042737007583e-09,
+            27.64286535068665
+          ]
+        }
+      ],
+      "force_on_cable_N": [
+        -1.7809786228054565,
+        0.0,
+        4.316055863691013
+      ],
+      "moment_about_drum_Nmm": [
+        1.1471246553785027e-08,
+        4.009228475230366e-15,
+        -1.244608834127603e-09
+      ],
+      "maximum_axial_mm": 4.320042737007583e-09
+    },
+    {
+      "name": "guide",
+      "length_mm": 2.153697562217282,
+      "minimum_pressure_N_mm": 0.20804381809769598,
+      "edges": [
+        {
+          "normal_N": 0.2833466111762257,
+          "tangent_residual_N": 0.0,
+          "force_N": [
+            0.24747591872763142,
+            0.0,
+            0.13798902751656028
+          ],
+          "position_mm": [
+            28.69295785113615,
+            9.72482351336177e-09,
+            -0.5910281094779508
+          ]
+        },
+        {
+          "normal_N": 0.2833380011798085,
+          "tangent_residual_N": 2.498001805406602e-16,
+          "force_N": [
+            0.26883206826088246,
+            0.0,
+            0.08949716189436074
+          ],
+          "position_mm": [
+            29.56005721168725,
+            1.0062967753151303e-08,
+            -2.5590247506567416
+          ]
+        }
+      ],
+      "force_on_cable_N": [
+        0.9257426452719393,
+        0.0,
+        0.4078832994371437
+      ],
+      "moment_about_drum_Nmm": [
+        4.025193430460963e-09,
+        -31.853126811577983,
+        -9.163764233181513e-09
+      ],
+      "maximum_axial_mm": 1.0062967753151303e-08
+    }
+  ],
+  "cylinder_minimum_gaps_mm": {
+    "drum": -3.552713678800501e-15,
+    "guide": -3.552713678800501e-15
+  },
+  "source_EA_N": null,
+  "EI_conditional_Nmm2": 4.422147938129708,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "elapsed_s": 1.0245846710167825,
+  "limitations": [
+    "Held failed idealstring pose/tension and126.930688850mm length; rotor is free and command difference explicitly rejects a same-command equilibrium. Real finitebending feedback/guide seating must be recoupled; no operating load qualification.",
+    "Inextensible independentstrand EI and grossmass sensitivities only. Actual construction EA/EI, terminal rotational law, bearing/race/drag and delivered source data unknown.",
+    "Full all3 endpoint force/moment and both cylinder unilateral/edge/gap checks are reported even on BVP numerical failure. No arbitrary departure couple or null globalenergy=0.",
+    "Six embedded straight millimetres carry selfweight via actual nipple; source retention/contact distribution and true3DFrame/Root/Mount/fixture strength remain open."
+  ]
+}

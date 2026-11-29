@@ -1,0 +1,83 @@
+{
+  "status": "ACTUAL107PART_GUIDE_PRODUCT89_FIXTURE18_LOADED_GEOMETRY_AND_CONDITIONAL_LOAD_CHECK_NOT_RELEASE",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/producer.py",
+    "SHA256": "d76afd78128d1b1cb788b90b7988f4d35b4532de6e8663644bc76b16584690d0"
+  },
+  "checks": {
+    "all107_source_identity": true,
+    "all_shapes_valid": true,
+    "new_nominal_to_loaded_exit_matches": true,
+    "actual_loaded_pairs_clear": false,
+    "actual_guide_bore_seated": true,
+    "wire_single_valid": true,
+    "wire_fixed_length_volume": true,
+    "source_complete_product_equilibrium": false
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/summary.json",
+    "SHA256": "8b8d62136798bea4ea5276c4a9e6dea614ec998af8c8f52d29f46abc93b2c259"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/loaded_definition.json",
+    "SHA256": "65ca06b3369815b68b41f36490f33cfcd4526ba9675d7bfc3fb301bfc5a69073"
+  },
+  "guide_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/guide_loads.json",
+    "SHA256": "9b0fb4496cbf74f3650018a9f3e36740c57c7d0c0d68160bed23cf2df0daaf78"
+  },
+  "exact_queries": 256,
+  "intersections": [
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_L",
+      "common_mm3": 0.6148060942981418
+    },
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_R",
+      "common_mm3": 0.6148060942981416
+    }
+  ],
+  "wire_volume_mm3": 24.92278247543978,
+  "wire_length_mm": 126.93068885024937,
+  "exit_error_mm": 6.220398206398768e-21,
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/ACTUAL_PRODUCT.step",
+      "SHA256": "bb918b9f1514e16c41410abe1a957a0b256ecdecd9a2e80c3038c8eae00bd6f5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/TEST_FIXTURE.step",
+      "SHA256": "66eee00d9664e4ec883ab58b84266bff10cf1f86605746f46a4efbe2f8a90b8a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/ACTUAL_GUIDED_WIRE.step",
+      "SHA256": "99cbf0772856c9cad5434f84d9aed726a9d1f086c4d88eeb36a809d0946393e3"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/ACTUAL_GUIDED_WIRE.stl",
+      "SHA256": "61afd8ee12c4b12a7c6a8bd84e66d53e0436c9aa516656849d62655f34ba9f3b"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/TEST_OBJECT.step",
+      "SHA256": "d6cdc57f54d96b8adb8f0e749d1cc484a668887d485a2162bcd140d9ecff73a6"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloaded114c/TEST_OBJECT.stl",
+      "SHA256": "a8f9650c226dbbb007c1cef46ec934cc134ee7e0266ad0254ae1442c5bde1552"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual entire107part candidate derived from new source identities;89product18fixture separated. Conservative PET/Rail sectors, rigid hardware and masslessgeometric cable are explicit.",
+    "Idealguide load is conditional on localrod branch; source failed domain/contact checks prohibit use as actual operating demand until corrected. No finitebending/sourceEA/EI/physicalbearing/drag/stroke/current/protection/energy/strength/Stage1 or all22PASS.",
+    "All required actual moving/guide/rotor/flex/object/wholewire pairs queried with original1e-8mm3. Parent static-static nominal evidence remains separate. No continuousCCD or real service torque/device qualification."
+  ]
+}

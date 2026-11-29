@@ -1,0 +1,80 @@
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py:30: RuntimeWarning: overflow encountered in multiply
+  L=p[off+3];t,ta,tb=tangent(y[j+3],y[j+4]);n=p[off:off+3,None]-w[:,None]*L*u;da=y[j+5]/(EI*np.cos(y[j+4])**2);db=y[j+6]/EI;rows.extend(list(L*t));rows.extend([L*da,L*db,-L*np.sum(n*ta,axis=0),L*(-EI*np.cos(y[j+4])*np.sin(y[j+4])*da**2-np.sum(n*tb,axis=0))])
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:309: RuntimeWarning: invalid value encountered in subtract
+  0.125 * h * (f[:, 1:] - f[:, :-1]))
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py:30: RuntimeWarning: overflow encountered in square
+  L=p[off+3];t,ta,tb=tangent(y[j+3],y[j+4]);n=p[off:off+3,None]-w[:,None]*L*u;da=y[j+5]/(EI*np.cos(y[j+4])**2);db=y[j+6]/EI;rows.extend(list(L*t));rows.extend([L*da,L*db,-L*np.sum(n*ta,axis=0),L*(-EI*np.cos(y[j+4])*np.sin(y[j+4])*da**2-np.sum(n*tb,axis=0))])
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py:26: RuntimeWarning: overflow encountered in multiply
+  return [-L*c/R,L*s,L*k,L*kp,L*(-nr*c/R+w[2]*np.cos(th)),np.zeros_like(th)]
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:311: RuntimeWarning: invalid value encountered in add
+  col_res = y[:, 1:] - y[:, :-1] - h / 6 * (f[:, :-1] + f[:, 1:] +
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:309: RuntimeWarning: overflow encountered in subtract
+  0.125 * h * (f[:, 1:] - f[:, :-1]))
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:591: RuntimeWarning: invalid value encountered in add
+  t = (yp[:, :-1] + yp[:, 1:] - 2 * slope) / h
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:591: RuntimeWarning: overflow encountered in divide
+  t = (yp[:, :-1] + yp[:, 1:] - 2 * slope) / h
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:592: RuntimeWarning: overflow encountered in divide
+  c[0] = t / h
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:593: RuntimeWarning: overflow encountered in divide
+  c[1] = (slope - yp[:, :-1]) / h - t
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:593: RuntimeWarning: invalid value encountered in subtract
+  c[1] = (slope - yp[:, :-1]) / h - t
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:562: RuntimeWarning: invalid value encountered in subtract
+  r1 = y1_prime - f1
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:563: RuntimeWarning: invalid value encountered in subtract
+  r2 = y2_prime - f2
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:565: RuntimeWarning: invalid value encountered in divide
+  r_middle /= 1 + np.abs(f_middle)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:566: RuntimeWarning: invalid value encountered in divide
+  r1 /= 1 + np.abs(f1)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:567: RuntimeWarning: invalid value encountered in divide
+  r2 /= 1 + np.abs(f2)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:569: RuntimeWarning: overflow encountered in multiply
+  r1 = np.sum(np.real(r1 * np.conj(r1)), axis=0)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:570: RuntimeWarning: overflow encountered in multiply
+  r2 = np.sum(np.real(r2 * np.conj(r2)), axis=0)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:571: RuntimeWarning: overflow encountered in multiply
+  r_middle = np.sum(np.real(r_middle * np.conj(r_middle)), axis=0)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:40: RuntimeWarning: invalid value encountered in subtract
+  df_dy[:, i, :] = (f_new - f0) / hi
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:53: RuntimeWarning: invalid value encountered in subtract
+  df_dp[:, i, :] = (f_new - f0) / hi
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:37: RuntimeWarning: invalid value encountered in add
+  y_new[i] += h[i]
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:38: RuntimeWarning: invalid value encountered in subtract
+  hi = y_new[i] - y[i]
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:250: RuntimeWarning: invalid value encountered in add
+  dPhi_dy_0 -= h / 6 * (df_dy[:-1] + 2 * df_dy_middle)
+/tmp/regrip_stage2_fem/scipy/integrate/_bvp.py:257: RuntimeWarning: invalid value encountered in add
+  dPhi_dy_1 -= h / 6 * (df_dy[1:] + 2 * df_dy_middle)
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py:43: RuntimeWarning: overflow encountered in multiply
+  th,yy,b,k,nt,ny=y[j:j+6];c,s=np.cos(b),np.sin(b);nr=-3*EI*c*s*k/R;kp=(s*nt-c*ny)/EI-s*c**3/R**2;nrp=-3*EI*((c*c-s*s)*k*k+c*s*kp)/R;pressure=nt*c/R-nrp-w[2]*np.sin(th);er=np.c_[np.cos(th),np.zeros(len(th)),np.sin(th)];et=np.c_[np.sin(th),np.zeros(len(th)),-np.cos(th)];xyz=C+np.c_[R*np.cos(th),yy,R*np.sin(th)];nc=nr[:,None]*er+nt[:,None]*et+ny[:,None]*[0,1,0]
+/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py:47: RuntimeWarning: invalid value encountered in multiply
+  floorF=simpson(pressure[:,None]*er,x=L*u,axis=0);floorM=simpson(np.cross(xyz-CD,pressure[:,None]*er),x=L*u,axis=0);edge_rows=[]
+/tmp/regrip_stage2_fem/scipy/integrate/_quadrature.py:368: RuntimeWarning: invalid value encountered in add
+  tmp = hsum/6.0 * (y[slice0] *
+/tmp/regrip_stage2_fem/numpy/_core/numeric.py:1724: RuntimeWarning: invalid value encountered in subtract
+  cp1 -= tmp
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py", line 61, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_cable114.py", line 58, in main
+    dump(out/'field.json',dict(force_on_terminal_N=Fterm.tolist(),moment_on_terminal_Nmm=Mterm.tolist(),nipple=nipple,contacts=contact_results,force_error_N=wholeF.tolist(),moment_error_Nmm=wholeM.tolist(),cylinder_minimum_gaps_mm=gaps,parameters=p.tolist(),tension_N=float(np.linalg.norm(Nt)),ideal_tension_N=T,source=ref(src/'finite_cable_field.json'),stored_global_energy_J=None))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 316, in _iterencode_list
+    yield buf + _floatstr(value)
+  File "/usr/lib/python3.10/json/encoder.py", line 239, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

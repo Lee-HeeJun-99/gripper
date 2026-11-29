@@ -1,0 +1,120 @@
+{
+  "status": "ACTUAL_P1_FIXED_COMMAND_FINITE_CABLE_RADIAL_GUIDE_ROD_CARRIER_CONTRAST_NOT_RELEASE",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefiniterod114a/producer.py",
+    "SHA256": "71909366c2f90f0704dab24945307bbaf293f4f95d871ae5136fce4c3b4608b2"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/cases.json",
+    "SHA256": "1f9f7d9824cbd77e6d054a25db3891a9f7ad8fa7b8cddf796458c232a74a15be"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/carrier.json",
+    "SHA256": "fe013f2fe655d57f2e1ca529edae2d7bf11b66e09e3c1e1e64a6dae93513fd70"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential110.py",
+      "SHA256": "ef53c4c26d74ac4fe409bd6d5df4095494c788e0195ec72097148055d513e454"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_guide_route114.py",
+      "SHA256": "919794d47f8c3a79332cef3f9d90ea3b114a54b10674d43f55a42635c3569643"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_guide_finite_port114.py",
+      "SHA256": "8aacb5c92c9f5a18f5beb29605498e7069c9d0de8375714adfdc0883880c612e"
+    }
+  ],
+  "command_deg": 50.0,
+  "homotopy_level": 1.0,
+  "nominal_radial_takeup_mm": 0.4,
+  "guide_center_mm": [
+    18.648664124541796,
+    0.0,
+    -6.191214807522891
+  ],
+  "guide_seating_angle_rad": -2.6431741809121267,
+  "guide_support_residual": -2.1091977934671983e-16,
+  "guide_force_N": [
+    -0.9246671400820483,
+    -0.0,
+    -0.4077339971799895
+  ],
+  "secondary_contact_mode": "ACTIVE",
+  "secondary_gap_m": 2.43643882392054e-18,
+  "secondary_material_station_m": 0.08271149868447839,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/quadratures.json",
+    "SHA256": "9878347426b50a45bfa9d6fe1a85808763fae0bff7b5abf70966fe85319ab56b"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefiniterod114a/cases.json",
+    "SHA256": "29dfd37f69363032ff661262092b3221cd8b00fc99352fde4ea0532466bc4911"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefiniterod114a/carrier.json",
+    "SHA256": "1de9039acaa794d265984e9f28c5cc7e0070e65743307db698e5d641e1409335"
+  },
+  "checks": {
+    "physical_homotopy": true,
+    "guide_support_alignment": true,
+    "guide_positive_reaction": true,
+    "actual_spatial_cable_equilibrium": true,
+    "no_unprovided_departure_couple": true,
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": false,
+    "all_dense_Rail_interface": false,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.282673615593809,
+  "tendon_N": 2.4091427312634166,
+  "force_N": 3.3299664698236164e-15,
+  "carrier_residual_Nmm": 5.5219717687293723e-14,
+  "dense_Rail_gap_m": -4.492443637810387e-05,
+  "cable_error_m": 5.551115123125783e-17,
+  "common_axial_translation_mm": -2.502783245212441e-07,
+  "lateral_cable_force_N": -3.2447492307206325e-11,
+  "root_message": "The solution converged.",
+  "root_nfev": 294,
+  "elapsed_s": 333.7365190370474,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Additional historical contact released with exactzero multiplier/fixed unused probe. One active freeRail materialstation, third multiplier identically zero; dense gap still checks measured .07747225m witness; all dense actual unilateral gaps retained. No force compensation or tolerance change.",
+    "Actual spatial finitebending inextensible two-circle cable contrast in107part guide candidate. New nominal126.930688850mm finished cable and original payout are explicit; old124.046mm/finitebending results not transferred.",
+    "Actual additional closest point entered flexibleRail domain: existing freeRail interface/Jacobian reused instead of rigidTerminal extrapolation. All original domain/gap/force/positive multiplier checks remain.",
+    "Full all3 endpoint moments and gravity from existing isotropic finitebending cylinder law, not measured rope capacity. SourceEA/EI/swage/drag/race/fit/full3DFrame/Root/Mount/fixture/globalenergy remain unknown.",
+    "No physical/system PASS from idealroute equations; all22system gates remain."
+  ]
+}

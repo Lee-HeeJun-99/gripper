@@ -1,0 +1,43 @@
+{
+  "status": "ACTUAL_P1_TWO_CYLINDER_CABLE_INDEPENDENT_LOCAL_ENERGY_PORT_WORK_NOT_GLOBAL_ENERGY",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinitework114a/producer.py",
+    "SHA256": "a3f224fb721988d3adbdfc875e459f101bce5e98db0843bb7cfdb53ebd564382"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/summary.json",
+    "SHA256": "8b8d62136798bea4ea5276c4a9e6dea614ec998af8c8f52d29f46abc93b2c259"
+  },
+  "tested_model": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_guide_finite_port114.py",
+    "SHA256": "8aacb5c92c9f5a18f5beb29605498e7069c9d0de8375714adfdc0883880c612e"
+  },
+  "rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinitework114a/rows.json",
+    "SHA256": "0fe773dc0af157f823f5cd49371a4cfdf52c2cb89110751ed7f37b135eecd18c"
+  },
+  "checks": {
+    "independent_local_cable_virtual_work": true,
+    "omitted_moments_negative_control": true,
+    "local_force_moment": true,
+    "global_product_energy": false,
+    "actual_source_EA_EI": false
+  },
+  "maximum_virtual_work_error_N_or_Nmm": 1.7919714739855763e-09,
+  "dropped_moments_negative_control_error_N_or_Nmm": 0.034211482610772,
+  "partial_cable_bending_gravity_energy_Nmm": 0.5673741374183484,
+  "whole_product_stored_energy_J": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "elapsed_s": 17.801788632990792,
+  "limitations": [
+    "Independent Simpson bending/gravity integration versus all3 endforces/moments, driven real nipple rotation and both actual cylinder translations. Nine central differences,18fresh BVP solves.",
+    "Cable-only conditional inextensible/independentstrand EI model. Not full3DFrame/Root/Mount/fixture/global storedenergy, dissipation, physicalEA/EI or systemgate qualification.",
+    "Held failed rod/contact pose; rotor angle varies to keep declared finishedlength and held tension. No same-command or recoupled product PASS."
+  ]
+}

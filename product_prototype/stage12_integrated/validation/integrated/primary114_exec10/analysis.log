@@ -1,0 +1,4 @@
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_lower114.py", line 50
+    ;z=expand(sol.x);vals,kkt,g,geom,pg=evaluate(z);v=z[:4*n];x=z[nb:nb+14];res,c,ds,B,gc,ds1,sr,gc2,ds2,sr2,q,JB,JC,J1,J2,gc3,ds3,sr3=vals;sh,sl,centers,rots,E,Q,free=geom;F=z[4*n+2:4*n+4];force=float(np.linalg.norm(res/scale));m.EXTRA_POINTS=sorted(set(m.feature_stations(v,n)+[m.LP,z[4*n+4]*m.LP,z[4*n+6]*m.LP,z[4*n+8]*m.LP,z[4*n+10]*m.LP]));t.EXTRA_POINTS=m.EXTRA_POINTS.copy();gg,ll=m.constraints(v,n,None,100);mingap=float(min(a for a,l in zip(gg,ll) if l[0]=='interface'));cableF=np.array(model.last_finite_field['force_on_terminal_N']);field=model.last_finite_field;field.pop('tangents');curve=field.pop('curve_mm');np.savez_compressed(out/'finite_curve.npz',curve_mm=curve);dump(out/'finite_cable_field.json',field)
+    ^
+SyntaxError: invalid syntax

@@ -1,0 +1,62 @@
+{
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/summary.json",
+    "SHA256": "8b8d62136798bea4ea5276c4a9e6dea614ec998af8c8f52d29f46abc93b2c259"
+  },
+  "source_cable": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/finite_cable_field.json",
+    "SHA256": "78b7efe1c3146fd3a9d61cd7f4b6565ccff37c8f29c984fb8d740c181c12bd40"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidetakeup114c/carrier.json",
+    "SHA256": "fe013f2fe655d57f2e1ca529edae2d7bf11b66e09e3c1e1e64a6dae93513fd70"
+  },
+  "source_model": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_spatial_contact112b.py",
+    "SHA256": "7f32151de410c5f4ea33ec19665871f40cdfb0925f79f7492ab043a8be817b3e"
+  },
+  "initial_parameters": [
+    1.4120869211337483,
+    0.0,
+    -1.950932452992255,
+    32.1513670920346,
+    0.4907443439379038,
+    3.27915355235728e-11,
+    -2.3578161289354864,
+    53.89549710691933,
+    30.038685551029257,
+    4.845139100266172,
+    -1.7258309129154352
+  ],
+  "EI_Nmm2": 4.422147938129708,
+  "EA_N": null,
+  "linear_mass_kg_per_mm": 1.5511613727098902e-06,
+  "finished_length_mm": 126.93068885024937,
+  "embedded_straight_mm": 6,
+  "source_rotor_rad": -1.7258309129154352,
+  "source_tension_held_N": 2.4083452636562237,
+  "rotor_angle_is_unknown": true,
+  "actual_nipple_outlet_mm": [
+    -11.11506964621412,
+    0.0,
+    18.262839454797138
+  ],
+  "criteria": {
+    "force_N": 1e-08,
+    "moment_Nmm": 1e-08,
+    "gap_mm": -1e-09,
+    "relative_BVP": 1e-08,
+    "boundary": 1e-10
+  },
+  "assumptions": [
+    "Same independently archived isotropic cylinder/free-rod equations, now two real cylinders and two free intervals.",
+    "Conditional independent-strand EI formula and gross-wire mass sensitivity, inextensible EA limit; no source-backed strand/EA/EI/swage claim.",
+    "Real6mm embedded straight wire and outlet rotation imposed by nipple. All outlet forces/moments are unknown reactions, not zero or departure couple inserted on free cable.",
+    "Guide centre held at actual newly coupled idealstring seating; source rod has dense Rail FAIL. This local finite-cable contrast is not a recoupled product equilibrium."
+  ]
+}

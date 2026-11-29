@@ -1,0 +1,70 @@
+{
+  "status": "ACTUAL_CYCLE114_FAILURES_AND_CORRECTIONS_PRESERVED",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "nonfinite_fixed_command_held_pose_trial": {
+    "solution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidefinite114a/solution.npz",
+      "SHA256": "5ce2b3a5b43b2f888cd4e1b46b3a7ff69b0b85dd4780ef082779e3cca52d17d9"
+    },
+    "nonfinite_counts": {
+      "u": 0,
+      "y": 51526,
+      "parameters": 0,
+      "dydu": 51526
+    },
+    "execution": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary114_exec07/execution.json",
+      "SHA256": "9dbdd6ae2546fad1aeab685bd6d105565c4640121344eff5f2c33421ebfe156e"
+    },
+    "serialization_rejected_nonfinite": true,
+    "performance_credit": false
+  },
+  "syntax_failure": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary114_exec10/execution.json",
+    "SHA256": "4c23e19c621200020e076779228e42169bb99fd10488953d78aca71d92b0ffbd"
+  },
+  "argument_binding_failure": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary114_exec17/execution.json",
+    "SHA256": "84e2220f4591c672c94bd324863195a0aa417fa81c9596ac61bb5053d4c6173f"
+  },
+  "rejected_motor_label": {
+    "evidence": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloadchain114c/summary.json",
+      "SHA256": "59227d6f22b46bc9d7a084cce23954db5f9b08406f5f7db38db7d319af032ee2"
+    },
+    "incorrect_combined_drum_and_grounded_guide_torque_Nm": 0.059155393334374265,
+    "reason": "Old function included grounded guide wrench in motor label. Resultant cuts remain valid, motor label is rejected; not a motor demand.",
+    "corrected_current_result": {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideloadchain114d/summary.json",
+      "SHA256": "44dfdf926c6fb88935288dae616a9f17542ac22a194f4f8683f9b8839100d5bd"
+    },
+    "corrected_current_drum_only_Nm": 0.027311235531683364
+  },
+  "free_contact_failures": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod114a/summary.json",
+      "SHA256": "fc8d9009b17f50596e1969bb77a40f1e53a6401ff9a23527387182f49b14c4ad"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guiderod114b/summary.json",
+      "SHA256": "29915357da69eb5c9f18f0970f67edc1fdc84a3bed68e21326df69c8ef3d97d5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideswitch114d/summary.json",
+      "SHA256": "1c8b2e9f2b7697d3ce498a1fcb9cbb723fcb4a4c70480505f2b8a79481b8abed"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guidelower114b/summary.json",
+      "SHA256": "8074b8310e25debd53a604082e806a584a0a198315255ad6fd3ad6fdf737682a"
+    }
+  ],
+  "notes": [
+    "Homotopy A/B do not progress; nonphysical contact offsets never accepted.",
+    "Released-upper branch converges back to upper station, retains lower penetration. Its inherited two-active limitations text is historical/inapplicable: actual secondary_mode RELEASE and zero secondary multiplier in saved cases are authoritative.",
+    "Bounded lower-station material branch max12 function evaluations, force .0889997N/dense gap -2.75977mm FAIL. No branch/location bound substituted for physical acceptance.",
+    "Fixed-command finite cable at the held idealstring pose diverges/nonfinite; held-tension/free-command BVP and fully recoupled finite-command contrast are DIFFERENT newly solved conditions, not relabelled convergence.",
+    "Kernel local_checks source_rod_contact/recoupled_guide_support flags describe kernel scope, not outer state. Current outer radial support alignment is separately tested; PET/Rail remains FAIL."
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false
+}

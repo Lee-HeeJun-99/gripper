@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_P1_COUPLED_CARRIER_ROD_INDEPENDENT_ARC_VIRTUAL_WORK_NOT_RELEASE",
+  "task_id": "goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rodaudit110_50/verifier.py",
+    "SHA256": "ee7eaed238b3958095a41c0ae449a1ef8a0770dffe14ce6ef04ef2b8d56bc62c"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_50/cases.json",
+    "SHA256": "e86fc06097c71e1f03d3bc6c726f3d2b623966e62e047c6d2bc984fc63a683f2"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_50/carrier.json",
+    "SHA256": "2861a99e83250b2ed3853fc69634a4c65958f035d4e0d4ea902135c06b26981a"
+  },
+  "checks": {
+    "all_source_checks": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true
+  },
+  "independent_force_N": 8.542521405795735e-15,
+  "primitive_Jacobian_error_m": 7.8810661000169e-14,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 5.355958732078392e-17,
+  "normal_error_N": 5.025436508613095e-14,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex arc reconstruction and fullenergy/force pullback for planar rod. Carrier potential implementation shared, checked separately by real derivatives and direct6wrench.",
+    "Planar rod, idealRoot, rigidTerminal, masslesscable, conditional densities. No fullspatialFrame feedback, globalenergy/history/time/mesh/sourceallowables or systemPASS."
+  ]
+}

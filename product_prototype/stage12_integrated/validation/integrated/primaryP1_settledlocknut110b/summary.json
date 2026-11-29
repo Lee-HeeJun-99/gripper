@@ -1,0 +1,133 @@
+{
+  "status": "ACTUAL_P1_LOCKNUT_AND_KEY_TAKEUP_GEOMETRY_NECESSARY_SELFWEIGHT_LOADPATH_NOT_RELEASE",
+  "task_id": "goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_settledlocknut110b/producer.py",
+    "SHA256": "ee6dee74da5b0460792dad12660f0f2f4ff2175cd7d235d5f93b90677f2e813a"
+  },
+  "rigid_Back_takeup_CAD": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_settledlocknut110b/BACK_RIGID_KEY_TAKEUP.step",
+    "SHA256": "5b5b123299828c474b8cae59fbf317074c7ffbb45c9cb8d86ee9ed272dd02f32"
+  },
+  "translation_mm": [
+    0,
+    0,
+    -0.05
+  ],
+  "exact_queries": 8,
+  "intersections": [],
+  "key_faces": [
+    {
+      "Y_mm": -12.5,
+      "shared_upper_key_planar_area_mm2": 0.3999999999999985
+    },
+    {
+      "Y_mm": 12.5,
+      "shared_upper_key_planar_area_mm2": 0.3999999999999985
+    }
+  ],
+  "nut_faces": [
+    {
+      "part": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "settled_Back_nut_bearing_area_mm2": 17.118065695596734,
+      "area_centroid_mm": [
+        54.0,
+        -9.499999999999341,
+        -87.97348064048134
+      ],
+      "bolt_axis_mm": [
+        54.0,
+        -9.5,
+        -88.0
+      ],
+      "relative_Back_hole_center_offset_Z_mm": 0.05,
+      "nominal_radial_shank_clearance_remaining_mm": 0.15,
+      "source_thread_flank_contact_solved": false,
+      "axial_only_connector_cannot_carry_nut_gravity": true
+    },
+    {
+      "part": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "settled_Back_nut_bearing_area_mm2": 17.118065695603608,
+      "area_centroid_mm": [
+        54.0,
+        9.499999999999895,
+        -87.97348064048145
+      ],
+      "bolt_axis_mm": [
+        54.0,
+        9.5,
+        -88.0
+      ],
+      "relative_Back_hole_center_offset_Z_mm": 0.05,
+      "nominal_radial_shank_clearance_remaining_mm": 0.15,
+      "source_thread_flank_contact_solved": false,
+      "axial_only_connector_cannot_carry_nut_gravity": true
+    }
+  ],
+  "necessary_load_bounds": [
+    {
+      "deg": 30,
+      "Back_conditional_mass_kg": 0.0029079287350415916,
+      "Back_local_gravity_N": [
+        0.020401015492198714,
+        0.0,
+        -0.01992536320891211
+      ],
+      "necessary_mean_upperkey_pressure_MPa": 0.024906704011140233,
+      "minimum_peak_pressure_MPa": 0.024906704011140233,
+      "actual_peak_pressure_MPa": null,
+      "material_allowable_MPa": null,
+      "rigid_zero_preload_nut_gravity_missing_in_axial_connector_N": 0.0196133,
+      "scope": "Necessary BackZgravity pressure lowerbound only; not actual distribution/finite equilibrium/sourcecapacity. Nut gravity is an explicitly unresolved thread/bore/friction loadpath, never cancelled."
+    },
+    {
+      "deg": 40,
+      "Back_conditional_mass_kg": 0.0029079287350415916,
+      "Back_local_gravity_N": [
+        0.024704428938559647,
+        0.0,
+        -0.014244743695119856
+      ],
+      "necessary_mean_upperkey_pressure_MPa": 0.017805929618899888,
+      "minimum_peak_pressure_MPa": 0.017805929618899888,
+      "actual_peak_pressure_MPa": null,
+      "material_allowable_MPa": null,
+      "rigid_zero_preload_nut_gravity_missing_in_axial_connector_N": 0.0196133,
+      "scope": "Necessary BackZgravity pressure lowerbound only; not actual distribution/finite equilibrium/sourcecapacity. Nut gravity is an explicitly unresolved thread/bore/friction loadpath, never cancelled."
+    },
+    {
+      "deg": 50,
+      "Back_conditional_mass_kg": 0.0029079287350415916,
+      "Back_local_gravity_N": [
+        0.027501388362724852,
+        0.0,
+        -0.007542888720018493
+      ],
+      "necessary_mean_upperkey_pressure_MPa": 0.00942861090002315,
+      "minimum_peak_pressure_MPa": 0.00942861090002315,
+      "actual_peak_pressure_MPa": null,
+      "material_allowable_MPa": null,
+      "rigid_zero_preload_nut_gravity_missing_in_axial_connector_N": 0.0196133,
+      "scope": "Necessary BackZgravity pressure lowerbound only; not actual distribution/finite equilibrium/sourcecapacity. Nut gravity is an explicitly unresolved thread/bore/friction loadpath, never cancelled."
+    }
+  ],
+  "checks": {
+    "all102_source_identity": true,
+    "rigid_Back_takeup_allpart_clear": true,
+    "actual_two_positive_key_faces": true,
+    "both_finite_nut_bearing_faces": true
+  },
+  "criteria_unchanged": true,
+  "accepted_complete_product_equilibria": 0,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Exact rigid Back pose keeps nuts andbolts on original axes; real settledBack and shifted bore/finiteannulus explicit. Not computed elasticsolid or dynamicpath.",
+    "No retainedpreload/friction invoked. Locknut composite weight cannot be put into axialonly bearing without actual thread/bending/bore/finitepressure model.",
+    "Sourceprevailingtorque/proof, preload, temperature/reuse, sourceplateallowable, curvedkeycontacts, fullfinite equilibrium/mesh/globalenergy remain absent."
+  ]
+}

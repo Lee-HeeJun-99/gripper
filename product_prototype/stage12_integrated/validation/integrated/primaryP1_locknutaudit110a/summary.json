@@ -1,0 +1,136 @@
+{
+  "status": "ACTUAL_P1_DIN985_TERMINAL_GEOMETRY_AND_CONSERVATIVE_WHOLETURN_ASSEMBLY_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_locknutaudit110a/verifier.py",
+    "SHA256": "5ab5905124798c60f20ff915e11f60600c50b165acaf5a1a3bf9ccbe6b4534bd"
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/models/standard_drive/primary_locknut_sources110/reviewed.json",
+    "SHA256": "7ada2729db965431a95024557e81c508becffcc7d090c926e398e9c51ac7b92a"
+  },
+  "rows": [
+    {
+      "part": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_-9.5",
+      "nut_bounds_mm": [
+        54.0,
+        -12.675426480541706,
+        -90.75,
+        58.0,
+        -6.324573519456793,
+        -85.25
+      ],
+      "bolt_tip_X_mm": 59.2,
+      "underhead_X_mm": 47.2,
+      "grip_mm": 6.799999999999997,
+      "nut_axial_mm": 4.0,
+      "nominal_tip_mm": 1.2000000000000028,
+      "nominal_tip_pitches": 2.4000000000000057,
+      "entire_nut_height_shaft_coverage_relative_error": 0.0,
+      "entire_potential_nylon_crown_shaft_coverage_relative_error": 0.0,
+      "finite_nut_bearing_area_mm2": 17.118065695596734,
+      "minimum_thread_engagement_mm": null,
+      "guaranteed_nylon_engagement": false,
+      "installed_prevailing_torque_Nmm": null,
+      "physical_preload_N": null
+    },
+    {
+      "part": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "bolt": "F0_TERMINAL_FLUSH_BOLT_9.5",
+      "nut_bounds_mm": [
+        54.0,
+        6.324573519456793,
+        -90.75,
+        58.0,
+        12.675426480543207,
+        -85.25
+      ],
+      "bolt_tip_X_mm": 59.2,
+      "underhead_X_mm": 47.2,
+      "grip_mm": 6.799999999999997,
+      "nut_axial_mm": 4.0,
+      "nominal_tip_mm": 1.2000000000000028,
+      "nominal_tip_pitches": 2.4000000000000057,
+      "entire_nut_height_shaft_coverage_relative_error": 0.0,
+      "entire_potential_nylon_crown_shaft_coverage_relative_error": 0.0,
+      "finite_nut_bearing_area_mm2": 17.118065695603608,
+      "minimum_thread_engagement_mm": null,
+      "guaranteed_nylon_engagement": false,
+      "installed_prevailing_torque_Nmm": null,
+      "physical_preload_N": null
+    }
+  ],
+  "sweeps": [
+    {
+      "nut": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "name": "entire_installed_rotation",
+      "queries": 1,
+      "hits": [],
+      "outer_radius_mm": 3.1754264805429417,
+      "X_range_mm": [
+        54.0,
+        58.0
+      ],
+      "scope": "Conservative wholeturn/axialtransit volume; no torque/tolerance/selectedtool proof"
+    },
+    {
+      "nut": "F0_TERMINAL_FLUSH_NUT_-9.5",
+      "name": "entire_axial_installation_and_rotation",
+      "queries": 1,
+      "hits": [],
+      "outer_radius_mm": 3.1754264805429417,
+      "X_range_mm": [
+        54.0,
+        78.0
+      ],
+      "scope": "Conservative wholeturn/axialtransit volume; no torque/tolerance/selectedtool proof"
+    },
+    {
+      "nut": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "name": "entire_installed_rotation",
+      "queries": 1,
+      "hits": [],
+      "outer_radius_mm": 3.1754264805429417,
+      "X_range_mm": [
+        54.0,
+        58.0
+      ],
+      "scope": "Conservative wholeturn/axialtransit volume; no torque/tolerance/selectedtool proof"
+    },
+    {
+      "nut": "F0_TERMINAL_FLUSH_NUT_9.5",
+      "name": "entire_axial_installation_and_rotation",
+      "queries": 1,
+      "hits": [],
+      "outer_radius_mm": 3.1754264805429417,
+      "X_range_mm": [
+        54.0,
+        78.0
+      ],
+      "scope": "Conservative wholeturn/axialtransit volume; no torque/tolerance/selectedtool proof"
+    }
+  ],
+  "checks": {
+    "exact102_identity": true,
+    "only_two_nuts_changed": true,
+    "both_full_max_height_shaft_passage": true,
+    "both_potential_crown_full_passage": true,
+    "nominal_two_pitch_projection": true,
+    "positive_finite_bearing": true,
+    "continuous_axial_rotation_envelopes_clear": true
+  },
+  "criteria_unchanged": true,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Full4mmhex conservatively bounds source crown, not exactvendorCAD/nylonthread or rotationalfriction.",
+    "Original M3x12 major cylinder passes whole4mm nut and1.2mm beyond; chamfer/runout/6g6H/tolerance/nylon-position unknown, so no guaranteedfullthread/retainedclamp certificate.",
+    "Allmetal geometric volume is not composite physicalmass; supplier1g nominal used separately with explicitcentroid assumption.",
+    "Actual loadedwire/counterbody/deformedbolt and assemblytool sequence need separate evidence."
+  ]
+}

@@ -1,3 +1,86 @@
+# Actual P1 DIN985 terminal CAD, fresh changed-mass loads and cable failure — cycle110
+
+Actual starting Git `f0250e3943150acfad2af7eaa67a682a6a957d83`; exact selected `goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110`.
+ONE primary `primaryP1_locknut110a`,102parts/84product18fixture, same P1 lineage separate
+from failedAO. Motor→Drum→Tendon→Finger→Root→productMount→fixture→Ground;
+replaceablecartridge/distalPETslide/3Finger/futurejamming preserved.
+Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json` SHA256 `2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5`.
+All102sourceSTEP identities checked; all originalCAD/results preserved.
+
+DESIGN_CHANGE:2 actualnew terminalnut solids/4STEPSTL. Source Accu HNN-M3-A4
+DIN985M3pitch.5,5.5AF,4mmmaxheight,2.4mmminhex/nyloninsert; conservative
+full4mmhex package, NOT exactvendorcrown/nylon/threadBRep.100otherSTEPs retained,
+including M3x12ISO4762caps and roundedkeys/.05lateral/.1endclearance.
+6.8mmgrip+4mmnut leaves1.2mm/2.4pitches nominalprojection; wholepotentialcrown
+major-shaftpassage independently measured. Tipchamfer/runout/tolerance/actualnylon
+engagement/prevailingtorque/proof/temp/reuse/preload remain UNQUALIFIED.
+Manufacturer dimensions reviewed at [Accu](https://www.accu.co.uk/hexagon-nylon-locking-nuts/7957-HNN-M3-A4);
+no vendorCADdownload/account/purchase/hardware action.
+
+All102validsinglesolids;274nominalpairqueries0hits.
+8keyedBackwithdrawals,16bareterminalapproaches,28fastenerwithdrawals clear.
+Independent circumscribed annular volumes bound entire nutturn/axialtransit.
+Fresh30/40/50loaded hardware/PET/Rail/object/wholewire/rotor exactqueries
+[464, 469, 469],interferencecounts[0, 0, 1].
+Actual50WIRE/nipple common2.9575188807083372e-8mm3 FAIL original1e-8.
+30/40clear ONLY for their exact currentdiscrete scopes. Historical10940FAIL immutable.
+All18fresh loadedserviceenvelopes clear, with6mmblinddepthOD8socket including
+bolt59.2tip and2.5AFkey checked against ALLactualfasteners/wholewire, no fastenerexclusion.
+Initial nominalproducer4.2mmcavity excludedownfasteners; it is not tool-tip proof.
+Requirednominaltoolvolumes are not a selected commercialtool/torque/tolerancecertificate.
+
+Fresh conditional changedmass30/40/50rod/14DOFcarrier branches independently verified:
+T=[2.753916136290959, 2.5527162614054792, 2.2547517274851754]N; normal=[1.344730399145395, 1.4935576464241325, 1.606357132321051]N.
+Independentforceerrors=[4.374044520091691e-15, 6.376027001941691e-13, 8.542521405795735e-15]N.
+Root/drive/productMount/fixtureGround necessary6wrench cuts close;
+operatingtorque/current/rpm in summary are typicalconditional, not protectedpeak/dutyratings.
+Conditionalproduct/fixturemass=0.577689379479/5.75800194761kg.
+Newnuts use suppliernominal1g each, not7900density on composite fullhexpackage.
+Actualmass/COM/inertia unknown; envelopecentroid assumption explicit.
+These are scoped planarrod/rigidcarrier/discreteCAD results, not full3Dfiniteelastic
+product equilibrium or continuousstroke. No new Frame mesh/time certificate.
+
+ActualBack.05mmrigidtakeup tested against ALLother101parts:clear.
+Twoactualupperkeyfaces .4mm2 each and nutbearing17.1180657mm2 remain positive.
+SettlednutfacecentroidZ=-87.97348064 vs boltaxis-88, eccentricity.02651936mm;
+uniformaxialpressure would add.02651936Nmm perNmoment. Existing nonnegative
+finitepressure method on8actualBReppatches finds unitwrench-feasible ports,
+minimax.0591843937MPa/N,errors<1e-8. This is necessaryfinitepressure support,
+NOT predictedelasticcontact/boltforce/capacity/retainedclamp. Angular/lateral
+connectorstiffness stays0. Newnutgravity cannot silently pass through that axial-only
+connector: thread/flank/bending/bore/friction transfer is explicitly unresolved.
+BackZgravity keypressurelowerbounds reported, no inventedupperstress/margin.
+
+Newanalytic cap/bore contrast uses actual source.25mmbore and freshposerotations:
+V=2r^3/3*(1-cos(theta))^2/(cos(theta)sin(theta)), independently integrated.
+Volumes1.79354/2.30793/3.14179e-9mm3,below SAME1e-8 for that idealizedgeometry;
+it does NOT override actual50producerFAIL. Tangentkink.00883..01065rad and
+zero nominalbore/cableradialclearance still lack finishedcablebend/strandmodel.
+Official NI000032 [manufacturer source](https://www.carlstahl-technocables.com/fileadmin/Resources/Public/Downloads/Aufgepresste_Seilendverbindungen_Edition7.pdf)
+confirms after-swage terminal dimensions and warns swaging reduces ropebreakingload;
+no guaranteedfinished.5mmcable/EI/minbend/pullout/fatigue or vendorbore source found.
+No fictitiousgap/boreenlargement/pairomission/threshold change.
+
+Failures preserved:exec23area-centroiddiagnostic unpacked3tuplereturnas2 and exited1;
+originalproducer/CAD/plan/log preserved; new110b/cfix output uses correct indexing.
+Fresh50assemblyexits2; unchangedofficialreleaseauditexits2 NOTQUALIFIED.
+Historical109fine stick/work,finitewrench and1percentmesh FAILs remain failures;
+no localPASS transferred after changednutmass. Time.1percent/history/globalenergy,
+Stage1revalidation/sourceallowables/final3Finger/physicalprotection remain absent.
+25analysischildren,4GiB/420s each;actualcumulativechildwall805.156696s.
+Exits[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0];timeouts0,STOP0,allreaped,ownedchildren0,queueRUNNING0.
+No SOFA/hardware/purchase/credentials/paidprovider/SDK/subagents/recursivelaunches/
+gitadd/commit/push. Trustedsourcepins/physicalcriteria unchanged. Supervisor save PENDING.
+
+0newlyqualified;ALL22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specificactualprogress/blockers:`primary_cycle110_record/system_gate_updates.json`.
+NoStage3. Concrete NEXT `goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111`:
+Continue ONE primaryP1_locknut110a,102parts/84product18fixture. Implement a continuous finished-cable tangent transition at the actual NI000032 stem outlet and recouple the existing spatial cable/carrier/rod mechanism, starting from fresh11050 failure (WIRE/nipple2.9575188807083372e-8mm3 at original1e-8). Preserve fresh11030/40 passes ONLY for those discrete scopes and every109/110failure. Closed-form equalradius cap/bore volume1.79/2.31/3.14e-9mm3 at30/40/50 explains sensitivity but is not a replacement PASS: finite tangent discontinuity .00883..01065rad, vendor-after-swage bore and actual0.5mm7x7 EI/minbend/pullout remain unqualified. Reuse existing massive spatialstring and source-backed finished terminal dimensions; derive explicit conditional strand/slip/locked-section bounds if actualEI unavailable, with no guaranteed rating claim. Create actual continuous cable/lead solids only with physically continuous ownership and matched actualforces, preserve both nipple-end mating interfaces/free length/drumwrap/radius/receiver. No shorteninggap, arbitrarybore enlargement, pair omission, tolerance relaxation or massless-straightlead-as-finishedpart claim. Keep adopted twoDIN985terminalnuts/M3x12caps and roundedkeys. For the same .05mm Back settling use the measured17.1180657mm2 finite nut footprint and .02651936mmZ centroid offset: positive unitpressure port exists (minimax.0591844MPa/N) but is not contactcompatibility. Add actual screwthread/flank/core/bending or justified standardconnector and nut/bolt weight transfer to finitehead/nut/bore/key/counterbody equilibrium; axial-only connector cannot silently carry new nut gravity. Source metalhex/nylon tip/runout/tolerance/prevailingtorque/temp/reuse/preload and commercialtool-depth6mm remain unqualified. Preserve full18rows,finitewrench1e-8,gap1e-9,mesh1percent/time.1percent/history/globalenergy/Stage1/final3Finger/all22gates. Continue motor protectedpeak/current/speed/duty and actual continuousstroke on this same specimen before anyrelease; noStage3.
+
+---
+
+Historical record preserved below; cycle110 above takes precedence.
+
 # Actual P1 positive-key CAD and Back selfweight transfer — cycle109
 
 Actual Git `9b53214b7f24fa36417de9ade6517cce78c4843b`; selected exact `goal_primary_flatseat108a_positive_front_back_shear_registration_and_selfweight_loadpath109`.

@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_P1_COUPLED_CARRIER_ROD_INDEPENDENT_ARC_VIRTUAL_WORK_NOT_RELEASE",
+  "task_id": "goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_rodaudit110_30/verifier.py",
+    "SHA256": "ee7eaed238b3958095a41c0ae449a1ef8a0770dffe14ce6ef04ef2b8d56bc62c"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_30/cases.json",
+    "SHA256": "10670317684e193fb7691aab01dc9a544c44985b1a7087fbebd293bb022a971c"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_30/carrier.json",
+    "SHA256": "0310e8814a1f0b3e4a48fc369d4704bd019096a91f7e8012a1d776224ba67df9"
+  },
+  "checks": {
+    "all_source_checks": true,
+    "independent_force": true,
+    "independent_primitive_Jacobians": true,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true
+  },
+  "independent_force_N": 4.374044520091691e-15,
+  "primitive_Jacobian_error_m": 1.5969376428864868e-14,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 9.432558900623889e-18,
+  "normal_error_N": 2.1285993243082722e-14,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex arc reconstruction and fullenergy/force pullback for planar rod. Carrier potential implementation shared, checked separately by real derivatives and direct6wrench.",
+    "Planar rod, idealRoot, rigidTerminal, masslesscable, conditional densities. No fullspatialFrame feedback, globalenergy/history/time/mesh/sourceallowables or systemPASS."
+  ]
+}

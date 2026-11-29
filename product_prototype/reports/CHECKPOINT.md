@@ -1,3 +1,88 @@
+# P1 actual finite cable CAD and load recoupling — cycle111
+
+Starting Git `5b004b4b24769846f4d24745b80b781c67807c76`. Exact selected task `goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111`.
+ONE primary `primaryP1_locknut110a`,102parts/84product18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→Ground remains primary.
+Replaceablecartridge, distalPETslide,3Finger/futurejamming preserved.
+Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json` SHA256 `2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5`; all102sourceSTEP identities
+checked. No nominal part substitution. Reviewable wholeloadedproduct84 and
+fixture18 are exported separately in `primaryP1_loaded_specimen111a/ACTUAL_PRODUCT.step`
+and `TEST_FIXTURE.step`, with102logicalpart derivations/BOMgroups. These retain
+explicit sector/rigid/conditionalcable representations; not a manufacturingrelease.
+Actual new loaded cable/assembly solids:
+126 STEP/STL files, hashes in `primary_cycle111_record/summary.json`.
+
+ACTUAL_PRODUCT_VALIDATION, not prose-only progress: massive3D inextensible finite
+bending freecable at actual NI000032 exit and drum point, with both endpoint
+tangents; same.5mm envelope and wholefinishedroute length. Extra arc length is
+consumed by explicit rotor pay-out, no cablegap/shortening/boreenlargement.
+Conditional EI=4.422147938 and592.116584124Nmm² from assumed193GPa,49equal.5/9mm
+wires or lockedgross section. These are contrasts, NOT certified7x7bounds.
+ActualEI/metalfill/extension/minbend/finishedswage/bore/pullout/fatigue remain null.
+
+Original30/40/50carrier poses reject new bendingloads: after refitting positive
+oldbearing reactions, stationarity residuals [0.03244494351577462, 0.5198650109334961, 0.03463416735078837, 0.5635773515657758, 0.03692632390345404, 0.6175625402931376]Nmm,
+criterion unchanged1e-8. Independent free-segment fullforce/moment and tighterBVP
+checks are in `primaryP1_cablepullback111a`.
+New14DOFcarrier calculations include actual cableendmoment/bodyweights and all
+physical inequalities. Independent real5point derivatives cover ALL18rows
+(14carrier+4rodpose), residuals [1.8646523005493444e-10, 2.1449282627816757e-10, 1.5998651015092236e-10, 1.2426213530369878e-10]Nmm.
+The changed4rodpose loadrows are reported, not cancelled with invented supports.
+New same64element rod/contact +14DOFcarrier finitecable/extra-length contrast:
+`primaryP1_bendrod111_50slip/summary.json`; checks {'unprovided_drum_clamp': False, 'solver': True, 'force': True, 'object': True, 'cable': True, 'actual_cylinder_contact': True, 'actual_quarter_arc': True, 'nonnegative': True, 'material_stationarity': True, 'contact_island_gaps': True, 'all_dense_Rail_interface': True, 'domains': True, 'assumed_friction_share': True, 'branch': True, 'carrier_stationarity': True, 'carrier_all_gaps': True, 'carrier_positive_duals': True, 'carrier_complementarity': True}.
+Independent conditionalrod force residual 5.3583642e-15N,
+originalcriterion1e-8. Rebuilt SAMEnewrodpose finitewire and exactallpart assembly:
+469queries, intersections [].
+Necessary Root/drive/productMount/fixture sixwrenchcuts include measured cable
+endmoments and independently integrated freecableweight, not fictitious action-
+reaction cancellation. Cutchecks {'unprovided_physical_drum_clamp': False, 'source_local_branch_checks': False, 'actual_current_Root_lands': True, 'cable_force_moment_action_reaction': True, 'actual_Root_connector_necessary_six_wrench': True, 'centred_frictionless_no_shear_rejected': True, 'unbounded_preload_detected': True, 'all_network_cuts_close': True, 'drum_torque_matches_radius': False}; conditional torque
+0.0253799918Nm/current0.328356374A/
+262.806349rpm are archivedtypical, not device ratings.
+Wrapped/tailcable/rotor/remaininghostgravity and elasticcontact are incomplete in
+thosepartialcuts; sourceallowables/preload/protection remain unknown.
+It retains an explicitly UNPROVIDED artificial drum tangentclamp and cannot
+qualify complete physicalproductequilibrium. Free-to-wrap curvature jump needs
+actual finitebending drumcontact/departure. Archived11.25mm centerline remains
+different from actual10.93mmfloor+.25mmradius=11.18mm; not hidden as a fit.
+
+Actual finitewire CAD results and fresh fullhardware/PET/Rail/object/wholewire/
+rotor/service checks:
+- 30slip: carrier residual 2.93029e-14Nmm; swivel change 0.000586096rad; full exact queries 464, intersections []; wirechecks {'valid': True, 'one_continuous_solid': True, 'preserved_wholelength': True, 'wholevolume': False}.
+- 40slip: carrier residual 4.13558e-15Nmm; swivel change 0.000668528rad; full exact queries 469, intersections []; wirechecks {'valid': True, 'one_continuous_solid': True, 'preserved_wholelength': True, 'wholevolume': False}.
+- 50slip: carrier residual 3.24046e-14Nmm; swivel change 0.000797084rad; full exact queries 469, intersections []; wirechecks {'valid': True, 'one_continuous_solid': True, 'preserved_wholelength': True, 'wholevolume': False}.
+- 50locked: carrier residual 5.12451e-13Nmm; swivel change 0.00554391rad; full exact queries 469, intersections []; wirechecks {'valid': True, 'one_continuous_solid': True, 'preserved_wholelength': True, 'wholevolume': True}.
+
+Singlecontinuoussolid/endposition+tangent/wholelength scopes do not establish
+wholeproductforce/energy closure. Independent adaptivevolumecontrast is recorded separately (primaryP1_cablevolume111a),
+without overriding original producerdefaultresults. Slip defaultvolume FAIL remains at original
+1e-6, including101sample contrast; no adaptivevolume/threshold override.
+Fresh111discrete assembly scopes do not erase original11050WIRE/nippleFAIL or
+prior109failure. No continuousstroke/CCD/full3DFrame/tolerance/3Finger certificate.
+Actualnutthread/flank/core/bending/bore selfweight transfer still unresolved;
+axial-onlyconnector cannot carry new DIN985nutgravity. Retainedclamp/nylon/proof/
+preload/tooltorque/sourceallowables unknown. No oldlocalPASS promoted.
+
+Failures preserved: exec01 NumPybool JSONserialization error and originalpartial
+summary; exec03 OpenCascade sweep SIGSEGV(-11), originalemptylog/curve/source;
+new fixedbinormal PipeShell uses separate111b/c sources. All nonzero analysis
+exits (including physicalFAILs) and rawresults remain in exactmanifest.
+26 bounded analysis children;4GiB/420s each, actual cumulative childwall
+1669.132196s. Exits [1, 0, -11, 0, 0, 0, 0, 0, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 0, 2, 0, 2, 2, 2, 2, 0]; timeouts
+0, STOP 0; allreaped,ownedchildren0,RUNNINGtasks0.
+Unchanged official releaseaudit remains NOTQUALIFIED. Hardware NOTMEASURED.
+No purchase/credentials/paidprovider/SDK/subagents/recursive launches/Gitwrites.
+Pinned manager/security/save/guard/gate sources and physicalcriteria unchanged.
+Supervisor save PENDING; worker does not gitadd/commit.
+
+Newlyqualified0; ALL22 UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Gate-specific blockers/evidence: `primary_cycle111_record/system_gate_updates.json`.
+NoStage3. Concrete next task `goal_primary_locknut110a_finite_bending_drum_departure_and_same_specimen_operating_load112`:
+Continue ONE102part primaryP1_locknut110a,84product18fixture, preserving keyed Root/cartridge/distalPETslide/3Finger/futurejamming. Use new111 finite massive cable fields, carrier reaction ports and conditional coupledrod result, not old string-force equivalence. Remove the explicitly UNPROVIDED artificial drum tangent clamp by solving actual finite-bending departure/contact on source10.93mm spoolfloor with.25mm cable radius (11.18mm actual centerline vs archived11.25mm convention), using existing massive spatialstring/BVP/contact methods. Preserve both actual nipple receivers, fullfinished length/drumwrap and continuous force/moment/curvature/contact ownership. Reequilibrate same64element rod and14DOFcarrier with actual new cable traction/endmoment/pay-out, then independently audit all18rows, full6wrench cuts and actualloadedhardware/PET/Rail/object/wholewire/tools. Do not insert fictitiouscouples/gaps or change criteria. New111 slip CAD defaultvolume FAIL and every original11050/111 assembly failure remain immutable; C1solid alone is not a finishedrope or physicalmomenttransfer certificate. Source EI/strandfill/after-swagebore/minbend/pullout and motor actual continuousstroke/current/speed/duty/protectedpeak remain unqualified. After operatingload is physically coherent, use justified source-backed standard bolt/thread/core/bending/bore connector to carry actual DIN985nut/boltgravity through finitehead/nut/key/FrontBack without axial-only cancellation; no microscopic general solver. Retain unchanged1percentmesh/.1percenttime/finitewrench1e-8/gap1e-9/history/globalenergy/Stage1/final3Finger/all22gates; noStage3.
+
+---
+
+Historical record preserved below; cycle111 above takes precedence.
+
 # Actual P1 DIN985 terminal CAD, fresh changed-mass loads and cable failure — cycle110
 
 Actual starting Git `f0250e3943150acfad2af7eaa67a682a6a957d83`; exact selected `goal_primary_keyseat109a_finished_cable_nipple_interface_and_retained_terminal110`.

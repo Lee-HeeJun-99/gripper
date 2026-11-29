@@ -1,0 +1,77 @@
+{
+  "status": "ACTUAL_P1_CONTINUOUS_FINITE_BENDING_COMPLETE_CABLE_CAD_NOT_FULL_PRODUCT_EQUILIBRIUM",
+  "task_id": "goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendcarrier111_50slip/carrier.json",
+    "SHA256": "bc84a5b406393110fbb98e3ed0fa38809e1cef31b76cc7eea550a12b5237d783"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/producer.py",
+    "SHA256": "18d017e52b880a92744a398bf0a257cf6c7e692b11a62a57af5b40c9b386c52b"
+  },
+  "sweep": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_cable_solid111b.py",
+    "SHA256": "cc49d3cdd6c1924699886c13eb193a1118eccddc2c11c60f09a5ca8443169e42"
+  },
+  "actual_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/COMPLETE_WIRE.step",
+      "SHA256": "4b1291e09ae975e5877e2292d383535846496a4100bfe9155763ef0e519e22c0"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/COMPLETE_WIRE.stl",
+      "SHA256": "6ade8b3967a6cfb7e0d4bcce9791a37fa3aa2d776a3c4f1ad332c9aee5677050"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/FINITE_FREE_CABLE.step",
+      "SHA256": "b383366c2367afd10bfb924baf4df7266ddf1ac952c81a9d92da30d942f7d96f"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/FINITE_FREE_CABLE.stl",
+      "SHA256": "28f381d683e03480b20b2b6569da6e1936ffbbf00467fe16ff251dbfd5e26203"
+    }
+  ],
+  "complete_wire": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/COMPLETE_WIRE.step",
+    "SHA256": "4b1291e09ae975e5877e2292d383535846496a4100bfe9155763ef0e519e22c0"
+  },
+  "finite_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_cablebuild111_50slip/finite_cable_field.json",
+    "SHA256": "902013a705f66e3ac787eced94479bc4802914fa7b03ffaeff07160d65ac399b"
+  },
+  "rotor_R": [
+    [
+      -0.15442269344458734,
+      0.0,
+      -0.9880048743550404
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.9880048743550404,
+      0.0,
+      -0.15442269344458734
+    ]
+  ],
+  "rotor_angle_rad": -1.725839437928313,
+  "volume_mm3": 24.3563470534314,
+  "checks": {
+    "valid": true,
+    "one_continuous_solid": true,
+    "preserved_wholelength": true,
+    "wholevolume": false
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Sameactualnipple/wholewire/.5mmenvelope/freefinishedlength, no outletgap. Carrier recoupled heldrod; fullrod/Frame/drum bending contact still unresolved.",
+    "Fixedbinormal pipe through solved3Dcurve uses sourcebackeddiameter only; not source EI/bend/fill/retention. Meshinterpolation and free-to-wrap moment continuity require audit."
+  ]
+}

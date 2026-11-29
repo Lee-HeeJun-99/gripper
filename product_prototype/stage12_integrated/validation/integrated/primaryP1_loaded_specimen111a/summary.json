@@ -1,0 +1,42 @@
+{
+  "status": "ACTUAL102PART_P1_LOADED_PRODUCT84_AND_FIXTURE18_CAD_PACK_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loaded_specimen111a/producer.py",
+    "SHA256": "1421846b6e91da36c00abe6e0f3f914743c05cdc806cfbcc143867d771fe94fd"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loaded_specimen111a/loaded_definition.json",
+    "SHA256": "cd13f91ffeae22ccca07681cceb862adb9be89329f0d15ce1fa544c6b9bd10c7"
+  },
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loaded_specimen111a/ACTUAL_PRODUCT.step",
+      "SHA256": "dd322d4c497520d5e7af950b3419154ae96dd8cc4879c449e52dcef144982044"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loaded_specimen111a/TEST_FIXTURE.step",
+      "SHA256": "ac426bf29b97d42e07644d68823d8ad2730092eb043151ad08095bc6367e0632"
+    }
+  ],
+  "logical_product_parts": 84,
+  "logical_fixture_parts": 18,
+  "checks": {
+    "all102_source_identities": true,
+    "logical_product84": true,
+    "logical_fixture18": true,
+    "all_derived_shapes_valid": true
+  },
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Reviewable whole sameP1 product and fixture are separate CAD/BOM groups; no testfixture tripled into product. Export only, no new equilibrium or nominalpart redesign.",
+    "Uses same conditional finitecable/artificialdrumclamp, planarrod arcs/sectorenvelopes/rigidcarrier/Frame as exact111 assembly. No full3Delastic/continuoustime/mass/sourceallowables qualification.",
+    "Logical84product parts include compoundPET/Railsectors and separated motor shaft/casing representations; not84newmanufacturable singlesolids.",
+    "WholeproductSTEP is actualloaded CAD for review, NOT release; original102sourceparts/BOM and all failures preserved."
+  ]
+}

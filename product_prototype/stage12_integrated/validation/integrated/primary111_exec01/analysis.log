@@ -1,0 +1,32 @@
+30 independent49_equal_wires {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+30 locked_gross_section {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+40 independent49_equal_wires {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+40 locked_gross_section {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+50 independent49_equal_wires {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+50 locked_gross_section {'BVP_residual': True, 'boundary': True, 'whole_segment_force': True, 'whole_segment_moment': True, 'positive_extra_length': True, 'old_string_load_equivalent': np.False_, 'drum_curvature_without_point_couple': False}
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_finite_cable111.py", line 55, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_finite_cable111.py", line 53, in main
+    dump(out/'summary.json',dict(status='ACTUAL_P1_MASSIVE_FINITE_BENDING_CABLE_CONTRAST_OLD_STRING_COUPLING_REJECTED',task_id=TASK,candidate_reference=ref(CP),producer=ref(out/'producer.py'),mass_source=ref(masssrc),assumptions=dict(E_N_per_mm2=Eassumed,E_is_conditional_not_sourced_rating=True,diameter_mm=diameter,independent_wire_diameter_mm=diameter/9,wire_count=49,EI_cases_Nmm2=EIs,EI_cases_are_contrasts_not_certified_bounds=True,free_span_inextensible_isotropic_rod=True,full_world_gravity=True),rows=rows,newly_qualified_system_gate_ids=[],whole_system_release=False,limitations=['Actual same102part endpoint poses held fixed; prescribed olddrum traction and endpoint tangents. Finite massive bending equilibrium only of fullfree cable span, NOT recoupled spatialstring/carrier/rod/product equilibrium.','Returned real endmoments cannot be transmitted by archived masslessstring/idealhinge. Drumwrap curvature mismatch requires distributed finite bending contact and new departure point; no invented pointcouple.','Positive extra length must consume wrap/pay-out on same finishedcable; rotor correction recorded, not a lengthgap or new purchased cable.','Uniform circular.5mm envelope does not represent strand metal/fill and assumed EI is not measured. Conditional mass from existing actualCAD ledger. Swage bore/EI/bend/pullout/fatigue/elasticextension unknown.','All22 gates/Stage1/mesh1percent/time.1percent/history/globalenergy/protectedpeak/final3Finger remain unqualified.']))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

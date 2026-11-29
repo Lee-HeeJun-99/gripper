@@ -1,0 +1,779 @@
+{
+  "status": "ACTUAL_P1_MASSIVE_FINITE_BENDING_CABLE_CONTRAST_OLD_STRING_COUPLING_REJECTED",
+  "task_id": "goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/producer.py",
+    "SHA256": "f10fab633f18a0e15281fe1199c8bdd8842d1bca9c3dc00c9dde27eab67a04bb"
+  },
+  "mass_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity110a/material_ledger.json",
+    "SHA256": "9a3200af2eef7c76861779aa80eb76172ea8158d980c22d917bd04c2c660f297"
+  },
+  "assumptions": {
+    "E_N_per_mm2": 193000.0,
+    "E_is_conditional_not_sourced_rating": true,
+    "diameter_mm": 0.5,
+    "independent_wire_diameter_mm": 0.05555555555555555,
+    "wire_count": 49,
+    "EI_cases_Nmm2": {
+      "independent49_equal_wires": 4.422147938129708,
+      "locked_gross_section": 592.1165841238575
+    },
+    "EI_cases_are_contrasts_not_certified_bounds": true,
+    "free_span_inextensible_isotropic_rod": true,
+    "full_world_gravity": true
+  },
+  "rows": [
+    {
+      "E_mm": [
+        41.40491662499964,
+        2.493720180097587e-09,
+        -64.429707558957
+      ],
+      "Q_mm": [
+        10.620832925722151,
+        0.0,
+        23.709502387638565
+      ],
+      "basis": [
+        [
+          -0.32973354556787243,
+          -0.9440740378380702,
+          -2.712651860820012e-06
+        ],
+        [
+          -2.671066011482516e-11,
+          2.87335585927293e-06,
+          -0.999999999995872
+        ],
+        [
+          0.9440740378419692,
+          -0.32973354556651635,
+          -9.474670319970319e-07
+        ]
+      ],
+      "tangent0": [
+        -0.33805767388890695,
+        2.5347493396154458e-08,
+        0.9411253950057988
+      ],
+      "tangent1": [
+        -0.32973354556787254,
+        -0.0,
+        0.9440740378419692
+      ],
+      "EI_Nmm2": 4.422147938129708,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 93.36051014297104,
+      "chord_mm": 93.36048489170444,
+      "extra_length_mm": 2.525126659236321e-05,
+      "force_on_terminal_N": [
+        -0.9075171436528714,
+        -1.0495053219419798e-09,
+        2.5986696437168257
+      ],
+      "force_on_drum_N": [
+        0.9075171436528716,
+        1.0495053219420007e-09,
+        -2.600089815478608
+      ],
+      "moment_on_terminal_Nmm": [
+        8.474270149103018e-08,
+        0.03095154975011239,
+        2.9606444040388754e-08
+      ],
+      "moment_on_drum_Nmm": [
+        1.25555033497094e-09,
+        0.0007186305659523123,
+        4.385218181989643e-10
+      ],
+      "force_balance_error_N": 2.2810537678890295e-16,
+      "moment_balance_error_Nmm": 8.777700788442644e-16,
+      "bending_energy_Nmm": 6.871943759583383e-05,
+      "max_curvature_per_mm": 0.006999211736759112,
+      "min_radius_mm": 142.87323167380504,
+      "BVP_nodes": 852,
+      "BVP_relative_residual": 9.995511381867904e-09,
+      "boundary_residual": 3.583669727095325e-30,
+      "endpoint_curvatures": [
+        [
+          0.00658713591045877,
+          -2.0298324541576506e-08,
+          0.0023661372387752573
+        ],
+        [
+          -0.00015341876156277955,
+          3.007425004727325e-10,
+          -5.358405186352056e-05
+        ]
+      ],
+      "command_deg": 30,
+      "case": "independent49_equal_wires",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_30/carrier.json",
+        "SHA256": "0310e8814a1f0b3e4a48fc369d4704bd019096a91f7e8012a1d776224ba67df9"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_30_independent49_equal_wires.npz",
+        "SHA256": "b34cd70c3c28a3248527f6d1f4502e37dd9a66a66b6e742daee45b9b8fabefc7"
+      },
+      "source_tension_N": 2.753916136290959,
+      "old_terminal_force_N": [
+        -0.9080585318157942,
+        -7.355891790120034e-11,
+        2.5999007266663603
+      ],
+      "terminal_force_change_N": [
+        0.0005413881629228179,
+        -9.759464040407796e-10,
+        -0.0012310829495345565
+      ],
+      "missing_terminal_moment_Nmm": [
+        8.474270149103018e-08,
+        0.03095154975011239,
+        2.9606444040388754e-08
+      ],
+      "required_rotor_correction_rad": 2.2445570304322852e-06,
+      "wrap_moment_required_Nmm": 0.3930798167226407,
+      "free_to_wrap_curvature_jump_per_mm": 0.08872638175977278,
+      "unprovided_drum_contact_couple_Nmm": 0.3923611861566885,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    },
+    {
+      "E_mm": [
+        41.40491662499964,
+        2.493720180097587e-09,
+        -64.429707558957
+      ],
+      "Q_mm": [
+        10.620832925722151,
+        0.0,
+        23.709502387638565
+      ],
+      "basis": [
+        [
+          -0.32973354556787243,
+          -0.9440740378380702,
+          -2.712651860820012e-06
+        ],
+        [
+          -2.671066011482516e-11,
+          2.87335585927293e-06,
+          -0.999999999995872
+        ],
+        [
+          0.9440740378419692,
+          -0.32973354556651635,
+          -9.474670319970319e-07
+        ]
+      ],
+      "tangent0": [
+        -0.33805767388890695,
+        2.5347493396154458e-08,
+        0.9411253950057988
+      ],
+      "tangent1": [
+        -0.32973354556787254,
+        -0.0,
+        0.9440740378419692
+      ],
+      "EI_Nmm2": 592.1165841238575,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 93.36074689738784,
+      "chord_mm": 93.36048489170444,
+      "extra_length_mm": 0.0002620056833961826,
+      "force_on_terminal_N": [
+        -0.9026062381178869,
+        -1.601195398461529e-08,
+        2.6003848554789015
+      ],
+      "force_on_drum_N": [
+        0.902606238117887,
+        1.601195398461531e-08,
+        -2.6018050308421197
+      ],
+      "moment_on_terminal_Nmm": [
+        1.1870263818198757e-06,
+        0.4351457226197413,
+        4.146668724733746e-07
+      ],
+      "moment_on_drum_Nmm": [
+        2.175862451446074e-07,
+        0.08211757260816803,
+        7.59956117873261e-08
+      ],
+      "force_balance_error_N": 3.853254521013483e-16,
+      "moment_balance_error_Nmm": 1.156713613781335e-14,
+      "bending_energy_Nmm": 0.0012106926914193968,
+      "max_curvature_per_mm": 0.0007348987248270271,
+      "min_radius_mm": 1360.7317120265377,
+      "BVP_nodes": 496,
+      "BVP_relative_residual": 9.9330799986047e-09,
+      "boundary_residual": 2.1055248646172194e-26,
+      "endpoint_curvatures": [
+        [
+          0.0006916318526891885,
+          -2.1234365402551676e-09,
+          0.00024843815345796234
+        ],
+        [
+          -0.0001309287232086,
+          3.892406220910143e-10,
+          -4.572903224722813e-05
+        ]
+      ],
+      "command_deg": 30,
+      "case": "locked_gross_section",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_30/carrier.json",
+        "SHA256": "0310e8814a1f0b3e4a48fc369d4704bd019096a91f7e8012a1d776224ba67df9"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_30_locked_gross_section.npz",
+        "SHA256": "00a373d3f85912bf2a168e876f4307c0fd33f68eec5c4f1af3eee76a3490bbd9"
+      },
+      "source_tension_N": 2.753916136290959,
+      "old_terminal_force_N": [
+        -0.9080585318157942,
+        -7.355891790120034e-11,
+        2.5999007266663603
+      ],
+      "terminal_force_change_N": [
+        0.00545229369790734,
+        -1.5938395066714092e-08,
+        0.0004841288125412291
+      ],
+      "missing_terminal_moment_Nmm": [
+        1.1870263818198757e-06,
+        0.4351457226197413,
+        4.146668724733746e-07
+      ],
+      "required_rotor_correction_rad": 2.3289394079660675e-05,
+      "wrap_moment_required_Nmm": 52.632585255453996,
+      "free_to_wrap_curvature_jump_per_mm": 0.0887502040845616,
+      "unprovided_drum_contact_couple_Nmm": 52.55046768284584,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    },
+    {
+      "E_mm": [
+        40.20716598376606,
+        2.829669992601644e-09,
+        -60.412887581201325
+      ],
+      "Q_mm": [
+        10.612750689632584,
+        0.0,
+        23.732562497762512
+      ],
+      "basis": [
+        [
+          -0.33178333313444563,
+          -0.9433556168515529,
+          -2.970921934933169e-06
+        ],
+        [
+          -3.172346310900091e-11,
+          3.1493239740812156e-06,
+          -0.9999999999950406
+        ],
+        [
+          0.9433556168562296,
+          -0.33178333313279545,
+          -1.0449231317479941e-06
+        ]
+      ],
+      "tangent0": [
+        -0.3408291040101845,
+        3.0218020600143946e-08,
+        0.9401252692378894
+      ],
+      "tangent1": [
+        -0.33178333313444547,
+        -0.0,
+        0.9433556168562297
+      ],
+      "EI_Nmm2": 4.422147938129708,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 89.19804769044298,
+      "chord_mm": 89.19801671333862,
+      "extra_length_mm": 3.097710435895351e-05,
+      "force_on_terminal_N": [
+        -0.8463846662682679,
+        -1.2562726624637222e-09,
+        2.4069607469728935
+      ],
+      "force_on_drum_N": [
+        0.8463846662682678,
+        1.2562726624637023e-09,
+        -2.4083176006184237
+      ],
+      "moment_on_terminal_Nmm": [
+        9.731078413448594e-08,
+        0.03246730271036719,
+        3.423506504728167e-08
+      ],
+      "moment_on_drum_Nmm": [
+        1.559829455634953e-09,
+        0.0007782209152292516,
+        5.486005559987297e-10
+      ],
+      "force_balance_error_N": 1.8323016715005025e-16,
+      "moment_balance_error_Nmm": 6.800116025829084e-15,
+      "bending_energy_Nmm": 7.854302952444246e-05,
+      "max_curvature_per_mm": 0.00734197570157789,
+      "min_radius_mm": 136.20312033790665,
+      "BVP_nodes": 851,
+      "BVP_relative_residual": 9.946600257317905e-09,
+      "boundary_residual": 1.9072396332590639e-31,
+      "endpoint_curvatures": [
+        [
+          0.0069023768831488795,
+          -2.3326364274372567e-08,
+          0.002502359000021372
+        ],
+        [
+          -0.00016601413652547438,
+          3.73911145098194e-10,
+          -5.838808035872781e-05
+        ]
+      ],
+      "command_deg": 40,
+      "case": "independent49_equal_wires",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_40/carrier.json",
+        "SHA256": "3b297501ec7521ddae15f3a681377a1a1ac620c31ab8e36666480c44d4997902"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_40_independent49_equal_wires.npz",
+        "SHA256": "137185bbc3f5e5ee8e7dd26404cb4f0491c206142028a1ec759fff0d616f3526"
+      },
+      "source_tension_N": 2.5527162614054792,
+      "old_terminal_force_N": [
+        -0.8469487097556107,
+        -8.098100014644343e-11,
+        2.4081192234370943
+      ],
+      "terminal_force_change_N": [
+        0.0005640434873427358,
+        -1.1752916623172788e-09,
+        -0.0011584764642007528
+      ],
+      "missing_terminal_moment_Nmm": [
+        9.731078413448594e-08,
+        0.03246730271036719,
+        3.423506504728167e-08
+      ],
+      "required_rotor_correction_rad": 2.753520387462534e-06,
+      "wrap_moment_required_Nmm": 0.3930798167226407,
+      "free_to_wrap_curvature_jump_per_mm": 0.08871290632880331,
+      "unprovided_drum_contact_couple_Nmm": 0.3923015958074115,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    },
+    {
+      "E_mm": [
+        40.20716598376606,
+        2.829669992601644e-09,
+        -60.412887581201325
+      ],
+      "Q_mm": [
+        10.612750689632584,
+        0.0,
+        23.732562497762512
+      ],
+      "basis": [
+        [
+          -0.33178333313444563,
+          -0.9433556168515529,
+          -2.970921934933169e-06
+        ],
+        [
+          -3.172346310900091e-11,
+          3.1493239740812156e-06,
+          -0.9999999999950406
+        ],
+        [
+          0.9433556168562296,
+          -0.33178333313279545,
+          -1.0449231317479941e-06
+        ]
+      ],
+      "tangent0": [
+        -0.3408291040101845,
+        3.0218020600143946e-08,
+        0.9401252692378894
+      ],
+      "tangent1": [
+        -0.33178333313444547,
+        -0.0,
+        0.9433556168562297
+      ],
+      "EI_Nmm2": 592.1165841238575,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 89.19833170164529,
+      "chord_mm": 89.19801671333862,
+      "extra_length_mm": 0.0003149883066697612,
+      "force_on_terminal_N": [
+        -0.8407906908703375,
+        -1.9950967086942212e-08,
+        2.4089281744141062
+      ],
+      "force_on_drum_N": [
+        0.8407906908703376,
+        1.9950967086942192e-08,
+        -2.410285032379929
+      ],
+      "moment_on_terminal_Nmm": [
+        1.39307759422903e-06,
+        0.46653698039469965,
+        4.900448687512846e-07
+      ],
+      "moment_on_drum_Nmm": [
+        2.786797026602965e-07,
+        0.09558774447155131,
+        9.801317655125675e-08
+      ],
+      "force_balance_error_N": 1.229485263598562e-16,
+      "moment_balance_error_Nmm": 3.656797087359109e-15,
+      "bending_energy_Nmm": 0.0014479064075262106,
+      "max_curvature_per_mm": 0.000787914057646877,
+      "min_radius_mm": 1269.1739540560077,
+      "BVP_nodes": 478,
+      "BVP_relative_residual": 9.983293451573588e-09,
+      "boundary_residual": 4.745220721424274e-29,
+      "endpoint_curvatures": [
+        [
+          0.000740737915577852,
+          -2.49391596432002e-09,
+          0.0002685440423035396
+        ],
+        [
+          -0.00015228966400811656,
+          4.98910534067885e-10,
+          -5.3561108264687645e-05
+        ]
+      ],
+      "command_deg": 40,
+      "case": "locked_gross_section",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_40/carrier.json",
+        "SHA256": "3b297501ec7521ddae15f3a681377a1a1ac620c31ab8e36666480c44d4997902"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_40_locked_gross_section.npz",
+        "SHA256": "9f326ce8508742d9be3fc64f933b77b168e839b645269138671713e9ed3f8ff9"
+      },
+      "source_tension_N": 2.5527162614054792,
+      "old_terminal_force_N": [
+        -0.8469487097556107,
+        -8.098100014644343e-11,
+        2.4081192234370943
+      ],
+      "terminal_force_change_N": [
+        0.00615801888527312,
+        -1.9869986086795768e-08,
+        0.0008089509770119463
+      ],
+      "missing_terminal_moment_Nmm": [
+        1.39307759422903e-06,
+        0.46653698039469965,
+        4.900448687512846e-07
+      ],
+      "required_rotor_correction_rad": 2.7998960592867662e-05,
+      "wrap_moment_required_Nmm": 52.632585255453996,
+      "free_to_wrap_curvature_jump_per_mm": 0.08872745489593126,
+      "unprovided_drum_contact_couple_Nmm": 52.53699751098245,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    },
+    {
+      "E_mm": [
+        38.04300066146741,
+        3.3350073455436716e-09,
+        -56.47019248829066
+      ],
+      "Q_mm": [
+        10.644669167450505,
+        0.0,
+        23.64053819036809
+      ],
+      "basis": [
+        [
+          -0.3236033946993859,
+          -0.9461928148785503,
+          -3.3512590418514604e-06
+        ],
+        [
+          -3.9389978860610334e-11,
+          3.541848697077094e-06,
+          -0.9999999999937279
+        ],
+        [
+          0.9461928148844894,
+          -0.32360339469736854,
+          -1.1461915324007208e-06
+        ]
+      ],
+      "tangent0": [
+        -0.333657455417605,
+        3.7664243269158503e-08,
+        0.9426943844344504
+      ],
+      "tangent1": [
+        -0.3236033946993858,
+        -0.0,
+        0.9461928148844894
+      ],
+      "EI_Nmm2": 4.422147938129708,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 84.66643125403957,
+      "chord_mm": 84.66639084385629,
+      "extra_length_mm": 4.041018327427537e-05,
+      "force_on_terminal_N": [
+        -0.7290596117743531,
+        -1.54460732540082e-09,
+        2.132342277092755
+      ],
+      "force_on_drum_N": [
+        0.7290596117743531,
+        1.5446073254008762e-09,
+        -2.1336301971636042
+      ],
+      "moment_on_terminal_Nmm": [
+        1.1454648288562205e-07,
+        0.0338983343965726,
+        3.918823905552805e-08
+      ],
+      "moment_on_drum_Nmm": [
+        2.0467646775648645e-09,
+        0.0008572410837122429,
+        7.000053132845255e-10
+      ],
+      "force_balance_error_N": 7.047314121155779e-17,
+      "moment_balance_error_Nmm": 8.219119829178112e-15,
+      "bending_energy_Nmm": 9.11116387495618e-05,
+      "max_curvature_per_mm": 0.007665581267533456,
+      "min_radius_mm": 130.45325137121256,
+      "BVP_nodes": 812,
+      "BVP_relative_residual": 9.999144834726656e-09,
+      "boundary_residual": 9.989060079018243e-31,
+      "endpoint_curvatures": [
+        [
+          0.007226300414283288,
+          -2.7375333433498154e-08,
+          0.0025576783400067366
+        ],
+        [
+          -0.00018342112597331337,
+          4.891645774005026e-10,
+          -6.273108196429709e-05
+        ]
+      ],
+      "command_deg": 50,
+      "case": "independent49_equal_wires",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_50/carrier.json",
+        "SHA256": "2861a99e83250b2ed3853fc69634a4c65958f035d4e0d4ea902135c06b26981a"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_50_independent49_equal_wires.npz",
+        "SHA256": "80afac3c593f7896dd7d841117e4d808fb0e3c94281bd898e657975837fac26e"
+      },
+      "source_tension_N": 2.2547517274851754,
+      "old_terminal_force_N": [
+        -0.7296453132185075,
+        -8.881462288156569e-11,
+        2.133429883894863
+      ],
+      "terminal_force_change_N": [
+        0.000585701444154374,
+        -1.4557927025192543e-09,
+        -0.0010876068021081764
+      ],
+      "missing_terminal_moment_Nmm": [
+        1.1454648288562205e-07,
+        0.0338983343965726,
+        3.918823905552805e-08
+      ],
+      "required_rotor_correction_rad": 3.5920162910466995e-06,
+      "wrap_moment_required_Nmm": 0.3930798167226407,
+      "free_to_wrap_curvature_jump_per_mm": 0.0886950371463181,
+      "unprovided_drum_contact_couple_Nmm": 0.39222257563892843,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    },
+    {
+      "E_mm": [
+        38.04300066146741,
+        3.3350073455436716e-09,
+        -56.47019248829066
+      ],
+      "Q_mm": [
+        10.644669167450505,
+        0.0,
+        23.64053819036809
+      ],
+      "basis": [
+        [
+          -0.3236033946993859,
+          -0.9461928148785503,
+          -3.3512590418514604e-06
+        ],
+        [
+          -3.9389978860610334e-11,
+          3.541848697077094e-06,
+          -0.9999999999937279
+        ],
+        [
+          0.9461928148844894,
+          -0.32360339469736854,
+          -1.1461915324007208e-06
+        ]
+      ],
+      "tangent0": [
+        -0.333657455417605,
+        3.7664243269158503e-08,
+        0.9426943844344504
+      ],
+      "tangent1": [
+        -0.3236033946993858,
+        -0.0,
+        0.9461928148844894
+      ],
+      "EI_Nmm2": 592.1165841238575,
+      "linear_mass_kg_per_mm": 1.5511613727099135e-06,
+      "length_mm": 84.66678811430667,
+      "chord_mm": 84.66639084385629,
+      "extra_length_mm": 0.0003972704503780733,
+      "force_on_terminal_N": [
+        -0.7225265873268184,
+        -2.6025019976626976e-08,
+        2.1345766036689655
+      ],
+      "force_on_drum_N": [
+        0.7225265873268184,
+        2.602501997662703e-08,
+        -2.135864529168265
+      ],
+      "moment_on_terminal_Nmm": [
+        1.6967397348310589e-06,
+        0.5040682279255729,
+        5.804049786475374e-07
+      ],
+      "moment_on_drum_Nmm": [
+        3.80775790309485e-07,
+        0.11521340832312017,
+        1.3022751433441555e-07
+      ],
+      "force_balance_error_N": 6.570265165262157e-17,
+      "moment_balance_error_Nmm": 5.8321403262340255e-15,
+      "bending_energy_Nmm": 0.0017990198881153992,
+      "max_curvature_per_mm": 0.000851298952679432,
+      "min_radius_mm": 1174.675473113807,
+      "BVP_nodes": 440,
+      "BVP_relative_residual": 9.963174498615651e-09,
+      "boundary_residual": 8.21562623712007e-28,
+      "endpoint_curvatures": [
+        [
+          0.0008025147421607143,
+          -3.0283959548483024e-09,
+          0.00028404224234900195
+        ],
+        [
+          -0.00018410918061853476,
+          6.796455181037427e-10,
+          -6.296640061756705e-05
+        ]
+      ],
+      "command_deg": 50,
+      "case": "locked_gross_section",
+      "source_pose": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_50/carrier.json",
+        "SHA256": "2861a99e83250b2ed3853fc69634a4c65958f035d4e0d4ea902135c06b26981a"
+      },
+      "curve": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_finitecable111b/curve_50_locked_gross_section.npz",
+        "SHA256": "24a924cc1c859c57ff04b82b71b5dea0a64b2a9bbf38a90988bea22587519aed"
+      },
+      "source_tension_N": 2.2547517274851754,
+      "old_terminal_force_N": [
+        -0.7296453132185075,
+        -8.881462288156569e-11,
+        2.133429883894863
+      ],
+      "terminal_force_change_N": [
+        0.007118725891689048,
+        -2.593620535374541e-08,
+        0.0011467197741024115
+      ],
+      "missing_terminal_moment_Nmm": [
+        1.6967397348310589e-06,
+        0.5040682279255729,
+        5.804049786475374e-07
+      ],
+      "required_rotor_correction_rad": 3.5312928922495406e-05,
+      "wrap_moment_required_Nmm": 52.632585255453996,
+      "free_to_wrap_curvature_jump_per_mm": 0.08869430996404151,
+      "unprovided_drum_contact_couple_Nmm": 52.517371847130875,
+      "checks": {
+        "BVP_residual": true,
+        "boundary": true,
+        "whole_segment_force": true,
+        "whole_segment_moment": true,
+        "positive_extra_length": true,
+        "old_string_load_equivalent": false,
+        "drum_curvature_without_point_couple": false
+      }
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual same102part endpoint poses held fixed; prescribed olddrum traction and endpoint tangents. Finite massive bending equilibrium only of fullfree cable span, NOT recoupled spatialstring/carrier/rod/product equilibrium.",
+    "Returned real endmoments cannot be transmitted by archived masslessstring/idealhinge. Drumwrap curvature mismatch requires distributed finite bending contact and new departure point; no invented pointcouple.",
+    "Positive extra length must consume wrap/pay-out on same finishedcable; rotor correction recorded, not a lengthgap or new purchased cable.",
+    "Uniform circular.5mm envelope does not represent strand metal/fill and assumed EI is not measured. Conditional mass from existing actualCAD ledger. Swage bore/EI/bend/pullout/fatigue/elasticextension unknown.",
+    "All22 gates/Stage1/mesh1percent/time.1percent/history/globalenergy/protectedpeak/final3Finger remain unqualified."
+  ]
+}

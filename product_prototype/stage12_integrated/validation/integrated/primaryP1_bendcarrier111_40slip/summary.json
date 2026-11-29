@@ -1,0 +1,80 @@
+{
+  "status": "ACTUAL_P1_FINITE_CABLE_AND14DOF_CARRIER_RECOUPLED_HELD_ROD_AND_ARTIFICIAL_DRUM_CLAMP_NOT_RELEASE",
+  "task_id": "goal_primary_locknut110a_finite_tangent_cable_and_terminal_thread_weight_path111",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_locknut110a/definition.json",
+    "SHA256": "2d89c264ad6deec96de9b8618141082e8a4426813f229379b857e2c4d8f745e5"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendcarrier111_40slip/producer.py",
+    "SHA256": "f56e1fa56cbe31281037bcb72f3bf00ab637ca46d18b76cb1bec4bae8a0cda5c"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_40/carrier.json",
+    "SHA256": "3b297501ec7521ddae15f3a681377a1a1ac620c31ab8e36666480c44d4997902"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry110_40/cases.json",
+    "SHA256": "410deda96075acb6b46ae02bef9a1eafaf1d51199849f1f4e73e81bbc5a1f794"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_finite_cable111b.py",
+      "SHA256": "f10fab633f18a0e15281fe1199c8bdd8842d1bca9c3dc00c9dde27eab67a04bb"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential110.py",
+      "SHA256": "ef53c4c26d74ac4fe409bd6d5df4095494c788e0195ec72097148055d513e454"
+    }
+  ],
+  "command_deg": 40,
+  "case": "slip",
+  "EI_Nmm2": 4.422147938129708,
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendcarrier111_40slip/carrier.json",
+    "SHA256": "6cfe8de9fe679dbe5187dbf956dfe96ca6a6ce31c8cb3285abae75b17a1d74c4"
+  },
+  "cable_field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendcarrier111_40slip/cable_field.json",
+    "SHA256": "8758c777debfd263394f4f8dffb786fa69ab0f614b37460597c55c9ff256e842"
+  },
+  "curve": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_bendcarrier111_40slip/curve.npz",
+    "SHA256": "3786ef751e3c30c94588c980162274e2d0f3991a16e8daead02a5c23aed7b1aa"
+  },
+  "checks": {
+    "solver": true,
+    "all14rows": true,
+    "finite_cable_endmoment_included": true,
+    "all_physical_carrier_gaps": true,
+    "nonnegative_duals": true,
+    "carrier_stationarity": true,
+    "complementarity": true,
+    "free_cable_force_balance": true,
+    "free_cable_moment_balance": true
+  },
+  "root_message": "The solution converged.",
+  "root_nfev": 26,
+  "BVP_calls": 28,
+  "stationarity_Nmm": 4.135580766728708e-15,
+  "old_swivel_rad": -0.0751340456130753,
+  "new_swivel_rad": -0.07446551791875998,
+  "swivel_change_rad": 0.0006685276943153157,
+  "terminal_force_N": [
+    -0.8467019376216708,
+    -8.106029118889702e-11,
+    2.4068491946046913
+  ],
+  "terminal_moment_Nmm": [
+    1.0771052487335232e-07,
+    0.029778993937180143,
+    3.7892014745437953e-08
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Carrier reaction complementarity/full14row finiteforce+moment balance at held rod pose. Actual rod/PET/root/frame has NOT been reequilibrated to new cable traction/moment.",
+    "Finite rod at drum is artificially tangentclamped; returned drum moment/curvature mismatch is unprovided. This contrast does NOT qualify continuous loadpath or finished cable.",
+    "Source EI/metalfill/swage retention/bolt threadweight/physical masses/protection and all22gates remain unqualified. No local result may replace mesh/time/history/globalenergy/Stage1/3Finger."
+  ]
+}

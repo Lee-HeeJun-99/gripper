@@ -1,0 +1,106 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_COUPLED_ROD_ROOT_DRIVE_MOUNT_GROUND_NECESSARY_WRENCH_CHAIN_NOT_CAPACITY_RELEASE",
+  "task_id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_flatseat108a/definition.json",
+    "SHA256": "5ad4872998fc7476cb729a7f60bef87adb22464bd55c16aadc0d5a5afde9286f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loadchain108_30/producer.py",
+    "SHA256": "437a0c9a4957454d44b5a1a73d684cbf85abeac02a0e24021772e3b4c7164441"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_currentgeometry108_30/cases.json",
+    "SHA256": "3e8f7441bd81a4210a438ca26d6d83ba7c55d8129cf3aab464bedb1e6b738ee9"
+  },
+  "loadchain": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_loadchain108_30/loadchain.json",
+    "SHA256": "71f2b28c594637e71e76ab5308667734e52b8cf85a227d0431319cde0270e4e2"
+  },
+  "source_connector": {
+    "path": "product_prototype/stage12_integrated/scripts/primary_root_connector77.py",
+    "SHA256": "d7bceac2cca4f21c050562cec03c586b84da26e3190db0f32ac62754e36a31ae"
+  },
+  "source_review": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle77_record/source_review.json",
+    "SHA256": "8bd138d4ee03c17a91d494ac6358a4f5d9fc901fb80dce22a1c9bf6a23284c34"
+  },
+  "motor_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle90_record/source_review.json",
+    "SHA256": "ad76f1b171855f8f5e6be5f013faf63497b1a2786304d31f80e257d38b180e1a"
+  },
+  "checks": {
+    "source_local_branch_checks": true,
+    "actual_current_Root_lands": true,
+    "cable_force_moment_action_reaction": true,
+    "actual_Root_connector_necessary_six_wrench": true,
+    "centred_frictionless_no_shear_rejected": true,
+    "unbounded_preload_detected": true,
+    "all_network_cuts_close": true,
+    "drum_torque_matches_radius": true
+  },
+  "drive": {
+    "drum_radius_mm": 11.25,
+    "cable_port_mm": [
+      46.818618625093436,
+      -4.043709584593999e-07,
+      -79.48603586975298
+    ],
+    "drum_tangent_mm": [
+      10.6206684525084,
+      0.0,
+      23.70997326430971
+    ],
+    "cable_direction": [
+      -0.3297754012719742,
+      -2.6764823263582655e-11,
+      0.9440594180007467
+    ],
+    "tendon_N": 2.7501430850588147,
+    "torque_Nm": 0.030939109706911674,
+    "archived_typical_current_A": 0.3783745157344761,
+    "archived_typical_speed_rpm": 252.46926674820827,
+    "protected_peak_A": null,
+    "actual_winding_L_H": null,
+    "shutdown_delay_s": null,
+    "fault_energy_J": null
+  },
+  "Root_applied_N_Nmm": [
+    0.43457670146087535,
+    -7.360709362116314e-11,
+    2.0231444638998037,
+    -0.00639077249115465,
+    0.5064653449238854,
+    3.929097454651321e-09
+  ],
+  "section_sizing": [
+    {
+      "bolt": 0,
+      "additional_axial_N": 1.1911450865841264,
+      "signed_shear_N": 0.21728835085322196,
+      "conditional_fullgrip9mm_bending_Nmm": 1.9555951576789976,
+      "conditional_combined_section_MPa": 1.7042563037910816,
+      "source_allowable_MPa": null,
+      "margin": null
+    },
+    {
+      "bolt": 1,
+      "additional_axial_N": 1.0008211589569724,
+      "signed_shear_N": 0.2172883506076534,
+      "conditional_fullgrip9mm_bending_Nmm": 1.9555951554688806,
+      "conditional_combined_section_MPa": 1.666471975922381,
+      "source_allowable_MPa": null,
+      "margin": null
+    }
+  ],
+  "physical_mass_inertia": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Fresh actual nonlinearrod pose/Guardcircle/cabletangent, not prescribed commoncurvature or archived route40 loads. Equal100g/3 and mu.4 remain hypothetical. IdealRoot, rigidTerminal, source typical materials remain.",
+    "Partial actual material gravity includes skin/rails/FramefixedTerminal/carrier/swivel and excludes cable; densities are sensitivities. Physical cable action-reaction cancels in combined Root+drive cuts; no compensating force/moment is added. This is necessary equilibrium bookkeeping, not solved Root/Motorhost/Mount/fixture contact/strength.",
+    "Actual current Root/Mount opposingmaterial witnesses and existing M3 standardconnector are reused. MinimumLP allocation is not an upper force bound; preload selfstress leaves axial maxima unbounded. No source allowable/margin.",
+    "Motor typical interpolation not a protected peak, duty, continuous torque/speed or installed hardware qualification.",
+    "Missing physicalselfweight/inertia/preload/contact/compliance are null, not zero. Originalbody1percent/time.1percent/history/globalenergy/fullstroke/Stage1/final3Finger/all22 remain."
+  ]
+}

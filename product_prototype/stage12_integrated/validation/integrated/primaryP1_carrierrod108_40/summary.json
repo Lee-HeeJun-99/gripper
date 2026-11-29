@@ -1,0 +1,88 @@
+{
+  "status": "ACTUAL_P1_SPATIAL_CARRIER_KKT_COUPLED_PLANAR_ROD_CONTRAST_NOT_FULL_SPATIAL_PRODUCT_EQUILIBRIUM",
+  "task_id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_flatseat108a/definition.json",
+    "SHA256": "5ad4872998fc7476cb729a7f60bef87adb22464bd55c16aadc0d5a5afde9286f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod108_40/producer.py",
+    "SHA256": "698bd3d2d3d32380eecd936052b7b4a3bfe5de2a5469327e8760cdfb73a552c7"
+  },
+  "source_rod": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_freeswivel103a/cases.json",
+    "SHA256": "b8b27820966f875870651e1a0a8363b58c2c0a36dd2b64e1c4fb95b3e01f73ec"
+  },
+  "source_carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierpotential104b/state.json",
+    "SHA256": "46114a6bf51a0b02216121dd761118ef958f0b64f745e27f1cec67a889140eb3"
+  },
+  "dependencies": [
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_carrier_potential108.py",
+      "SHA256": "edd9615ae74a14d6c763c9f4092d41c8b4dabde976c36b2ca01a7008d63dacc5"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_free_swivel103.py",
+      "SHA256": "af405b000e738e26652109e4034580a4c7b134eda4fc1075b787d4967b9a009d"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_rod101b.py",
+      "SHA256": "7275c086482db2316cea5a80deb18bd4ca7f5364cce4f62a27c7782536735a3a"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/scripts/primary_gravity_pullback101.py",
+      "SHA256": "0c93cf3e6af5ff8a9fc4c6f7c2e755e7326d3d73c7d840873b2009736c163a14"
+    }
+  ],
+  "command_deg": 40.0,
+  "mass_quadrature": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_materialgravity108a/quadratures.json",
+    "SHA256": "ca52e9e40ae92d2677a289ba3682f97e79b6624657dcc396087b0a2f595c09c7"
+  },
+  "cases": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod108_40/cases.json",
+    "SHA256": "6ffe62a22e099cc9fc7deaa3ab2724de3c4cf8fca6976276ea09dd5fb92e53e8"
+  },
+  "carrier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod108_40/carrier.json",
+    "SHA256": "a98194745941a892e91e63a4619a7cd68abe309b5e9d2a3294318a4b3173b9eb"
+  },
+  "checks": {
+    "solver": true,
+    "force": true,
+    "object": true,
+    "cable": true,
+    "actual_cylinder_contact": true,
+    "actual_quarter_arc": true,
+    "nonnegative": true,
+    "material_stationarity": true,
+    "contact_island_gaps": true,
+    "all_dense_Rail_interface": true,
+    "domains": true,
+    "assumed_friction_share": true,
+    "branch": true,
+    "carrier_stationarity": true,
+    "carrier_all_gaps": true,
+    "carrier_positive_duals": true,
+    "carrier_complementarity": true
+  },
+  "normal_N": 1.4906254935813896,
+  "tendon_N": 2.549067704918525,
+  "force_N": 3.2122917404217704e-12,
+  "carrier_residual_Nmm": 3.2913841823024046e-14,
+  "dense_Rail_gap_m": 0.0,
+  "cable_error_m": -1.3877787807814457e-17,
+  "common_axial_translation_mm": -4.825495615443623e-07,
+  "lateral_cable_force_N": -8.11794075357019e-11,
+  "root_message": "The solution converged.",
+  "root_nfev": 294,
+  "elapsed_s": 46.11523443390615,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Full14DOFcarrier/activephysical endpointKKT/planar finite rod/contact coupled in ONE solve; all original dense Rail inequalities rechecked. Intermediate outer support rows retained in allgap verification, not removed physically.",
+    "IdealRoot/rigidTerminal/conditional densities and typical moduli. Planar rod cannot balance new out-of-plane Terminal wrench: no claim of complete3D equilibrium.",
+    "Finite cylinder/strand/axial independentstack/elasticFrame pressure/actualBRep/mesh/time/history/globalenergy/sourceprotectedpeak/Stage1/final3Finger remain."
+  ]
+}

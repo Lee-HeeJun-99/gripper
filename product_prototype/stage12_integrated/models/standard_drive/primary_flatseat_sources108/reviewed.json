@@ -1,0 +1,47 @@
+{
+  "status": "MANUFACTURER_DIMENSIONS_REVIEW_NOT_VENDOR_CAD_LOT_OR_INSTALLED_CAPACITY",
+  "review_date": "2026-11-29",
+  "sources": [
+    {
+      "author": "Bossard BN3 manufacturer catalogue hosted by TME",
+      "url": "https://www.tme.eu/Document/c1d485d26702b56da64e9f6b6fd1b7ed/8278563.pdf",
+      "article": "1003798",
+      "facts": {
+        "thread": "M3 fullythreaded",
+        "underhead_L_mm": 12,
+        "head_D_mm": 5.5,
+        "head_k_mm": 3,
+        "socket_AF_mm": 2.5,
+        "socket_t_min_mm": 1.3,
+        "catalogue_property_class": "steel8.8 zinc plated"
+      },
+      "scope": "Nominal dimension and catalogue identity intent. No certificate, fillet/runout/6g thread geometry, actual material or preload assigned."
+    },
+    {
+      "author": "Bossard BN2 prior drawing",
+      "url": "https://www.tme.com/Document/807aff253db5b8939e6fd7f5801633d5/BN2.pdf",
+      "scope": "M3head/socket dimensions corroborate only; BN2 M3length25+ is NOT source for12mm availability."
+    },
+    {
+      "author": "Accu official DIN985 M3 nut",
+      "url": "https://www.accu.co.uk/hexagon-nylon-locking-nuts/7957-HNN-M3-A4",
+      "facts": "5.5AF+0/-.18;4mmheight+0/-.3;A4;locking source alternative only",
+      "scope": "Not adopted: extends nut package1.6mm and needs nut material/proof/prevailing torque and actual fit audit. Existing plainnut retained, no selflocking claim."
+    }
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://www.accu.co.uk/metric-cap-head-screws/3779-SSCF-M3-12-A2",
+      "error": "web internal inaccessible; NOT used as source"
+    }
+  ],
+  "local_predecessor_reviews": [
+    "product_prototype/stage12_integrated/models/standard_drive/primary_captive_sources59/socket_reviewed.json",
+    "product_prototype/stage12_integrated/validation/integrated/primary_cycle76_record/source_review.json",
+    "product_prototype/stage12_integrated/validation/integrated/primary_cycle84_record/connector_source_review.json"
+  ],
+  "decision": "New billet Front flat-seat diameter5.7 counterbore/X47.2 and3.4clearance;twoBN3dimensionalM3x12nominalcaps,plainnutretained. No retrofitfill,washer,captivefeature,spinfix,installedpreload,materialcertificate orlockingcertification.",
+  "physical_preload_N": null,
+  "hardware": "NOT_MEASURED",
+  "whole_system_release": false
+}

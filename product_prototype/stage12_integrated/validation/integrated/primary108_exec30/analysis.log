@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_back_loadpath108.py", line 30, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_back_loadpath108.py", line 28, in main
+    dump(out/'summary.json',dict(status='ACTUAL_P1_BACK_SELFWEIGHT_LOADPATH_FAIL_WITH_SOURCE_BORE_CLEARANCE_AND_FULL_WRENCH_INFEASIBILITY',task_id=TASK,candidate_reference=ref(CP),producer=ref(out/'producer.py'),source=ref(src/'summary.json'),frame_selfweight=ref(src/'frame_selfweight.json'),checks=checks,actual_Back_selfweight_wrench_N_Nmm=weight.tolist(),required_Back_reaction_N_Nmm=target.tolist(),maximum_absolute_available_unit_wrench_columns=axismax.tolist(),unsupported_wrench_axes=unsupported.tolist(),full_unmodified_wrench_LP=dict(status=int(fit.status),message=fit.message,normal_and_friction_restrictions_relaxed_for_necessary_test=True,meaning='Even unrestricted connector force signs cannot balance real Back gravity. Original nonnegative/cone model cannot rescue an unavailable direction.'),source_solver_reference_Back_wrench_residual_N_Nmm=residual.tolist(),source_condensed_constraint_rank=json.loads((src/'qp.json').read_text())['rank'],source_total_rigid_and_counterface_equations=len(cond['target']),actual_bores=holes,preload_friction_sensitivity_only=pairs,alternatives=[dict(id='A',mechanism='Actual positive FrontBack shear registration on existing two2x2mm top split pads; two integral planar keys/recesses with explicit clearance/tool corner relief and actual unilateral bearing',assessment='Selected concrete next design: supplies actual lateral gravity and roll transfer without inventing friction/preload. Must preserve axial assembly, all102parts, Rail/PET/cableclearance and solid material; new FrontBack CAD and body/contact meshes required.'),dict(id='B',mechanism='Source-owned retained bolt preload and interface friction plus standard locking nut',assessment='Mechanically possible, but current installedpreload/mu/proof/prevailingtorque unknown. Necessary clamp sensitivities above are not source bounds. Not adopted as a numerical repair.'),dict(id='C',mechanism='Allow actual0.2mm Back clearance takeup into shank bore bearing',assessment='Physical alternative requires real shifted/deformed Back, finite shank contact/bending and assembly/tendon recertification. A zero-gap shear tie at nominal pose is rejected.')],newly_qualified_system_gate_ids=[],whole_system_release=False,accepted_complete_product_equilibria=0,criteria_unchanged=True,limitations=['A useful rank/infeasibility diagnosis is NOT a hardware defect certification: actual standard fasteners may transfer preloadfriction or clearance-takeup bearing. Those physical mechanisms are absent from current zero-preload axial-only model.','Source projected QP status solved is not equilibrium: full18equation residual and elementforce FAIL remain authoritative. No dropped equation, invented residual force/couple, iteration increase or tolerance change.','Flathead finite footprint and full3pose rigid assembly results remain separate valid scoped evidence; all22systemgates remain unqualified.']))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

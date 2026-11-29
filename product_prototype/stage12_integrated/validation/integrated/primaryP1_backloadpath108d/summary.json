@@ -1,0 +1,155 @@
+{
+  "status": "ACTUAL_P1_BACK_SELFWEIGHT_LOADPATH_FAIL_WITH_SOURCE_BORE_CLEARANCE_AND_FULL_WRENCH_INFEASIBILITY",
+  "task_id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_flatseat108a/definition.json",
+    "SHA256": "5ad4872998fc7476cb729a7f60bef87adb22464bd55c16aadc0d5a5afde9286f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_backloadpath108d/producer.py",
+    "SHA256": "38b93a92f07953f7e3fe089228334de38d341fb1d5c6865d6d23570664c3f437"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatgravity108c_h1c25/summary.json",
+    "SHA256": "0cb191ea174f8c96846b470379c42e76f1b2a8b812613f1227af570c58454937"
+  },
+  "frame_selfweight": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatgravity108c_h1c25/frame_selfweight.json",
+    "SHA256": "64cfec89cc8c54b60621d157b09d99836f93061b44db91465959141cada68e84"
+  },
+  "checks": {
+    "full_original_Back_wrench_equations_infeasible": true,
+    "missing_lateral_force_mode_detected": true,
+    "no_ghost_shear_columns": true,
+    "missing_load_matches_unbalanced_Back_force": true,
+    "actual_two_clearance_bores": true
+  },
+  "actual_Back_selfweight_wrench_N_Nmm": [
+    0.02478723944573568,
+    0.0,
+    -0.014365673864529672,
+    1.9570698188010313e-07,
+    0.16496512275683223,
+    3.376824412756299e-07
+  ],
+  "required_Back_reaction_N_Nmm": [
+    -0.02478723944573568,
+    -0.0,
+    0.014365673864529672,
+    -1.9570698188010313e-07,
+    -0.16496512275683223,
+    -3.376824412756299e-07
+  ],
+  "maximum_absolute_available_unit_wrench_columns": [
+    1.0000000000000149,
+    0.0,
+    0.0,
+    0.0,
+    13.500000000000062,
+    13.500000000000057
+  ],
+  "unsupported_wrench_axes": [
+    2,
+    3
+  ],
+  "full_unmodified_wrench_LP": {
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "normal_and_friction_restrictions_relaxed_for_necessary_test": true,
+    "meaning": "Even unrestricted connector force signs cannot balance real Back gravity. Original nonnegative/cone model cannot rescue an unavailable direction."
+  },
+  "source_solver_reference_Back_wrench_residual_N_Nmm": [
+    -1.3808466631411165e-15,
+    0.0,
+    -0.014365673864529672,
+    1.9570698188010313e-07,
+    -5.166264009474897e-15,
+    1.3750123002004289e-14
+  ],
+  "source_condensed_constraint_rank": 15,
+  "source_total_rigid_and_counterface_equations": 18,
+  "actual_bores": [
+    {
+      "axis_Y_mm": 9.5,
+      "axis_Z_mm": -88.0,
+      "radius_mm": 1.7,
+      "source_shank_major_radius_mm": 1.5,
+      "nominal_radial_clearance_mm": 0.19999999999999996
+    },
+    {
+      "axis_Y_mm": -9.5,
+      "axis_Z_mm": -88.0,
+      "radius_mm": 1.7,
+      "source_shank_major_radius_mm": 1.5,
+      "nominal_radial_clearance_mm": 0.19999999999999996
+    }
+  ],
+  "preload_friction_sensitivity_only": [
+    {
+      "ASSUMED_interface_mu": 0.0,
+      "necessary_normal_clamp_N": null,
+      "feasible_with_any_finite_clamp": false,
+      "actual_mu_source": null,
+      "installed_clamp_N": null,
+      "capacity_certified": false
+    },
+    {
+      "ASSUMED_interface_mu": 0.05,
+      "necessary_normal_clamp_N": 0.2873134772905934,
+      "feasible_with_any_finite_clamp": true,
+      "actual_mu_source": null,
+      "installed_clamp_N": null,
+      "capacity_certified": false
+    },
+    {
+      "ASSUMED_interface_mu": 0.1,
+      "necessary_normal_clamp_N": 0.1436567386452967,
+      "feasible_with_any_finite_clamp": true,
+      "actual_mu_source": null,
+      "installed_clamp_N": null,
+      "capacity_certified": false
+    },
+    {
+      "ASSUMED_interface_mu": 0.2,
+      "necessary_normal_clamp_N": 0.07182836932264836,
+      "feasible_with_any_finite_clamp": true,
+      "actual_mu_source": null,
+      "installed_clamp_N": null,
+      "capacity_certified": false
+    },
+    {
+      "ASSUMED_interface_mu": 0.4,
+      "necessary_normal_clamp_N": 0.03591418466132418,
+      "feasible_with_any_finite_clamp": true,
+      "actual_mu_source": null,
+      "installed_clamp_N": null,
+      "capacity_certified": false
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "A",
+      "mechanism": "Actual positive FrontBack shear registration on existing two2x2mm top split pads; two integral planar keys/recesses with explicit clearance/tool corner relief and actual unilateral bearing",
+      "assessment": "Selected concrete next design: supplies actual lateral gravity and roll transfer without inventing friction/preload. Must preserve axial assembly, all102parts, Rail/PET/cableclearance and solid material; new FrontBack CAD and body/contact meshes required."
+    },
+    {
+      "id": "B",
+      "mechanism": "Source-owned retained bolt preload and interface friction plus standard locking nut",
+      "assessment": "Mechanically possible, but current installedpreload/mu/proof/prevailingtorque unknown. Necessary clamp sensitivities above are not source bounds. Not adopted as a numerical repair."
+    },
+    {
+      "id": "C",
+      "mechanism": "Allow actual0.2mm Back clearance takeup into shank bore bearing",
+      "assessment": "Physical alternative requires real shifted/deformed Back, finite shank contact/bending and assembly/tendon recertification. A zero-gap shear tie at nominal pose is rejected."
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "criteria_unchanged": true,
+  "limitations": [
+    "A useful rank/infeasibility diagnosis is NOT a hardware defect certification: actual standard fasteners may transfer preloadfriction or clearance-takeup bearing. Those physical mechanisms are absent from current zero-preload axial-only model.",
+    "Source projected QP status solved is not equilibrium: full18equation residual and elementforce FAIL remain authoritative. No dropped equation, invented residual force/couple, iteration increase or tolerance change.",
+    "Flathead finite footprint and full3pose rigid assembly results remain separate valid scoped evidence; all22systemgates remain unqualified."
+  ]
+}

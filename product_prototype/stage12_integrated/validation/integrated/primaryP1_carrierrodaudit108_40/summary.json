@@ -1,0 +1,41 @@
+{
+  "status": "ACTUAL_P1_COUPLED_CARRIER_ROD_INDEPENDENT_ARC_VIRTUAL_WORK_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_flatseat108a/definition.json",
+    "SHA256": "5ad4872998fc7476cb729a7f60bef87adb22464bd55c16aadc0d5a5afde9286f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrodaudit108_40/verifier.py",
+    "SHA256": "c8f8ab6139a3eb23d3cf9fd5f4d00b1b69146935f4eb543772ebb76535ba6bcc"
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod108_40/cases.json",
+    "SHA256": "6ffe62a22e099cc9fc7deaa3ab2724de3c4cf8fca6976276ea09dd5fb92e53e8"
+  },
+  "carrier_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_carrierrod108_40/carrier.json",
+    "SHA256": "a98194745941a892e91e63a4619a7cd68abe309b5e9d2a3294318a4b3173b9eb"
+  },
+  "checks": {
+    "all_source_checks": true,
+    "independent_force": false,
+    "independent_primitive_Jacobians": false,
+    "independent_energy": true,
+    "real_cylinder_gap": true,
+    "real_cylinder_normal": true,
+    "material_virtual_work": true,
+    "negative_control_drop_contact": true
+  },
+  "independent_force_N": 1.6656268827328353e-05,
+  "primitive_Jacobian_error_m": 6.578337559298605e-07,
+  "energy_error_J": 0.0,
+  "circle_gap_m": 4.062505540303185e-16,
+  "normal_error_N": 4.461060167711378e-14,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Independent complex arc reconstruction and fullenergy/force pullback for planar rod. Carrier potential implementation shared, checked separately by real derivatives and direct6wrench.",
+    "Planar rod, idealRoot, rigidTerminal, masslesscable, conditional densities. No fullspatialFrame feedback, globalenergy/history/time/mesh/sourceallowables or systemPASS."
+  ]
+}

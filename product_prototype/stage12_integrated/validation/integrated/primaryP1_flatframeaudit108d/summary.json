@@ -1,0 +1,197 @@
+{
+  "status": "ACTUAL_P1_FLATSEAT_FINITE_SUPPORT_LOCAL_CONNECTOR_AND_WHOLE_FRAME_INDEPENDENT_AUDIT_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_flatseat108a/definition.json",
+    "SHA256": "5ad4872998fc7476cb729a7f60bef87adb22464bd55c16aadc0d5a5afde9286f"
+  },
+  "verifier": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframeaudit108d/verifier.py",
+    "SHA256": "f002d245fdf705490babe9c172f31a63a2fc0a5ca6980e8297b179484018400b"
+  },
+  "existing_element_verifier": {
+    "path": "product_prototype/stage12_integrated/scripts/verify_reliefframe97.py",
+    "SHA256": "f81028ce9652f971df77a1a36db80b923cc0dc1c20d26387b0865a3f2c24a5fa"
+  },
+  "audits": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframeaudit108d/audits.json",
+    "SHA256": "c9efa91c24989817bb0af37215227756686a369a901b24be5373e16321e79aa1"
+  },
+  "checks": {
+    "independent_local_elements": true,
+    "finite_source_footprints_and_head_work": true
+  },
+  "mesh_pairs": [
+    {
+      "h_mm": [
+        1.0,
+        0.5
+      ],
+      "contact_size_mm": [
+        0.25,
+        0.25
+      ],
+      "relative": {
+        "energy_Nmm": 0.24995447602745532,
+        "maximum_displacement_mm": 0.22828061937783267,
+        "bolt_energy_Nmm": 0.026571115108136648,
+        "bolt0": 0.013151613153442614,
+        "bolt1": 0.01359735131003485
+      },
+      "original_onepercent_pass": false,
+      "system_convergence_qualified": false
+    }
+  ],
+  "finite_deformed_wrench_errors_N_Nmm": [
+    0.0028055607183267717,
+    0.0044732480401394326
+  ],
+  "finite_deformed_wrench_pass": false,
+  "bolt_requirements": [
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframe108b_h1c25/summary.json",
+        "SHA256": "57a42f49f2905267018de3d724e2451088c34f4b0bca96ac58fde5008e71aef4"
+      },
+      "bolt_index": 0,
+      "checks": {
+        "inside_real_head_ring": true,
+        "on_actual_billet_Front": true,
+        "actual_head_area": true,
+        "analytic_quadrature_area": true,
+        "physical_point_barycentric_reconstruction": true,
+        "independent_force_pullback": true,
+        "independent_virtual_work": true,
+        "positive_nut_points_on_actual_nut": true,
+        "free_spin_no_angular_connector": true
+      },
+      "head_area_BRep_mm2": 14.67909167389828,
+      "nut_area_BRep_mm2": 17.11806569559673,
+      "head_quadrature_points": 384,
+      "outside_Front_points": [],
+      "positive_nut_points": 95,
+      "outside_nut_points": [],
+      "point_error_mm": 1.4210854715202004e-14,
+      "pullback_error": 6.938893903907228e-18,
+      "work_error": 0.0,
+      "conditional_bolt_N": 3.593563703667005,
+      "mean_head_pressure_requirement_MPa": 0.24480831535761324,
+      "mean_nut_pressure_requirement_MPa": 0.20992814068889662,
+      "nominal_tensile_requirement_MPa": 0.7144261836316114,
+      "delivered_allowable_MPa": null,
+      "preload_N": null,
+      "actual_pressure_solution": false
+    },
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframe108b_h1c25/summary.json",
+        "SHA256": "57a42f49f2905267018de3d724e2451088c34f4b0bca96ac58fde5008e71aef4"
+      },
+      "bolt_index": 1,
+      "checks": {
+        "inside_real_head_ring": true,
+        "on_actual_billet_Front": true,
+        "actual_head_area": true,
+        "analytic_quadrature_area": true,
+        "physical_point_barycentric_reconstruction": true,
+        "independent_force_pullback": true,
+        "independent_virtual_work": true,
+        "positive_nut_points_on_actual_nut": true,
+        "free_spin_no_angular_connector": true
+      },
+      "head_area_BRep_mm2": 14.67909167389828,
+      "nut_area_BRep_mm2": 17.118065695603605,
+      "head_quadrature_points": 384,
+      "outside_Front_points": [],
+      "positive_nut_points": 97,
+      "outside_nut_points": [],
+      "point_error_mm": 1.4210854715202004e-14,
+      "pullback_error": 1.3877787807814457e-17,
+      "work_error": 2.7755575615628914e-17,
+      "conditional_bolt_N": 3.6007486613531343,
+      "mean_head_pressure_requirement_MPa": 0.2452977841780107,
+      "mean_nut_pressure_requirement_MPa": 0.21034787021981735,
+      "nominal_tensile_requirement_MPa": 0.7158546046427702,
+      "delivered_allowable_MPa": null,
+      "preload_N": null,
+      "actual_pressure_solution": false
+    },
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframe108b_h05c25/summary.json",
+        "SHA256": "869510396aabaafcf41cdd9918283be3293f11f411167710b249e5fde1c1ec6f"
+      },
+      "bolt_index": 0,
+      "checks": {
+        "inside_real_head_ring": true,
+        "on_actual_billet_Front": true,
+        "actual_head_area": true,
+        "analytic_quadrature_area": true,
+        "physical_point_barycentric_reconstruction": true,
+        "independent_force_pullback": true,
+        "independent_virtual_work": true,
+        "positive_nut_points_on_actual_nut": true,
+        "free_spin_no_angular_connector": true
+      },
+      "head_area_BRep_mm2": 14.67909167389828,
+      "nut_area_BRep_mm2": 17.11806569559673,
+      "head_quadrature_points": 384,
+      "outside_Front_points": [],
+      "positive_nut_points": 269,
+      "outside_nut_points": [],
+      "point_error_mm": 1.4210854715202004e-14,
+      "pullback_error": 3.469446951953614e-18,
+      "work_error": 5.551115123125783e-17,
+      "conditional_bolt_N": 3.6414547072931067,
+      "mean_head_pressure_requirement_MPa": 0.24807084717429637,
+      "mean_nut_pressure_requirement_MPa": 0.21272582849298188,
+      "nominal_tensile_requirement_MPa": 0.7239472579111543,
+      "delivered_allowable_MPa": null,
+      "preload_N": null,
+      "actual_pressure_solution": false
+    },
+    {
+      "source": {
+        "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_flatframe108b_h05c25/summary.json",
+        "SHA256": "869510396aabaafcf41cdd9918283be3293f11f411167710b249e5fde1c1ec6f"
+      },
+      "bolt_index": 1,
+      "checks": {
+        "inside_real_head_ring": true,
+        "on_actual_billet_Front": true,
+        "actual_head_area": true,
+        "analytic_quadrature_area": true,
+        "physical_point_barycentric_reconstruction": true,
+        "independent_force_pullback": true,
+        "independent_virtual_work": true,
+        "positive_nut_points_on_actual_nut": true,
+        "free_spin_no_angular_connector": true
+      },
+      "head_area_BRep_mm2": 14.67909167389828,
+      "nut_area_BRep_mm2": 17.118065695603605,
+      "head_quadrature_points": 384,
+      "outside_Front_points": [],
+      "positive_nut_points": 264,
+      "outside_nut_points": [],
+      "point_error_mm": 1.4210854715202004e-14,
+      "pullback_error": 3.469446951953614e-18,
+      "work_error": 4.163336342344337e-17,
+      "conditional_bolt_N": 3.6503842179816375,
+      "mean_head_pressure_requirement_MPa": 0.24867916210868762,
+      "mean_nut_pressure_requirement_MPa": 0.21324747099896676,
+      "nominal_tensile_requirement_MPa": 0.7257225085450572,
+      "delivered_allowable_MPa": null,
+      "preload_N": null,
+      "actual_pressure_solution": false
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Actual new billet Front/ISO4762head finite ring verified on source solids. All pressure support points and spatial work independently reconstructed.",
+    "Uniform finite axial-only connector does not certify deformedhead gap/pressure, bolt bending or nuthelices; angular/lateral stiffness explicitly zero, no arbitrary spinfix.",
+    "Linear one-way Frame response, conditionalE/densities, idealRoot/rigidRail/zero retainedpreload remain assumptions. Finite deformed wrench and original mesh failures are reported separately.",
+    "No globalenergy/history/time.1percent/finishedcable/sourceallowables/protectedpeak/duty/Stage1/final3Finger or22gate qualification."
+  ]
+}

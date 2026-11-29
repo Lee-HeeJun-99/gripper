@@ -1,0 +1,84 @@
+{
+  "status": "ACTUAL107PART_FINITE_BENDING_GUIDE_PRODUCT89_FIXTURE18_SAME_POSE_GEOMETRY_NOT_RELEASE",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/producer.py",
+    "SHA256": "fe4a5da4e55bd7c966b021df80c5ad53e03b966ba5fc1492d72dcebba32503e9"
+  },
+  "checks": {
+    "all107_source_identity": true,
+    "all_shapes_valid": true,
+    "new_nominal_to_loaded_exit_matches": true,
+    "actual_loaded_pairs_clear": false,
+    "actual_guide_bore_seated": true,
+    "wire_single_valid": true,
+    "wire_fixed_length_volume": true,
+    "source_complete_product_equilibrium": false,
+    "original_command": true
+  },
+  "source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideinterval115replay/summary.json",
+    "SHA256": "b9bd0a5ec7c1e99ff3b613d7e43d0ee42cd50773fe774d774222b1826033940d"
+  },
+  "loaded_definition": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/loaded_definition.json",
+    "SHA256": "f6d7cbc662f7ce1989e9f8b6d1b788aa9d64b20bc942759bbaf659e0aaf83b59"
+  },
+  "guide_loads": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/guide_loads.json",
+    "SHA256": "886c44c45f0fc994d60e2ff6827077431cc6ce925f6256b387330c44a07b2337"
+  },
+  "exact_queries": 256,
+  "intersections": [
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_L",
+      "common_mm3": 0.46271328202340856
+    },
+    {
+      "a": "F0_SKIN",
+      "b": "F0_RAIL_R",
+      "common_mm3": 0.4627132820234056
+    }
+  ],
+  "wire_volume_mm3": 24.922783708723955,
+  "wire_length_mm": 126.93068885024937,
+  "exit_error_mm": 6.908612476042887e-21,
+  "actual_loaded_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/ACTUAL_PRODUCT.step",
+      "SHA256": "950476fa348f4ae717cfd585cf239a97c8ecb279483a93abb54b2cddbc46ae48"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/TEST_FIXTURE.step",
+      "SHA256": "8bbd038524cce02506438e0f4f36c46ebbdd7acd7c4ae3ca02459e39b7caed7b"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/ACTUAL_GUIDED_WIRE.step",
+      "SHA256": "c6437417f6e2b59bfadb8d54e75fb6c63eefbb5c393d7b8f40bfdce080274884"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/ACTUAL_GUIDED_WIRE.stl",
+      "SHA256": "ddc122807533067e6b5fadf89e7ee4d005bd9441741b00e8486b5e2c4587afff"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/TEST_OBJECT.step",
+      "SHA256": "eda2dd830a836f7b158e0010975463f25b50168f40a9aa2d35f77b6177042a01"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloaded115a/TEST_OBJECT.stl",
+      "SHA256": "a8f9650c226dbbb007c1cef46ec934cc134ee7e0266ad0254ae1442c5bde1552"
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Actual entire107part candidate derived from new source identities;89product18fixture separated. Conservative PET/Rail sectors, rigid hardware and masslessgeometric cable are explicit.",
+    "Idealguide load is conditional on localrod branch; source failed domain/contact checks prohibit use as actual operating demand until corrected. No finitebending/sourceEA/EI/physicalbearing/drag/stroke/current/protection/energy/strength/Stage1 or all22PASS.",
+    "All required actual moving/guide/rotor/flex/object/wholewire pairs queried with original1e-8mm3. Parent static-static nominal evidence remains separate. No continuousCCD or real service torque/device qualification."
+  ]
+}

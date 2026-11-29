@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_guide_interval115.py", line 8, in <module>
+    stop();out=ROOT/'validation/integrated'/sys.argv[1];out.mkdir();shutil.copyfile(__file__,out/'producer.py');source=ROOT/'validation/integrated'/sys.argv[2]/'cases.json';r=json.loads(source.read_text())[0];v=np.array(r['state']);n=r['mesh'];D=json.loads(CP.read_text());assert all(ref(REPO[a['path']])==a for a in D['part_references'].values());rng=np.random.default_rng(115);records=[]
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/verify_guide_interval115.py", line 8, in <genexpr>
+    stop();out=ROOT/'validation/integrated'/sys.argv[1];out.mkdir();shutil.copyfile(__file__,out/'producer.py');source=ROOT/'validation/integrated'/sys.argv[2]/'cases.json';r=json.loads(source.read_text())[0];v=np.array(r['state']);n=r['mesh'];D=json.loads(CP.read_text());assert all(ref(REPO[a['path']])==a for a in D['part_references'].values());rng=np.random.default_rng(115);records=[]
+TypeError: 'PosixPath' object is not subscriptable

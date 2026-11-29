@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_eval115.py", line 79, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_eval115.py", line 65, in main
+    archived=ROOT/'validation/integrated/primaryP1_guideinterval115i';npz=sorted(archived.glob('evaluation*.npz'))[-1];saved=np.load(npz);assert act==saved['active'].tolist();full=saved['unknowns'];sol=OptimizeResult(x=np.r_[full[:len(base)][keep],full[len(base):]],success=False,nfev=0,message='Actual saved timeout evaluation; no new solve, solver UNKNOWN')
+AssertionError

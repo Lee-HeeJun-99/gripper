@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_interval115d.py", line 78, in <module>
+    if __name__=='__main__':sys.exit(main(*sys.argv[1:]))
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/primary_guide_interval115d.py", line 65, in main
+    base[keep]=sol.x[:len(keep)];lam[:]=0;lam[act]=sol.x[len(keep):];zz=np.r_[base,lam[act]];vals,kkt,g,geom,pg=evaluate(zz);v=base[:4*n];gaps=np.array([old.interface(v,n,st)[0] for st in stations]);force=float(np.linalg.norm(vals[0]/scale));record=dict(iteration=iteration,active_cells=act.copy(),solver=bool(sol.success),nfev=int(sol.nfev),force_N=force,minimum_cell_gap_m=float(gaps.min()),minimum_active_normal_N=float(lam[act].min()),carrier_Nmm=float(abs(kkt).max()),gaps_m=gaps.tolist(),normals_N=lam.tolist());history.append(record);dump(out/'active_history.json',history);np.savez_compressed(out/('iteration%02d.npz'%iteration),base=base,lam=lam,stations=stations);print(json.dumps({k:v for k,v in record.items() if k not in ['gaps_m','normals_N']}),flush=True)
+  File "/media/ubuntu/99419895-2058-45b4-b746-b36ea7112e4e/research/LHJ/ReGrip/product_prototype/stage12_integrated/scripts/baseline_registry.py", line 11, in dump
+    def dump(p,x):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/usr/lib/python3.10/json/encoder.py", line 429, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

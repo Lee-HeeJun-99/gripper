@@ -1,0 +1,38 @@
+{
+  "status": "ACTUAL107PART_TWO_CYLINDER_WHOLECABLE_CONDITIONAL_ROOT_DRIVE_GUIDE_GROUND_WRENCH_CUTS_NOT_RELEASE",
+  "task_id": "goal_primary_guide113e_fixed_command_radial_takeup_two_Rail_contacts_and_finite_cable114",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloadchain115a/producer.py",
+    "SHA256": "72e661ebf7d14181a4c1a74d05da304aec7755d6ec6416b8e364412c3fa4aa97"
+  },
+  "checks": {
+    "all107_source_identities": true,
+    "all107_material_owners": true,
+    "conditional_mass_partition": true,
+    "wholewire_all6_wrench": true,
+    "wholeproduct_all6_cuts": true,
+    "drop_endmoment_negative_control": true
+  },
+  "loadchain": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloadchain115a/loadchain.json",
+    "SHA256": "0f1be6f205eb81c2bf31a8861e33b6819d12e7caec923ce408608b24e462eeaf"
+  },
+  "mass_rows": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideintervalloadchain115a/mass_load_rows.json",
+    "SHA256": "11c7d631dee2f94899e90a187881755f7e666663ba9f5bae0175f91bfd6b090a"
+  },
+  "conditional_cable_only_motor_torque_Nm": 0.02731886408870142,
+  "guide_is_grounded_load_not_motor_torque": true,
+  "maximum_cut_error_N_Nmm": 2.8137492336099967e-12,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "Necessary Newton/Euler resultant cuts from actualXYZ wholecable force/all3endmoments/normalpressure and conditional107part mass transforms. Finite drum/guide pressure and endpoint forces/all3moments included; no actual host support allocation,3DelasticRoot/Mount/fixture strength or arbitrary balancingforce added.",
+    "100g/3friction share remains conditional; material densities, motor/hub/locknut centroid proxies, ropeEI/EA/mass remain unqualified. Motor casing nominal whole-centroid proxy does not certify rotating shaft inertia.",
+    "Full spatial cable does not certify full3Drod/Frame elasticity or globalenergy. No current/speed/duty/protectedpeak/physicalmass/Stage1/final3Finger/systemgate promoted."
+  ]
+}

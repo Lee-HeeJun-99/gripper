@@ -1,0 +1,50 @@
+{
+  "status": "ACTUAL_CYCLE115_FAILURES_PRESERVED",
+  "timeout": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec01/execution.json",
+      "SHA256": "2f8e112e573201c5a0c09fe264ef3556ead6597d0813ac27c15b86ede83c3764"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec19/execution.json",
+      "SHA256": "fd86eaef167cf9ec6b6ab711573f3b2edcea069c7eaf99aa44187b137644416b"
+    }
+  ],
+  "source_path_typo": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec02/execution.json",
+    "SHA256": "6dd570f1ca4d513b43fe163e285f3a190f70bc1480b437862464e26bc787246a"
+  },
+  "archive_domain_assertion": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec24/execution.json",
+    "SHA256": "5b0068e3014e86ce810f04966f7110ff2d383f04c4ecf4bd49971625b77b8c62"
+  },
+  "numpy_integer_serialization": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec07/execution.json",
+      "SHA256": "ed343408c1eb3ff512bfd5141c243bdbc8b4291a753b097e5202412350fc0cbf"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary115_exec12/execution.json",
+      "SHA256": "525f2e0984ca18466ed7a3db7043a4d4160deab74c233bdeb8821eaa0dec8fbf"
+    }
+  ],
+  "recovery_policy": "Saved numerical state re-evaluated with solver status UNKNOWN/false and no new solve. Later actual root executions report their own solver status; no inherited success.",
+  "unused_c_linearization": "primaryP1_guideinterval115c/root_linearization.npz stores Q*R with wrong SciPy orientation. It was NEVER used: continuation requires saved raw fjac marker, absent in c. d/f/g/fresh use Q.T*R, with raw fjac/r. All physical residuals recomputed; no qualification from a cached matrix.",
+  "negative_normals_and_failed_iterations": [
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideinterval115g/active_history.json",
+      "SHA256": "7e9f963ffa1bb6c89cd627d861dc48f64df4df64173b4c7da31d3fc35ae6b403"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideinterval115h/active_history.json",
+      "SHA256": "d3d140f44017dec459cf0c70dd98e275832d2169551d2c2294ca7b1cc3235b68"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_guideinterval115ievalb/active_history.json",
+      "SHA256": "9a7ea64e15fbb8f3399ecf80ab4786ad3624c78c179612d039419f51b79b1079"
+    }
+  ],
+  "original_dense_gap_criterion_retained": true,
+  "performance_credit": false,
+  "whole_system_release": false
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ACTUAL_P1_FRONTBACK_SMOOTH_CONE_FULL_HEX_CORNER_FEEDBACK_NOT_RELEASE",
+  "task_id": "goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json",
+    "SHA256": "879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f"
+  },
+  "producer": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_surfacefeedback107a_h1c25/producer.py",
+    "SHA256": "3aed726c62db4caae0312c06e797266f61bbd23ac76f6c994cf1961df6e9ab0c"
+  },
+  "source_result": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_objective105d_h1c25/summary.json",
+    "SHA256": "f13a2bfd96603dfe0b1681474998690e840a50831400418dab9bf793bf4f2ea5"
+  },
+  "bolt_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_surfacebolt107a_h1c25/summary.json",
+    "SHA256": "c093d137d05a42ff315e3f05e975c229fe94eb0b13809de41bfe01c8453ba154"
+  },
+  "field": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_surfacefeedback107a_h1c25/field.npz",
+    "SHA256": "0fcb03c2c403a5405d9cc2105de29a3803e38e5937e93ae307522c296932a986"
+  },
+  "iterations": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_surfacefeedback107a_h1c25/iterations.json",
+    "SHA256": "0650d91e82a0df0012ace8410cf746a575ee009a2bfb8dd6dc404bd3f2e1b4ed"
+  },
+  "checks": {
+    "force": false,
+    "all_normal_gaps": false,
+    "all_nonnegative": true,
+    "complementarity": false,
+    "conditional_cones": true,
+    "all_original_nonbolt_rows": true,
+    "all_smooth_cone_vertices_and_full_hex_corners": true
+  },
+  "conditional_frame_bolt_equilibrium": false,
+  "failure": "Exact full finite bolt/frame KKT singular: Factor is exactly singular",
+  "iterations_count": 4,
+  "restart_result": null,
+  "iteration_limit": 30,
+  "all_rows": 1033,
+  "original_nonbolt_rows": 765,
+  "new_bolt_patch_rows": 268,
+  "maximum_force_residual_N_Nmm": 2.841168823981985e+17,
+  "minimum_normal_gap_mm": -0.7779788341601347,
+  "minimum_normal_force_N": -1.7805730222628138e-12,
+  "maximum_complementarity_Nmm": 251934252241.14578,
+  "bolt_extension_mm": [
+    6.692697340864435e-05,
+    -1.1507093265942058e-05
+  ],
+  "bolt_axial_force_N": [
+    8.80142573150173,
+    -1.5132736713979575
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "accepted_complete_product_equilibria": 0,
+  "limitations": [
+    "Same actual FrontBack tetra, all original capturedRail/split/PET/Guard unilateral/cone rows retained; original2affine bolt rows replaced by ALL actual smooth cone vertices/full hexnut corners and14free pose/axial DOFs.",
+    "Actual nonsymmetric spatial contact Jacobian uses general sparse LU; no symmetrization, invented forces, pressure regularizer or supports. Assumed axial spring source properties remain conditional.",
+    "Rod/carrier loads and Rail/PET/Guard references remain frozen historical external counterbodies. This bounded actual Frame+bolt feedback cannot certify whole rod/carrier/frame equilibrium, global energy or assembly.",
+    "Original source/mesh/time/history/finitecable/mass/preload/material/protectedpeak/duty/Stage1/final3Finger/all22 blockers retained. No Stage3."
+  ]
+}

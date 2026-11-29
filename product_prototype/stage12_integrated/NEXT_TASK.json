@@ -2,13 +2,13 @@
   "status": "READY_ALL22_UNQUALIFIED",
   "revision": "primaryP1_endfloat103a",
   "next": {
-    "id": "goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106",
+    "id": "goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108",
     "track": "C",
-    "priority": -3006,
+    "priority": -3008,
     "status": "READY",
     "execution_class": "PRODUCT_IMPLEMENTATION",
     "selection_policy": "goal_product_continuation",
-    "hypothesis": "Resume SAME106 on actual102part endfloat103a (84product/18fixture). Interrupted106 already implemented objective finite cone/hexnut/Rail ports, frozenFrame7DOF unilateral bolt and framefeedback. Reuse saved results, NOT rerun. Local7DOF KKT/complex spatialJacobian passes but independentactual smoothcone/wholehexpolygon gaps FAIL (cone approx-3.4e-5 to-5e-5mm); centroidonly constraints are insufficient. WholeFrame feedback45/20iterations leaves force~1.1e-6 vsoriginal1e-8; do NOT increase iterations. Correct actualsurface/contactactive-set/counterbodywork and Railpose feedback with actualphysical rows and unchanged thresholds, not residualforce/couple/pointtie. Frozenbolt meshforce32percent/energy54percentFAIL, originalFrameenergy25.3percent/motion22.9percentFAIL remain. Diagnose physical load/patch/BC differences before mesh. Each cycle MUST connect actual product load/assembly/drive/strength/manufacturability to22gates; no generic solver framework. Manufacture84productparts, source ratings/finishedcable/peak/duty/material/final3Finger remain independent tasks. NoStage3 until actual same-revision independent release.",
+    "hypothesis": "Continue same P1 MotorDrumTendonFingerRootMountGround lineage. Replace bespoke conical seat contact with source-backed standard flat-seat screw/washer/captive-nut interface IF source geometry, tool access, engagement and equivalent retention permit. Read existing standard-part sources first; implement real Front seat/counterbore and actual fastener solids, not a tied connector or gauge fixation. Preserve source P1 and all failures; only adopt one coherent successor after full102part interference/insertion/tool/tendon checks and updated actual mass/load/BC. Use justified finite bearing/bolt connector with finite footprint and explicit free torsion or physical antirotation; no infinite plane/cone reaction outside part. Carry actual40degree rod/carrier load into new terminal, Root/Mount/Ground and conditional motor torque/current/speed; then fullstroke physical demand/peak/duty and Stage1 changes. Do not spend next cycle on another generic contact solver or iteration increase. All22criteria and mesh1percent/time.1percent/history/globalenergy/final3Finger release remain.",
     "criteria": "All original22systemphysicalcriteria unchanged; actual102partCAD/BOM/load/BC/source/strength. Originalmesh1percent/time.1percent/force/gap/globalenergy checks unchanged.",
     "system_gate_ids": [
       "bearing_ratings_reactions",
@@ -51,22 +51,19 @@
     },
     "primary_state": {
       "path": "product_prototype/stage12_integrated/PRIMARY_PRODUCT.json",
-      "SHA256": "80ee877e9b4deb86984d808ad06caf709b4f4305aafcac20d8ca822f714fd961"
+      "SHA256": "b3db8a51439d2cf724c1ee16b96f08533d65e788b3bdb53b483fee12b10c8f73"
     },
     "parent_result": {
-      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle105_record/summary.json",
-      "SHA256": "9fdc12d803d4cc2f77dcb49e85a7c48f5227619dfe4cf490d794b50c67145362"
+      "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle107_record/summary.json",
+      "SHA256": "a663d70424264be2736f16606baf18e9f99434a154d12689469b711bf73ee28c"
     },
-    "concrete_first_step": "Resume SAME106 on actual102part endfloat103a (84product/18fixture). Interrupted106 already implemented objective finite cone/hexnut/Rail ports, frozenFrame7DOF unilateral bolt and framefeedback. Reuse saved results, NOT rerun. Local7DOF KKT/complex spatialJacobian passes but independentactual smoothcone/wholehexpolygon gaps FAIL (cone approx-3.4e-5 to-5e-5mm); centroidonly constraints are insufficient. WholeFrame feedback45/20iterations leaves force~1.1e-6 vsoriginal1e-8; do NOT increase iterations. Correct actualsurface/contactactive-set/counterbodywork and Railpose feedback with actualphysical rows and unchanged thresholds, not residualforce/couple/pointtie. Frozenbolt meshforce32percent/energy54percentFAIL, originalFrameenergy25.3percent/motion22.9percentFAIL remain. Diagnose physical load/patch/BC differences before mesh. Each cycle MUST connect actual product load/assembly/drive/strength/manufacturability to22gates; no generic solver framework. Manufacture84productparts, source ratings/finishedcable/peak/duty/material/final3Finger remain independent tasks. NoStage3 until actual same-revision independent release.",
+    "concrete_first_step": "Continue same P1 MotorDrumTendonFingerRootMountGround lineage. Replace bespoke conical seat contact with source-backed standard flat-seat screw/washer/captive-nut interface IF source geometry, tool access, engagement and equivalent retention permit. Read existing standard-part sources first; implement real Front seat/counterbore and actual fastener solids, not a tied connector or gauge fixation. Preserve source P1 and all failures; only adopt one coherent successor after full102part interference/insertion/tool/tendon checks and updated actual mass/load/BC. Use justified finite bearing/bolt connector with finite footprint and explicit free torsion or physical antirotation; no infinite plane/cone reaction outside part. Carry actual40degree rod/carrier load into new terminal, Root/Mount/Ground and conditional motor torque/current/speed; then fullstroke physical demand/peak/duty and Stage1 changes. Do not spend next cycle on another generic contact solver or iteration increase. All22criteria and mesh1percent/time.1percent/history/globalenergy/final3Finger release remain.",
     "known_blockers": [
-      "exec01 exit1 AFTER saved actual result: numpy bool in final JSON print. Original producer/result/field/log preserved; corrected print in newexec02. exec02 exit2 retains coordinate covariance and energy directional check FAILs.",
-      "Original coordinate-reconstructed finite rotation force covariance FAILs1e-8 relative even after stable edge gradients; direct constitutive rotation and independent force/tangent/energy verify separately. No threshold changed or failed check overwritten.",
-      "exec03 strict1e-11 private Newton stop encountered1.85e-11 force roundoff floor and line-search FAIL. Newexec04 stops on BOTH original1e-8 force and1e-8 finitewrench; not force-only or criterion relaxation. Original failed result preserved.",
-      "105affine objective elasticity closes EACHbody finitewrench, but actual internal bolt pair moments .00215467645/.00285525208Nmm FAIL1e-8. Pair cancellation and wholemodel feedback not certified.",
-      "Actual materialtrace overlay84row full normalvariation derivative verified vs complexstep; pairwrench3.11e-15. One-way force replacement leaves.000423457411N residual: no equilibrium promotion.",
-      "Objective split contact coupled trial105a18iterations FAIL; actual105b40iteration active pruning also FAIL. Negative reactions/penetration/nonzero residual retained. This is incomplete fixedmaterialtrace/bolt/rail/rod feedback, not physical capacity or a product equilibrium.",
-      "Original bodymesh1->.5 with fixedc.25 FAIL remains after objective elastic continuation. Time.1percent/history/globalenergy not tested. Source material/preload/mass/current/protectedpeak/finitecable bounds absent; no Stage1/final3Finger release.",
-      "No manufacturing CAD changed.103wire failures and104discreteassembly evidence immutable; newdeformedFrame stress/contact fields do not certify complete deformedassembly/CCD/stroke."
+      "Infinite smoothcone/fullplane contact localKKT passes but positive forces on finite-source outside points; not physical support.",
+      "Uncoupled actualFrontBack feedback diverges and KKTsingular; no residualforce/tie/rotationfixation or iteration increase applied.",
+      "Active localJacobian rank6 of7; axialspin response <4.2e-16. This diagnoses contact symmetry only; finite hexnut is NOT axisymmetric and gaugefix would need physical justification.",
+      "Preliminary107a supportaudit checks allpoints; refined107b distinguishes positiveforce points and retains same finite-supportFAIL. Both preserved.",
+      "Original103wire,104mesh,105frame/split and106finite/coupled failures remain immutable."
     ],
     "cost": "4GiB/420seconds each analysis child;STOPauthoritative;no recursive launches",
     "last_run_utc": null,
@@ -75,14 +72,10 @@
     "reason": null,
     "next": null,
     "user_priority_reset": "2026-11-28 product engineering, not microscopic thread/keeper solver development",
-    "resume_evidence": {
-      "path": "product_prototype/stage12_integrated/validation/integrated/operator_recovery106a/summary.json",
-      "SHA256": "d81e10e3867572e15f4426f6c3c4bc2938190727a3bd54eee71cddfc2b8d00ec"
-    },
-    "interrupted106_saved_not_task_complete": true,
+    "interrupted106_saved_not_task_complete": false,
     "product_result_required": true
   },
   "running_task_records": [],
-  "resume_command": "Resume SAME106 on actual102part endfloat103a (84product/18fixture). Interrupted106 already implemented objective finite cone/hexnut/Rail ports, frozenFrame7DOF unilateral bolt and framefeedback. Reuse saved results, NOT rerun. Local7DOF KKT/complex spatialJacobian passes but independentactual smoothcone/wholehexpolygon gaps FAIL (cone approx-3.4e-5 to-5e-5mm); centroidonly constraints are insufficient. WholeFrame feedback45/20iterations leaves force~1.1e-6 vsoriginal1e-8; do NOT increase iterations. Correct actualsurface/contactactive-set/counterbodywork and Railpose feedback with actualphysical rows and unchanged thresholds, not residualforce/couple/pointtie. Frozenbolt meshforce32percent/energy54percentFAIL, originalFrameenergy25.3percent/motion22.9percentFAIL remain. Diagnose physical load/patch/BC differences before mesh. Each cycle MUST connect actual product load/assembly/drive/strength/manufacturability to22gates; no generic solver framework. Manufacture84productparts, source ratings/finishedcable/peak/duty/material/final3Finger remain independent tasks. NoStage3 until actual same-revision independent release.",
-  "warning": "NoStage3. Original103wire/104mesh/105port and coupled failures immutable. No worker gitadd/commit."
+  "resume_command": "Continue same P1 MotorDrumTendonFingerRootMountGround lineage. Replace bespoke conical seat contact with source-backed standard flat-seat screw/washer/captive-nut interface IF source geometry, tool access, engagement and equivalent retention permit. Read existing standard-part sources first; implement real Front seat/counterbore and actual fastener solids, not a tied connector or gauge fixation. Preserve source P1 and all failures; only adopt one coherent successor after full102part interference/insertion/tool/tendon checks and updated actual mass/load/BC. Use justified finite bearing/bolt connector with finite footprint and explicit free torsion or physical antirotation; no infinite plane/cone reaction outside part. Carry actual40degree rod/carrier load into new terminal, Root/Mount/Ground and conditional motor torque/current/speed; then fullstroke physical demand/peak/duty and Stage1 changes. Do not spend next cycle on another generic contact solver or iteration increase. All22criteria and mesh1percent/time.1percent/history/globalenergy/final3Finger release remain.",
+  "warning": "NoStage3;no worker gitadd/commit;original failures immutable."
 }

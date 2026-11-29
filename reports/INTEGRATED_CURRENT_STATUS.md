@@ -1,3 +1,47 @@
+# Actual P1 smooth cone/full hex contact implementation — cycle107
+
+Actual Git `861bf269c8c9555310239e8ba811c14a56d10f8d`; selected `goal_primary_endfloat103a_objective_bolt_rail_counterbody_and_unilateral_frame_feedback106`.
+ONE `primaryP1_endfloat103a`,102parts/84product18fixture, separate from failedAO.
+Motor→Drum→Tendon→Finger→Root→productMount→fixture→Ground preserved,
+with cartridge/distalPETslide,3Finger and future jamming extension.
+Candidate `product_prototype/stage12_integrated/cad/exports/primaryP1_endfloat103a/definition.json` SHA256 `879bdd9e59d87f271dd38e0be0a4e10301be433188d54bd9f732838e2333df1f`;102source STEP hashes checked.
+
+ACTUAL_PRODUCT_VALIDATION: Implemented actual P1 smooth cone vertex/full clipped hexnut corner unilateral7DOF contact, exact normal/pose work pullback; h1/h.5 local KKT independently verifies. Actual finite LOADED support FAIL; positive reactions lie outside real cone ends/hexnut footprint. Original1percent mesh force21.9/22.5percent and springenergy39.0/40.0percent FAIL. Full objective FrontBack feedback diverges/singular in4iterations; no accepted product equilibrium. Eight source bolt/nut solidposes exported as16STEP/STL plus2assemblies; no manufacturing change.
+Manufacturing CAD changed NONE. New posed CAD/result paths and actual hashes are in
+`validation/integrated/primary_cycle107_record/summary.json`. Source bolt rigid
+head/body envelope does NOT represent spring shank extension. No new product
+architecture adopted or full assembly certified.
+
+Implemented original actual mesh cone vertices and EVERY full clipped hexnut
+polygon corner, complex7DOF derivative, analytic independent spatialnormal/wrench.
+Both h1/h.5 local original gap1e-9,force/wrench/complementarity1e-8 pass.
+Coarse bolt28.1175407/28.4167050N, fine35.9969557/36.6777952N.
+Mesh force21.8891/22.5234percent and energy38.9869/39.9738percent FAIL1percent.
+Finite POSITIVEforce support FAIL: loadednut .000705879–.001387740mm outside
+actual rotated sourcehex; loadedcone beyond axialsource[-3,-1.7]mm.
+No outside-point pressure accepted as physical contact. Independently measured
+rank6/7 and axialspin response<4.2e-16 diagnose absent physicalspin equation,
+not permission to fix rotation. Curved faceinterior contact remains unbounded.
+
+FullobjectiveFrontBack with exactnewpoint/rigidpullback attempted once,
+4iterations diverge to 2.84116882e+17N/Nmm; Exact full finite bolt/frame KKT singular: Factor is exactly singular.
+FAILED fields/iterations/logs preserved, no residual correction or iterationincrease.
+Original106localmesh32/54percent,105Frame25.3/22.9percent,103wire FAIL remain.
+
+All6analysis children4GiB/420s reaped; 12.427336s actualchildtime,
+exits [0, 0, 2, 2, 0, 2],0timeout/STOP; queueRUNNING0. NoSOFA/hardware/purchase/SDK/
+subagents/recursive launches/gitadd/commit/push. Pins/security/save/gate/criteria unchanged.
+0newlyqualified; all22UNQUALIFIED: bearing_ratings_reactions, cad_model_match, changed_stage1_revalidation, continuous_load_path, coupling_capacity, finger_structure, housing_shoulder_retention, idler_load_drag, motor_alignment_reactions, motor_running_torque_speed, numerical_convergence, overload_protection, physical_mass_inertia, pin_drum_strength, qualified_worst_case, root_palm_strength, shaft_strength, stage3_handoff, static_dynamic_consistency, tendon_force_stroke, tendon_stiffness_strength, terminal_retention.
+Per-gate evidence: `primary_cycle107_record/system_gate_updates.json`.
+Sourcefinishedcable/preload/material/mass/allowable/drive/protectedpeak/duty,
+1percentmesh/.1percenttime/history/globalenergy/Stage1/final3Finger remain.
+NoStage3. Supervisor exact-byte save PENDING.
+
+Concrete NEXT `goal_primary_endfloat103a_standard_flatseat_terminal_bolt_and_actual_loadpath108`:
+Continue same P1 MotorDrumTendonFingerRootMountGround lineage. Replace bespoke conical seat contact with source-backed standard flat-seat screw/washer/captive-nut interface IF source geometry, tool access, engagement and equivalent retention permit. Read existing standard-part sources first; implement real Front seat/counterbore and actual fastener solids, not a tied connector or gauge fixation. Preserve source P1 and all failures; only adopt one coherent successor after full102part interference/insertion/tool/tendon checks and updated actual mass/load/BC. Use justified finite bearing/bolt connector with finite footprint and explicit free torsion or physical antirotation; no infinite plane/cone reaction outside part. Carry actual40degree rod/carrier load into new terminal, Root/Mount/Ground and conditional motor torque/current/speed; then fullstroke physical demand/peak/duty and Stage1 changes. Do not spend next cycle on another generic contact solver or iteration increase. All22criteria and mesh1percent/time.1percent/history/globalenergy/final3Finger release remain.
+
+---
+
 # Cycle106 service recovery — actual interrupted evidence retained
 
 HEAD at recovery: d7ecc916676348bb937a5a6c15533e7dd16dd4cc. Live remote branch was independently confirmed

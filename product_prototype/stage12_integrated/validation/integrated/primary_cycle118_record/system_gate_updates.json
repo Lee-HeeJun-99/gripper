@@ -1,0 +1,591 @@
+{
+  "status": "ALL22_UNQUALIFIED_ACTUAL_CYCLE118_MINMODULE_EVIDENCE",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/definition.json",
+    "SHA256": "516d382bc665003ac8c5fda8c29d018aa642994ba6e97c54ffa296e71edb5f6e"
+  },
+  "system_gates": [
+    {
+      "gate_id": "bearing_ratings_reactions",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Current nominal .4mm takeup recoupled to finite cable with positive radial reaction/alignment. Source150N catalogue dynamic rating still not installed static/axial/race/preload/life capacity.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "cad_model_match",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b provides a separate actual 89/18/107 part product/fixture/specimen with a new RootFront. Reimport inventory and product-fixture collision screen pass, but all three STEP volume comparisons fail the unchanged <1e-9 threshold; gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "New actual same-pose107part product/fixture and continuous wire; 255 exact queries; intersections [{'a': 'F0_SKIN', 'b': 'F0_RAIL_L', 'common_mm3': 0.0647608453390878}, {'a': 'F0_SKIN', 'b': 'F0_RAIL_R', 'common_mm3': 0.06476084533908669}]. Original gap/domain checks retained, no complete model match.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "changed_stage1_revalidation",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Nominal107part guide fork/standard axle/washer/nut/source identity retained. Full tolerances, inner-race clamp, tools/continuous assembly and changed Stage1 revalidation remain absent.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "continuous_load_path",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b conditional full-product six-wrench cuts close to 2.6716406864579767e-12 N/Nmm and include a dropped-end-moment negative control. The cable/contact field is reused from failed 115g, support distribution is unsolved, and this is not physical equilibrium or strength; gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Same-pose all107 conditional mass and full cable wrench cuts maxerror 2.6716406864579767e-12N/Nmm; necessary resultant bookkeeping only. Contact FAIL, elastic support allocation/strength absent.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "coupling_capacity",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Real standard hub/set screw/threads remain unrated for current conditional finite cable load and protected peak; no equivalent frictionless tie invented.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "finger_structure",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Implemented fixed-material interval active set on current rounded geometry/gravity/finite cable.12cell force 2.539850489100554e-14, dense gap -3.866490118755838e-05m.24cell/fresh-J checks are reported independently. No accepted physical equilibrium or strength.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "housing_shoulder_retention",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Nominal pulley4.8bore/M4axle .4radial seating now enters equations. Axial/race/washer/preload/locking/deformation and retention not qualified.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "idler_load_drag",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Both real cylinders have positive finitebending pressure and edge reactions; guide forces recoupled to nominal radial takeup. Installed drag/race/axial clamping/source profile and life unresolved.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "motor_alignment_reactions",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Corrected drum-only sixwrench is separated from grounded guide sixwrench. Full motor casing/shaft/bearing/root/fixture elastic load distribution and strength absent.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "motor_running_torque_speed",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Current12cell failed-contact drum-only conditional cable torque 0.027374919209332688Nm excludes grounded guide. No current/speed/duty/protectedpeak qualification.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "numerical_convergence",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "21 independent gap directional derivatives, maxerror 3.516550833621186e-11m; actual12/24 cell active-set branches and fresh Jacobian contrast do NOT pass normalcell/Beam1percent/time.1percent/globalenergy criteria.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "overload_protection",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: No actual protected peak, cutoff delay, jam energy or installed limiting device qualification. Failed-contact results get no performance credit.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "physical_mass_inertia",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: All107 material owners and conditional mass partition propagated; delivered mass/COM/inertia and real rope fill remain null. Product/fixture retained separately.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "pin_drum_strength",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Real6mm embedded straight tail/outlet and full nipple moment now solved conditionally; source swage/retention, drum/pocket material minima and protected load capacity absent.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "qualified_worst_case",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "No accepted complete physical product equilibrium; boundary projection and actual PET/Rail intersections, normalcell/fresh-J failures remain.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "root_palm_strength",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "New finite RootFront geometry and conditional Root/Drive/Mount/Ground resultants are recorded. No sourced allowable, finite M3/shoulder reaction split, elastic deformation, or strength assessment; gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: All107 conditional Root/Drive/Mount/Ground force/moment cuts verified. This is necessary resultant bookkeeping, not true3D elastic Root/Mount/fixture pressure allocation/strength.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "shaft_strength",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Actual source M4/nominal bearing radial load enters finite model. Delivered material minima, thread/race contact, bending/notch/fatigue and motor shaft capacity remain unknown.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "stage3_handoff",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Unchanged official audit INTEGRATED_NOT_QUALIFIED with 24 errors. All22 current-primary gates UNQUALIFIED; noStage3.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "static_dynamic_consistency",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: New original-command finite cable/rod/carrier static contrast fails contact and uses conditional inextensible material; no dynamic consistency or physicaltime certification.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "tendon_force_stroke",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Current12cell fixed-command finite cable T 2.414803576841768N is an explicitly failed-contact sensitivity, not a qualified100g operating-demand bound.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "tendon_stiffness_strength",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Actual two-cylinder finitebending law uses explicit conditional independentstrandEI4.422147938 and inextensibleEA; actual7x7 EA/EI/finishedlength supply/fill/profile/swage/fatigue remain unqualified.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    },
+    {
+      "gate_id": "terminal_retention",
+      "status": "UNQUALIFIED",
+      "newly_qualified": false,
+      "update": "118b adds a separate RootFront product design and conditional load bookkeeping only; this gate’s physical qualification evidence is still missing. Existing criteria are unchanged and the gate remains UNQUALIFIED.",
+      "prior_cycle115_update": "Still UNQUALIFIED: Real nipple outlet all3 moments retained; current terminal momentY .01870218Nmm and nonzero nipple outlet moment require source-backed rotational/pullout/contact capacity. No zero-moment shortcut.",
+      "evidence": [
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle118_record/summary.json",
+          "SHA256": "9a937c4509ffb3a03e5f8507fdd03ba8840e5bfd3e9315abb9869f16f6c601e6"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/summary.json",
+          "SHA256": "b312ebba7c84b774c7334a49f612ba7e1c1710fc2543b7a0b1360d9334fc311d"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_assembly_audit/summary.json",
+          "SHA256": "2e410632908c106059ab127ad87c37c2b4ec4c08d5ac14094a6316f6d136c7e2"
+        },
+        {
+          "path": "product_prototype/stage12_integrated/validation/integrated/primaryP1_module118b_loadchain2/summary.json",
+          "SHA256": "6a06f6caeb72e27473255e7ee3876d001388a880040051c65194a309ae3b26a2"
+        }
+      ]
+    }
+  ],
+  "newly_qualified_system_gate_ids": [],
+  "remaining_gate_ids": [
+    "bearing_ratings_reactions",
+    "cad_model_match",
+    "changed_stage1_revalidation",
+    "continuous_load_path",
+    "coupling_capacity",
+    "finger_structure",
+    "housing_shoulder_retention",
+    "idler_load_drag",
+    "motor_alignment_reactions",
+    "motor_running_torque_speed",
+    "numerical_convergence",
+    "overload_protection",
+    "physical_mass_inertia",
+    "pin_drum_strength",
+    "qualified_worst_case",
+    "root_palm_strength",
+    "shaft_strength",
+    "stage3_handoff",
+    "static_dynamic_consistency",
+    "tendon_force_stroke",
+    "tendon_stiffness_strength",
+    "terminal_retention"
+  ],
+  "criteria_unchanged": true,
+  "whole_system_release": false,
+  "stage3_authorized": false,
+  "prior_gate_update_source": {
+    "path": "product_prototype/stage12_integrated/validation/integrated/primary_cycle115_record/system_gate_updates.json",
+    "SHA256": "c73cf3cc104490dbb60619e76c02d34b1e7758c6654ce09d243aad806e25ad03"
+  }
+}

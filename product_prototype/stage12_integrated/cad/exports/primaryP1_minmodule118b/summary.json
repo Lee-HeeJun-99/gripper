@@ -1,0 +1,98 @@
+{
+  "status": "ACTUAL_P1_MINMODULE_KEYED_ROOT_CROSSHEAD_PRODUCT_AND_FIXTURE_REBUILT_NOT_RELEASE",
+  "task_id": "goal_primary_module",
+  "candidate_reference": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/definition.json",
+    "SHA256": "516d382bc665003ac8c5fda8c29d018aa642994ba6e97c54ffa296e71edb5f6e"
+  },
+  "parent_candidate": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_guide113e/definition.json",
+    "SHA256": "93401534938aed4f82b554fb4f613bf9e190e62b22c7ac7aabd5a53808208d31"
+  },
+  "actual_new_CAD": [
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/ACTUAL_PRODUCT.step",
+      "SHA256": "5fd32e473f0e46b83807354c309c73ececa65190e1ec3315d1b4fc8117378720"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/F0_ROOT_FRONT.step",
+      "SHA256": "9154a7f2e5bbf079fd2d4c600ce55fa0987f85c491517acb0dcab26cbc3cb591"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/F0_ROOT_FRONT.stl",
+      "SHA256": "7ebe5e433252b6839f96dc19b74dd66869e4a54d13557d0a9d9c56f7468b4545"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/STAGE2_SPECIMEN.step",
+      "SHA256": "8c7cff35beb5afc0ddd50282d1bd6e5a50d58f0cde4dceaabf6a65211a222c18"
+    },
+    {
+      "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_minmodule118b/TEST_FIXTURE.step",
+      "SHA256": "2930cfc76e0c044933b5461677795d006c9bc538090aee650d55fa1bc1d2515c"
+    }
+  ],
+  "parts": 107,
+  "product_parts": 89,
+  "test_fixture_parts": 18,
+  "changed_part": "F0_ROOT_FRONT",
+  "mechanism": "new 3 mm finite Root crosshead with two M3 through connectors and a fitted female shoulder pocket around the independent P1 RootBack; component STEP product rebuilt without importing failed AO assembly; fixture BOM/STEP retained separately",
+  "old_AO_rootfront_source": {
+    "path": "product_prototype/stage12_integrated/cad/exports/revAO_root2/F0_ROOT_FRONT.step",
+    "SHA256": "35ed1a5c77dbc64239e2326cbce8707cc6aaf14e275cdbda373d4729cf0c45e8"
+  },
+  "rootback_source": {
+    "path": "product_prototype/stage12_integrated/cad/exports/primaryP1_keeper60c/F0_ROOT_BACK.step",
+    "SHA256": "d0112b19522acf1b78089d04f92f621c6fade5b12508a11628fa7bd50f3f1d6d"
+  },
+  "new_rootfront_volume_mm3": 1979.2573060428417,
+  "parent_rootfront_volume_mm3": 1974.4412445048838,
+  "nominal_rootback_clearance_common_mm3": 0.0,
+  "rootback_mating_stock_removed_mm3": 9.424777960769378,
+  "exact_changed_pair_queries": 5,
+  "exact_changed_pair_intersections": [],
+  "sampled_rootfront_installation": [
+    {
+      "step": "RootFront side approach before RootBack/bolt/nut installation",
+      "offset_y_mm": 40.0,
+      "conflicts": []
+    },
+    {
+      "step": "RootFront side approach before RootBack/bolt/nut installation",
+      "offset_y_mm": 20.0,
+      "conflicts": []
+    },
+    {
+      "step": "RootFront side approach before RootBack/bolt/nut installation",
+      "offset_y_mm": 10.0,
+      "conflicts": []
+    },
+    {
+      "step": "RootFront side approach before RootBack/bolt/nut installation",
+      "offset_y_mm": 2.0,
+      "conflicts": []
+    },
+    {
+      "step": "RootFront side approach before RootBack/bolt/nut installation",
+      "offset_y_mm": 0.0,
+      "conflicts": []
+    }
+  ],
+  "retained_functions": [
+    "replaceable keyed Root/cartridge",
+    "distal PET axial slide",
+    "3-Finger mounting extension",
+    "future layer-jamming interface"
+  ],
+  "nominal_full_assembly_clearance_pass": true,
+  "assembly_order_samples_clear": true,
+  "physical_mass_kg": null,
+  "actual_material_allowable": null,
+  "newly_qualified_system_gate_ids": [],
+  "whole_system_release": false,
+  "limitations": [
+    "The rebuilt STEP is a real one-finger P1 product specimen from component STEP sources, not the failed AO assembly. Existing source components are reused only as individual parts; RootFront is newly modeled.",
+    "RootBack shoulder uses a nominal zero-gap B-rep match. Manufacturing fit/tolerance, M3 material/engagement/preload, contact pressure, stiffness and strength are not qualified.",
+    "The five side-approach offsets are sampled geometry checks, not continuous collision detection or tool-access certification.",
+    "Loaded product demands must be recalculated against this CAD. No root/palm/fixture support distribution, physical mass/inertia, motor capability, protected peak or full system gate is certified."
+  ]
+}

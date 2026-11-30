@@ -6545,3 +6545,20 @@ No old geometry/Raw/criteria modified. No Native/power/purchase/push.
 
 Next actual work: limiter candidate geometric compatibility and finite-rotation
 separate PET coupon. These remain executable; this is a mid-session save.
+
+
+## 2026-11-30 — cycle 118: separate primary product Root redesign
+
+Selected `goal_primary_module` and changed mechanism from the deferred contact-geometry continuation to one separate actual primary Stage2 specimen. Candidate `primaryP1_minmodule118b` contains Motor → Drum → Tendon → Guide → one Finger → Root → ProductMount → separate fixture/Ground: 89 product solids, 18 fixture solids, 107 total. The historical failed AO assembly was not imported; only its old RootFront source was recorded and preserved. Existing cartridge interface, distal PET axial slide, 3-Finger extension and future layer-jamming interface remain in the product.
+
+Actual CAD changed: a new finite nominal RootFront crosshead (`F0_ROOT_FRONT.step` and `.stl`) with two M3-clearance through-holes and a mating RootBack pocket cut. New RootFront volume 1979.257306 mm³ (parent 1974.441245 mm³); nominal RootBack common volume 0, pocket stock removed 9.424778 mm³; side insertion sampled at Y offsets 40, 20, 10, 2 and 0 mm with no conflict. Rebuilt product, fixture and complete Stage2 STEP assemblies from individual component sources; separate product and fixture BOMs retained. Exact geometry checks found no positive-volume intersections in the changed RootFront pair or among 36 product/fixture pair queries. These are nominal CAD checks, not tolerance, material, strength or assembly qualification.
+
+Conditional numerical loads: recomputed 107-source identity/material-owner bookkeeping and six-axis whole-wire/product cuts using the saved 115g cable/contact field. Maximum cut residual 2.67164068646e-12 N/Nmm; conditional cable-only motor torque 0.02737491921 Nm. Root/Drive/Mount/Ground cut vectors are in `primaryP1_module118b_loadchain2/loadchain.json`. This is not a new contact equilibrium: contact support distribution remains unsolved; the upstream 115g dense endpoint gap −38.664901 µm, interior gap −4.241275 µm and 0.064760845339 mm³ Skin/Rail intersections per side remain failures. Physical mass/inertia is null; density-based conditional product/fixture masses are 0.606246790 / 5.758001948 kg only.
+
+STEP reimport audit reopened 89/18/107 solids and found no positive-volume product/fixture intersections, but failed source-volume conservation at the original strict relative-error <1e-9 threshold: product 6.338883501e-7, fixture 5.816603864e-9, specimen 1.796649882e-7. Audit runner exit 2. No threshold was relaxed. All22 system gates remain UNQUALIFIED; zero accepted physical equilibria; no Stage3 or system release.
+
+Preserved this-cycle execution outcomes: exec01 exit1 (double `.step` suffix; malformed partial export preserved); exec02 exit1 (actual 118b solids/results written, then console KeyError `checks`; results retained); exec03 exit0 (first input preparation); exec04 exit1 (wrong candidate path); exec05 exit0 (corrected input); exec06 exit0 (conditional cuts); exec07 exit2 (strict STEP volume audit failure). Every analysis child was bounded to 4 GiB/420 s, timed out=false, and reaped. No RUNNING queue tasks or owned analysis children remain; STOP absent; source pins unchanged.
+
+Cycle results: `primary_cycle118_record/summary.json`; per-gate disposition: `primary_cycle118_record/system_gate_updates.json`. All22 original criteria and official release gate remain unchanged. No failure was deleted or credited as a pass. No Stage3. No Git staging/commit/push/history rewrite.
+
+Concrete next task `goal_primary_module_step_fidelity_and_root_m3_shoulder_load_distribution119`: on this same specimen, localize the three STEP source/reimport volume errors while retaining <1e-9; only then derive finite M3-hole bearing versus RootBack-shoulder reaction sharing from the conditional six-axis root loads using sourced materials/fastener properties and paired cuts. No arbitrary support fixing or inference of equilibrium from the 115g field.
